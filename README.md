@@ -1,18 +1,26 @@
 # The News Junkie
 
-A sample newspaper-style site for **The News Junkie**, a daily digest that researches national and world news, distills it, and rates each story Honest, Stretched, or Clickbait.
+A sample newspaper-style site for **The News Junkie**, a daily digest that pulls a wide set of national and world headlines, rates every sampled headline **Honest**, **Stretched** or **Clickbait**, and writes up the stories that matter.
 
 **Live demo:** [https://scottsummers.github.io/thenewsjunkie/](https://scottsummers.github.io/thenewsjunkie/)
 
-This is a static demo (plain HTML and CSS, no build step), published with GitHub Pages from the `main` branch. It is a draft front page, not a finished product, and it does not yet update on a public schedule.
+This is a static site (plain HTML and CSS plus a few lines of JavaScript for the ratings filter), published with GitHub Pages from the `main` branch. It is a draft, not a finished product, and it does not yet update on a public schedule.
 
 ## Pages
 
-- `index.html` — today’s sample edition (Monday, December 7, 2026)
-- `editions/2026-12-07.html` — the same edition in the archive
+- `index.html` — the latest sample edition (Monday, December 7, 2026): front page, In Brief, More News, Stretched, Clickbait Corner and The Numbers
+- `ratings.html` — every sampled headline with its rating, the reason and a by-outlet count
+- `editions/2026-12-07.html` and `editions/2026-12-07-ratings.html` — the same edition, archived
 - `archive.html` — list of editions
-- `about.html` — what The News Junkie is, and how the ratings work
+- `about.html` — what The News Junkie is, how every sampled headline is rated, and what each section means
+- `data/2026-12-07.json` — the edition's data, including every rated headline
 
-The sample is a national and world edition only. Local news is not included.
+## Rebuilding
 
-Every story has a “Read the full article” line with links to the original reporting, not to outlet homepages.
+The pages are generated from `data/<date>.json` by `tools/build_edition.py` (Python 3, standard library only). The site itself needs no build step.
+
+```
+python3 tools/build_edition.py
+```
+
+The sample is a national and world edition only. Local news is not included. Every story links to the original reporting, not to outlet homepages.
