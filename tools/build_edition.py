@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the static pages for The SITREP from data/<date>.json.
+"""Generate the static pages for The SITREP from data/<slug>.json (slug = date, or date-edition such as 2026-12-07-evening).
 
 Usage: python3 tools/build_edition.py
 Writes index.html (latest edition), editions/<date>.html, editions/<date>-ratings.html,
@@ -22,7 +22,11 @@ def load_editions():
     eds = []
     for p in sorted(glob.glob(os.path.join(ROOT, "data", "*.json"))):
         eds.append(json.load(open(p, encoding="utf-8")))
-    return sorted(eds, key=lambda d: d["date"], reverse=True)
+    return sorted(eds, key=lambda d: (d["date"], d.get("seq", 0)), reverse=True)
+
+def slug(d):
+    """File key for an edition: data/<slug>.json, editions/<slug>.html. Defaults to the date."""
+    return d.get("slug", d["date"])
 
 def tally(d):
     c = collections.Counter(r["rating"] for r in d["ratings"])
@@ -249,7 +253,7 @@ def ratings_page(d, pre, current, canonical):
         tot = sum(c.values())
         orows.append(f'        <tr><td data-label="Outlet">{e(o)}</td><td data-label="Rated">{tot}</td><td data-label="Matches">{c["Matches"]}</td><td data-label="Stretched">{c["Stretched"]}</td><td data-label="Clickbait">{c["Clickbait"]}</td></tr>')
     t = tally(d)
-    jsonlink = f'{pre}data/{d["date"]}.json'
+    jsonlink = f'{pre}data/{slug(d)}.json'
     main = f'''    <main>
       <h1 class="page-title">Full Ratings — {e(d["label"])}</h1>
       <p class="dek">All {t["n"]} sampled headlines: {t["h"]} Matches, {t["s"]} Stretched, {t["c"]} Clickbait. Each rating compares the headline with what the story and its sources support. Stretched and Clickbait calls were checked against the article text where it could be retrieved; where it could not, the reason says so. Matches ratings for headlines that did not make the paper rest on the headline and the outlet's own summary. Also available as <a href="{jsonlink}">JSON</a>.</p>
@@ -301,7 +305,7 @@ def archive_page(eds):
     for d in eds:
         t = tally(d)
         lis.append(f'''        <li>
-          <a href="editions/{d["date"]}.html">
+          <a href="editions/{slug(d)}.html">
             <span>
               <span class="archive-date">{e(d["label"])}</span><br>
               <span class="archive-title">{e(d["edition"])}</span>
@@ -435,9 +439,9 @@ def main():
     latest = eds[0]
     write("index.html", edition_page(latest, "", "today", BASE, f"{SITE_NAME} — {latest['label']}"))
     for d in eds:
-        write(f"editions/{d['date']}.html", edition_page(d, "../", "", BASE + f"editions/{d['date']}.html",
-              f"{SITE_NAME} — Edition of {d['label']}", f"Archived edition · originally published as the {d['edition'].lower()} of {d['label']}.", ratings_href=f"{d['date']}-ratings.html"))
-        write(f"editions/{d['date']}-ratings.html", ratings_page(d, "../", "", BASE + f"editions/{d['date']}-ratings.html"))
+        write(f"editions/{slug(d)}.html", edition_page(d, "../", "", BASE + f"editions/{slug(d)}.html",
+              f"{SITE_NAME} — Edition of {d['label']}", f"Archived edition · originally published as the {d['edition'].lower()} of {d['label']}.", ratings_href=f"{slug(d)}-ratings.html"))
+        write(f"editions/{slug(d)}-ratings.html", ratings_page(d, "../", "", BASE + f"editions/{slug(d)}-ratings.html"))
     write("ratings.html", ratings_page(latest, "", "ratings", BASE + "ratings.html"))
     write("archive.html", archive_page(eds))
     write("about.html", about_page(latest))

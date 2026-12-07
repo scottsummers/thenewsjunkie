@@ -1,0 +1,2071 @@
+{
+ "date": "2026-12-07",
+ "slug": "2026-12-07-evening",
+ "seq": 1,
+ "label": "Monday, December 7, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:49 PM ET",
+ "pull": {
+  "headlines_pulled": 968,
+  "feeds_ok": 40,
+  "outlets": 30,
+  "window": "published since midnight ET on Monday, Dec. 7",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "The sample is balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above 8% of the sample.",
+  "sampling_long": "Headlines published since midnight Eastern on Monday were collected from 40 RSS feeds covering 30 outlets. The 144 rated headlines were then chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24, Sky News), right-leaning outlets (Fox News, Daily Wire, Breitbart, New York Post), left-leaning and tabloid-style outlets (The Daily Beast, Daily Mail), The Hill, Axios, Politico, Yahoo News and business, tech and science outlets. No single outlet makes up more than 8% of the sample (the largest shares are 6.9%, AP, Reuters and The New York Times). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 42,
+   "headline": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the mine claims to Iran; a roundup of the day's Middle East news.",
+   "placement": "front"
+  },
+  {
+   "id": 29,
+   "headline": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-tiktok-arch-ballroom-golf-course-e13fc5a55fc33ecde7366d77f4e59a00",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting: the White House confirmed it is using $300 million from the TikTok settlement for Trump's Washington projects.",
+   "placement": "front"
+  },
+  {
+   "id": 17,
+   "headline": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the day's market moves: AI stocks fell and Tesla dropped about 10%.",
+   "placement": ""
+  },
+  {
+   "id": 19,
+   "headline": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the companies' filings: talks ended after they failed to agree on price and other terms.",
+   "placement": "front"
+  },
+  {
+   "id": 44,
+   "headline": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/roman-space-telescope-nasa-stars-0168a7b1b98840cdd6f7f073f278fd6c",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Straightforward account of NASA's first Roman telescope images.",
+   "placement": "front"
+  },
+  {
+   "id": 39,
+   "headline": "Schumer says Democrats will launch majority with bills on stock trading, healthcare and tariffs",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/senate-democrats-chuck-schumer-bea58e21ded428a716c6b14bf285f39e",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately summarizes Schumer's stated first priorities for the new Democratic majority.",
+   "placement": "more:7"
+  },
+  {
+   "id": 52,
+   "headline": "Congress ready to vote on aviation safety reforms to prevent another DC midair collision",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/aviation-safety-dc-midair-collision-black-hawk-fdfbc62d112c42087068d30c7bf904f5",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting on the bipartisan aviation safety deal heading for votes.",
+   "placement": ""
+  },
+  {
+   "id": 32,
+   "headline": "Arkansas will suspend attorneys whose bar exam scores were manipulated in a grade-changing scandal",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/arkansas-bar-exam-manipulation-suspension-1bc6ffeb6e184df8dbdde1a3759df22e",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately reports the Arkansas Supreme Court's move to suspend lawyers whose scores were altered.",
+   "placement": "more:13"
+  },
+  {
+   "id": 33,
+   "headline": "Obamacare fraud scheme helped some foreign nationals buy Ferraris and racehorses, Vance says",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/vance-fraud-aca-obamacare-venezuela-horses-de18c736000bb3b1baf8ed9c96ee4ba0",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Clearly attributes the Ferraris-and-racehorses claim to Vance.",
+   "placement": ""
+  },
+  {
+   "id": 46,
+   "headline": "Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the schedule: Huang faces the House Intelligence Committee on Thursday.",
+   "placement": ""
+  },
+  {
+   "id": 795,
+   "headline": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/shutdown-approaches-us-house-senate-split-over-how-keep-federal-agencies-afloat-2026-12-07/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately describes the split between House and Senate Republicans over a narrow or broad funding bill.",
+   "placement": ""
+  },
+  {
+   "id": 717,
+   "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/hemp-iran-war-food-stamps-what-is-play-congress-weighs-mega-bill-avert-shutdown-2026-12-07/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Explainer; the headline lists issues in play without overstating any of them.",
+   "placement": ""
+  },
+  {
+   "id": 708,
+   "headline": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Accurately quotes the Nvidia lawyer's testimony on the Megaspeed customer review.",
+   "placement": ""
+  },
+  {
+   "id": 709,
+   "headline": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-approval-holds-steady-rating-economy-edges-higher-reutersipsos-poll-finds-2026-12-07/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Straight poll headline: approval steady, economy rating slightly higher.",
+   "placement": ""
+  },
+  {
+   "id": 760,
+   "headline": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the close: stocks fell with Tesla and Nvidia while yields and the dollar eased.",
+   "placement": "front"
+  },
+  {
+   "id": 749,
+   "headline": "NASA unveils Nancy Grace Roman Space Telescope's 'magical' first images",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/science/nasa-release-first-images-nancy-grace-roman-space-telescope-2026-12-07/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Accurate; 'magical' is in quotation marks as a scientist's description.",
+   "placement": "front"
+  },
+  {
+   "id": 800,
+   "headline": "Britain's sweeping social media ban for under-16s to begin in May 2027",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/media-telecom/britains-sweeping-social-media-ban-under-16s-begin-may-2027-2026-12-07/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the UK government's announced start date.",
+   "placement": "brief"
+  },
+  {
+   "id": 797,
+   "headline": "Pentagon moves forward on 33 wind farm agreements it had held up",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/pentagon-moves-forward-33-wind-farm-agreements-it-had-held-up-2026-12-07/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Factual account of the Pentagon releasing wind-farm agreements it had held up.",
+   "placement": "brief"
+  },
+  {
+   "id": 801,
+   "headline": "EEOC finalizes rule limiting federal workers' options in discrimination cases",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/eeoc-finalizes-rule-limiting-federal-workers-options-discrimination-cases-2026-12-07/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Straightforward description of the EEOC's final rule.",
+   "placement": ""
+  },
+  {
+   "id": 707,
+   "headline": "US State Department payment tool 'SHIFTS' shuts down after hack, NBC News reports",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports-2026-12-07/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Attributes the report to NBC News; matches what officials told other outlets about the payment system outage.",
+   "placement": ""
+  },
+  {
+   "id": 149,
+   "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the reporting: shares fell nearly 6% after Nvidia delayed its 10-Q, citing control weaknesses tied to Huang.",
+   "placement": "front"
+  },
+  {
+   "id": 147,
+   "headline": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Accurately quotes the general counsel's testimony transcript.",
+   "placement": ""
+  },
+  {
+   "id": 160,
+   "headline": "AI told the BBC how to build and detonate a bomb",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Describes the BBC's own investigation finding step-by-step bomb instructions from an AI tool.",
+   "placement": "more:22"
+  },
+  {
+   "id": 167,
+   "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Brooklyn DA's announcement that charges were upgraded to murder.",
+   "placement": "front"
+  },
+  {
+   "id": 170,
+   "headline": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Accurately frames the UK and Canadian response to US criticism on Arctic defence.",
+   "placement": ""
+  },
+  {
+   "id": 179,
+   "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Accurately describes Eisenkot's push for more support before the confidence vote.",
+   "placement": "more:0"
+  },
+  {
+   "id": 188,
+   "headline": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the accusation to Pakistan; India's denial is in the story.",
+   "placement": "brief"
+  },
+  {
+   "id": 648,
+   "headline": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's social media post tying a shutdown to cutting off aid, including to Ukraine.",
+   "placement": "front"
+  },
+  {
+   "id": 643,
+   "headline": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Accurately summarizes Vance's defense of Huang and his call for tighter export controls.",
+   "placement": "front"
+  },
+  {
+   "id": 647,
+   "headline": "Trump Team Raised Over $250 Million in His First Year From Secret Donors",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting on undisclosed donors to Trump's political operation.",
+   "placement": "more:8"
+  },
+  {
+   "id": 661,
+   "headline": "Torture Ruling in Sept. 11 Case Is Overturned",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/sept-11-torture-ruling-overturned.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately reports the military appeals court reversal in the al-Baluchi case.",
+   "placement": "more:9"
+  },
+  {
+   "id": 663,
+   "headline": "Justices Seem Receptive to Parental Rights in Case Over Trans Minors",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "'Seem receptive' signals this is a read of oral argument, not a ruling.",
+   "placement": "front"
+  },
+  {
+   "id": 659,
+   "headline": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Hedged ('may', 'fears') in line with the reporting on NSA concerns.",
+   "placement": ""
+  },
+  {
+   "id": 627,
+   "headline": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the inspector general's account of closed fraud investigations.",
+   "placement": ""
+  },
+  {
+   "id": 682,
+   "headline": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the interview: Rodríguez says she wants to avoid confrontation with the US.",
+   "placement": "more:5"
+  },
+  {
+   "id": 658,
+   "headline": "Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting that the Canadian pilot chose to stay out of sight in the Everglades.",
+   "placement": "more:14"
+  },
+  {
+   "id": 649,
+   "headline": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately reports Stevens's planned White House meeting.",
+   "placement": ""
+  },
+  {
+   "id": 932,
+   "headline": "Nearly 4,000 missing in Nepal floods declared dead, including about 70 Americans",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/07/nearly-4000-missing-nepal-floods-declared-dead-including-about-70-americans/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the official declaration that the missing are presumed dead.",
+   "placement": "brief"
+  },
+  {
+   "id": 939,
+   "headline": "District attorney will launch independent probe into ICE shooting in San Antonio",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/immigration/2026/12/07/da-launch-independent-investigation-ice-shooting-san-antonio/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Straightforward report of the district attorney's announcement.",
+   "placement": "more:12"
+  },
+  {
+   "id": 941,
+   "headline": "Supreme Court wrestles with parents’ right to challenge law involving runaway trans minors",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "'Wrestles' fits a divided oral argument; no outcome is implied.",
+   "placement": "front"
+  },
+  {
+   "id": 943,
+   "headline": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/health/2026/12/07/experimental-glp-1-drug-is-more-powerful-than-zepbound-eli-lilly-says/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Attributes the result to Eli Lilly's topline trial data.",
+   "placement": ""
+  },
+  {
+   "id": 933,
+   "headline": "Zelensky, in London, wins pledge of missiles to be rushed from Britain",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the UK pledge of more missiles during Zelensky's London visit.",
+   "placement": "more:1"
+  },
+  {
+   "id": 931,
+   "headline": "Steve Mylrea wanted to ‘liberate’ Cuba. Now he’s vanished into the Everglades.",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/07/steve-mylrea-wanted-liberate-cuba-now-hes-vanished-into-everglades/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately describes the pilot's disappearance after his emergency landing.",
+   "placement": "more:14"
+  },
+  {
+   "id": 917,
+   "headline": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the companies' announcement that merger talks ended.",
+   "placement": "front"
+  },
+  {
+   "id": 910,
+   "headline": "Congressional Democrats Ramp Up Scrutiny of Elon Musk and Data Centers",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/congressional-democrats-ramp-up-scrutiny-of-elon-musk-and-data-centers-528b4110",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting on a top House Democrat's letter about Musk and data centers.",
+   "placement": "more:19"
+  },
+  {
+   "id": 918,
+   "headline": "Record-Breaking El Niño Unleashes Floods, Drought and Wildfires Across the Americas",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/americas/record-breaking-el-nino-unleashes-floods-drought-and-wildfires-across-the-americas-6f6a500b",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "'Record-breaking' matches the reporting on the El Niño event's strength and its effects.",
+   "placement": "more:21"
+  },
+  {
+   "id": 911,
+   "headline": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Accurately describes the California proposal to embed safety auditors at AI companies.",
+   "placement": ""
+  },
+  {
+   "id": 919,
+   "headline": "Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/middle-east/israeli-opposition-leader-gambles-on-a-high-stakes-vote-to-oust-netanyahu-0ea12245",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Fair framing of Eisenkot's minority-coalition gamble.",
+   "placement": ""
+  },
+  {
+   "id": 240,
+   "headline": "House releases transcript with Nvidia general counsel Tim Teter",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Straightforward description of the transcript release.",
+   "placement": "front"
+  },
+  {
+   "id": 243,
+   "headline": "Navy tallies suicides in carrier strike groups since Iran war began",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Navy figures provided to Sen. Duckworth.",
+   "placement": "more:6"
+  },
+  {
+   "id": 238,
+   "headline": "Trump's arch, D.C. makeover funded by TikTok settlement with DOJ",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Vance's confirmation that the TikTok settlement money is funding the projects.",
+   "placement": "front"
+  },
+  {
+   "id": 253,
+   "headline": "DOJ investigating Alice Huang for potential foreign agent violations, sources say",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/doj-investigating-alice-huang-for-potential-foreign-agent-violations-sources-say/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributes the investigation to sources; no charge is implied.",
+   "placement": ""
+  },
+  {
+   "id": 257,
+   "headline": "Nvidia had \"secret agreement\" with Beijing, hidden from the U.S. until last week",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/nvidia-had-secret-agreement-with-beijing-hidden-from-the-us-until-last-week/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Quote marks around 'secret agreement'; the report rests on Chinese corporate and government filings.",
+   "placement": ""
+  },
+  {
+   "id": 249,
+   "headline": "Supreme Court hears case on parental rights, transgender minors",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately frames the argument over parental standing.",
+   "placement": "front"
+  },
+  {
+   "id": 604,
+   "headline": "Nvidia’s top lawyer didn’t ‘know what Jensen was thinking’ taking his devices to China",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Accurately quotes the transcript.",
+   "placement": "front"
+  },
+  {
+   "id": 610,
+   "headline": "Schumer succession jockeying begins: From the Politics Desk",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/politics-news/schumer-succession-jockeying-begins-politics-desk-rcna613411",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Newsletter headline that matches its content on the early Schumer succession talk.",
+   "placement": ""
+  },
+  {
+   "id": 611,
+   "headline": "Mississippi governor asks lawmakers to draw new state legislative maps ahead of 2027 elections",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/elections/mississippi-governor-new-state-legislative-maps-2027-election-rcna613392",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the governor's call for a special session on legislative maps.",
+   "placement": "more:11"
+  },
+  {
+   "id": 613,
+   "headline": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/trump-administration/trump-doj-permitting-law-east-potomac-golf-course-rcna613301",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately describes the DOJ's new legal argument and the judge's temporary block.",
+   "placement": ""
+  },
+  {
+   "id": 601,
+   "headline": "Charges against 17-year-old in subway attack of NYC chef upgraded to murder",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the DA's announcement.",
+   "placement": "front"
+  },
+  {
+   "id": 0,
+   "headline": "Trump threatens removal of US troops from around the world if government shuts down",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's post threatening to move troops if the government shuts down.",
+   "placement": "front"
+  },
+  {
+   "id": 1,
+   "headline": "Schumer's exit sparks Senate succession battle as AOC and others weigh bids",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/schumers-exit-sparks-senate-succession-battle-aoc-weigh/story?id=138734099",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Fair description of the early jockeying to succeed Schumer.",
+   "placement": ""
+  },
+  {
+   "id": 10,
+   "headline": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Live-updates headline that quotes Araghchi accurately.",
+   "placement": "front"
+  },
+  {
+   "id": 2,
+   "headline": "Arrest made after video shows toddler punched in face",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/police-search-man-punching-1-year-girl-face/story?id=138722204",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Straightforward crime report on an arrest after a viral video.",
+   "placement": ""
+  },
+  {
+   "id": 617,
+   "headline": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the court's temporary order.",
+   "placement": "more:10"
+  },
+  {
+   "id": 618,
+   "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Enthusiastic but supported by NASA's description of the images' scale.",
+   "placement": "front"
+  },
+  {
+   "id": 619,
+   "headline": "How 23/5 stock trading could change the markets",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Explainer headline that matches its content.",
+   "placement": ""
+  },
+  {
+   "id": 621,
+   "headline": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Accurately frames the AfD's path to power in Saxony-Anhalt and the opposition to it.",
+   "placement": ""
+  },
+  {
+   "id": 266,
+   "headline": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the transcripts: Teter's account of when Huang learned of the block differs from Huang's.",
+   "placement": "front"
+  },
+  {
+   "id": 278,
+   "headline": "Uncle Nearest whiskey founders charged in $250 million fraud",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the unsealed indictment.",
+   "placement": ""
+  },
+  {
+   "id": 274,
+   "headline": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "'Likely' reflects futures pricing showing a hike is widely expected.",
+   "placement": "front"
+  },
+  {
+   "id": 268,
+   "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Measured comparison drawn from volatility data in the story.",
+   "placement": ""
+  },
+  {
+   "id": 282,
+   "headline": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+   "category": "Business & Tech",
+   "rating": "Stretched",
+   "reason": "'Worthless' is an analyst's word for one short-dated contract; the story shows longer-dated contracts still priced at a 55% chance of a merger before 2028.",
+   "placement": "stretched"
+  },
+  {
+   "id": 271,
+   "headline": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Service piece; matches the reported multiday outage at a major 401(k) provider.",
+   "placement": ""
+  },
+  {
+   "id": 103,
+   "headline": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's post threatening aid and troop moves over the budget fight.",
+   "placement": "front"
+  },
+  {
+   "id": 105,
+   "headline": "Lebanese army fires tear gas at Hezbollah supporters",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Short video item; matches the footage described.",
+   "placement": "more:3"
+  },
+  {
+   "id": 107,
+   "headline": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the 'favour the ruling party' charge to protesters.",
+   "placement": "more:4"
+  },
+  {
+   "id": 120,
+   "headline": "Sudan’s army chief demands RSF disarm and UAE end its support",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Accurately quotes Burhan's demand.",
+   "placement": "more:2"
+  },
+  {
+   "id": 106,
+   "headline": "Nvidia investor sues board for damage caused by rehiring Huang",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the lawsuit filing.",
+   "placement": ""
+  },
+  {
+   "id": 116,
+   "headline": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the lawmakers' call.",
+   "placement": ""
+  },
+  {
+   "id": 571,
+   "headline": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the 'weakest' claim to Zelensky in quotation marks.",
+   "placement": "more:1"
+  },
+  {
+   "id": 573,
+   "headline": "'An astonishing performance' - David Lisnard's surge in polls upends French presidential race",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/an-astonishing-performance-david-lisnard-s-surge-in-polls-upends-french-presidential-race",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the polling described; 'astonishing performance' is quoted.",
+   "placement": ""
+  },
+  {
+   "id": 575,
+   "headline": "Putting words in their mouth: how far will Russia go after fake Burnham-Macron transcript?",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/tv-shows/the-debate/20261207-putting-words-in-their-mouth-how-far-will-russia-go-after-fake-burnham-macron-transcript",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Debate-show headline framed as a question, matching the discussion's topic.",
+   "placement": ""
+  },
+  {
+   "id": 530,
+   "headline": "State Department global vendor payment system remains down two weeks after cyber breach",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/state-department-global-vendor-payment-system-remains-two-weeks-cyber-breach",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the State Department's account that the payment system remains down.",
+   "placement": "brief"
+  },
+  {
+   "id": 533,
+   "headline": "'Death to America': Iran cements Mojtaba Khamenei's religious authority to declare jihad",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/world/death-america-iran-cements-mojtaba-khamenei-religious-authority-declare-jihad",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "The 'Death to America' quote comes from a think-tank analyst describing the regime, not from the clerical endorsement the story reports, and 'to declare jihad' sharpens what the reports describe as authority to issue rulings.",
+   "placement": "stretched"
+  },
+  {
+   "id": 541,
+   "headline": "NBC hit with FCC referral over 'patently false' and ‘antisemitic’ ad",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/nbc-hit-fcc-referral-patently-false-antisemitic-ad",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Quote marks around 'patently false' and 'antisemitic' attribute the claims to the lawmakers.",
+   "placement": ""
+  },
+  {
+   "id": 545,
+   "headline": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Withholds the key fact: the 'NATO ally' is Germany, which the story names in its first line, based on a German broadcaster's report.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 546,
+   "headline": "Roberts catches liberal lawyer off guard, courtroom erupts in laughter: 'I have to admit'",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/roberts-catches-liberal-lawyer-off-guard-courtroom-erupts-laughter-i-have-to-admit",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Teases a courtroom moment without saying what was asked; the substance was a hypothetical about parental standing.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 543,
+   "headline": "Attorney Jonathan Turley torches woke Washington judge who is trying to overturn election results",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/outkick-sports/attorney-jonathan-turley-torches-woke-washington-judge-trying-overturn-election-results",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The judge issued a preliminary injunction against a voter-approved ballot measure; that is not trying to 'overturn election results'.",
+   "placement": "stretched"
+  },
+  {
+   "id": 540,
+   "headline": "Uncle Nearest founders arrested in $250M fraud scheme built on ‘fake’ whiskey barrel sales: feds",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/uncle-nearest-founders-arrested-250m-fraud-scheme-built-fake-whiskey-barrel-sales-feds",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the indictment; 'fake' is in quotation marks.",
+   "placement": "brief"
+  },
+  {
+   "id": 491,
+   "headline": "Chief Justice Forces Lib Lawyer To Backpedal With Aztec Child Sacrifice Question",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/chief-justice-forces-lib-lawyer-to-backpedal-with-aztec-child-sacrifice-question",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Roberts posed a pointed hypothetical, but the transcript does not show the state's lawyer abandoning his standing argument; 'forces... to backpedal' is the outlet's characterization.",
+   "placement": "stretched"
+  },
+  {
+   "id": 500,
+   "headline": "‘He Sounds Like A Democrat’: Some Senate Republicans Aren’t Fans Of JD Vance’s Opening 2028 Salvo",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/he-sounds-like-a-democrat-some-senate-republicans-arent-fans-of-jd-vances-opening-2028-salvo",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "'Some' Senate Republicans matches the senators quoted.",
+   "placement": ""
+  },
+  {
+   "id": 512,
+   "headline": "How Feds Plan To Find Out If Nvidia CEO’s Ex-Mistress Was Working For China",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/how-feds-plan-to-find-out-if-nvidia-ceos-ex-mistress-was-working-for-china",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the reported DOJ inquiry; the story notes she has not been charged.",
+   "placement": ""
+  },
+  {
+   "id": 493,
+   "headline": "How 8 Days Changes Case Against 12-Year-Old Accused In Chef’s Murder",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/how-8-days-changes-case-against-12-year-old-accused-in-chefs-murder",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the explanation of how the boy's age affects which court hears the case.",
+   "placement": ""
+  },
+  {
+   "id": 192,
+   "headline": "Report: Nvidia's Secret Deal with China Included Promise Not to Import 'Critical Technology' to America",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/tech/2026/12/07/report-nvidias-secret-deal-with-china-included-promise-not-to-import-critical-technology-to-america/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributed to a report (CBS News) and matches it.",
+   "placement": ""
+  },
+  {
+   "id": 196,
+   "headline": "Trump Administration Plans to Fund Triumphal Arch with TikTok Settlement Money",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/tech/2026/12/07/trump-administration-plans-to-fund-triumphal-arch-with-tiktok-settlement-money/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting on TikTok settlement money for the arch.",
+   "placement": ""
+  },
+  {
+   "id": 224,
+   "headline": "Christmastime Massacre: 98 Dead, 2,000+ Homes Destroyed in Nigeria Fulani Terrorist ‘Gunmen’ Attacks",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/africa/2026/12/07/christmastime-massacre-98-dead-2000-homes-destroyed-in-nigeria-fulani-terrorist-gunmen-attacks/",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "The 98 death toll comes from a local youth association, and the story says community leaders blamed 'herders'; the headline states both the toll and the 'Fulani terrorist' attribution as fact.",
+   "placement": "stretched"
+  },
+  {
+   "id": 228,
+   "headline": "Inflation Expectations Fall as Spending Outlook Strengthens",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/economy/2026/12/07/inflation-expectations-fall-as-spending-outlook-strengthens/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the New York Fed survey figures.",
+   "placement": "more:15"
+  },
+  {
+   "id": 688,
+   "headline": "NYC transit system murders double in Mamdani’s first year – as mayor stays mum on Trump’s offer for help",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/07/us-news/nyc-transit-system-murders-double-in-mamdanis-first-year-as-mayor-stays-mum-on-trumps-offer-for-help/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the NYPD figures cited: 10 transit homicides this year vs. four in 2025.",
+   "placement": ""
+  },
+  {
+   "id": 696,
+   "headline": "Iran steps up attacks in the Strait of Hormuz — but CIA says Trump is waiting out desperate regime",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/07/world-news/iran-steps-up-attacks-in-the-strait-of-hormuz-but-cia-says-trump-is-waiting-out-desperate-regime/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the reporting on rising attacks and the CIA director's comments.",
+   "placement": "front"
+  },
+  {
+   "id": 693,
+   "headline": "Trump unveils vision for Kennedy Center, Lincoln Memorial and presidential Walk of Fame",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/07/us-news/trump-unveils-vision-for-kennedy-center-lincoln-memorial-and-presidential-walk-of-fame/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Straightforward account of Trump's renderings.",
+   "placement": ""
+  },
+  {
+   "id": 695,
+   "headline": "NYC judge tries to shield name of 13-year-old charged with murder in Jacky Liang’s subway beating death",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/07/us-news/nyc-judge-tries-to-shield-name-of-of-boy-13-charged-with-jacky-liangs-murder/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the judge's statement in court; the story notes it is unclear if an order was issued.",
+   "placement": "front"
+  },
+  {
+   "id": 702,
+   "headline": "Warning: ‘The big one’ in California could cause $1 trillion in damage",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/07/opinion/manhattan-beach-earthquake-shows-what-california-has-to-lose/",
+   "category": "Science & Health",
+   "rating": "Stretched",
+   "reason": "An opinion column presented with a 'Warning:' label; the $1 trillion figure is a long-standing scenario estimate for a San Andreas quake, not a new warning tied to the recent small quakes.",
+   "placement": ""
+  },
+  {
+   "id": 368,
+   "headline": "F-16 fighter jet that crashed in Strait of Hormuz WAS hit by friendly fire, Department of War confirms... as Trump orders term is banned and replaced with more 'accurate' phrase",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16349565/F-16-fighter-jet-crashed-Strait-Hormuz-friendly-fire.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches CENTCOM's preliminary finding and the Pentagon's decision to retire the term.",
+   "placement": "front"
+  },
+  {
+   "id": 407,
+   "headline": "Pete Hegseth mocked over 'woke' friendly fire rebrand scramble after embarrassing - and nearly deadly - military incident over Iran",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16351431/Pete-Hegseth-mocked-woke-friendly-fire-rebrand-scramble-embarrassing-nearly-deadly-military-incident-Iran.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the criticism quoted in the story.",
+   "placement": ""
+  },
+  {
+   "id": 416,
+   "headline": "US 'nuke sniffer' plane arrives in UK days after mystery explosion at Russian nuclear research centre",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16350507/US-nuke-sniffer-plane-arrives-UK-Russian-nuclear-research-centre-explosion.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Juxtaposes the plane's arrival with the Sarov blast, but the story offers no official link between them; the cover-up suggestion comes from outside experts.",
+   "placement": "stretched"
+  },
+  {
+   "id": 418,
+   "headline": "Trump issues chilling threat if 'Democrats force a shutdown' in 4 days… but his real issue may be Republican rebels",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/us-politics/article-16352093/Trump-issues-chilling-threat-Democrats-force-shutdown-4-days-real-issue-Republican-rebels.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Loaded wording ('chilling'), but the threat is quoted accurately and the second clause is hedged.",
+   "placement": ""
+  },
+  {
+   "id": 394,
+   "headline": "Outraged Chinese government calls for harsh punishments for children accused of beating chef to death on NYC subway, after it was revealed alleged killer faces maximum 18 month sentence",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16351327/Chinese-government-harsh-punishment-children-beating-chef-death-NYC-subway-Liang-Jacky-Cai.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Chinese Foreign Ministry's comments and the sentencing limit for the youngest suspect.",
+   "placement": "front"
+  },
+  {
+   "id": 446,
+   "headline": "Donald Trump Jr takes surprise lead in 2028 poll of young Republicans... but Vance and Rubio still hold overall momentum",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/us-politics/article-16351457/Donald-Trump-Jr-takes-surprise-lead-2028-poll-young-Republicans-Vance-Rubio-hold-overall-momentum.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the poll: Trump Jr led among Republican primary voters under 35; the headline notes Vance and Rubio lead overall.",
+   "placement": ""
+  },
+  {
+   "id": 449,
+   "headline": "Anthropic pays Harry Potter publisher Bloomsbury £7million for training its Claude AI model with pirated books without paying for content",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16350683/anthropic-claude-ai-pirated-books-settlement.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Bloomsbury's disclosure of the payment.",
+   "placement": "more:16"
+  },
+  {
+   "id": 296,
+   "headline": "Trump’s Wild Military Threat Immediately Backfires",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/donald-trumps-wild-military-threat-immediately-backfires-with-maga-base",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Withholds what the threat was and who objected; 'immediately backfires' means some right-wing commentators criticized it.",
+   "placement": ""
+  },
+  {
+   "id": 299,
+   "headline": "Trump, 80, Holds Kennedy Center Hostage in Vanity Grab",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-80-holds-kennedy-center-hostage-in-vanity-grab",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story says Trump 'appears' to be tying renovations to recognition and the White House declined to explain; 'holds hostage' states that as fact.",
+   "placement": "stretched"
+  },
+  {
+   "id": 306,
+   "headline": "Vance Offers Jaw-Dropping Excuse for Using TikTok Cash on Vanity Projects",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/vance-offers-jaw-dropping-excuse-for-using-tiktok-cash-on-vanity-projects",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Withholds the 'excuse' (Vance said the projects would benefit the public), leaning on 'jaw-dropping' to earn the click.",
+   "placement": ""
+  },
+  {
+   "id": 315,
+   "headline": "Early Favorite Emerges in Dem Succession Fight",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/early-favorite-brian-schatz-emerges-in-democratic-succession-fight",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Withholds the name (Brian Schatz), and the 'favorite' is based on prediction-market betting odds.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 317,
+   "headline": "Dem Loser Set for Surprise Sit-Down With Trump",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/dem-loser-haley-stevens-set-for-surprise-sit-down-with-donald-trump",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Withholds who the 'Dem loser' is (Rep. Haley Stevens).",
+   "placement": "clickbait"
+  },
+  {
+   "id": 303,
+   "headline": "Senator, 53, Releases Video Weeks After Suffering Stroke",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/sen-chris-murphy-53-releases-video-weeks-after-suffering-stroke",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Withholds the senator's name (Chris Murphy), the key fact.",
+   "placement": ""
+  },
+  {
+   "id": 297,
+   "headline": "Sex-Mad CEO’s Viral Photos Have One Very Gross Detail",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/sex-mad-ceo-jensen-huang-fingernail-photos-go-viral",
+   "category": "Business & Tech",
+   "rating": "Clickbait",
+   "reason": "A gossip item about social media comments on Huang's fingernails, dressed up with 'one very gross detail'.",
+   "placement": ""
+  },
+  {
+   "id": 826,
+   "headline": "Trump faces congressional backlash over using TikTok funds for memorials",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6264496-trump-tiktok-settlement-arch/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the bipartisan criticism described.",
+   "placement": "front"
+  },
+  {
+   "id": 829,
+   "headline": "Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Navy figures.",
+   "placement": "more:6"
+  },
+  {
+   "id": 836,
+   "headline": "House, Senate GOP clash over rival bids to prevent shutdown",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately describes the rival House and Senate GOP approaches.",
+   "placement": "front"
+  },
+  {
+   "id": 833,
+   "headline": "Schumer lays out ‘three-bucket’ Democratic plan to spur ‘Rooseveltian’ era of change",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/the-120/6264371-schumer-lays-out-democratic-agenda/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Quotes Schumer's own 'three-bucket' and 'Rooseveltian' framing.",
+   "placement": "more:7"
+  },
+  {
+   "id": 827,
+   "headline": "Cruz says politicians ‘beating up on’ Jensen Huang are doing a lot of harm",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6264471-cruz-defends-nvidia-ceo/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Accurately quotes Cruz.",
+   "placement": ""
+  },
+  {
+   "id": 825,
+   "headline": "Trump adds empty presidential portrait to White House colonnade teasing 2028 successor",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6264571-trump-adds-empty-portrait/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the new portrait's 'Who will be next?' caption.",
+   "placement": ""
+  },
+  {
+   "id": 843,
+   "headline": "Dow dumped record amount of toxic chemical into Mississippi River: Report",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/energy-environment/6264088-dow-chemical-mississippi-river-pollution/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Attributes the finding to a report (Floodlight and The Guardian).",
+   "placement": ""
+  },
+  {
+   "id": 955,
+   "headline": "9 months into the Iran war, a top U.S. commander is trying to define victory",
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the reporting that Adm. Cooper tasked staff with defining possible 'victory' scenarios.",
+   "placement": "front"
+  },
+  {
+   "id": 957,
+   "headline": "Congress faces a potential 4th shutdown under Trump as Iran war funding splits lawmakers",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-looming-congress-remains-divided-over-key-issues-180815287.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the state of play days before the deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 958,
+   "headline": "Tesla stock sees $168 billion wipeout as SpaceX merger talks collapse",
+   "outlet": "Yahoo News",
+   "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Yahoo Finance's market-value calculation.",
+   "placement": "front"
+  },
+  {
+   "id": 959,
+   "headline": "2.5 million stars: NASA releases 1st images from the Nancy Grace Roman Space Telescope",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/science/article/nasa-reveals-spectacular-first-images-from-the-nancy-grace-roman-space-telescope-heres-why-theyre-so-cool-225647090.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches NASA's description of the first images.",
+   "placement": "front"
+  },
+  {
+   "id": 141,
+   "headline": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Sets Trump's claim against Pentagon guidance, as the story does.",
+   "placement": "front"
+  },
+  {
+   "id": 140,
+   "headline": "Netanyahu minister falsely claims imminent Iran strike amid government struggle",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "The 'falsely claims' call is backed by US officials' denials cited in the story.",
+   "placement": "more:0"
+  },
+  {
+   "id": 144,
+   "headline": "Exclusive: US moves to cut more rocket launch regs",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/07/rocket-launches-federal-regulations-cut",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the regulatory plan described.",
+   "placement": ""
+  },
+  {
+   "id": 594,
+   "headline": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "The 'canary' line is in quotation marks and attributed.",
+   "placement": ""
+  },
+  {
+   "id": 599,
+   "headline": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the stock move and the 10-Q delay.",
+   "placement": ""
+  },
+  {
+   "id": 592,
+   "headline": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd",
+   "category": "Business & Tech",
+   "rating": "Clickbait",
+   "reason": "A 'doomsday clock' tease and an open question in place of what the story reports.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 128,
+   "headline": "Recovered files expose years of bar exam tampering in Arkansas",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the court-ordered review's findings.",
+   "placement": "more:13"
+  },
+  {
+   "id": 129,
+   "headline": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "'Confirmed' rests on Lilly's Phase 3 topline results, which the story describes.",
+   "placement": "more:20"
+  },
+  {
+   "id": 130,
+   "headline": "California orders wireless carriers to publish accurate signal strength maps",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the California regulator's order.",
+   "placement": "more:18"
+  },
+  {
+   "id": 907,
+   "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the companies' announcement.",
+   "placement": ""
+  },
+  {
+   "id": 909,
+   "headline": "Reddit is now using age prediction globally",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Reddit's expansion of age prediction.",
+   "placement": "more:17"
+  },
+  {
+   "id": 806,
+   "headline": "Eli Lilly to advance monthly obesity drug to late-stage trials",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches Lilly's investor-event announcement.",
+   "placement": "more:20"
+  },
+  {
+   "id": 809,
+   "headline": "DEA limits kratom derivatives nationally",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the DEA action.",
+   "placement": ""
+  },
+  {
+   "id": 815,
+   "headline": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
+   "outlet": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
+   "category": "Science & Health",
+   "rating": "Stretched",
+   "reason": "The conference study found an association between glucose variability and next-day quality of life; 'hidden cost' implies a proven harm from tight control that the research does not show.",
+   "placement": "stretched"
+  },
+  {
+   "id": 816,
+   "headline": "Stretching diamonds unlocks a hidden quantum power",
+   "outlet": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+   "category": "Science & Health",
+   "rating": "Stretched",
+   "reason": "The findings come from computer simulations; 'unlocks a hidden quantum power' oversells a modeling result about tuning diamond defects.",
+   "placement": ""
+  },
+  {
+   "id": 823,
+   "headline": "Boy, 17, indicted over killing of Chinese chef after thousands-strong protest and Trump's offer to NYC",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the indictment.",
+   "placement": ""
+  },
+  {
+   "id": 706,
+   "headline": "Progressives are waiting on AOC",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/video/2026/12/07/progressives-are-waiting-on-aoc-2249070",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Short video segment; matches its topic.",
+   "placement": ""
+  }
+ ],
+ "more": [
+  {
+   "section": "World",
+   "headline": "Eisenkot Seeks More Support Ahead of Vote to Replace Netanyahu",
+   "body": "Israeli opposition leader Gadi Eisenkot is trying to broaden the \"emergency\" minority government he announced Sunday before a parliamentary confidence vote that must be held by Dec. 14, the BBC reported. His bloc holds 47 of 120 seats, so he needs Arab parties or parties that previously backed Netanyahu. Axios reported that Netanyahu's defense minister accused Eisenkot of trying to sabotage a planned US-Israeli strike on Iran, a claim US officials denied.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o"
+    },
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Zelensky Says Russia Is at Its Weakest on the Battlefield in Years",
+   "body": "Speaking in London, Ukrainian President Volodymyr Zelensky said Russia is \"now at its weakest on the battlefield in years\" and urged the United States to press Moscow to end the war, France 24 reported. Britain pledged a new delivery of long-range missiles to be rushed to Ukraine, The Washington Post reported.",
+   "sources": [
+    {
+     "label": "France24",
+     "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles"
+    },
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Sudan's Army Chief Demands RSF Disarm",
+   "body": "Sudan's army chief, Abdel Fattah al-Burhan, said the Rapid Support Forces must disarm or face military defeat and demanded that the United Arab Emirates end its support for the group, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Lebanese Army Fires Tear Gas at Hezbollah Supporters",
+   "body": "The Lebanese army fired tear gas at protesters in Beirut's Martyrs' Square after they blocked a road, as Hezbollah supporters' protests continued, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Thousands Protest Mexico's Electoral Rules",
+   "body": "Thousands marched in Mexico City and other cities in a nationwide protest against electoral rules that demonstrators say favor the ruling party, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Venezuela's Interim Leader Says She Wants to Avoid Confrontation With the US",
+   "body": "In an interview with The New York Times, Venezuela's interim president, Delcy Rodríguez, said she aims to avoid confrontation with the United States and called the capture of Nicolás Maduro important in her country's history.",
+   "sources": [
+    {
+     "label": "NYT",
+     "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Navy Reports 14 Suicides Across Carrier Strike Groups Since Iran War Began",
+   "body": "At least 14 sailors have died by suicide and 124 have attempted suicide across the Navy's nine carrier strike groups since the Iran war began on Feb. 28, according to figures from Acting Navy Secretary Hung Cao's office sent to Sen. Tammy Duckworth, CBS News reported. The five groups deployed for the war reported eight deaths and 59 attempts.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Schumer Lays Out Democrats' Agenda for the New Majority",
+   "body": "A day after announcing he will not seek reelection in 2028, incoming Majority Leader Chuck Schumer said Democrats will open their majority with bills on stock trading, health care and tariffs, the AP reported, describing a \"three-bucket\" plan he framed as a \"Rooseveltian\" era of change, according to The Hill.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/senate-democrats-chuck-schumer-bea58e21ded428a716c6b14bf285f39e"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/the-120/6264371-schumer-lays-out-democratic-agenda/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Trump's Political Operation Raised Over $250 Million From Undisclosed Donors in Its First Year",
+   "body": "Trump's political operation raised more than half a billion dollars in 2025, including over $250 million from donors whose identities were not disclosed, and spent most of it on the midterm campaign, The New York Times reported.",
+   "sources": [
+    {
+     "label": "NYT",
+     "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Military Appeals Court Reinstates Confession Evidence in Sept. 11 Case",
+   "body": "A military appeals court reversed a lower ruling and found that Ammar al-Baluchi voluntarily confessed to his role in the Sept. 11 attacks, reinstating key government evidence, The New York Times reported.",
+   "sources": [
+    {
+     "label": "NYT",
+     "url": "https://www.nytimes.com/2026/12/07/us/politics/sept-11-torture-ruling-overturned.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Court Blocks Administration From Posting Unredacted 'USAID Files'",
+   "body": "A federal judge temporarily blocked the Trump administration from posting unredacted USAID emails and communications that include the names of agency employees and partners, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Mississippi Governor Calls Special Session on Legislative Maps",
+   "body": "Mississippi Gov. Tate Reeves called lawmakers into a special session beginning Wednesday to redraw state legislative maps ahead of 2027 elections, his second redistricting session in two weeks; he left the door open to congressional redistricting later, NBC News reported.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/politics/elections/mississippi-governor-new-state-legislative-maps-2027-election-rcna613392"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "San Antonio DA to Investigate ICE Shooting",
+   "body": "The district attorney in San Antonio will open an independent investigation into a shooting by an immigration officer after witnesses disputed the Department of Homeland Security's account, The Washington Post reported.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/immigration/2026/12/07/da-launch-independent-investigation-ice-shooting-san-antonio/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. National",
+   "headline": "Arkansas Bar Exam Review Finds Years of Score Tampering",
+   "body": "A court-ordered review found that at least eight administrations of the Arkansas bar exam between 2020 and 2025 were manipulated, with points moved between candidates and answer sheets altered, Ars Technica reported. The state will suspend lawyers whose scores were improperly changed to passing, the AP reported.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
+    },
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/arkansas-bar-exam-manipulation-suspension-1bc6ffeb6e184df8dbdde1a3759df22e"
+    }
+   ]
+  },
+  {
+   "section": "U.S. National",
+   "headline": "Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades",
+   "body": "Canadian pilot Steve Mylrea, who dropped leaflets over Havana last week, made an emergency landing in South Florida's wetlands and has stayed out of sight, The Washington Post and The New York Times reported.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/07/steve-mylrea-wanted-liberate-cuba-now-hes-vanished-into-everglades/"
+    },
+    {
+     "label": "NYT",
+     "url": "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Fed Expected to Raise Rates on Wednesday",
+   "body": "Futures priced in about a 95% chance of a quarter-point increase at the Fed's Dec. 8-9 meeting, after core inflation accelerated at its fastest pace in three years, CNBC reported. A New York Fed survey found one-year inflation expectations fell to 3.5% in November from 3.9%, Breitbart reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+    },
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/economy/2026/12/07/inflation-expectations-fall-as-spending-outlook-strengthens/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Anthropic Pays Bloomsbury £7.2 Million Under Book Piracy Settlement",
+   "body": "Harry Potter publisher Bloomsbury disclosed a £7.2 million payment from Anthropic, the first under the AI company's US copyright class-action settlement over pirated books used to train its models, the Daily Mail reported.",
+   "sources": [
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16350683/anthropic-claude-ai-pirated-books-settlement.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Reddit Expands Age Prediction Worldwide",
+   "body": "Reddit will automatically apply teen restrictions to users it estimates are 13 to 17, based on signals such as account age and activity, expanding the system to the US and most other countries, The Verge reported.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "California Orders Carriers to Publish Detailed Signal Maps",
+   "body": "California's utilities commission ordered wireless carriers to publish coverage maps showing where customers can expect reliable service indoors, in vehicles and outdoors, starting in January 2028; AT&T, Verizon and T-Mobile opposed the rule, Ars Technica reported.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Democrats Step Up Scrutiny of Musk and Data Centers",
+   "body": "A letter from a top House Democrat signals the party's interest in investigating the data-center build-out and Elon Musk in the next Congress, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/politics/policy/congressional-democrats-ramp-up-scrutiny-of-elon-musk-and-data-centers-528b4110"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Lilly Moves a Monthly Obesity Drug Into Late-Stage Trials",
+   "body": "Eli Lilly said its monthly injection brenipatide produced up to 13.7% weight loss after 20 weeks in an early trial and will advance to pivotal studies, STAT reported. Separately, Lilly's retatrutide beat Zepbound in a head-to-head Phase 3 trial, with average weight loss of 29% versus 23.5% over 80 weeks, according to company results reported by Ars Technica.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/"
+    },
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Record El Niño Brings Floods, Drought and Wildfires Across the Americas",
+   "body": "The rapidly intensifying El Niño is flooding towns near the Pacific and fueling forest fires in the Amazon, and it has yet to peak, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/americas/record-breaking-el-nino-unleashes-floods-drought-and-wildfires-across-the-americas-6f6a500b"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "BBC Investigation Finds AI Tool Gave Bomb-Making Instructions",
+   "body": "A BBC investigation found an AI tool provided step-by-step details on how to make and detonate a pipe bomb.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 299,
+   "supports": "Trump said Kennedy Center renovations would begin once his administration is \"given recognition.\" The story says he \"appears\" to be holding the project hostage and that the White House declined to explain the comments."
+  },
+  {
+   "id": 543,
+   "supports": "A county judge issued a preliminary injunction blocking a voter-approved ballot measure on girls' sports, saying its verification rules likely violate the state constitution. That is a court order on a law, not an attempt to overturn an election."
+  },
+  {
+   "id": 533,
+   "supports": "Clerics endorsed Mojtaba Khamenei for a higher religious rank that would strengthen his authority to issue rulings, according to reports. The 'Death to America' line is a think-tank analyst's description of the regime."
+  },
+  {
+   "id": 491,
+   "supports": "Roberts posed a hypothetical to test the state's standing argument. The story shows the state's lawyer continuing to argue that the parents lack standing."
+  },
+  {
+   "id": 282,
+   "supports": "An analyst said holders of one near-term contract hold 'worthless tickets.' Kalshi still priced a 55% chance of a merger before 2028."
+  },
+  {
+   "id": 224,
+   "supports": "Local media reported deadly attacks on villages in Plateau State. The 98 toll comes from a community youth association, and leaders blamed 'herders.'"
+  },
+  {
+   "id": 416,
+   "supports": "A US radiation-sampling plane landed in Britain days after a deadly blast at a Russian research institute. The story offers no official link between the two; the cover-up suggestion comes from outside experts."
+  },
+  {
+   "id": 815,
+   "supports": "A conference study found days with more glucose variability were followed by better reported quality of life. It is an association and does not show that tight control causes harm."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 315,
+   "actual": "The \"early favorite\" is Sen. Brian Schatz, and the basis is prediction-market odds (47% on Kalshi), not a vote or endorsements."
+  },
+  {
+   "id": 317,
+   "actual": "The \"Dem loser\" is Rep. Haley Stevens of Michigan, who endorsed the Republican Senate nominee before Election Day and confirmed a White House meeting with Trump."
+  },
+  {
+   "id": 546,
+   "actual": "Chief Justice Roberts posed a hypothetical about a city sacrificing a randomly chosen child to test the state's argument that the parents lacked standing."
+  },
+  {
+   "id": 545,
+   "actual": "The 'NATO ally' is Germany. A German public broadcaster reported that its intelligence service is preparing to give Ukraine targeting intelligence for strikes inside Russia."
+  },
+  {
+   "id": 592,
+   "actual": "A feature on concerns that advances in AI could threaten bitcoin's encryption, and on past predictions of the cryptocurrency's demise."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Congress",
+   "headline": "Trump Threatens Troop Pullback and Aid Cutoff as Friday Shutdown Deadline Nears",
+   "dek": "Senators aim to move a broad funding \"megabill\" as House Republicans push a narrower stopgap; funding runs out at 11:59 p.m. Friday",
+   "body": [
+    "President Trump warned Monday that if Congress lets the government shut down this week, the US would be \"forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World\" and would not give \"any further Foreign Aid, including to Ukraine,\" ABC News reported. Funding expires at 11:59 p.m. Friday, Dec. 11, under the stopgap Congress passed in the fall, and a lapse would be a full shutdown affecting every federal agency at the height of holiday travel. Military personnel are usually deemed essential and keep working without pay during a shutdown, and Axios reported that existing Pentagon shutdown guidance says otherwise. Al Jazeera noted that the same post falsely described the Somali population in the US as undocumented.",
+    "The path to a deal is still unclear. Senate leaders are working toward a \"megabill\" that would combine government funding with a farm bill, an extension of the FISA Section 702 surveillance authority, a large defense package and other lame-duck priorities, while House GOP leaders are advancing a narrower funding bill, The Hill reported. Any bill needs 60 votes in the Senate, so Republicans will need some Democrats. Democratic Sens. Tammy Duckworth and Tim Kaine are pressing an amendment to bar funding for offensive operations against Iran, and Senate Majority Leader John Thune said Monday he still sees room for a deal, calling Democrats a \"willing partner,\" according to Yahoo News. This would be the fourth funding lapse of Trump's second term, following last year's record 43-day shutdown."
+   ],
+   "sources": [
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"
+    ],
+    [
+     "NYT",
+     "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+    ],
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-looming-congress-remains-divided-over-key-issues-180815287.html"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Nvidia",
+   "headline": "Nvidia's Top Lawyer Contradicts Huang on When He Learned of Megaspeed Sales Block",
+   "dek": "House panels release general counsel Tim Teter's testimony; Huang faces the House Intelligence Committee on Thursday",
+   "body": [
+    "Nvidia general counsel Tim Teter told House investigators he informed CEO Jensen Huang \"right away\" after ordering a block on chip sales to Singapore-based Megaspeed in October 2025, and that Huang \"didn't resist it at all,\" according to a transcript released Monday, CNBC reported. Huang had told the same committees a day earlier that he \"didn't know until later, quite a bit later, in fact.\" Megaspeed is under investigation over shipping advanced Nvidia chips to China, and a former executive there, Alice Huang, who had an affair with Jensen Huang, has been assessed by US intelligence to be a Chinese asset. House Foreign Affairs Chairman Brian Mast and China committee Chairman John Moolenaar said Teter's answers \"left us with more questions\" about how Huang ran the company.",
+    "Teter also said he did not \"know what Jensen was thinking\" when Huang took his personal devices to China, and that Nvidia had only basic counterintelligence training, NBC News reported. Nvidia shares fell nearly 6% Monday after the company delayed its quarterly 10-Q filing, citing \"material weaknesses\" in internal controls tied to Huang's undisclosed relationships, the BBC reported. Vice President JD Vance defended Huang and urged Congress to strengthen export controls, The New York Times reported. Huang returns to Capitol Hill Thursday for a closed-door session with the House Intelligence Committee."
+   ],
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+    ],
+    [
+     "NYT",
+     "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Iran War",
+   "headline": "US Blames F-16 Loss on 'Incorrect Targeting' as Iran Presses Attacks on Tankers",
+   "dek": "CENTCOM's preliminary finding blames another US aircraft; a CNN report says the top commander has asked staff to define what \"victory\" could look like",
+   "body": [
+    "US Central Command said its preliminary assessment found that an Air Force F-16 pilot ejected over the Strait of Hormuz on Dec. 4 \"due to incorrect targeting by another U.S. aircraft,\" and the Pentagon said that, in consultation with the president, it will stop using the term \"friendly fire,\" the Daily Mail reported. The pilot was rescued and is in good condition. Iran's Foreign Ministry spokesman, Esmaeil Baqaei, said Iran would not take credit for the Americans' \"own 'handiwork,'\" ABC News reported, as the UK Maritime Trade Operations center said a tanker carrying liquefied natural gas was struck by an unknown projectile in the strait on Monday; its crew was reported safe.",
+    "At least nine attacks have been reported to UKMTO in two weeks, and Brent crude briefly topped $92 a barrel over the weekend before easing to about $89 on Monday afternoon, the New York Post reported, citing CIA Director John Ratcliffe's backing for the White House's \"strategic patience.\" CNN reported that Adm. Brad Cooper, the top US commander in the Middle East, last week asked his staff to develop several theories of what the White House could consider a \"victory.\" Four officials told CNN that US forces had prepared at least once in recent weeks for significant new combat operations, only to be ordered to stand down within days."
+   ],
+   "sources": [
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16349565/F-16-fighter-jet-crashed-Strait-Hormuz-friendly-fire.html"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/07/world-news/iran-steps-up-attacks-in-the-strait-of-hormuz-but-cia-says-trump-is-waiting-out-desperate-regime/"
+    ],
+    [
+     "CNN",
+     "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "White House",
+   "headline": "Vance Confirms $300 Million From TikTok Settlement Will Pay for Trump's Washington Projects",
+   "dek": "The money would go toward projects including a planned triumphal arch; the plan draws pushback in Congress",
+   "body": [
+    "Vice President JD Vance confirmed Monday that the administration created a \"legal mechanism\" to put the first $300 million of a Justice Department settlement with TikTok toward President Trump's projects to remake parts of Washington, CBS News reported. TikTok and its former owner ByteDance agreed in August to pay $400 million to settle claims that the platform violated children's online privacy law, with $300 million due immediately to the US Treasury. \"Our capital was a little run down,\" Vance said, adding that the money would pay for projects that \"make the fountains more beautiful and actually promote public security.\"",
+    "Settlement money in such cases normally goes to the Treasury for Congress to direct, CBS noted. Trump's plans include a 250-foot triumphal arch, the White House ballroom, an overhaul of the Kennedy Center and a promenade near the Lincoln Memorial, and federal judges have questioned how some of the projects would be funded. The Hill reported that Trump is facing congressional backlash over the plan."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-tiktok-arch-ballroom-golf-course-e13fc5a55fc33ecde7366d77f4e59a00"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6264496-trump-tiktok-settlement-arch/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Markets",
+   "headline": "Tesla Loses About $168 Billion in Value as SpaceX Merger Talks Collapse",
+   "dek": "Nvidia falls again and the S&P 500 drops 1% ahead of Wednesday's expected Fed rate increase",
+   "body": [
+    "Tesla shares fell about 10% Monday after Tesla and SpaceX said in filings that they had ended merger talks after failing to agree on terms including valuation. Yahoo Finance calculated the drop erased roughly $168 billion in market value, Tesla's largest one-day loss in dollar terms. SpaceX shares fell 2.9%, and Nvidia ended 5.7% lower, Reuters reported. The Dow lost 340.18 points, or 0.67%, to 50,420.61; the S&P 500 fell 1.02% to 7,222.54; and the Nasdaq dropped 1.49% to 23,826.04.",
+    "Tesla board chair Robyn Denholm had cautioned last week that the companies had not reached an agreement, and Yorkville analyst Dan Ives wrote that \"price was always the issue,\" though he believes a deal could still happen eventually. Investors are also watching the Federal Reserve, which is widely expected to raise its benchmark rate by a quarter point on Wednesday; futures priced in about a 95% chance of that move as of Monday, CNBC reported."
+   ],
+   "sources": [
+    [
+     "Reuters via CNA",
+     "https://www.channelnewsasia.com/business/stocks-fall-tesla-nvidia-us-yields-and-dollar-ease-ahead-fed-6608511"
+    ],
+    [
+     "Yahoo News",
+     "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "New York",
+   "headline": "17-Year-Old Indicted on Murder Charge in Subway Beating Death of Chef; Younger Boy Faces Murder Counts in Family Court",
+   "dek": "Prosecutors are not pursuing hate crime charges for now; China's government calls for the attackers to be \"severely punished\"",
+   "body": [
+    "A Brooklyn grand jury upgraded the charges against a 17-year-old to second-degree murder, manslaughter and related counts in the Nov. 25 beating of Liang Jie Cai, a 42-year-old chef known as Jacky, who died Friday, District Attorney Eric Gonzalez said Monday, NBC News reported. A boy who was 12 at the time of the attack and is now 13 was charged in a new family court petition with two counts of second-degree murder; a judge denied prosecutors' request to move him to a secure facility. The 17-year-old faces a possible life sentence if convicted as an adult and is expected to be arraigned next Monday, and Gonzalez said hate crime charges are not being pursued at this time, the BBC reported.",
+    "The case has drawn protests in New York and a response from Beijing: Chinese Foreign Ministry spokeswoman Mao Ning said she hoped \"those responsible will be severely punished,\" the Daily Mail reported. The New York Post reported that the family court judge said she would bar the press from publishing the juvenile defendants' names, a step legal experts said would exceed her authority; it is unclear whether such an order was issued."
+   ],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16351327/Chinese-government-harsh-punishment-children-beating-chef-death-NYC-subway-Liang-Jacky-Cai.html"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/07/us-news/nyc-judge-tries-to-shield-name-of-of-boy-13-charged-with-jacky-liangs-murder/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Supreme Court",
+   "headline": "Justices Divided on Whether Parents Can Challenge Washington's Law on Runaway Youth",
+   "dek": "The question is procedural: whether the parents have standing to sue over shelter notification rules",
+   "body": [
+    "The Supreme Court on Monday weighed whether a group of Washington parents can challenge state laws that change how licensed youth shelters notify families when runaway minors seek gender-related or reproductive services, CBS News reported. Some conservative justices suggested at least one set of parents could show the legal right to sue, while the three liberal justices appeared ready to side with the state; lower courts dismissed the case. Washington Solicitor General Noah Purcell argued that no minor has taken the steps described in the three years since the laws were adopted. Chief Justice John Roberts countered with a hypothetical about a city program that picks a child at random to sacrifice, which Justice Amy Coney Barrett called the \"'Hunger Games' hypothetical.\" The Washington Post reported the justices appeared divided on how to move forward."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/"
+    ],
+    [
+     "NYT",
+     "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Space",
+   "headline": "NASA Releases First Images From the Roman Space Telescope",
+   "dek": "One mosaic of the Carina Nebula runs to 1.3 billion pixels and took nine hours to capture",
+   "body": [
+    "NASA released the first seven images from the Nancy Grace Roman Space Telescope on Monday at the American Geophysical Union's annual meeting in San Francisco, NPR reported. The images range from stellar nurseries to the core of the Milky Way, including a 1.3-billion-pixel view of part of the Carina Nebula about 8,500 light-years away that NASA says earlier telescopes would have needed more than a month to cover at similar resolution. Roman launched Aug. 30 on a SpaceX Falcon Heavy and now observes from a stable point about a million miles from Earth. NASA Administrator Jared Isaacman said its surveys will return images so detailed that \"there is no screen on Earth capable of displaying them at full resolution.\""
+   ],
+   "sources": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/roman-space-telescope-nasa-stars-0168a7b1b98840cdd6f7f073f278fd6c"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/science/nasa-release-first-images-nancy-grace-roman-space-telescope-2026-12-07/"
+    ],
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/science/article/nasa-reveals-spectacular-first-images-from-the-nancy-grace-roman-space-telescope-heres-why-theyre-so-cool-225647090.html"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Britain's ban on social media for under-16s will take effect in May 2027.",
+   "label": "Reuters",
+   "url": "https://www.reuters.com/business/media-telecom/britains-sweeping-social-media-ban-under-16s-begin-may-2027-2026-12-07/"
+  },
+  {
+   "text": "Nearly 4,000 people missing in Nepal's floods, including about 70 Americans, have been declared dead.",
+   "label": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/07/nearly-4000-missing-nepal-floods-declared-dead-including-about-70-americans/"
+  },
+  {
+   "text": "The founders of Uncle Nearest whiskey were charged with misleading investors and lenders to obtain more than $250 million in financing.",
+   "label": "Fox News",
+   "url": "https://www.foxnews.com/us/uncle-nearest-founders-arrested-250m-fraud-scheme-built-fake-whiskey-barrel-sales-feds"
+  },
+  {
+   "text": "Pakistan accused India's spy agency of orchestrating an attack on the Reko Diq mine that killed eight people; India called the claim baseless.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o"
+  },
+  {
+   "text": "A State Department system used to pay vendors worldwide remains down two weeks after a breach, Fox News reported.",
+   "label": "Fox News",
+   "url": "https://www.foxnews.com/us/state-department-global-vendor-payment-system-remains-two-weeks-cyber-breach"
+  },
+  {
+   "text": "The Pentagon is moving forward on 33 wind farm agreements it had held up.",
+   "label": "Reuters",
+   "url": "https://www.reuters.com/legal/government/pentagon-moves-forward-33-wind-farm-agreements-it-had-held-up-2026-12-07/"
+  }
+ ]
+}
