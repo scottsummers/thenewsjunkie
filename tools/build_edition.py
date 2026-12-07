@@ -66,8 +66,7 @@ def header(d, pre, current, note=None, logo_tag="p"):
              ("archive.html", "Archive", "archive"), ("about.html", "About", "about")]
     nav = "\n".join(f'        <a href="{pre}{h}"{" aria-current=\"page\"" if k == current else ""}>{l}</a>' for h, l, k in items)
     note_html = f'\n      <p class="dek edition-note">{e(note)}</p>' if note else ""
-    return f'''  <p class="sample-banner">Sample edition — a public demo of The SITREP. This front page is a draft, not a finished product.</p>
-  <div class="wrap">
+    return f'''  <div class="wrap">
     <header>
       <div class="masthead-meta">
         <span>Vol. 1, No. 1</span>
@@ -81,9 +80,9 @@ def header(d, pre, current, note=None, logo_tag="p"):
 {nav}
       </nav>
       <div class="dateline">
-        <span>{e(d["label"])}</span>
+        <span>{e(d["label"])} — {e(d["edition"])}</span>
         <span>{t["n"]} headlines rated · {made_paper(d)} stories in this paper</span>
-        <span>{t["h"]} Honest · {t["s"]} Stretched · {t["c"]} Clickbait</span>
+        <span>{t["h"]} Honest · {t["s"]} Stretched · {t["c"]} Clickbait</span>{f'<span class="updated">{e(d["updated"])}</span>' if d.get("updated") else ""}
       </div>
       <hr class="rule-heavy">{note_html}
     </header>
@@ -91,7 +90,7 @@ def header(d, pre, current, note=None, logo_tag="p"):
 
 def footer(d):
     return f'''    <footer class="footer">
-      <p>{SITE_NAME} · Sample edition of {e(d["label"])} · Source links go to the original reporting</p>
+      <p>{SITE_NAME} · {e(d["label"])} · {e(d["edition"])}{(" · " + e(d["updated"])) if d.get("updated") else ""} · Source links go to the original reporting</p>
     </footer>
   </div>
 </body>
@@ -214,7 +213,7 @@ def stats_html(d):
       </ul>
       <p class="fine">The stories in this paper: {len(d["front"])} on the front page, {len(d["brief"])} in brief, {len(d["more"])} in More News, {len(d["stretched"])} in Stretched and {len(d["clickbait"])} in Clickbait Corner.
       Headlines were pulled from {p["feeds_ok"]} feeds across {p["outlets"]} outlets, {p["window"]}, and exclude {e(p["excluded"])}.
-      The sample deliberately includes popular, aggregator and tabloid-style outlets, so it is not a random slice of all news. These are one editor's judgments; read the links and decide for yourself.
+      {e(p.get("sampling", "The sample deliberately includes popular, aggregator and tabloid-style outlets, so it is not a random slice of all news."))} These are one editor's judgments; read the links and decide for yourself.
       See the <a href="ratings.html">full ratings</a> for every headline and the reason behind each rating.</p>
     </section>
 '''
@@ -224,7 +223,7 @@ def edition_page(d, pre, current, canonical, title, note=None, ratings_href=None
     body = section_nav() + "<main>\n" + front_html(d) + brief_html(d) + more_html(d) + stretched_html(d) + clickbait_html(d) + stats_html(d) + "    </main>\n"
     # the in-page links to ratings.html should respect the prefix
     body = body.replace('href="ratings.html"', f'href="{ratings_href}"')
-    return (head(title, f"{SITE_NAME} sample edition for {d['label']}: national and world news with every sampled headline rated Honest, Stretched or Clickbait.", canonical, pre)
+    return (head(title, f"{SITE_NAME}, {d['label']} {d['edition']}: national and world news with every sampled headline rated Honest, Stretched or Clickbait.", canonical, pre)
             + "<body>\n" + header(d, pre, current, note, logo_tag="h1") + body + footer(d))
 
 def ratings_page(d, pre, current, canonical):
@@ -269,7 +268,7 @@ def ratings_page(d, pre, current, canonical):
       </table>
       </div>
       <h2 class="section-title">By outlet</h2>
-      <p class="section-sub">Counts of the sampled headlines on this day only. The sample deliberately over-represents tabloid and aggregator-style outlets, and small counts say little about an outlet overall.</p>
+      <p class="section-sub">{e(d["pull"].get("outlet_note", "Counts of the sampled headlines on this day only. The sample deliberately over-represents tabloid and aggregator-style outlets, and small counts say little about an outlet overall."))}</p>
       <div class="table-wrap">
       <table class="ratings-table outlet-table">
         <thead><tr><th>Outlet</th><th>Rated</th><th>Honest</th><th>Stretched</th><th>Clickbait</th></tr></thead>
@@ -312,13 +311,13 @@ def archive_page(eds):
         </li>''')
     main = f'''    <main>
       <h1 class="page-title">Archive</h1>
-      <p class="dek">Past editions of The SITREP. This sample site currently holds a single edition.</p>
+      <p class="dek">Past editions of The SITREP.</p>
       <ul class="archive-list">
 {chr(10).join(lis)}
       </ul>
     </main>
 '''
-    return (head(f"Archive — {SITE_NAME}", f"Archive of {SITE_NAME} sample editions.", BASE + "archive.html", "")
+    return (head(f"Archive — {SITE_NAME}", f"Archive of {SITE_NAME} editions.", BASE + "archive.html", "")
             + "<body>\n" + header(latest, "", "archive") + main + footer(latest))
 
 NOT_FOUND_SCRIPT = """  <script>
@@ -341,12 +340,11 @@ def not_found_page(d):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Page not found — {SITE_NAME}</title>
-  <meta name="description" content="That page is not in this sample edition of {SITE_NAME}.">
+  <meta name="description" content="That page could not be found on {SITE_NAME}.">
 {NOT_FOUND_SCRIPT}
 {FONTS}
 </head>
 <body>
-  <p class="sample-banner">Sample edition — a public demo of {SITE_NAME}.</p>
   <div class="wrap">
     <header>
       <hr class="rule-heavy">
@@ -362,10 +360,10 @@ def not_found_page(d):
     </header>
     <main class="prose">
       <h1 class="page-title">Page not found</h1>
-      <p>That address is not part of this sample site. You can go back to <a href="/" data-root-link="">today’s edition</a> or the <a href="/archive.html" data-root-link="archive.html">archive</a>.</p>
+      <p>That address could not be found. You can go back to <a href="/" data-root-link="">today’s edition</a> or the <a href="/archive.html" data-root-link="archive.html">archive</a>.</p>
     </main>
     <footer class="footer">
-      <p>{SITE_NAME} · Sample edition</p>
+      <p>{SITE_NAME} · National &amp; World Edition</p>
     </footer>
   </div>
   <script>
@@ -385,10 +383,11 @@ def about_page(d):
     main = f'''    <main class="prose">
       <h1 class="page-title">About {SITE_NAME}</h1>
       <p>{SITE_NAME} is a daily situation report on national and world news. Each edition starts from a wide pull of headlines, rates every headline it samples, and then writes up the stories that matter most with links back to the original reporting.</p>
-      <p>This website is a <strong>sample edition</strong> — a public demo of how those digests could look as a newspaper-style paper with an archive. It is a draft, not a finished product, and it does not yet publish on a regular public schedule.</p>
+      <p>This website is the newspaper-style home of those digests, with a front page, more news by section, the Stretched and Clickbait Corner sections, and an archive of past editions.</p>
 
       <h2>How an edition is built</h2>
-      <p>For the {e(d["label"])} edition, {p["headlines_pulled"]} distinct headlines were pulled from {p["feeds_ok"]} feeds across {p["outlets"]} outlets, {p["window"]}. A sample of {t["n"]} was rated one by one. Sports, betting promotions, shopping and affiliate posts and local news were left out. The sample deliberately includes popular, aggregator and tabloid-style outlets next to wire services and major papers, so the Stretched and Clickbait sections have real material. That also means it is not a random slice of all news.</p>
+      <p>For the {e(d["label"])} {e(d["edition"].lower())}, {p["headlines_pulled"]} distinct headlines were pulled from {p["feeds_ok"]} feeds across {p["outlets"]} outlets, {p["window"]}. A sample of {t["n"]} was rated one by one. Sports, betting promotions, shopping and affiliate posts and local news were left out.</p>
+      <p><strong>How the sample is balanced.</strong> {e(p.get("sampling_long", p.get("sampling", "")))}</p>
 
       <h2>The sections</h2>
       <ul>
@@ -419,8 +418,8 @@ def about_page(d):
       </div>
       <p>Stretched and Clickbait calls were checked against the article text where it could be retrieved. Honest ratings for headlines that did not make the paper rest on the headline and the outlet's own summary. Some articles are behind paywalls or block automated readers; where that limited the check, the reason says so.</p>
 
-      <h2>What this sample leaves out</h2>
-      <p>This demo is a national and world edition only. It does not include local news, and it is not affiliated with the news organizations it cites.</p>
+      <h2>What the paper leaves out</h2>
+      <p>The paper is a national and world edition only. It does not include local news, and it is not affiliated with the news organizations it cites.</p>
     </main>
 '''
     return (head(f"About — {SITE_NAME}", f"What {SITE_NAME} is, how every sampled headline is rated, and what each section means.", BASE + "about.html", "")

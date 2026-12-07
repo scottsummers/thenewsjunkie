@@ -621,3 +621,6 @@ a:focus-visible {
   }
   .section-nav { justify-content: flex-start; }
 }
+
+/* Updated-time stamp in the dateline */
+.dateline .updated { font-style: italic; }
