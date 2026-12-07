@@ -1,6 +1,6 @@
 # The SITREP
 
-A newspaper-style site for **The SITREP** — *your daily situation report, rated for spin*. It pulls a wide set of national and world headlines, rates every sampled headline **Honest**, **Stretched** or **Clickbait**, and writes up the stories that matter.
+A newspaper-style site for **The SITREP** — *your daily situation report, rated for spin*. It pulls a wide set of national and world headlines, rates every sampled headline **Matches**, **Stretched** or **Clickbait**, and writes up the stories that matter.
 
 **Site:** [https://thesitrepnews.com/](https://thesitrepnews.com/) (custom domain, HTTPS enforced)
 

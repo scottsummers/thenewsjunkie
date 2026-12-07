@@ -7,7 +7,7 @@
   --rule: #1c1a16;
   --rule-soft: #c9c1b2;
   --crimson: #8a1f1f;
-  --honest: #1b6b38;
+  --matches: #1b6b38;
   --stretched: #9a5b00;
   --clickbait: #a51d16;
   --link: #161513;
@@ -30,7 +30,7 @@
     --rule: #f3eee4;
     --rule-soft: #4a453c;
     --crimson: #e07070;
-    --honest: #6dca8b;
+    --matches: #6dca8b;
     --stretched: #e0a24a;
     --clickbait: #f08a84;
     --link: #f3eee4;
@@ -248,7 +248,7 @@ a:focus-visible {
   line-height: 1.2;
 }
 
-.rating.honest { color: var(--honest); }
+.rating.matches { color: var(--matches); }
 .rating.stretched { color: var(--stretched); }
 .rating.clickbait { color: var(--clickbait); }
 
@@ -535,7 +535,7 @@ a:focus-visible {
 }
 
 .bar .seg { display: block; height: 100%; }
-.bar .honest { background: var(--honest); }
+.bar .matches { background: var(--matches); }
 .bar .stretched { background: var(--stretched); }
 .bar .clickbait { background: var(--clickbait); }
 

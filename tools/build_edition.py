@@ -27,7 +27,7 @@ def load_editions():
 def tally(d):
     c = collections.Counter(r["rating"] for r in d["ratings"])
     n = len(d["ratings"])
-    return dict(n=n, h=c["Honest"], s=c["Stretched"], c=c["Clickbait"])
+    return dict(n=n, h=c["Matches"], s=c["Stretched"], c=c["Clickbait"])
 
 def made_paper(d):
     return len(d["front"]) + len(d["brief"]) + len(d["more"]) + len(d["stretched"]) + len(d["clickbait"])
@@ -82,7 +82,7 @@ def header(d, pre, current, note=None, logo_tag="p"):
       <div class="dateline">
         <span>{e(d["label"])} — {e(d["edition"])}</span>
         <span>{t["n"]} headlines rated · {made_paper(d)} stories in this paper</span>
-        <span>{t["h"]} Honest · {t["s"]} Stretched · {t["c"]} Clickbait</span>{f'<span class="updated">{e(d["updated"])}</span>' if d.get("updated") else ""}
+        <span>{t["h"]} Matches · {t["s"]} Stretched · {t["c"]} Clickbait</span>{f'<span class="updated">{e(d["updated"])}</span>' if d.get("updated") else ""}
       </div>
       <hr class="rule-heavy">{note_html}
     </header>
@@ -133,7 +133,7 @@ def more_html(d):
         groups.setdefault(m["section"], []).append(m)
     out = ['    <hr class="rule-heavy">\n    <section id="more-news" aria-labelledby="more-h">\n'
            f'      <h2 class="section-title" id="more-h">More News</h2>\n'
-           f'      <p class="section-sub">{len(d["more"])} more stories, all rated Honest, in short form.</p>']
+           f'      <p class="section-sub">{len(d["more"])} more stories, all rated Matches, in short form.</p>']
     for sec, items in groups.items():
         cards = []
         for m in items:
@@ -144,7 +144,7 @@ def more_html(d):
                 seen[s_["label"]] += 1
                 lab = s_["label"] if labels.count(s_["label"]) == 1 else f'{s_["label"]} ({seen[s_["label"]]})'
                 pairs.append((lab, s_["url"]))
-            srcs = sources_line(pairs, "Honest")
+            srcs = sources_line(pairs, "Matches")
             cards.append(f'        <article class="card">\n          <h4>{e(m["headline"])}</h4>\n          <p>{e(m["body"])}</p>\n          {srcs}\n        </article>')
         out.append(f'      <h3 class="group-title">{e(sec)}</h3>\n      <div class="card-grid">\n' + "\n".join(cards) + "\n      </div>")
     out.append("    </section>\n")
@@ -192,8 +192,8 @@ def clickbait_html(d):
 
 def stats_html(d):
     t = tally(d); n = t["n"]; p = d["pull"]
-    bar = (f'<div class="bar" role="img" aria-label="{t["h"]} Honest, {t["s"]} Stretched, {t["c"]} Clickbait">'
-           f'<span class="seg honest" style="width:{100*t["h"]/n:.1f}%"></span>'
+    bar = (f'<div class="bar" role="img" aria-label="{t["h"]} Matches, {t["s"]} Stretched, {t["c"]} Clickbait">'
+           f'<span class="seg matches" style="width:{100*t["h"]/n:.1f}%"></span>'
            f'<span class="seg stretched" style="width:{100*t["s"]/n:.1f}%"></span>'
            f'<span class="seg clickbait" style="width:{100*t["c"]/n:.1f}%"></span></div>')
     return f'''    <hr class="rule-heavy">
@@ -207,7 +207,7 @@ def stats_html(d):
       </dl>
       {bar}
       <ul class="legend">
-        <li>{badge("Honest")} <strong>{t["h"]}</strong> ({pct(t["h"], n)})</li>
+        <li>{badge("Matches")} <strong>{t["h"]}</strong> ({pct(t["h"], n)})</li>
         <li>{badge("Stretched")} <strong>{t["s"]}</strong> ({pct(t["s"], n)})</li>
         <li>{badge("Clickbait")} <strong>{t["c"]}</strong> ({pct(t["c"], n)})</li>
       </ul>
@@ -223,13 +223,13 @@ def edition_page(d, pre, current, canonical, title, note=None, ratings_href=None
     body = section_nav() + "<main>\n" + front_html(d) + brief_html(d) + more_html(d) + stretched_html(d) + clickbait_html(d) + stats_html(d) + "    </main>\n"
     # the in-page links to ratings.html should respect the prefix
     body = body.replace('href="ratings.html"', f'href="{ratings_href}"')
-    return (head(title, f"{SITE_NAME}, {d['label']} {d['edition']}: national and world news with every sampled headline rated Honest, Stretched or Clickbait.", canonical, pre)
+    return (head(title, f"{SITE_NAME}, {d['label']} {d['edition']}: national and world news with every sampled headline rated Matches, Stretched or Clickbait.", canonical, pre)
             + "<body>\n" + header(d, pre, current, note, logo_tag="h1") + body + footer(d))
 
 def ratings_page(d, pre, current, canonical):
     rows = []
     place = {"front": "Front page", "brief": "In brief", "stretched": "Stretched", "clickbait": "Clickbait Corner"}
-    order = {"Clickbait": 0, "Stretched": 1, "Honest": 2}
+    order = {"Clickbait": 0, "Stretched": 1, "Matches": 2}
     for r in sorted(d["ratings"], key=lambda r: (order[r["rating"]], r["outlet"], r["headline"])):
         pl = r["placement"]
         if pl.startswith("more:"): pl = "More News"
@@ -247,15 +247,15 @@ def ratings_page(d, pre, current, canonical):
     orows = []
     for o, c in sorted(by.items(), key=lambda kv: (-sum(kv[1].values()), kv[0])):
         tot = sum(c.values())
-        orows.append(f'        <tr><td data-label="Outlet">{e(o)}</td><td data-label="Rated">{tot}</td><td data-label="Honest">{c["Honest"]}</td><td data-label="Stretched">{c["Stretched"]}</td><td data-label="Clickbait">{c["Clickbait"]}</td></tr>')
+        orows.append(f'        <tr><td data-label="Outlet">{e(o)}</td><td data-label="Rated">{tot}</td><td data-label="Matches">{c["Matches"]}</td><td data-label="Stretched">{c["Stretched"]}</td><td data-label="Clickbait">{c["Clickbait"]}</td></tr>')
     t = tally(d)
     jsonlink = f'{pre}data/{d["date"]}.json'
     main = f'''    <main>
       <h1 class="page-title">Full Ratings — {e(d["label"])}</h1>
-      <p class="dek">All {t["n"]} sampled headlines: {t["h"]} Honest, {t["s"]} Stretched, {t["c"]} Clickbait. Each rating compares the headline with what the story and its sources support. Stretched and Clickbait calls were checked against the article text where it could be retrieved; where it could not, the reason says so. Honest ratings for headlines that did not make the paper rest on the headline and the outlet's own summary. Also available as <a href="{jsonlink}">JSON</a>.</p>
+      <p class="dek">All {t["n"]} sampled headlines: {t["h"]} Matches, {t["s"]} Stretched, {t["c"]} Clickbait. Each rating compares the headline with what the story and its sources support. Stretched and Clickbait calls were checked against the article text where it could be retrieved; where it could not, the reason says so. Matches ratings for headlines that did not make the paper rest on the headline and the outlet's own summary. Also available as <a href="{jsonlink}">JSON</a>.</p>
       <div class="filters" role="group" aria-label="Filter by rating">
         <button type="button" data-filter="all" aria-pressed="true">All ({t["n"]})</button>
-        <button type="button" data-filter="honest" aria-pressed="false">Honest ({t["h"]})</button>
+        <button type="button" data-filter="matches" aria-pressed="false">Matches ({t["h"]})</button>
         <button type="button" data-filter="stretched" aria-pressed="false">Stretched ({t["s"]})</button>
         <button type="button" data-filter="clickbait" aria-pressed="false">Clickbait ({t["c"]})</button>
       </div>
@@ -271,7 +271,7 @@ def ratings_page(d, pre, current, canonical):
       <p class="section-sub">{e(d["pull"].get("outlet_note", "Counts of the sampled headlines on this day only. The sample deliberately over-represents tabloid and aggregator-style outlets, and small counts say little about an outlet overall."))}</p>
       <div class="table-wrap">
       <table class="ratings-table outlet-table">
-        <thead><tr><th>Outlet</th><th>Rated</th><th>Honest</th><th>Stretched</th><th>Clickbait</th></tr></thead>
+        <thead><tr><th>Outlet</th><th>Rated</th><th>Matches</th><th>Stretched</th><th>Clickbait</th></tr></thead>
         <tbody>
 {chr(10).join(orows)}
         </tbody>
@@ -306,7 +306,7 @@ def archive_page(eds):
               <span class="archive-date">{e(d["label"])}</span><br>
               <span class="archive-title">{e(d["edition"])}</span>
             </span>
-            <span class="smallcaps">{made_paper(d)} stories · {t["n"]} rated · {t["h"]} Honest · {t["s"]} Stretched · {t["c"]} Clickbait</span>
+            <span class="smallcaps">{made_paper(d)} stories · {t["n"]} rated · {t["h"]} Matches · {t["s"]} Stretched · {t["c"]} Clickbait</span>
           </a>
         </li>''')
     main = f'''    <main>
@@ -393,7 +393,7 @@ def about_page(d):
       <ul>
         <li><strong>Front Page</strong> — the top stories of the day with full write-ups and links to the sources.</li>
         <li><strong>In Brief</strong> — one-line items worth knowing.</li>
-        <li><strong>More News</strong> — a larger set of Honest stories in short form, grouped by section: World, U.S. Politics &amp; Law, U.S. National, Business &amp; Tech, and Science &amp; Health.</li>
+        <li><strong>More News</strong> — a larger set of Matches stories in short form, grouped by section: World, U.S. Politics &amp; Law, U.S. National, Business &amp; Tech, and Science &amp; Health.</li>
         <li><strong>Stretched</strong> — real stories that are oversold. Each shows what the headline claims next to what the story supports.</li>
         <li><strong>Clickbait Corner</strong> — headlines that promise more than the story delivers, with the original headline, what is actually there, and a link so you can check.</li>
         <li><strong>The Numbers</strong> — the full distribution of every sampled headline.</li>
@@ -404,8 +404,8 @@ def about_page(d):
       <p>Every sampled headline gets one of three ratings. The rating is about the headline compared with what the story and its sources support. It is not a score of the news outlet, and it is not an opinion about whether the events themselves are good or bad. Ratings are one editor's judgments, and the reason for each is on the Full Ratings page.</p>
       <div class="rating-key">
         <div>
-          <span class="rating honest">Honest</span>
-          <p>The headline and summary fairly reflect the reporting. Important caveats stay in view, and the piece does not promise more than the reporting supports.</p>
+          <span class="rating matches">Matches</span>
+          <p>The headline accurately reflects what the story reports. Important caveats stay in view, and the headline does not promise more than the reporting supports.</p>
         </div>
         <div>
           <span class="rating stretched">Stretched</span>
@@ -416,7 +416,7 @@ def about_page(d):
           <p>The headline withholds the key fact, overpromises, or is written mainly to earn a click rather than to describe the story accurately.</p>
         </div>
       </div>
-      <p>Stretched and Clickbait calls were checked against the article text where it could be retrieved. Honest ratings for headlines that did not make the paper rest on the headline and the outlet's own summary. Some articles are behind paywalls or block automated readers; where that limited the check, the reason says so.</p>
+      <p>Stretched and Clickbait calls were checked against the article text where it could be retrieved. Matches ratings for headlines that did not make the paper rest on the headline and the outlet's own summary. Some articles are behind paywalls or block automated readers; where that limited the check, the reason says so.</p>
 
       <h2>What the paper leaves out</h2>
       <p>The paper is a national and world edition only. It does not include local news, and it is not affiliated with the news organizations it cites.</p>

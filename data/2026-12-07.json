@@ -20,7 +20,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the reporting: a Brooklyn grand jury indicted the 17-year-old on second-degree murder and related charges.",
    "placement": "front"
   },
@@ -30,7 +30,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/thomas-begay-dies-navajo-code-talker-17fa913fc3bebf36e46280f9e716046b",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Straightforward obituary headline; Begay was among the last surviving WWII Navajo Code Talkers.",
    "placement": ""
   },
@@ -40,7 +40,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/pearl-harbor-85th-anniversary-5d76732a2a4998344be81eea35ab8a3a",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual account of the 85th-anniversary observances.",
    "placement": ""
   },
@@ -50,7 +50,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches Monday's moves: Nasdaq down about 1.7%, Tesla down about 10%.",
    "placement": "front"
   },
@@ -60,7 +60,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the UK pledge of more long-range missiles during Zelenskyy's London visit.",
    "placement": "front"
   },
@@ -70,7 +70,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the companies' filing: talks ended over price and other terms.",
    "placement": ""
   },
@@ -80,7 +80,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/malaysia-mh370-airline-indian-ocean-1ba20b82f0414e09cc45005ec6c8473d",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; the new deep-sea search has resumed 12 years after the disappearance.",
    "placement": ""
   },
@@ -90,7 +90,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/supreme-court-parental-rights-transgender-youth-washington-6595a6ea3bb7c83ca8a5cb999dc5f141",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes the case over Washington's law on runaway youth and parental notification.",
    "placement": "front"
   },
@@ -100,7 +100,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/nigeria-ebola-no-new-infections-a3a985a148a4c1dc53598f05b498b763",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the government's declaration after 42 days without a new infection.",
    "placement": ""
   },
@@ -110,7 +110,7 @@
    "outlet": "AP",
    "url": "https://apnews.com/article/aviation-safety-dc-midair-collision-black-hawk-fdfbc62d112c42087068d30c7bf904f5",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the bipartisan deal on aviation safety reforms after the 2025 DCA crash.",
    "placement": "front"
   },
@@ -120,7 +120,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/world/iran-says-four-oil-tankers-hit-mines-caught-fire-strait-hormuz-2026-12-07/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Carefully attributed to Iran; the report says Reuters could not immediately verify the claims.",
    "placement": "front"
   },
@@ -130,7 +130,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/world/vance-us-not-major-combat-operations-with-iran-after-downed-jet-near-hormuz-2026-12-07/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately quotes Vance saying the US is 'not in a stage of major combat operations' with Iran.",
    "placement": "front"
   },
@@ -140,7 +140,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports Vance's statement that Huang is not under investigation.",
    "placement": ""
   },
@@ -150,7 +150,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-seeks-expand-support-after-announcing-new-government-2026-12-07/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches reports that Eisenkot is trying to widen support ahead of the confidence vote.",
    "placement": ""
   },
@@ -160,7 +160,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches Monday's market moves and the cited AI-growth worries.",
    "placement": "front"
   },
@@ -170,7 +170,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/world/us/us-lawmakers-reach-deal-landmark-aviation-safety-legislation-2026-12-07/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes the deal requiring ADS-B In on aircraft that broadcast ADS-B Out.",
    "placement": "front"
   },
@@ -180,7 +180,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/business/media-telecom/london-zelenskiy-says-russia-wants-destroy-uks-financial-centre-2026-12-07/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports Zelenskiy's appeal for firmer US backing.",
    "placement": ""
   },
@@ -190,7 +190,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/legal/government/doordash-linked-breach-involving-274-million-email-addresses-notification-2026-12-07/",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Attributed to a breach-notification service; matches the reported scale.",
    "placement": ""
   },
@@ -200,7 +200,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/legal/government/us-farm-bill-text-released-calls-food-aid-program-renewal-2026-12-07/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; the farm bill text renews the food-aid program.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -210,7 +210,7 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/legal/litigation/lillys-next-generation-obesity-drug-tops-its-current-best-seller-head-to-head-2026-12-07/",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the company-reported head-to-head result against Zepbound.",
    "placement": ""
   },
@@ -220,7 +220,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the article: Eisenkot is negotiating to widen his coalition before the confidence vote.",
    "placement": "front"
   },
@@ -230,7 +230,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the preliminary US assessment of 'incorrect targeting' by another US aircraft.",
    "placement": ""
   },
@@ -240,7 +240,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the use of TikTok settlement money for the president's Washington projects.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -250,7 +250,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; the declaration followed a 42-day monitoring period.",
    "placement": ""
   },
@@ -260,7 +260,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurate; 'families cling to hope' reflects the families quoted in the story.",
    "placement": ""
   },
@@ -270,7 +270,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Straightforward obituary headline.",
    "placement": ""
   },
@@ -280,7 +280,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; NASA released the telescope's first images on Monday.",
    "placement": "brief"
   },
@@ -290,7 +290,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; the first 23-hour trading session began Monday.",
    "placement": ""
   },
@@ -300,7 +300,7 @@
    "outlet": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches Nvidia's SEC notice, which tied the filing delay to 'material weaknesses' related to Huang's affair.",
    "placement": ""
   },
@@ -310,7 +310,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes Eisenkot's difficult path to a confidence vote.",
    "placement": "front"
   },
@@ -320,7 +320,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; key lawmakers announced the aviation safety deal Monday.",
    "placement": ""
   },
@@ -330,7 +330,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes Murphy's video saying he is recovering from a stroke.",
    "placement": "brief"
   },
@@ -340,7 +340,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "A fair characterization of the oral argument, attributed as an impression of the justices' questions.",
    "placement": "front"
   },
@@ -350,7 +350,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the filing; the headline contains a typo ('Disgree') but is accurate.",
    "placement": ""
   },
@@ -360,7 +360,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the use of settlement money for Washington projects.",
    "placement": ""
   },
@@ -370,7 +370,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Fact-check headline that states its finding plainly.",
    "placement": ""
   },
@@ -380,7 +380,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes the governor's tax proposal to fund free child care.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -390,7 +390,7 @@
    "outlet": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Investigative headline tying a pollution waiver to emissions at a Texas plant, based on the Times' reporting.",
    "placement": ""
   },
@@ -400,7 +400,7 @@
    "outlet": "Washington Post",
    "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the UK pledge of more missiles.",
    "placement": "front"
   },
@@ -410,7 +410,7 @@
    "outlet": "Washington Post",
    "url": "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Attributed to Senate Democrats.",
    "placement": ""
   },
@@ -420,7 +420,7 @@
    "outlet": "Washington Post",
    "url": "https://www.washingtonpost.com/nation/2026/12/07/vance-urges-greater-focus-export-controls-after-nvidia-grilling/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports Vance's call to strengthen export controls.",
    "placement": ""
   },
@@ -430,7 +430,7 @@
    "outlet": "Washington Post",
    "url": "https://www.washingtonpost.com/health/2026/12/07/experimental-glp-1-drug-is-more-powerful-than-zepbound-eli-lilly-says/",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Attributed to Eli Lilly; matches company-reported trial results.",
    "placement": "more:Science & Health"
   },
@@ -440,7 +440,7 @@
    "outlet": "Washington Post",
    "url": "https://www.washingtonpost.com/health/2026/12/07/air-pollution-data-centers-power-use-linked-premature-deaths/",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Uses 'linked to', appropriately cautious for a study finding.",
    "placement": "more:Science & Health"
   },
@@ -450,7 +450,7 @@
    "outlet": "Washington Post",
    "url": "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-case-could-let-states-tighten-voter-proof-of-citizenship-laws/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Conditional 'could' framing of a pending Supreme Court case.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -460,7 +460,7 @@
    "outlet": "The Wall Street Journal",
    "url": "https://www.wsj.com/world/middle-east/israeli-opposition-leader-gambles-on-a-high-stakes-vote-to-oust-netanyahu-0ea12245",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Fair framing of a high-stakes confidence vote; Eisenkot's bloc is short of a majority.",
    "placement": ""
   },
@@ -470,7 +470,7 @@
    "outlet": "The Wall Street Journal",
    "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the companies' filing ending the talks.",
    "placement": ""
   },
@@ -480,7 +480,7 @@
    "outlet": "The Wall Street Journal",
    "url": "https://www.wsj.com/politics/policy/congressional-democrats-ramp-up-scrutiny-of-elon-musk-and-data-centers-528b4110",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes Democrats' letter signaling scrutiny of Musk and data centers.",
    "placement": ""
   },
@@ -490,7 +490,7 @@
    "outlet": "The Wall Street Journal",
    "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the day's oil price moves (rated on headline and outlet summary; article blocked to bots).",
    "placement": ""
   },
@@ -500,7 +500,7 @@
    "outlet": "The Wall Street Journal",
    "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes the California proposal (rated on headline and outlet summary; article blocked to bots).",
    "placement": ""
   },
@@ -510,7 +510,7 @@
    "outlet": "CBS News",
    "url": "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the Justice Department staffing order.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -520,7 +520,7 @@
    "outlet": "CBS News",
    "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual description of the Supreme Court argument.",
    "placement": "front"
   },
@@ -530,7 +530,7 @@
    "outlet": "CBS News",
    "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the Belgian prison escape.",
    "placement": "brief"
   },
@@ -540,7 +540,7 @@
    "outlet": "CBS News",
    "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Headline quotes 'secret agreement'; the story cites Chinese corporate and government filings.",
    "placement": ""
   },
@@ -550,7 +550,7 @@
    "outlet": "CBS News",
    "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the regulatory filing ending the merger talks.",
    "placement": ""
   },
@@ -560,7 +560,7 @@
    "outlet": "CBS News",
    "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual description of the Arizona voting case.",
    "placement": ""
   },
@@ -570,7 +570,7 @@
    "outlet": "NBC News",
    "url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the Brooklyn DA's announcement of upgraded murder charges.",
    "placement": "front"
   },
@@ -580,7 +580,7 @@
    "outlet": "NBC News",
    "url": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the use of TikTok settlement money.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -590,7 +590,7 @@
    "outlet": "NBC News",
    "url": "https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Fair analysis headline; Eisenkot's bloc has 47 of 120 seats.",
    "placement": ""
   },
@@ -600,7 +600,7 @@
    "outlet": "NBC News",
    "url": "https://www.nbcnews.com/politics/trump-administration/trump-doj-permitting-law-east-potomac-golf-course-rcna613301",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the Justice Department's move on the East Potomac golf course.",
    "placement": ""
   },
@@ -610,7 +610,7 @@
    "outlet": "NBC News",
    "url": "https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the reported injury toll of at least 25.",
    "placement": ""
   },
@@ -620,7 +620,7 @@
    "outlet": "ABC News",
    "url": "https://abcnews.com/Politics/vance-huang-investigation-relationship-alleged-chinese-spy/story?id=138732870",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately quotes Vance.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -630,7 +630,7 @@
    "outlet": "ABC News",
    "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Live-blog headline accurately quotes Iran's foreign minister.",
    "placement": "more:World"
   },
@@ -640,7 +640,7 @@
    "outlet": "ABC News",
    "url": "https://abcnews.com/Politics/white-house-doj-vetted-tiktok-settlement-funds-trumps/story?id=138722315",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the White House statement that DOJ vetted the funding.",
    "placement": ""
   },
@@ -650,7 +650,7 @@
    "outlet": "ABC News",
    "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports Schumer's announcement.",
    "placement": ""
   },
@@ -660,7 +660,7 @@
    "outlet": "NPR",
    "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes growing opposition as the AfD nears leading a German state.",
    "placement": "more:World"
   },
@@ -670,7 +670,7 @@
    "outlet": "NPR",
    "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes the California proposal.",
    "placement": ""
   },
@@ -680,7 +680,7 @@
    "outlet": "NPR",
    "url": "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; the federal death-penalty trial began Monday.",
    "placement": ""
   },
@@ -690,7 +690,7 @@
    "outlet": "NPR",
    "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the filing; 'at least for now' is a fair hedge.",
    "placement": ""
   },
@@ -700,7 +700,7 @@
    "outlet": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Explainer headline that matches the facts on the variant's spread.",
    "placement": "brief"
   },
@@ -710,7 +710,7 @@
    "outlet": "Al Jazeera",
    "url": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; jury selection began Monday.",
    "placement": "more:U.S. National"
   },
@@ -720,7 +720,7 @@
    "outlet": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Cautious 'reported' framing; casualty figures vary widely.",
    "placement": "more:World"
   },
@@ -730,7 +730,7 @@
    "outlet": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the UN's 2027 appeal of $37 billion.",
    "placement": "more:World"
   },
@@ -740,7 +740,7 @@
    "outlet": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports Romania's rejection of Russia's demand.",
    "placement": "more:World"
   },
@@ -750,7 +750,7 @@
    "outlet": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports Zelenskyy's warning.",
    "placement": ""
   },
@@ -760,7 +760,7 @@
    "outlet": "Fox News",
    "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately relays Trump's post threatening troop withdrawals and aid cuts.",
    "placement": "front"
   },
@@ -780,7 +780,7 @@
    "outlet": "Fox News",
    "url": "https://www.foxnews.com/politics/nyc-chefs-brutal-killing-reignites-debate-braggs-pursuit-daniel-penny-severe-error-judgment",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Frames the Penny debate through critics, but attributes the 'severe error' quote and presents it as a debate.",
    "placement": ""
   },
@@ -790,7 +790,7 @@
    "outlet": "Fox News",
    "url": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Attributed to an official; matches the charges described.",
    "placement": ""
   },
@@ -800,7 +800,7 @@
    "outlet": "Fox News",
    "url": "https://www.foxnews.com/politics/mamdani-says-trump-secure-visas-family-nyc-subway-homicide-victim",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the visa arrangement.",
    "placement": ""
   },
@@ -890,7 +890,7 @@
    "outlet": "NY Post",
    "url": "https://nypost.com/2026/12/07/world-news/us-amphibious-group-marine-unit-arrive-in-the-middle-east/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the arrival of the Makin Island group and 13th MEU.",
    "placement": "brief"
   },
@@ -910,7 +910,7 @@
    "outlet": "NY Post",
    "url": "https://nypost.com/2026/12/07/us-news/janno-lieber-rips-into-parents-of-kid-charged-in-jacky-liangs-murder/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately quotes the MTA chief.",
    "placement": ""
   },
@@ -920,7 +920,7 @@
    "outlet": "NY Post",
    "url": "https://nypost.com/2026/12/07/world-news/ai-romance-scam-drains-man-of-80k-but-hes-still-convinced-the-girls-are-real/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the family's account of a suspected AI romance scam.",
    "placement": ""
   },
@@ -930,7 +930,7 @@
    "outlet": "Daily Mail",
    "url": "https://www.dailymail.com/news/us-politics/article-16352093/Trump-issues-chilling-threat-Democrats-force-shutdown-4-days-real-issue-Republican-rebels.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Reports the threat accurately; the 'real issue may be Republican rebels' clause is hedged speculation tied to quoted GOP criticism.",
    "placement": ""
   },
@@ -1050,7 +1050,7 @@
    "outlet": "The Hill",
    "url": "https://thehill.com/policy/defense/6263266-pentagon-retires-friendly-fire-term/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the Pentagon's terminology change.",
    "placement": ""
   },
@@ -1060,7 +1060,7 @@
    "outlet": "The Hill",
    "url": "https://thehill.com/homenews/senate/6263164-bipartisan-snap-reform-delay-farm-bill/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the bipartisan deal to delay SNAP changes.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -1080,7 +1080,7 @@
    "outlet": "The Hill",
    "url": "https://thehill.com/homenews/senate/6262945-tom-cotton-howard-lutnick-nvidia-commerce-department-scandal/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately quotes Sen. Cotton.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -1090,7 +1090,7 @@
    "outlet": "The Hill",
    "url": "https://thehill.com/homenews/administration/6262930-todd-blanche-howard-lutnick-nvidia-megaspeed-probe-doj/",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the attorney general's denial.",
    "placement": ""
   },
@@ -1100,7 +1100,7 @@
    "outlet": "Yahoo News",
    "url": "https://www.yahoo.com/news/weather-news/article/powerful-tornado-rips-through-northwest-arkansas-damaging-more-than-200-buildings-and-injuring-at-least-25-people-150044031.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the reported damage and injury figures.",
    "placement": "more:U.S. National"
   },
@@ -1110,7 +1110,7 @@
    "outlet": "Yahoo News",
    "url": "https://www.yahoo.com/news/us/article/12-year-old-suspect-in-killing-of-brooklyn-chef-jacky-jie-cai-liang-to-appear-in-court-today-152501810.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the indictment news.",
    "placement": ""
   },
@@ -1120,7 +1120,7 @@
    "outlet": "Yahoo News",
    "url": "https://travel.yahoo.com/advice/article/how-a-government-shutdown-could-affect-holiday-travel-033310915.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Explainer that lays out likely travel effects without overstating.",
    "placement": "more:U.S. National"
   },
@@ -1130,7 +1130,7 @@
    "outlet": "CNBC",
    "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports Vance's call for stronger export controls.",
    "placement": "more:U.S. Politics & Law"
   },
@@ -1140,7 +1140,7 @@
    "outlet": "CNBC",
    "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes expectations for the Fed's Dec. 9 decision.",
    "placement": "more:Business & Tech"
   },
@@ -1150,7 +1150,7 @@
    "outlet": "CNBC",
    "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Attributed to a top US military official.",
    "placement": "more:World"
   },
@@ -1160,7 +1160,7 @@
    "outlet": "CNBC",
    "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Attributed as a first in a direct late-stage trial.",
    "placement": "more:Science & Health"
   },
@@ -1170,7 +1170,7 @@
    "outlet": "CNBC",
    "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Attributed to CBS News sources.",
    "placement": ""
   },
@@ -1180,7 +1180,7 @@
    "outlet": "MarketWatch",
    "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; Nvidia delayed its 10-Q filing.",
    "placement": ""
   },
@@ -1190,7 +1190,7 @@
    "outlet": "MarketWatch",
    "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual, with an analyst's view clearly labeled.",
    "placement": ""
   },
@@ -1200,7 +1200,7 @@
    "outlet": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes the court filings.",
    "placement": "more:Business & Tech"
   },
@@ -1210,7 +1210,7 @@
    "outlet": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the reported breach scale.",
    "placement": "more:Business & Tech"
   },
@@ -1220,7 +1220,7 @@
    "outlet": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately reports the funding round.",
    "placement": ""
   },
@@ -1230,7 +1230,7 @@
    "outlet": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately describes the AI-agent interoperability initiative.",
    "placement": "more:Business & Tech"
   },
@@ -1240,7 +1240,7 @@
    "outlet": "The Verge",
    "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Colorful but accurate: the talks ended before a deal was reached.",
    "placement": ""
   },
@@ -1250,7 +1250,7 @@
    "outlet": "Ars Technica",
    "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Attributed as Iran's claim; the story notes conflicting accounts of how the drone boat ended up ashore.",
    "placement": "front"
   },
@@ -1260,7 +1260,7 @@
    "outlet": "Ars Technica",
    "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the filing.",
    "placement": ""
   },
@@ -1270,7 +1270,7 @@
    "outlet": "STAT",
    "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches company-reported results.",
    "placement": ""
   },
@@ -1280,7 +1280,7 @@
    "outlet": "STAT",
    "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual.",
    "placement": ""
   },
@@ -1300,7 +1300,7 @@
    "outlet": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
    "category": "Science & Health",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Appropriately cautious wording for a lab finding.",
    "placement": ""
   },
@@ -1310,7 +1310,7 @@
    "outlet": "Axios",
    "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Accurately contrasts Trump's claim with Pentagon shutdown guidance.",
    "placement": "front"
   },
@@ -1320,7 +1320,7 @@
    "outlet": "Axios",
    "url": "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement",
    "category": "U.S.",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Analysis headline; 'audacious' is opinion but the piece is labeled as analysis.",
    "placement": ""
   },
@@ -1330,7 +1330,7 @@
    "outlet": "Axios",
    "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
    "category": "Business & Tech",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Matches the filing.",
    "placement": ""
   },
@@ -1340,7 +1340,7 @@
    "outlet": "France24",
    "url": "https://www.france24.com/en/video/20261207-civilians-join-nato-for-estonia-exercises-amid-russian-threat",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual description of the NATO exercise (video segment).",
    "placement": ""
   },
@@ -1350,7 +1350,7 @@
    "outlet": "France24",
    "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
    "category": "World",
-   "rating": "Honest",
+   "rating": "Matches",
    "reason": "Factual; authorities reported at least five children killed.",
    "placement": "more:World"
   }
@@ -1753,7 +1753,7 @@
      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
     ]
    ],
-   "rating": "Honest"
+   "rating": "Matches"
   },
   {
    "kicker": "Washington",
@@ -1773,7 +1773,7 @@
      "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"
     ]
    ],
-   "rating": "Honest"
+   "rating": "Matches"
   },
   {
    "kicker": "Markets",
@@ -1794,7 +1794,7 @@
      "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
     ]
    ],
-   "rating": "Honest"
+   "rating": "Matches"
   },
   {
    "kicker": "Israel",
@@ -1814,7 +1814,7 @@
      "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
     ]
    ],
-   "rating": "Honest"
+   "rating": "Matches"
   },
   {
    "kicker": "New York",
@@ -1834,7 +1834,7 @@
      "https://apnews.com/article/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301"
     ]
    ],
-   "rating": "Honest"
+   "rating": "Matches"
   },
   {
    "kicker": "Aviation Safety",
@@ -1858,7 +1858,7 @@
      "https://apnews.com/article/aviation-safety-dc-midair-collision-black-hawk-fdfbc62d112c42087068d30c7bf904f5"
     ]
    ],
-   "rating": "Honest"
+   "rating": "Matches"
   },
   {
    "kicker": "Ukraine",
@@ -1878,7 +1878,7 @@
      "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems"
     ]
    ],
-   "rating": "Honest"
+   "rating": "Matches"
   },
   {
    "kicker": "The Court",
@@ -1902,7 +1902,7 @@
      "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html"
     ]
    ],
-   "rating": "Honest"
+   "rating": "Matches"
   }
  ],
  "brief": [
