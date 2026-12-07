@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the static pages for The News Junkie from data/<date>.json.
+"""Generate the static pages for The SITREP from data/<date>.json.
 
 Usage: python3 tools/build_edition.py
 Writes index.html (latest edition), editions/<date>.html, editions/<date>-ratings.html,
@@ -9,7 +9,9 @@ import json, glob, os, collections
 from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://scottsummers.github.io/thenewsjunkie/"
+SITE_NAME = "The SITREP"
+TAGLINE = "Your daily situation report — rated for spin"
+BASE = "https://thesitrepnews.com/"
 FONTS = ('  <link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
          '  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400;1,6..72,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">')
@@ -58,13 +60,13 @@ def head(title, desc, canonical, pre):
 </head>
 '''
 
-def header(d, pre, current, note=None):
+def header(d, pre, current, note=None, logo_tag="p"):
     t = tally(d)
     items = [("index.html", "Today's Edition", "today"), ("ratings.html", "Full Ratings", "ratings"),
              ("archive.html", "Archive", "archive"), ("about.html", "About", "about")]
     nav = "\n".join(f'        <a href="{pre}{h}"{" aria-current=\"page\"" if k == current else ""}>{l}</a>' for h, l, k in items)
     note_html = f'\n      <p class="dek edition-note">{e(note)}</p>' if note else ""
-    return f'''  <p class="sample-banner">Sample edition — a public demo of The News Junkie. This front page is a draft, not a finished product.</p>
+    return f'''  <p class="sample-banner">Sample edition — a public demo of The SITREP. This front page is a draft, not a finished product.</p>
   <div class="wrap">
     <header>
       <div class="masthead-meta">
@@ -73,8 +75,8 @@ def header(d, pre, current, note=None):
         <span>{e(d["edition"])}</span>
       </div>
       <hr class="rule-heavy">
-      <p class="logo"><a href="{pre}index.html">The News Junkie</a></p>
-      <p class="tagline">Researched, distilled, and rated for honesty</p>
+      <{logo_tag} class="logo"><a href="{pre}index.html">{SITE_NAME}</a></{logo_tag}>
+      <p class="tagline">{TAGLINE}</p>
       <nav class="nav" aria-label="Site">
 {nav}
       </nav>
@@ -89,7 +91,7 @@ def header(d, pre, current, note=None):
 
 def footer(d):
     return f'''    <footer class="footer">
-      <p>The News Junkie · Sample edition of {e(d["label"])} · Source links go to the original reporting</p>
+      <p>{SITE_NAME} · Sample edition of {e(d["label"])} · Source links go to the original reporting</p>
     </footer>
   </div>
 </body>
@@ -222,8 +224,8 @@ def edition_page(d, pre, current, canonical, title, note=None, ratings_href=None
     body = section_nav() + "<main>\n" + front_html(d) + brief_html(d) + more_html(d) + stretched_html(d) + clickbait_html(d) + stats_html(d) + "    </main>\n"
     # the in-page links to ratings.html should respect the prefix
     body = body.replace('href="ratings.html"', f'href="{ratings_href}"')
-    return (head(title, f"The News Junkie sample edition for {d['label']}: national and world news with every sampled headline rated Honest, Stretched or Clickbait.", canonical, pre)
-            + "<body>\n" + header(d, pre, current, note) + body + footer(d))
+    return (head(title, f"{SITE_NAME} sample edition for {d['label']}: national and world news with every sampled headline rated Honest, Stretched or Clickbait.", canonical, pre)
+            + "<body>\n" + header(d, pre, current, note, logo_tag="h1") + body + footer(d))
 
 def ratings_page(d, pre, current, canonical):
     rows = []
@@ -291,7 +293,7 @@ def ratings_page(d, pre, current, canonical):
       }})();
     </script>
 '''
-    return (head(f"Full Ratings — {d['label']} — The News Junkie", f"Every headline sampled for The News Junkie on {d['label']}, with its rating and the reason.", canonical, pre)
+    return (head(f"Full Ratings — {d['label']} — {SITE_NAME}", f"Every headline sampled for {SITE_NAME} on {d['label']}, with its rating and the reason.", canonical, pre)
             + "<body>\n" + header(d, pre, current) + main + footer(d))
 
 def archive_page(eds):
@@ -310,20 +312,79 @@ def archive_page(eds):
         </li>''')
     main = f'''    <main>
       <h1 class="page-title">Archive</h1>
-      <p class="dek">Past editions of The News Junkie. This sample site currently holds a single edition.</p>
+      <p class="dek">Past editions of The SITREP. This sample site currently holds a single edition.</p>
       <ul class="archive-list">
 {chr(10).join(lis)}
       </ul>
     </main>
 '''
-    return (head("Archive — The News Junkie", "Archive of The News Junkie sample editions.", BASE + "archive.html", "")
+    return (head(f"Archive — {SITE_NAME}", f"Archive of {SITE_NAME} sample editions.", BASE + "archive.html", "")
             + "<body>\n" + header(latest, "", "archive") + main + footer(latest))
+
+NOT_FOUND_SCRIPT = """  <script>
+    /* The 404 page is served for any missing URL, so links and styles are resolved against the site root:
+       the custom-domain root (/) or the github.io project path (/thenewsjunkie/). Without JavaScript the
+       root-relative fallbacks (/...) are correct on the custom domain. */
+    window.SITREP_ROOT = (function () {
+      var p = location.pathname;
+      return (p === '/thenewsjunkie' || p.indexOf('/thenewsjunkie/') === 0) ? '/thenewsjunkie/' : '/';
+    })();
+    document.write('<link rel="icon" href="' + SITREP_ROOT + 'favicon.svg" type="image/svg+xml">');
+    document.write('<link rel="stylesheet" href="' + SITREP_ROOT + 'styles.css">');
+  </script>"""
+
+def not_found_page(d):
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Page not found — {SITE_NAME}</title>
+  <meta name="description" content="That page is not in this sample edition of {SITE_NAME}.">
+{NOT_FOUND_SCRIPT}
+{FONTS}
+</head>
+<body>
+  <p class="sample-banner">Sample edition — a public demo of {SITE_NAME}.</p>
+  <div class="wrap">
+    <header>
+      <hr class="rule-heavy">
+      <p class="logo"><a href="/" data-root-link="">The SITREP</a></p>
+      <p class="tagline">{TAGLINE}</p>
+      <nav class="nav" aria-label="Site">
+        <a href="/" data-root-link="">Today's Edition</a>
+        <a href="/ratings.html" data-root-link="ratings.html">Full Ratings</a>
+        <a href="/archive.html" data-root-link="archive.html">Archive</a>
+        <a href="/about.html" data-root-link="about.html">About</a>
+      </nav>
+      <hr class="rule-heavy">
+    </header>
+    <main class="prose">
+      <h1 class="page-title">Page not found</h1>
+      <p>That address is not part of this sample site. You can go back to <a href="/" data-root-link="">today’s edition</a> or the <a href="/archive.html" data-root-link="archive.html">archive</a>.</p>
+    </main>
+    <footer class="footer">
+      <p>{SITE_NAME} · Sample edition</p>
+    </footer>
+  </div>
+  <script>
+    (function () {{
+      var root = window.SITREP_ROOT || '/';
+      document.querySelectorAll('[data-root-link]').forEach(function (a) {{
+        a.setAttribute('href', root + a.getAttribute('data-root-link'));
+      }});
+    }})();
+  </script>
+</body>
+</html>
+'''
 
 def about_page(d):
     t = tally(d); p = d["pull"]
     main = f'''    <main class="prose">
-      <h1 class="page-title">About The News Junkie</h1>
-      <p>The News Junkie is a daily digest of national and world news. Each edition starts from a wide pull of headlines, rates every headline it samples, and then writes up the stories that matter most with links back to the original reporting.</p>
+      <h1 class="page-title">About {SITE_NAME}</h1>
+      <p>{SITE_NAME} is a daily situation report on national and world news. Each edition starts from a wide pull of headlines, rates every headline it samples, and then writes up the stories that matter most with links back to the original reporting.</p>
       <p>This website is a <strong>sample edition</strong> — a public demo of how those digests could look as a newspaper-style paper with an archive. It is a draft, not a finished product, and it does not yet publish on a regular public schedule.</p>
 
       <h2>How an edition is built</h2>
@@ -362,7 +423,7 @@ def about_page(d):
       <p>This demo is a national and world edition only. It does not include local news, and it is not affiliated with the news organizations it cites.</p>
     </main>
 '''
-    return (head("About — The News Junkie", "What The News Junkie is, how every sampled headline is rated, and what each section means.", BASE + "about.html", "")
+    return (head(f"About — {SITE_NAME}", f"What {SITE_NAME} is, how every sampled headline is rated, and what each section means.", BASE + "about.html", "")
             + "<body>\n" + header(d, "", "about") + main + footer(d))
 
 def write(path, text):
@@ -373,14 +434,15 @@ def write(path, text):
 def main():
     eds = load_editions()
     latest = eds[0]
-    write("index.html", edition_page(latest, "", "today", BASE, f"The News Junkie — {latest['label']}"))
+    write("index.html", edition_page(latest, "", "today", BASE, f"{SITE_NAME} — {latest['label']}"))
     for d in eds:
         write(f"editions/{d['date']}.html", edition_page(d, "../", "", BASE + f"editions/{d['date']}.html",
-              f"The News Junkie — Edition of {d['label']}", f"Archived edition · originally published as the {d['edition'].lower()} of {d['label']}.", ratings_href=f"{d['date']}-ratings.html"))
+              f"{SITE_NAME} — Edition of {d['label']}", f"Archived edition · originally published as the {d['edition'].lower()} of {d['label']}.", ratings_href=f"{d['date']}-ratings.html"))
         write(f"editions/{d['date']}-ratings.html", ratings_page(d, "../", "", BASE + f"editions/{d['date']}-ratings.html"))
     write("ratings.html", ratings_page(latest, "", "ratings", BASE + "ratings.html"))
     write("archive.html", archive_page(eds))
     write("about.html", about_page(latest))
+    write("404.html", not_found_page(latest))
     print("built", len(eds), "edition(s)")
 
 if __name__ == "__main__":

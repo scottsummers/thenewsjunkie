@@ -3,36 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page not found — The News Junkie</title>
-  <meta name="description" content="That page is not in this sample edition of The News Junkie.">
-  <link rel="icon" href="/thenewsjunkie/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/thenewsjunkie/styles.css">
+  <meta name="color-scheme" content="light dark">
+  <title>Page not found — The SITREP</title>
+  <meta name="description" content="That page is not in this sample edition of The SITREP.">
+  <script>
+    /* The 404 page is served for any missing URL, so links and styles are resolved against the site root:
+       the custom-domain root (/) or the github.io project path (/thenewsjunkie/). Without JavaScript the
+       root-relative fallbacks (/...) are correct on the custom domain. */
+    window.SITREP_ROOT = (function () {
+      var p = location.pathname;
+      return (p === '/thenewsjunkie' || p.indexOf('/thenewsjunkie/') === 0) ? '/thenewsjunkie/' : '/';
+    })();
+    document.write('<link rel="icon" href="' + SITREP_ROOT + 'favicon.svg" type="image/svg+xml">');
+    document.write('<link rel="stylesheet" href="' + SITREP_ROOT + 'styles.css">');
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400;1,6..72,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
-  <p class="sample-banner">Sample edition — a public demo of The News Junkie.</p>
+  <p class="sample-banner">Sample edition — a public demo of The SITREP.</p>
   <div class="wrap">
     <header>
       <hr class="rule-heavy">
-      <p class="logo"><a href="/thenewsjunkie/">The News Junkie</a></p>
-      <p class="tagline">Researched, distilled, and rated for honesty</p>
+      <p class="logo"><a href="/" data-root-link="">The SITREP</a></p>
+      <p class="tagline">Your daily situation report — rated for spin</p>
       <nav class="nav" aria-label="Site">
-        <a href="/thenewsjunkie/">Today's Edition</a>
-        <a href="/thenewsjunkie/ratings.html">Full Ratings</a>
-        <a href="/thenewsjunkie/archive.html">Archive</a>
-        <a href="/thenewsjunkie/about.html">About</a>
+        <a href="/" data-root-link="">Today's Edition</a>
+        <a href="/ratings.html" data-root-link="ratings.html">Full Ratings</a>
+        <a href="/archive.html" data-root-link="archive.html">Archive</a>
+        <a href="/about.html" data-root-link="about.html">About</a>
       </nav>
       <hr class="rule-heavy">
     </header>
     <main class="prose">
       <h1 class="page-title">Page not found</h1>
-      <p>That address is not part of this sample site. You can go back to <a href="/thenewsjunkie/">today’s edition</a> or the <a href="/thenewsjunkie/archive.html">archive</a>.</p>
+      <p>That address is not part of this sample site. You can go back to <a href="/" data-root-link="">today’s edition</a> or the <a href="/archive.html" data-root-link="archive.html">archive</a>.</p>
     </main>
     <footer class="footer">
-      <p>The News Junkie · Sample edition</p>
+      <p>The SITREP · Sample edition</p>
     </footer>
   </div>
+  <script>
+    (function () {
+      var root = window.SITREP_ROOT || '/';
+      document.querySelectorAll('[data-root-link]').forEach(function (a) {
+        a.setAttribute('href', root + a.getAttribute('data-root-link'));
+      });
+    })();
+  </script>
 </body>
 </html>
