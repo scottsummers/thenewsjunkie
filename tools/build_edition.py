@@ -5,7 +5,7 @@ Usage: python3 tools/build_edition.py
 Writes index.html (latest edition), editions/<date>.html, editions/<date>-ratings.html,
 ratings.html (latest), and archive.html. No dependencies beyond the standard library.
 """
-import json, glob, os, collections
+import json, glob, os, collections, datetime
 from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,11 +18,44 @@ FONTS = ('  <link rel="preconnect" href="https://fonts.googleapis.com">\n'
 
 def e(s): return escape(s, quote=True)
 
+# Masthead numbering (approved by Scott, Dec 8, 2026):
+#   * Volume goes up once a year from the launch date: Vol. 1 = Dec 7, 2026 - Dec 6, 2027, Vol. 2 starts Dec 7, 2027.
+#   * The issue number counts every edition ever published, oldest first, and never resets.
+LAUNCH = datetime.date(2026, 12, 7)
+TIME_OF_DAY = {"morning": 0, "afternoon": 1, "evening": 2}  # order of editions within one day
+
+def edition_key(d):
+    """Chronological sort key: date, then time of day (from the slug suffix, else the edition name), then slug."""
+    suffix = slug(d)[len(d["date"]):].lstrip("-").lower()
+    tod = TIME_OF_DAY.get(suffix)
+    if tod is None:
+        tod = next((v for k, v in TIME_OF_DAY.items() if k in d.get("edition", "").lower()), 1)
+    return (d["date"], tod, slug(d))
+
+def volume(d):
+    dt = datetime.date.fromisoformat(d["date"])
+    v = dt.year - LAUNCH.year
+    if (dt.month, dt.day) < (LAUNCH.month, LAUNCH.day):
+        v -= 1
+    return v + 1
+
+def number_editions(eds):
+    """Assign each edition its issue number from its position among all editions, oldest first.
+    The number depends only on the set of editions, so rebuilding an old edition never changes it."""
+    for i, d in enumerate(sorted(eds, key=edition_key), start=1):
+        d["_number"] = i
+        d["_volume"] = volume(d)
+    return eds
+
+def vol_no(d):
+    return f'Vol. {d["_volume"]}, No. {d["_number"]}'
+
 def load_editions():
     eds = []
     for p in sorted(glob.glob(os.path.join(ROOT, "data", "*.json"))):
         eds.append(json.load(open(p, encoding="utf-8")))
-    return sorted(eds, key=lambda d: (d["date"], d.get("seq", 0)), reverse=True)
+    number_editions(eds)
+    return sorted(eds, key=edition_key, reverse=True)
 
 def slug(d):
     """File key for an edition: data/<slug>.json, editions/<slug>.html. Defaults to the date."""
@@ -73,7 +106,7 @@ def header(d, pre, current, note=None, logo_tag="p"):
     return f'''  <div class="wrap">
     <header>
       <div class="masthead-meta">
-        <span>Vol. 1, No. 1</span>
+        <span>{vol_no(d)}</span>
         <span>National &amp; World Edition</span>
         <span>{e(d["edition"])}</span>
       </div>

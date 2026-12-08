@@ -12,12 +12,19 @@ Internal links and asset paths are relative, so the site works both at the custo
 
 ## Pages
 
-- `index.html` — the latest edition (Monday, December 7, 2026 — Afternoon Edition): front page, In Brief, More News, Stretched, Clickbait Corner and The Numbers
-- `ratings.html` — every sampled headline with its rating, the reason and a by-outlet count
-- `editions/2026-12-07.html` and `editions/2026-12-07-ratings.html` — the same edition, archived
+- `index.html` — the latest edition (currently Tuesday, December 8, 2026 — Morning Edition): front page, In Brief, More News, Stretched, Clickbait Corner and The Numbers
+- `ratings.html` — every sampled headline in the latest edition with its rating, the reason and a by-outlet count
+- `editions/<slug>.html` and `editions/<slug>-ratings.html` — archived editions (`slug` is the date, or date plus edition, such as `2026-12-07`, `2026-12-07-evening`, `2026-12-08-morning`); past editions are never deleted
 - `archive.html` — list of editions
 - `about.html` — what The SITREP is, how every sampled headline is rated, and what each section means
-- `data/2026-12-07.json` — the edition's data, including every rated headline
+- `data/<slug>.json` — each edition's data, including every rated headline
+
+## Masthead numbering
+
+The masthead shows `Vol. X, No. Y`, computed by `tools/build_edition.py` on every build (no manual edits needed):
+
+- **Volume** goes up once a year from the launch date. Vol. 1 runs Dec 7, 2026 through Dec 6, 2027; Vol. 2 starts Dec 7, 2027.
+- **Number** counts every edition ever published, starting with No. 1 (Monday, Dec 7, 2026 Afternoon Edition), and never resets. Editions are ordered by date, then by time of day (morning, afternoon, evening). Each edition's number depends only on how many editions come before it, so rebuilding an old edition keeps its number.
 - `CNAME` — custom domain `thesitrepnews.com`
 
 ## Rebuilding
