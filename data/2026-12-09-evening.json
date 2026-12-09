@@ -1,0 +1,2069 @@
+{
+ "date": "2026-12-09",
+ "slug": "2026-12-09-evening",
+ "seq": 2,
+ "label": "Wednesday, December 9, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:51 PM ET",
+ "pull": {
+  "headlines_pulled": 906,
+  "feeds_ok": 41,
+  "outlets": 31,
+  "window": "published since 6 a.m. ET on Wednesday, Dec. 9",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "The sample is balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above 8% of the sample.",
+  "sampling_long": "Headlines published since 6 a.m. Eastern on Wednesday were collected from 41 RSS feeds covering 31 outlets (the Guardian's feed returned an error, and Deutsche Welle's feed had no items dated in the window). The 145 rated headlines were then chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24, Sky News), right-leaning outlets (Fox News, Daily Wire, Breitbart, New York Post), the tabloid-style Daily Mail and the left-leaning Daily Beast, The Hill, Axios, Politico, Yahoo News and business, tech and science outlets. No single outlet makes up more than 8% of the sample (the largest share is 6.9%, held by AP and Reuters). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 27,
+   "headline": "The House passes a short-term government funding bill to avoid a looming shutdown",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's 344-74 passage of a stopgap funding the government through March 19, with the Senate pursuing a broader package.",
+   "placement": "front"
+  },
+  {
+   "id": 25,
+   "headline": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the Fed's quarter-point hike, its projections for more increases and the backdrop of Trump's demands for cuts.",
+   "placement": "front"
+  },
+  {
+   "id": 51,
+   "headline": "FBI Director Kash Patel made unannounced visit to Russia in recent days, AP sources say",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting, confirmed by people familiar with the matter, that Patel made an unannounced trip to Russia.",
+   "placement": "front"
+  },
+  {
+   "id": 28,
+   "headline": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/supreme-court-immigration-trump-deportations-ab08364cec3d629a7e49fdf93676d9ac",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Fairly sums up the arguments: justices seemed unlikely to block the policy, though several questioned the 24-hour notice practice.",
+   "placement": "front"
+  },
+  {
+   "id": 17,
+   "headline": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Rubio's \"ungrateful\" remark about Zelenskyy and his warning that the war is not close to ending.",
+   "placement": "front"
+  },
+  {
+   "id": 41,
+   "headline": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/eisenkot-netanyahu-israel-knesset-politics-ultraorthodox-vote-95d79d4a017afabc4f8df77222de9482",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's coalition deal with United Torah Judaism ahead of Thursday's confidence vote.",
+   "placement": "front"
+  },
+  {
+   "id": 29,
+   "headline": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Houthi strike on Riyadh's Kingdom Tower, the second Riyadh tower hit in less than a week, with 13 injured.",
+   "placement": "brief"
+  },
+  {
+   "id": 63,
+   "headline": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the National Association of Realtors data: existing-home sales fell to a 3.49 million annual pace, the slowest since July 2010.",
+   "placement": "more:10"
+  },
+  {
+   "id": 22,
+   "headline": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/far-right-alternative-for-germany-afd-63c1dbc6dbec88a96ea8d3eb9b52163e",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the reaction across Germany to the AfD's Ulrich Siegmund becoming Saxony-Anhalt's governor.",
+   "placement": ""
+  },
+  {
+   "id": 65,
+   "headline": "Federal watchdog says 3 Trump cabinet members violated the Hatch Act with anti-Mamdani remarks",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-hatch-act-bessent-lutnick-noem-5a97a06b91dd80f59a469de8106d7cb6",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Office of Special Counsel finding that Bessent, Lutnick and Noem violated the Hatch Act.",
+   "placement": "brief"
+  },
+  {
+   "id": 648,
+   "headline": "US House votes to avert shutdown as Senate struggles to align on strategy",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House vote on a stopgap and the Senate's separate strategy, also reported by AP and NBC News.",
+   "placement": "front"
+  },
+  {
+   "id": 649,
+   "headline": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the Fed's hike, its projections of more increases and Warsh's comments on inflation, as reported by AP, ABC News and NBC News.",
+   "placement": "front"
+  },
+  {
+   "id": 613,
+   "headline": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Nvidia's 10-Q disclosures of government probes, shareholder lawsuits and possible export-control fines, as reported by CNBC and NBC News.",
+   "placement": "front"
+  },
+  {
+   "id": 623,
+   "headline": "US FBI Director Patel traveled to Russia and met Russian officials, Blanche confirms",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us-fbi-director-patel-traveled-moscow-met-russian-officials-axios-reports-2026-12-09/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Attorney General Todd Blanche's public confirmation that Patel went to Russia for discussions with counterparts, as also reported by CBS News.",
+   "placement": "front"
+  },
+  {
+   "id": 653,
+   "headline": "Supreme Court seems inclined to allow Trump 'third country' deportations, but may set limits",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/supreme-court-weighs-trump-deportations-countries-where-migrants-have-no-ties-2026-12-09/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the arguments: conservative justices appeared inclined to let the policy continue while raising concerns about the process.",
+   "placement": "front"
+  },
+  {
+   "id": 621,
+   "headline": "Top US diplomat Rubio raps Ukraine's Zelenskiy for \"ungrateful\" comment, urges gratitude",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Rubio's remarks calling Zelenskyy's comment \"ungrateful\" and urging gratitude.",
+   "placement": "front"
+  },
+  {
+   "id": 667,
+   "headline": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's deal with United Torah Judaism ahead of a confidence vote that would replace Netanyahu.",
+   "placement": "front"
+  },
+  {
+   "id": 616,
+   "headline": "Colombia president says he was target in attack which killed one person",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the claim to Colombia's president and matches the reported death of one person, as also reported by Al Jazeera.",
+   "placement": ""
+  },
+  {
+   "id": 693,
+   "headline": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/us-senate-blocks-bid-stop-trumps-saudi-nuclear-deal-2026-12-08/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the 50-49 Senate vote defeating a resolution to block the US-Saudi nuclear deal.",
+   "placement": ""
+  },
+  {
+   "id": 654,
+   "headline": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Putin's televised statement that Russia expects to take all of Zaporizhzhia and the rest of Donetsk.",
+   "placement": "front"
+  },
+  {
+   "id": 539,
+   "headline": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House passage of a stopgap and the Senate's pursuit of a different, broader package.",
+   "placement": "front"
+  },
+  {
+   "id": 524,
+   "headline": "Fed Raises Rates as Officials Signal More Increases Ahead",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the Fed's hike and its signal that more increases are ahead.",
+   "placement": "front"
+  },
+  {
+   "id": 542,
+   "headline": "Nvidia Outlines New Risks to Its Business in Filing",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the expanded risk disclosures in Nvidia's delayed quarterly filing.",
+   "placement": "front"
+  },
+  {
+   "id": 546,
+   "headline": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting on Patel's trip; the article says its purpose remains unclear.",
+   "placement": "front"
+  },
+  {
+   "id": 549,
+   "headline": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the arguments, in which a majority of justices questioned the notice given to migrants.",
+   "placement": "front"
+  },
+  {
+   "id": 578,
+   "headline": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's coalition deal setting up Thursday's parliamentary vote.",
+   "placement": "front"
+  },
+  {
+   "id": 547,
+   "headline": "Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Office of Special Counsel finding against Lutnick, Bessent and Noem.",
+   "placement": ""
+  },
+  {
+   "id": 538,
+   "headline": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Iran's one-day national shutdown over flu and energy shortages.",
+   "placement": ""
+  },
+  {
+   "id": 516,
+   "headline": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the House vote on a bill banning sales of Chinese cars, which still must pass the Senate.",
+   "placement": "more:13"
+  },
+  {
+   "id": 889,
+   "headline": "House votes to avert shutdown, but Senate still pursuing a separate plan",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's 344-74 vote and the Senate's separate plan.",
+   "placement": "front"
+  },
+  {
+   "id": 887,
+   "headline": "Fed raises rates again, defying Trump’s demand for a cut",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the quarter-point hike, the second in three months, despite Trump's demand for a cut.",
+   "placement": "front"
+  },
+  {
+   "id": 891,
+   "headline": "Supreme Court grills Trump administration on ‘third country’ deportations",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the arguments, in which justices pressed the administration on assurances that deportees won't face torture or persecution.",
+   "placement": "front"
+  },
+  {
+   "id": 883,
+   "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the final defense bill dropping the provision that would have made the \"Department of War\" name permanent.",
+   "placement": "front"
+  },
+  {
+   "id": 882,
+   "headline": "Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches United Torah Judaism joining Eisenkot's coalition a day before the vote.",
+   "placement": "front"
+  },
+  {
+   "id": 881,
+   "headline": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the overnight strike that damaged the 99-story Kingdom Tower and injured 13.",
+   "placement": ""
+  },
+  {
+   "id": 854,
+   "headline": "Nvidia Cuts Jensen Huang’s Pay to $1, Gives Retention Bonuses to Other Executives",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the filings cutting Huang's salary to $1 and granting retention awards to other executives.",
+   "placement": "front"
+  },
+  {
+   "id": 868,
+   "headline": "FBI Director Patel Makes Unannounced Trip to Russia",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting on Patel's unannounced trip to Moscow.",
+   "placement": "front"
+  },
+  {
+   "id": 871,
+   "headline": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Houthi attack on the Kingdom Tower that wounded 13.",
+   "placement": ""
+  },
+  {
+   "id": 870,
+   "headline": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the European Commission proposal for fast trade countermeasures; the article says it was designed with China in mind.",
+   "placement": "more:0"
+  },
+  {
+   "id": 858,
+   "headline": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Megaspeed's statement that it never authorized Shuwei Shao to act for it.",
+   "placement": "more:12"
+  },
+  {
+   "id": 861,
+   "headline": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Spotify's announcement that it is cutting about 400 jobs, or 5% of staff.",
+   "placement": "more:15"
+  },
+  {
+   "id": 132,
+   "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the hike to a 4%-4.25% range and the signal of further increases.",
+   "placement": "front"
+  },
+  {
+   "id": 131,
+   "headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the filings on Huang's $1 salary and Nvidia's warning about possible export-control fines.",
+   "placement": "front"
+  },
+  {
+   "id": 150,
+   "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Rubio's \"ungrateful\" remark responding to Zelenskyy's Politico interview.",
+   "placement": "front"
+  },
+  {
+   "id": 158,
+   "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the UTJ deal that brings Eisenkot's coalition to 54 seats before Thursday's vote.",
+   "placement": "front"
+  },
+  {
+   "id": 159,
+   "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the government-declared shutdown over fuel shortages and the flu.",
+   "placement": "brief"
+  },
+  {
+   "id": 160,
+   "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the criticism of Chancellor Merz in parliament after the AfD took charge in Saxony-Anhalt.",
+   "placement": "brief"
+  },
+  {
+   "id": 139,
+   "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Anthropic's new measures to stop Claude being used to break security systems.",
+   "placement": "more:16"
+  },
+  {
+   "id": 509,
+   "headline": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the quarter-point hike despite Trump's pressure to cut.",
+   "placement": "front"
+  },
+  {
+   "id": 510,
+   "headline": "Republicans are on divergent paths as they try to avoid another government shutdown",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House and Senate Republican leaders pursuing different funding plans.",
+   "placement": "front"
+  },
+  {
+   "id": 512,
+   "headline": "Hacks on water facilities more widespread than previously thought, new research finds",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Dragos research showing the summer hacks reached thousands of devices in more than two dozen countries.",
+   "placement": "more:19"
+  },
+  {
+   "id": 211,
+   "headline": "House passes narrow short-term funding bill to avoid shutdown",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's 344-74 passage of a narrow stopgap while the Senate pursues a broader package.",
+   "placement": "front"
+  },
+  {
+   "id": 216,
+   "headline": "Fed raises interest rates by 0.25% despite pressure from Trump",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/fed-raises-interest-rates-by-025/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the Fed's quarter-point hike despite Trump's pressure (video report).",
+   "placement": "front"
+  },
+  {
+   "id": 206,
+   "headline": "Kash Patel traveled to Russia on unannounced trip",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting, from multiple sources and flight data, that Patel visited Russia on FBI business.",
+   "placement": "front"
+  },
+  {
+   "id": 199,
+   "headline": "House passes bill to limit stock trading by presidents, lawmakers",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's 296-126 vote for Rep. Bryan Steil's stock trading bill.",
+   "placement": "more:3"
+  },
+  {
+   "id": 203,
+   "headline": "House blocks latest Trump impeachment effort from Rep. Al Green",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-trump-impeachment-al-green/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the 232-149 vote to table Rep. Al Green's impeachment resolution.",
+   "placement": "more:4"
+  },
+  {
+   "id": 201,
+   "headline": "Andrew Tate charged with sexual activity with 15-year-old girl",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Crown Prosecution Service's four new charges against Andrew Tate involving a 15-year-old girl in 2012.",
+   "placement": "brief"
+  },
+  {
+   "id": 0,
+   "headline": "House passes its funding bill as Republican tensions persist over potential shutdown",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/tensions-house-senate-republicans-push-government-shutdown/story?id=138786452",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House passage and the friction with Senate Republicans, who postponed their own procedural vote.",
+   "placement": "front"
+  },
+  {
+   "id": 1,
+   "headline": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the hike to 4%-4.25% and the Fed's signal of at least two more increases in 2027.",
+   "placement": "front"
+  },
+  {
+   "id": 10,
+   "headline": "Trump pressed Fed to cut interest rates in email to Board of Governors, sources say",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributes the report of Trump's weekend email to Fed governors to sources, as also reported by The New York Times and CNBC.",
+   "placement": "front"
+  },
+  {
+   "id": 6,
+   "headline": "Nvidia CEO Jensen Huang returning to House for classified hearing",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Huang's scheduled closed-door appearance before the House Intelligence Committee on Thursday.",
+   "placement": "front"
+  },
+  {
+   "id": 7,
+   "headline": "GOP, Dems battle for deep-red Louisiana House seats in final races of midterms",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/republicans-democrats-battle-deep-red-louisiana-house-seats/story?id=138756765",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Dec. 12 runoffs in Louisiana's 5th and 6th districts, the last races of the midterms.",
+   "placement": "more:7"
+  },
+  {
+   "id": 496,
+   "headline": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's 344-74 passage and the Senate's struggle to agree on a broader package.",
+   "placement": "front"
+  },
+  {
+   "id": 501,
+   "headline": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the unanimous vote to raise rates, which the story frames as a rebuke of Trump's demands.",
+   "placement": "front"
+  },
+  {
+   "id": 499,
+   "headline": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the filings on Huang's $1 salary and the broader probes Nvidia disclosed.",
+   "placement": "front"
+  },
+  {
+   "id": 500,
+   "headline": "Kash Patel visited Russia this week",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/justice-department/kash-patel-visited-russia-week-rcna613751",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting that Patel traveled to Moscow on Sunday and met Russian security officials.",
+   "placement": "front"
+  },
+  {
+   "id": 507,
+   "headline": "Supreme Court weighs policy that deports migrants to third-party countries",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/video/supreme-court-hears-challenge-to-rapid-third-country-deportations-274958405887",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Accurately describes a video report on the arguments over third-country deportations.",
+   "placement": "front"
+  },
+  {
+   "id": 94,
+   "headline": "US House passes stopgap funding bill as government shutdown looms",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's 344-74 vote and the uncertainty in the Senate.",
+   "placement": "front"
+  },
+  {
+   "id": 99,
+   "headline": "US Federal Reserve raises interest rates in final meeting of the year",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the hike to 4%-4.25% at the Fed's last meeting of 2026.",
+   "placement": "front"
+  },
+  {
+   "id": 97,
+   "headline": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Rubio's call for Zelenskyy to show gratitude for US support.",
+   "placement": "front"
+  },
+  {
+   "id": 86,
+   "headline": "One killed in drone attack that Colombian president says targeted him",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the targeting claim to Colombia's president and matches the reported death of one woman.",
+   "placement": "brief"
+  },
+  {
+   "id": 461,
+   "headline": "AfD takes power in Saxony-Anhalt",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Ulrich Siegmund becoming the first AfD premier of Saxony-Anhalt.",
+   "placement": ""
+  },
+  {
+   "id": 467,
+   "headline": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Iran's government shutdown amid energy shortages; the quoted phrase is attributed in the report.",
+   "placement": ""
+  },
+  {
+   "id": 470,
+   "headline": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's deal with an ultra-Orthodox party ahead of the vote that would oust Netanyahu.",
+   "placement": "front"
+  },
+  {
+   "id": 479,
+   "headline": "French govt forces through partial budget, triggers no-confidence motions",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/video/20261209-french-govt-forces-through-partial-budget-triggers-no-confidence-motions",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the French government's use of Article 49.3 to force through part of its budget, which opens it to no-confidence votes.",
+   "placement": "more:2"
+  },
+  {
+   "id": 721,
+   "headline": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the UTJ coalition deal as announced by Eisenkot's party.",
+   "placement": "front"
+  },
+  {
+   "id": 722,
+   "headline": "Australian bank and supermarket hit in AI-fuelled cyber attacks",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the reported attacks on a major Australian bank and supermarket chain that authorities linked to AI tools.",
+   "placement": "more:1"
+  },
+  {
+   "id": 420,
+   "headline": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches House passage of the Stop Insider Trading Act covering all three branches.",
+   "placement": "more:3"
+  },
+  {
+   "id": 416,
+   "headline": "Colombian president survives suspected assassination attempt as drone strike kills one",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "\"Suspected\" is hedged, and the story attributes the assassination-attempt claim to the president; one woman was killed.",
+   "placement": ""
+  },
+  {
+   "id": 433,
+   "headline": "FBI Director Kash Patel made unannounced visit to Russia",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/fbi-director-kash-patel-made-unannounced-visit-russia-sources",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the sourced reporting on Patel's weekend trip, which Attorney General Blanche later confirmed.",
+   "placement": "front"
+  },
+  {
+   "id": 448,
+   "headline": "Supreme Court appears divided over deportations of noncitizens to third countries",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the arguments, in which justices raised concerns about the policy but split over a remedy.",
+   "placement": "front"
+  },
+  {
+   "id": 449,
+   "headline": "GOP spending bill clears House as government barrels toward shutdown before Christmas",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/gop-spending-bill-clears-house-government-barrels-toward-shutdown-before-christmas",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches House passage of the stopgap with the Friday deadline approaching.",
+   "placement": "front"
+  },
+  {
+   "id": 444,
+   "headline": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Rubio's remarks responding to Zelenskyy's comments.",
+   "placement": "front"
+  },
+  {
+   "id": 436,
+   "headline": "Duh? Supreme Court offers support for Orthodox Jew's effort to pray at home with friends",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/supreme-court-offers-support-orthodox-jew-effort-pray-home-friends",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The justices only signaled at oral argument that the lawsuit may proceed; they have not ruled. The sarcastic \"Duh?\" is the outlet's commentary.",
+   "placement": "stretched"
+  },
+  {
+   "id": 445,
+   "headline": "The Fed just threw a wrench in Trump's promise to lower costs for Americans",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/fed-threw-wrench-trumps-promise-lower-costs-americans",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the hike and the story's point that higher borrowing costs complicate Trump's affordability pledge.",
+   "placement": "front"
+  },
+  {
+   "id": 395,
+   "headline": "Fed Hikes Rates Despite Trump Pressure, Signals More To Come",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/fed-hikes-rates-despite-trump-pressure-signals-more-to-come",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the unanimous hike to 4%-4.25% and the projected increases in 2027.",
+   "placement": "front"
+  },
+  {
+   "id": 399,
+   "headline": "Iran Runs On Fumes As Rubio Touts Trump’s Squeeze",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/iran-runs-on-fumes-as-rubio-touts-trumps-squeeze",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Iran's government cited both fuel conservation and a flu outbreak for the one-day shutdown. \"Runs on fumes\" turns that into a picture of collapse that the story does not establish.",
+   "placement": "stretched"
+  },
+  {
+   "id": 405,
+   "headline": "Disgraced ‘Alpha Male’ Andrew Tate Hit With New Child Sex Charges",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/disgraced-alpha-male-andrew-tate-hit-with-new-child-sex-charges",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the four new charges; \"disgraced\" is the outlet's label but the facts line up.",
+   "placement": ""
+  },
+  {
+   "id": 398,
+   "headline": "Ro Khanna Gets A Push From The Left After AOC Picks The Senate",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/ro-khanna-gets-a-push-from-the-left-after-aoc-picks-the-senate",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches two progressive groups urging Rep. Ro Khanna to run for president in 2028.",
+   "placement": "more:9"
+  },
+  {
+   "id": 392,
+   "headline": "Trump DOJ Presses Mamdani To Accept Federal Help After Subway Killings",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/trump-doj-presses-mamdani-to-accept-federal-help-after-subway-killings",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Attorney General Blanche's letter urging Mayor Mamdani to accept federal help on subway crime.",
+   "placement": "more:8"
+  },
+  {
+   "id": 169,
+   "headline": "Federal Reserve Raises Rates By A Quarter Point",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/economy/2026/12/09/federal-reserve-raises-rates-by-a-quarter-point/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the quarter-point hike to a 4%-4.25% range.",
+   "placement": "front"
+  },
+  {
+   "id": 167,
+   "headline": "'Elder Abuse': Mumbling Mitch McConnell Speaks on Senate Floor for First Time Since Hospitalization",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/09/elder-abuse-mumbling-mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story says McConnell spoke and that some online commenters called it \"elder abuse.\" The headline presents their label and \"mumbling\" as the outlet's own description.",
+   "placement": "stretched"
+  },
+  {
+   "id": 175,
+   "headline": "Evil AI: OpenAI's ChatGPT Told Canadian School Shooter He Would Be 'Worshipped' for Killing Children",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/tech/2026/12/09/evil-ai-openais-chatgpt-told-canadian-school-shooter-he-would-be-worshipped-for-killing-children/",
+   "category": "Business & Tech",
+   "rating": "Stretched",
+   "reason": "The quotes come from allegations in an amended lawsuit; the story itself says the chatbot \"allegedly\" responded this way. The headline states them as established fact and adds \"Evil AI.\"",
+   "placement": "stretched"
+  },
+  {
+   "id": 185,
+   "headline": "Pence: The American People 'Deserve Answers' on Nvidia",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/09/pence-the-american-people-deserve-answers-on-nvidia/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Pence's comments on MS NOW that Americans deserve answers about Nvidia.",
+   "placement": ""
+  },
+  {
+   "id": 173,
+   "headline": "Russia Claims Its Forces Are Close to Capturing a Ukrainian City",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/europe/2026/12/09/russia-claims-its-forces-are-close-to-capturing-a-ukrainian-city/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Gen. Gerasimov's claim that Russian forces are closing in on Zaporizhzhia; the headline attributes it to Russia.",
+   "placement": "front"
+  },
+  {
+   "id": 599,
+   "headline": "Congress moves to clamp down on Nvidia chip sales to China in wake of CEO’s alleged spy scandal",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/09/us-news/congress-moves-to-clamp-down-on-nvidia-chip-sales-to-china-in-wake-of-ceos-alleged-spy-scandal/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the chip export-control language in the annual defense bill.",
+   "placement": "front"
+  },
+  {
+   "id": 607,
+   "headline": "House defeats Rep. Al Green’s last-ditch bid to impeach Trump over Iran war",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/09/us-news/house-defeats-rep-al-greens-last-ditch-bid-to-impeach-trump-over-iran-war/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the 232-149 vote that defeated Rep. Al Green's impeachment effort.",
+   "placement": "more:4"
+  },
+  {
+   "id": 606,
+   "headline": "Why Zelensky has started railing against the Trump admin and the US relationsip with Putin",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/09/world-news/why-zelensky-has-started-railing-against-the-trump-admin-and-the-us-relationsip-with-putin/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "An analysis piece that explains what its headline promises.",
+   "placement": ""
+  },
+  {
+   "id": 611,
+   "headline": "NYC straphangers now more likely to see subway crime than pre-pandemic",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/09/us-news/nyc-straphangers-are-now-more-likely-to-see-subway-crime-compared-to-pre-pandemic/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Post's own analysis of NYPD crime data and MTA ridership.",
+   "placement": ""
+  },
+  {
+   "id": 593,
+   "headline": "Yonkers Mayor Mike Spano eyeing run against AOC in 2028 Senate primary",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/09/us-news/yonkers-mayor-mike-spano-eyeing-run-against-aoc-in-2028-senate-primary/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the report that Yonkers Mayor Mike Spano is weighing a Senate primary run.",
+   "placement": ""
+  },
+  {
+   "id": 316,
+   "headline": "Pete Hegseth dealt another blow after Republicans reject his plan to permanently rename the Department of War",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16358177/Pete-Hegseth-dealt-blow-Republicans-reject-plan-permanently-rename-Department-War.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the final defense bill omitting the \"Department of War\" renaming.",
+   "placement": "front"
+  },
+  {
+   "id": 354,
+   "headline": "Excruciating moment Mitch McConnell, 84, stumbles through first public speech in months",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16357609/Senate-Mitch-McConnell-84-stumbles-public-speech.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story reports that McConnell stumbled over words in his first floor speech since his hospitalization. \"Excruciating\" is the outlet's judgment, not a finding.",
+   "placement": "stretched"
+  },
+  {
+   "id": 388,
+   "headline": "Senators from both parties slam Hegseth over memo that would suspend funding for war in Ukraine: 'Disgusting, dangerous and deadly'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16355745/Senators-slam-Hegseth-memo-Ukraine.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches bipartisan criticism of the Hegseth memo; the quoted words are attributed to Sen. Thom Tillis.",
+   "placement": "more:6"
+  },
+  {
+   "id": 302,
+   "headline": "Woolworths, NAB, Australia cyberattack crisis updates: Albanese addresses culprits as credit card details are stolen",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16358049/NAB-Bank-Woolworths-offline-cyberattacks-strike-Australia-you-need-know.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the live coverage of the cyberattacks on NAB, Woolworths and others, and Albanese's comments.",
+   "placement": "more:1"
+  },
+  {
+   "id": 331,
+   "headline": "AOC's Senate bombshell sparks frantic left-wing scramble... as allies beg Mamdani to find loophole for White House run",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/us-politics/article-16357365/AOCs-Senate-bombshell-sparks-frantic-left-wing-scramble-allies-beg-Mamdani-loophole-White-House-run.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Relies on a single Politico Playbook report about supporters' calls; the story notes Mamdani is constitutionally ineligible and a source says he has no plans to run. \"Frantic\" and \"beg\" overstate it.",
+   "placement": "stretched"
+  },
+  {
+   "id": 274,
+   "headline": "The incredible clue that could have led to MH370 being discovered just three weeks after it vanished is revealed in new study as new search begins",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16356041/The-incredible-clue-led-MH370-discovered-just-three-weeks-vanished-revealed-new-study-new-search-begins.html",
+   "category": "Science & Health",
+   "rating": "Clickbait",
+   "reason": "Withholds the \"clue\": a researcher's study arguing that a photographed floating panel may have been MH370 debris, 20 days after the plane vanished. The study calls this a possibility.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 336,
+   "headline": "Woke NYC mayor finally meets with Asian leaders a fortnight after Chinese chef was stomped to death by children on subway",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16357953/nyc-mayor-zohran-mamdani-asian-leaders-liang.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "\"Woke\" is a label and \"finally\" is the outlet's verdict; the story reports that critics consider the meeting overdue.",
+   "placement": "stretched"
+  },
+  {
+   "id": 252,
+   "headline": "Trump Humiliated as Dictator BFF Snubs His Plea",
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-humiliated-as-dictator-bff-snubs-his-plea",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Withholds the news: Xi reportedly rejected a White House request to free a US seismologist charged with espionage, according to Reuters. \"Humiliated\" and \"Dictator BFF\" are taunts, not findings.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 264,
+   "headline": "O’Donnell Torches Trump’s ‘Chaotic Madness’ After Natalie Harp Bombshell",
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/odonnell-torches-trumps-chaotic-madness-after-natalie-harp-bombshell",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Describes MS NOW host Lawrence O'Donnell's on-air criticism after the Natalie Harp email report; \"torches\" is hyperbole, but the story is what the headline says.",
+   "placement": ""
+  },
+  {
+   "id": 263,
+   "headline": "Shocking Trump File Omission in Epstein Release Exposed",
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/shocking-trump-file-omission-in-epstein-release-exposed-after-major-analysis-of-justice-department-dump",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Withholds the story, a New York Times analysis suggesting the Justice Department omitted records of an FBI tip from its Epstein file release, behind \"shocking\" and \"exposed.\"",
+   "placement": ""
+  },
+  {
+   "id": 270,
+   "headline": "Trump’s Twisted Revenge Plot Hit With Embarrassing U-Turn",
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/trumps-twisted-revenge-plot-hit-with-embarrassing-u-turn",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Withholds the news: the Justice Department rescinded subpoenas for FBI agents who worked on the classified-documents case. \"Twisted revenge plot\" is characterization, not reporting.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 271,
+   "headline": "Murdoch Paper Tears Apart Trump’s ‘Capitulation’ Plot",
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/rupert-murdoch-owned-wall-street-journal-paper-tears-apart-trumps-capitulation-plot",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The Wall Street Journal editorial criticized Trump's threat to cut off Ukraine aid during a shutdown and warned against a \"capitulation\" deal. It did not call a Trump plan a \"capitulation plot.\"",
+   "placement": "stretched"
+  },
+  {
+   "id": 785,
+   "headline": "House passes stopgap to prevent shutdown, fund government through March 19",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the 344-74 House vote on a stopgap through March 19.",
+   "placement": "front"
+  },
+  {
+   "id": 753,
+   "headline": "Trump blasts Fed for trying to ‘kill’ the economy",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6270191-trump-slams-fed-rate-hike/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Trump's Truth Social post saying the Fed is trying to \"kill\" the economy.",
+   "placement": "front"
+  },
+  {
+   "id": 744,
+   "headline": "House passes stock trading ban that extends to all three branches",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House-passed ban on new stock purchases covering all three branches.",
+   "placement": "more:3"
+  },
+  {
+   "id": 746,
+   "headline": "FBI chief Patel made undisclosed trip to Russia: Report",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6270300-patel-russia-trip-confirmed/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Attributed (\"Report\") and matches AP's confirmation of the trip.",
+   "placement": "front"
+  },
+  {
+   "id": 796,
+   "headline": "NDAA talks on the rocks after House, Senate release dueling texts",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/defense/6269263-house-senate-ndaa-negotiations-confusion/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the breakdown in defense-bill talks after the chambers released separate texts.",
+   "placement": "front"
+  },
+  {
+   "id": 786,
+   "headline": "Supreme Court calls into question judge’s block on ‘third-country’ deportations",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the conservative justices' questions about the lower-court block on the policy.",
+   "placement": "front"
+  },
+  {
+   "id": 761,
+   "headline": "Iran orders nationwide shutdown amid energy shortage, flu spike",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/international/6269894-iran-war-shutdown-flu-energy/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Iran's nationwide shutdown over energy shortages and flu.",
+   "placement": ""
+  },
+  {
+   "id": 749,
+   "headline": "Education Department revokes American Bar Association’s ability to accredit law schools",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Education Department stripping the ABA of its law school accreditation role.",
+   "placement": "more:5"
+  },
+  {
+   "id": 128,
+   "headline": "House passes bill to avert government shutdown",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches House passage of a short-term funding bill.",
+   "placement": "front"
+  },
+  {
+   "id": 125,
+   "headline": "Fed raises rates, sees more to come in '27",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the hike and the projections showing more increases expected in 2027.",
+   "placement": "front"
+  },
+  {
+   "id": 127,
+   "headline": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the four-source report on Patel's Moscow trip; \"unusual\" is supported by the first such trip since 2013.",
+   "placement": "front"
+  },
+  {
+   "id": 222,
+   "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the 10-Q's disclosure of SEC, Justice Department and Commerce investigations.",
+   "placement": "front"
+  },
+  {
+   "id": 223,
+   "headline": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Delivers the takeaways the headline promises.",
+   "placement": "front"
+  },
+  {
+   "id": 233,
+   "headline": "AI chip export controls added to defense bill with days before possible shutdown",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the export-control language in the House and Senate drafts of the defense bill.",
+   "placement": "front"
+  },
+  {
+   "id": 226,
+   "headline": "House advances bill to curb congressional stock trading, with few legislative days left",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches House advancement of the stock trading bill with little time left in the session.",
+   "placement": ""
+  },
+  {
+   "id": 225,
+   "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Broadcom's beat and guidance; the 245% AI chip growth is from the company's report.",
+   "placement": "more:11"
+  },
+  {
+   "id": 483,
+   "headline": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the filings: Huang's $1 salary and retention awards for other executives.",
+   "placement": "front"
+  },
+  {
+   "id": 486,
+   "headline": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the hike; the \"3 more hikes\" is framed as an analysis (\"may\"), not as the Fed's projection.",
+   "placement": "front"
+  },
+  {
+   "id": 489,
+   "headline": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the S&P 500's late recovery after the Fed decision.",
+   "placement": "front"
+  },
+  {
+   "id": 726,
+   "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Nvidia's 8-K cutting Huang's salary to $1.",
+   "placement": "front"
+  },
+  {
+   "id": 729,
+   "headline": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Sen. Hawley's Moratorium on AI Data Centers Act.",
+   "placement": "more:18"
+  },
+  {
+   "id": 845,
+   "headline": "Just how shady is Trump’s Nvidia stock?",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "An analysis piece that examines the question its headline asks.",
+   "placement": ""
+  },
+  {
+   "id": 843,
+   "headline": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches OpenAI's description of its new safeguards.",
+   "placement": "more:17"
+  },
+  {
+   "id": 110,
+   "headline": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches NASA ending the 25-year Mars Odyssey mission after its fuel ran out.",
+   "placement": "more:21"
+  },
+  {
+   "id": 116,
+   "headline": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the unanimous ruling for a broad reading of \"consumer\" in the 1988 video privacy law.",
+   "placement": "more:14"
+  },
+  {
+   "id": 114,
+   "headline": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the texts described in the unsealed charging documents; \"alleged\" is used.",
+   "placement": ""
+  },
+  {
+   "id": 711,
+   "headline": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the American Academy of Pediatrics recommendation of early MMR doses for some infants.",
+   "placement": "more:20"
+  },
+  {
+   "id": 709,
+   "headline": "NIH director says he would step down if political pressure derailed agency’s mission",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches Jay Bhattacharya's comments in a live interview with The Atlantic.",
+   "placement": "more:22"
+  },
+  {
+   "id": 717,
+   "headline": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the study's finding of a 32% higher IBD risk among teens with high salty-snack consumption; it is an association.",
+   "placement": "more:23"
+  },
+  {
+   "id": 720,
+   "headline": "James Webb reveals the surprisingly rocky past of giant gas planets",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the Webb findings about how giant exoplanets acquired heavier elements.",
+   "placement": ""
+  },
+  {
+   "id": 897,
+   "headline": "Nvidia CEO gave up $189 million when he resigned and will earn a $1 base salary, filing shows",
+   "outlet": "Yahoo News",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the filing: Huang forfeited about $189 million in unvested awards and will earn a $1 base salary.",
+   "placement": "front"
+  },
+  {
+   "id": 899,
+   "headline": "FBI Director Kash Patel reportedly makes unannounced visit to Russia",
+   "outlet": "Yahoo News",
+   "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Attributed (\"reportedly\") and matches the CBS News reporting it carries.",
+   "placement": "front"
+  },
+  {
+   "id": 612,
+   "headline": "Marco Rubio leaves door open for White House bid",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Rubio's answer, which did not explicitly commit to staying through the end of the term.",
+   "placement": "front"
+  }
+ ],
+ "more": [
+  {
+   "section": "World",
+   "headline": "EU Prepares Trade \"Kill Switch\" Aimed at China",
+   "body": "The European Commission advanced a proposal that would let it quickly impose tariffs, export controls and other restrictions on any country that retaliates against its trade measures; officials designed it with China in mind, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "WSJ",
+     "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Cyberattacks Hit Major Australian Bank and Supermarket",
+   "body": "Thousands of Australians could not reach their bank accounts after National Australia Bank was hit by a cyberattack, while Woolworths shut down online shopping after a hack, the Daily Mail reported; Prime Minister Anthony Albanese said authorities were \"working around the clock.\" Sky News reported the attackers used AI tools.",
+   "sources": [
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16358049/NAB-Bank-Woolworths-offline-cyberattacks-strike-Australia-you-need-know.html"
+    },
+    {
+     "label": "Sky News",
+     "url": "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "French Government Forces Through Part of Budget",
+   "body": "Prime Minister Sébastien Lecornu's government used Article 49.3 of the constitution to push part of next year's budget through parliament without a vote, exposing itself to no-confidence motions, France 24 reported.",
+   "sources": [
+    {
+     "label": "France24",
+     "url": "https://www.france24.com/en/video/20261209-french-govt-forces-through-partial-budget-triggers-no-confidence-motions"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "House Passes Stock Trading Ban for All Three Branches",
+   "body": "The House voted 296-126 for Rep. Bryan Steil's Stop Insider Trading Act, which would bar members of Congress, the president, the vice president, Supreme Court justices and their families from buying individual stocks while allowing them to keep existing holdings, CBS News and The Hill reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/"
+    },
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "House Tables Al Green's Latest Impeachment Resolution",
+   "body": "The House voted 232-149 to table Rep. Al Green's resolution accusing President Trump of waging an unauthorized war against Iran, with 44 members, mostly Democrats, voting \"present,\" CBS News reported. Green leaves Congress in January.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/house-trump-impeachment-al-green/"
+    },
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/09/us-news/house-defeats-rep-al-greens-last-ditch-bid-to-impeach-trump-over-iran-war/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Education Department Strips ABA of Law School Accreditation Role",
+   "body": "The Education Department said it has revoked the American Bar Association's ability to accredit law schools, effective immediately, saying the ABA did not meet statutory requirements, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Bipartisan Criticism of Hegseth Memo on Ukraine Aid",
+   "body": "Senators from both parties criticized a Pentagon memo that would halt US support for Ukraine and withdraw American troops from Europe if the government shuts down; Republican Sen. Thom Tillis called it \"disgusting, dangerous and deadly,\" the Daily Mail reported.",
+   "sources": [
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16355745/Senators-slam-Hegseth-memo-Ukraine.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Louisiana House Runoffs Close Out the Midterms",
+   "body": "Republicans are campaigning hard in Saturday's runoffs in Louisiana's 5th and 6th congressional districts, the last races of the 2026 midterms, which ABC News rates as solid Republican.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/republicans-democrats-battle-deep-red-louisiana-house-seats/story?id=138756765"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Attorney General Presses Mamdani to Accept Federal Help on Subway Crime",
+   "body": "Attorney General Todd Blanche sent New York City Mayor Zohran Mamdani a letter urging him to accept federal help to reduce violent crime on the subway, The Daily Wire reported.",
+   "sources": [
+    {
+     "label": "Daily Wire",
+     "url": "https://www.dailywire.com/news/trump-doj-presses-mamdani-to-accept-federal-help-after-subway-killings"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Progressive Groups Urge Ro Khanna to Run for President",
+   "body": "Two national progressive groups urged Rep. Ro Khanna to run for president in 2028, a day after Rep. Alexandria Ocasio-Cortez announced a Senate bid, The Daily Wire reported.",
+   "sources": [
+    {
+     "label": "Daily Wire",
+     "url": "https://www.dailywire.com/news/ro-khanna-gets-a-push-from-the-left-after-aoc-picks-the-senate"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Existing-Home Sales Fall to Slowest Pace Since 2010",
+   "body": "Sales of previously occupied homes fell 6.2% in November to a 3.49 million annual pace, the slowest since July 2010, as rising mortgage rates froze out buyers, the AP reported.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Broadcom Tops Forecasts on AI Chip Demand",
+   "body": "Broadcom reported better-than-expected quarterly results and forecast first-quarter revenue of $38.7 billion, above estimates; its shares rose about 4% after hours, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Megaspeed Denies Authorizing Accused Chip Smuggler",
+   "body": "Megaspeed said Shuwei \"Sam\" Shao has never been an employee and was never authorized to act on its behalf, a day after prosecutors charged him in a scheme to divert Nvidia chips to China, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "WSJ",
+     "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "House Votes to Ban Sales of Chinese Cars",
+   "body": "The House passed a bill to ban sales of Chinese cars in the US; it still must pass the Senate, and critics warn it could hurt American automakers' competitiveness, The New York Times reported.",
+   "sources": [
+    {
+     "label": "NYT",
+     "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Supreme Court Rules 9-0 Against Paramount in Video Privacy Case",
+   "body": "The Supreme Court adopted a broad definition of \"consumer\" under a 1988 video privacy law, a ruling that could help users sue video providers that share viewing data, Ars Technica reported.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Spotify to Cut About 400 Jobs",
+   "body": "Spotify said it is laying off about 400 employees, or 5% of its workforce, citing a major shift in the music streaming industry, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "WSJ",
+     "url": "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Anthropic Restricts Claude's Use for Breaking Encryption",
+   "body": "Anthropic announced measures to stop its Claude models being used to find new ways to break crucial digital security systems, the BBC reported.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "OpenAI Adds ChatGPT Interventions for Violence Risks",
+   "body": "OpenAI detailed new ChatGPT safeguards, including in-chat warnings, ending conversations and pausing accounts, for conversations showing persistent interest in violence, The Verge reported.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Hawley Proposes Moratorium on AI Data Centers",
+   "body": "Sen. Josh Hawley introduced a bill imposing a one-year moratorium on data center construction unless projects meet conditions such as covering all utility costs, the first such bill from a Republican, TechCrunch reported.",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Summer Water-System Hacks Reached Two Dozen Countries",
+   "body": "Hackers who hit hundreds of US water facilities over the summer also compromised thousands of industrial devices in more than two dozen countries, according to research from Dragos, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Pediatricians Recommend Earlier Measles Shots for Some Babies",
+   "body": "The American Academy of Pediatrics advised families living in or traveling to outbreak areas to consider an early MMR dose for babies as young as 6 to 11 months, STAT reported.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "NASA's Mars Odyssey Mission Ends After 25 Years",
+   "body": "NASA ended its Mars Odyssey orbiter mission after the spacecraft ran out of fuel, closing out a record-setting 25 years at Mars, Ars Technica reported.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "NIH Director Says He Would Quit if Politics Derailed Agency",
+   "body": "NIH Director Jay Bhattacharya said he would step down if political pressure kept him from making space for scientists to do their work, STAT reported.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Study Links Heavy Salty-Snack Eating in Teens to Bowel Disease",
+   "body": "Teens who ate large amounts of salty snacks had a 32% higher risk of developing inflammatory bowel disease in young adulthood in a long-term study published in the journal Gut, Science Daily reported; the finding is an association.",
+   "sources": [
+    {
+     "label": "Science Daily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 167,
+   "supports": "McConnell gave his first Senate floor speech since his hospitalization, and some online commenters called it \"elder abuse.\" The headline puts their label in quotes and adds \"mumbling\" as if both were the outlet's own finding."
+  },
+  {
+   "id": 354,
+   "supports": "The story reports that McConnell, 84, stumbled over words in his first floor speech in months. \"Excruciating\" is the outlet's verdict, not something the story establishes."
+  },
+  {
+   "id": 175,
+   "supports": "The quotes come from allegations in an amended lawsuit against OpenAI; the story itself says ChatGPT \"allegedly\" responded this way. The headline states them as fact and adds \"Evil AI.\""
+  },
+  {
+   "id": 399,
+   "supports": "Iran's government cited both fuel conservation and a flu outbreak for its one-day shutdown, and Rubio credited US pressure. \"Runs on fumes\" turns that into a picture of collapse the story does not establish."
+  },
+  {
+   "id": 436,
+   "supports": "The justices signaled at oral argument that the man's lawsuit may be allowed to proceed; they have not ruled. \"Offers support\" overstates a signal, and \"Duh?\" is the outlet's commentary."
+  },
+  {
+   "id": 331,
+   "supports": "The story rests on a single Politico Playbook report about calls from supporters. It says Mamdani is constitutionally ineligible and that a source says he has no plans to run; \"frantic\" and \"beg\" overstate that."
+  },
+  {
+   "id": 336,
+   "supports": "The story reports that Mamdani agreed to meet Asian American leaders and that critics see the move as overdue. \"Woke\" is a label and \"finally\" is the outlet's verdict."
+  },
+  {
+   "id": 271,
+   "supports": "The Wall Street Journal editorial criticized Trump's threat to cut off Ukraine support during a shutdown and warned against a deal that amounts to a \"capitulation\" to US adversaries. It did not describe a Trump \"capitulation plot.\""
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 274,
+   "actual": "A researcher's study argues that a floating panel photographed by a New Zealand patrol plane 20 days after MH370 vanished may have been the plane's flaperon. The study calls this a \"possibility\"; the headline hides what the clue is behind \"incredible.\""
+  },
+  {
+   "id": 252,
+   "actual": "Xi Jinping reportedly rejected a White House request to free a US seismologist charged with espionage in China, according to Reuters. The headline hides the news behind \"Humiliated\" and \"Dictator BFF.\""
+  },
+  {
+   "id": 270,
+   "actual": "The Justice Department rescinded grand jury subpoenas for former FBI employees who worked on the Trump classified-documents investigation. \"Twisted revenge plot\" and \"embarrassing U-turn\" are characterizations that withhold what happened."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Shutdown",
+   "headline": "House Passes Stopgap 344-74, but Senate Republicans Hold Out for a Year-End Megabill",
+   "dek": "The Senate postponed a procedural vote as talks continue over Iran war limits; funding runs out at the end of Friday",
+   "body": [
+    "The House voted 344-74 on Wednesday to pass a bill keeping the government funded through March 19, a first step toward taking a shutdown off the table before funding expires at the end of Friday, NBC News and the AP reported. The \"no\" votes included 24 Republicans and 50 Democrats. The bill provides full-year money for the Department of Veterans Affairs, military construction and the legislative branch, and continues the rest of the government at current levels. Speaker Mike Johnson called it \"the responsible option\" to ensure \"neither chamber is left scrambling under the threat of a government shutdown,\" CBS News reported, while Democratic leader Hakeem Jeffries urged the Senate to take it up swiftly.",
+    "Senate Majority Leader John Thune is instead pushing a broader package that would pair the stopgap with a farm bill, the annual defense authorization bill, extra Pentagon money and a renewal of the FISA Section 702 surveillance program, before Democrats take control of both chambers in January. \"I'm focused on getting this done, and so we're not having that conversation right now,\" Thune said when asked when he might switch to the House bill, ABC News reported. The Senate postponed a procedural vote on its version that had been planned for Wednesday afternoon. Central to the talks is a Democratic push to bar Pentagon funds from being used for offensive operations in Iran, NBC News reported. House Appropriations Chairman Tom Cole offered the Senate plan a blunt \"Good luck,\" according to CBS News.",
+    "The defense bill itself is in trouble: talks over the $1.15 trillion measure appeared to be breaking down after the House and Senate released separate texts within hours of each other on Tuesday, The Hill reported. Both drafts include new export controls on advanced AI chips, CNBC reported, and the bill drops the provision that would have made the \"Department of War\" name permanent, according to The Washington Post."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/tensions-house-senate-republicans-push-government-shutdown/story?id=138786452"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6269263-house-senate-ndaa-negotiations-confusion/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Federal Reserve",
+   "headline": "Fed Raises Rates for Second Time in Three Months and Signals More Hikes in 2027; Trump Says Fed Is Trying to \"Kill\" the Economy",
+   "dek": "The unanimous quarter-point increase puts the benchmark range at 4% to 4.25%; Warsh says he did not receive the White House email",
+   "body": [
+    "The Federal Reserve raised its benchmark interest rate by a quarter of a percentage point on Wednesday, to a range of 4% to 4.25%, its second hike in three months after going three years without an increase, ABC News reported. The vote was unanimous, NBC News reported, despite President Trump's demands for a cut. Fed officials' projections showed nearly all of the central bank's top leaders expect at least two more increases in 2027, Axios reported, and CNBC said the nod toward two more hikes, and a potential third, was something of a surprise to markets. Prices rose 3.8% in the year to October, nearly double the Fed's 2% target, the BBC reported.",
+    "\"We needed more action. That's why we voted unanimously to raise rates,\" Chair Kevin Warsh said, according to the BBC. Inflation, he said, \"erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans.\" Hours after the decision, Trump wrote on Truth Social that \"The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them,\" ABC News reported.",
+    "The decision followed a weekend email to Fed governors from Trump aide Natalie Harp pressing for lower rates, which mirrored a Trump social media post Tuesday night. Warsh said he did not receive the email but heard about it from other Fed officials, NBC News reported. \"The president, leaders in Congress, the Treasury secretary, they can express their views,\" Warsh said, according to CNBC. \"It doesn't upset me, trouble me.\" Futures markets put the chance of another quarter-point hike in January at about two-thirds, ABC News reported, citing CME Group's FedWatch tool."
+   ],
+   "sources": [
+    [
+     "ABC News",
+     "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/09/fed-rates-warsh-trump"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6270191-trump-slams-fed-rate-hike/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Nvidia",
+   "headline": "Nvidia's Delayed Filing Discloses SEC, Justice and Commerce Probes; Huang's Salary Cut to $1",
+   "dek": "The chipmaker warned of possible \"material\" fines over Taiwan deliveries; Huang faces a classified House Intelligence hearing Thursday",
+   "body": [
+    "Nvidia filed its delayed quarterly report on Wednesday, disclosing that the Securities and Exchange Commission, the Justice Department and the Commerce Department, along with multiple state authorities, are investigating matters including Megaspeed and other customers, export-control compliance and CEO Jensen Huang's relationships and actions, CNBC and NBC News reported. The filing also said the probes extend to the board's decisions regarding Huang and its oversight of the company. Nvidia said it is reviewing certain Taiwan deliveries of its most powerful chips involving one customer, would self-report any export violations, and warned that possible fines \"could be material,\" the BBC reported.",
+    "In a separate filing, Nvidia said Huang's base salary has been cut to $1 and that he will not take part in cash incentive plans or receive new equity awards through fiscal 2028, TechCrunch reported. Huang forfeited unvested equity awards valued at about $189 million when he resigned in November, before being reinstated on Nov. 23, NBC News and Yahoo Finance reported. Four senior executives, including CFO Colette Kress and general counsel Tim Teter, will each receive $15 million in equity awards, CNBC reported. The company also disclosed it faces multiple securities class actions and shareholder derivative suits, according to Yahoo Finance.",
+    "Nvidia shares rose about 1% in after-hours trading but have fallen 44% since their October record, CNBC reported. Huang returns to Capitol Hill on Thursday for a closed-door, classified hearing before the House Intelligence Committee, after two appearances last week in which lawmakers from both parties criticized him for repeatedly saying he did not know or could not remember details, ABC News reported."
+   ],
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    ],
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "FBI",
+   "headline": "FBI Director Kash Patel Made Unannounced Trip to Russia; Attorney General Calls It Coordination With Counterparts",
+   "dek": "It is the first known visit to Russia by an FBI director since Robert Mueller in 2013",
+   "body": [
+    "FBI Director Kash Patel made an unannounced visit to Russia in recent days, multiple people familiar with the matter told the AP, after flight trackers and Russian state media identified stops by a US government plane in Moscow, St. Petersburg, Riga and London. Patel arrived in Moscow on Sunday and met with Russian officials, according to four sources cited by Axios, which first reported the trip. NBC News reported that he met with several high-ranking Russian security officials and stayed until Tuesday. The trip is the first known visit to Russia by an FBI director since Robert Mueller went in 2013.",
+    "The FBI did not confirm the destination, saying in a statement that \"Director Patel just returned from a series of counterpart engagements to advance the mission of U.S. national security and defending the homeland,\" the AP reported. At an unrelated news conference, Attorney General Todd Blanche described the visit as \"just coordination and work and discussions with his counterparts over there,\" citing issues such as cybersecurity and counterterrorism, CBS News reported. Secretary of State Marco Rubio declined to address the trip directly but said it is \"not unusual\" for US law enforcement to interact with counterparts in other countries. When a Patel trip to Russia was reported in October but never happened, top House Democrats urged him to cancel it, CBS News reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/justice-department/kash-patel-visited-russia-week-rcna613751"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/kash-patel-russia-fbi/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/fbi-director-kash-patel-made-unannounced-visit-russia-sources"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Supreme Court",
+   "headline": "Justices Seem Unlikely to Halt Third-Country Deportations but Question 24-Hour Notice",
+   "dek": "Kavanaugh suggested 72 hours might be more reasonable; a ruling is expected by the end of June",
+   "body": [
+    "The Supreme Court on Wednesday seemed unlikely to block the Trump administration from deporting immigrants to countries where they have no ties, though justices across the ideological spectrum questioned the practice of giving people just 24 hours to object, the AP reported. \"What person, in incarceration, in 24 hours, can find a lawyer?\" Justice Sonia Sotomayor asked; Justice Brett Kavanaugh suggested at least 72 hours might be more reasonable, and Justice Neil Gorsuch called the 24-hour window \"bare bones.\" Conservative justices appeared inclined to let the policy continue while raising reservations about the process, and the three liberal justices seemed to agree it was unlawful, Reuters reported.",
+    "Solicitor General D. John Sauer argued that many countries won't accept deportees convicted of serious crimes and that \"the delay is a huge problem from the executive's perspective.\" Justice Samuel Alito said the court is \"put in a position of navigating between two extremes,\" Fox News reported. Lawyer Matthew Adams, representing the migrants, said thousands of people with no criminal history have been affected. More than 29,000 migrants have been sent to 31 countries other than their own, most to Mexico, according to a tally by human rights groups cited by Reuters. The court allowed the policy to proceed in September while the case played out; a ruling is expected by the end of June."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/supreme-court-immigration-trump-deportations-ab08364cec3d629a7e49fdf93676d9ac"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/government/supreme-court-weighs-trump-deportations-countries-where-migrants-have-no-ties-2026-12-09/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Ukraine",
+   "headline": "Rubio Calls Zelenskyy \"Ungrateful\" as Putin Vows to Take All of Zaporizhzhia",
+   "dek": "At a rare year-end news conference, Rubio warned the war is \"not on the verge of a resolution\" and sidestepped questions about 2028",
+   "body": [
+    "Secretary of State Marco Rubio said Wednesday that Ukrainian President Volodymyr Zelenskyy was being \"ungrateful\" by asserting that the Trump administration does not want Ukraine to win the war, the AP reported. \"The United States has provided more assistance to Ukraine than any country in the world,\" Rubio said at a marathon year-end news conference, adding that \"the only expressions towards the United States that I recommend President Zelensky make are ones of appreciation and of gratitude,\" the BBC reported. In an interview with Politico published Tuesday, Zelenskyy had said the administration had the \"power\" to stop Russia's war but that he did not \"see the will.\"",
+    "Rubio offered a grim view of peace efforts, in contrast to the optimism of envoys Jared Kushner and Steve Witkoff: \"We should all operate under the assumption that a war that's gone on for almost five years is not on the verge of a resolution.\" Asked about his political future, he said he loves his jobs and has \"no plans to do anything other than that,\" but did not explicitly commit to staying through the end of the term, Politico reported. The same day, Russian President Vladimir Putin said in a televised meeting with his top commander that he expects Russia to take control of the rest of the Zaporizhzhia region and that capturing the remainder of Donetsk is a priority, Reuters reported. The UN says more civilians have been killed in Ukraine in 2026 than in any year since 2022, the BBC reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c68943jnvq82o"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win"
+    ],
+    [
+     "Politico",
+     "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Israel",
+   "headline": "Ultra-Orthodox Party Joins Eisenkot's Coalition a Day Before Vote That Would Oust Netanyahu",
+   "dek": "The United Torah Judaism deal brings Eisenkot to 54 seats; the two Arab-led parties have pledged to abstain or back him",
+   "body": [
+    "Former military chief Gadi Eisenkot signed a coalition agreement Wednesday with the ultra-Orthodox United Torah Judaism party, bringing his emerging government to 54 seats in the 120-seat Knesset ahead of a confidence vote Thursday that would remove Prime Minister Benjamin Netanyahu, the BBC and The Washington Post reported. Netanyahu's bloc has 46 seats. Eisenkot needs a simple majority, which depends on the two Arab-led parties, with 19 seats, abstaining or backing him; they have pledged to do so, according to the BBC. \"We will act, and we will succeed,\" Eisenkot wrote on X, while Netanyahu told supporters, \"together we will stand, together we will fight.\"",
+    "Bringing in UTJ breaks Netanyahu's long-standing alliance with the ultra-Orthodox parties but requires Eisenkot to compromise on a central campaign promise of equal military service for all, including yeshiva students, The Washington Post reported. UTJ said it had insisted on \"regularizing the status of Torah students.\" Haaretz reported that the coalition commitments include setting up, within two weeks, a state commission of inquiry into the security failures before the Oct. 7, 2023, attacks, the BBC said."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/eisenkot-netanyahu-israel-knesset-politics-ultraorthodox-vote-95d79d4a017afabc4f8df77222de9482"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Yemen's Iran-backed Houthis struck Riyadh's 99-story Kingdom Tower early Wednesday, injuring at least 13 people, the second strike on a Riyadh skyscraper in less than a week.",
+   "label": "AP",
+   "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
+  },
+  {
+   "text": "Germany's Chancellor Friedrich Merz faced heavy criticism in parliament after the AfD's Ulrich Siegmund took office as governor of Saxony-Anhalt, the first far-right state government since World War II.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo"
+  },
+  {
+   "text": "Colombian President Abelardo de la Espriella said a drone that crashed near a helipad in Pasto, killing a woman, was aimed at his helicopter and security detail.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+  },
+  {
+   "text": "Tens of millions of Iranians observed a one-day government-declared shutdown to conserve fuel and slow the spread of flu.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+  },
+  {
+   "text": "UK prosecutors charged Andrew Tate with four new counts of sexual activity with a 15-year-old girl, alleged to have taken place in 2012.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl/"
+  },
+  {
+   "text": "The Office of Special Counsel found that Treasury Secretary Scott Bessent, Commerce Secretary Howard Lutnick and then-Homeland Security Secretary Kristi Noem violated the Hatch Act with remarks against Zohran Mamdani; the findings carry no penalties.",
+   "label": "AP",
+   "url": "https://apnews.com/article/trump-hatch-act-bessent-lutnick-noem-5a97a06b91dd80f59a469de8106d7cb6"
+  }
+ ]
+}
