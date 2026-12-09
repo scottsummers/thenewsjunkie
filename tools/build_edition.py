@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the static pages for The SITREP from data/<slug>.json (slug = date, or date-edition such as 2026-12-07-evening).
+"""Generate the static pages for The SITREP News from data/<slug>.json (slug = date, or date-edition such as 2026-12-07-evening).
 
 Usage: python3 tools/build_edition.py
 Writes index.html (latest edition), editions/<date>.html, editions/<date>-ratings.html,
@@ -9,7 +9,7 @@ import json, glob, os, collections, datetime
 from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE_NAME = "The SITREP"
+SITE_NAME = "The SITREP News"
 TAGLINE = "Your daily situation report — rated for spin"
 BASE = "https://thesitrepnews.com/"
 FONTS = ('  <link rel="preconnect" href="https://fonts.googleapis.com">\n'
@@ -348,7 +348,7 @@ def archive_page(eds):
         </li>''')
     main = f'''    <main>
       <h1 class="page-title">Archive</h1>
-      <p class="dek">Past editions of The SITREP.</p>
+      <p class="dek">Past editions of {SITE_NAME}.</p>
       <ul class="archive-list">
 {chr(10).join(lis)}
       </ul>
@@ -385,7 +385,7 @@ def not_found_page(d):
   <div class="wrap">
     <header>
       <hr class="rule-heavy">
-      <p class="logo"><a href="/" data-root-link="">The SITREP</a></p>
+      <p class="logo"><a href="/" data-root-link="">{SITE_NAME}</a></p>
       <p class="tagline">{TAGLINE}</p>
       <nav class="nav" aria-label="Site">
         <a href="/" data-root-link="">Today's Edition</a>

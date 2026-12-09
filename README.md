@@ -1,6 +1,6 @@
-# The SITREP
+# The SITREP News
 
-A newspaper-style site for **The SITREP** — *your daily situation report, rated for spin*. It pulls a wide set of national and world headlines, rates every sampled headline **Matches**, **Stretched** or **Clickbait**, and writes up the stories that matter.
+A newspaper-style site for **The SITREP News** — *your daily situation report, rated for spin*. It pulls a wide set of national and world headlines, rates every sampled headline **Matches**, **Stretched** or **Clickbait**, and writes up the stories that matter.
 
 **Site:** [https://thesitrepnews.com/](https://thesitrepnews.com/) (custom domain, HTTPS enforced)
 
@@ -16,7 +16,7 @@ Internal links and asset paths are relative, so the site works both at the custo
 - `ratings.html` — every sampled headline in the latest edition with its rating, the reason and a by-outlet count
 - `editions/<slug>.html` and `editions/<slug>-ratings.html` — archived editions (`slug` is the date, or date plus edition, such as `2026-12-07`, `2026-12-07-evening`, `2026-12-08-morning`); past editions are never deleted
 - `archive.html` — list of editions
-- `about.html` — what The SITREP is, how every sampled headline is rated, and what each section means
+- `about.html` — what The SITREP News is, how every sampled headline is rated, and what each section means
 - `data/<slug>.json` — each edition's data, including every rated headline
 
 ## Masthead numbering

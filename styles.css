@@ -1,4 +1,4 @@
-/* The SITREP — sample newspaper styles */
+/* The SITREP News — newspaper styles */
 :root {
   --paper: #f4efe4;
   --paper-raised: #fbf7ef;
@@ -135,6 +135,11 @@ a:focus-visible {
 .logo a {
   color: inherit;
   text-decoration: none;
+}
+
+/* "The SITREP News" nameplate: keep it on one line on narrow phones (320px and up) by scaling the type down. */
+@media (max-width: 359px) {
+  .logo { font-size: 9.5vw; }
 }
 
 .edition-note {
