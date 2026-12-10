@@ -12,7 +12,7 @@ Internal links and asset paths are relative, so the site works both at the custo
 
 ## Pages
 
-- `index.html` — the latest edition (currently Wednesday, December 9, 2026 — Evening Edition): front page, In Brief, More News, Stretched, Clickbait Corner and The Numbers
+- `index.html` — the latest edition (currently Thursday, December 10, 2026 — Morning Edition): front page, In Brief, More News, Stretched, Clickbait Corner and The Numbers
 - `ratings.html` — every sampled headline in the latest edition with its rating, the reason and a by-outlet count
 - `editions/<slug>.html` and `editions/<slug>-ratings.html` — archived editions (`slug` is the date, or date plus edition, such as `2026-12-07`, `2026-12-07-evening`, `2026-12-08-morning`); past editions are never deleted
 - `archive.html` — list of editions
