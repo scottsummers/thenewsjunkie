@@ -1,0 +1,2193 @@
+{
+ "date": "2026-12-11",
+ "slug": "2026-12-11-morning",
+ "seq": 0,
+ "label": "Friday, December 11, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 8:13 AM ET",
+ "pull": {
+  "headlines_pulled": 1033,
+  "feeds_ok": 41,
+  "outlets": 31,
+  "window": "published since 7 a.m. ET on Thursday, Dec. 10",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "The sample is balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above 8% of the sample.",
+  "sampling_long": "Headlines published since 7 a.m. Eastern on Thursday were collected from 42 RSS feeds covering 31 outlets (the Guardian's feed returned an error, and the feeds of The Daily Beast and Deutsche Welle had no items dated in the window). The 149 rated headlines were then chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24, Sky News), right-leaning outlets (Fox News, Daily Wire, Breitbart, New York Post), the tabloid-style Daily Mail, The Hill, Axios, Politico, Yahoo News and business, tech and science outlets. With The Daily Beast's feed empty in this window, the sample has fewer left-leaning tabloid headlines than usual. No single outlet makes up more than 8% of the sample (the largest share is 7.4%, held by AP, Reuters, The New York Times). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 49,
+   "headline": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the outlook: the Senate is set to vote Friday on the House-passed funding bill before the midnight deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 18,
+   "headline": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Knesset's 58-50 vote confirming Eisenkot as prime minister and unseating Netanyahu.",
+   "placement": "front"
+  },
+  {
+   "id": 17,
+   "headline": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the November report: annual inflation of 3.7% remains well above the Fed's 2% target.",
+   "placement": "front"
+  },
+  {
+   "id": 19,
+   "headline": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Thursday's sell-off, with the S&P 500 down 2.9% and the Dow down about 1,500 points.",
+   "placement": "front"
+  },
+  {
+   "id": 30,
+   "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the cyberattacks on state unemployment and payroll systems and the federal investigation.",
+   "placement": "front"
+  },
+  {
+   "id": 16,
+   "headline": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches lawmakers' criticism of Huang after his closed-door House Intelligence Committee testimony.",
+   "placement": "front"
+  },
+  {
+   "id": 59,
+   "headline": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributes the extension of the trade truce to Trump, as the story does.",
+   "placement": "brief"
+  },
+  {
+   "id": 106,
+   "headline": "A deadly Russian strike hits Ukraine’s Kyiv region after a 16-missile barrage, officials say",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/russia-ukraine-war-kyiv-embassy-ballistic-missiles-78b77d819e3b19773f01337bd4335d73",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the deadly Russian strike on the Kyiv region after a barrage of ballistic missiles.",
+   "placement": "front"
+  },
+  {
+   "id": 20,
+   "headline": "Trump administration proposes a rule barring some immigrant kids from Head Start preschools",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/head-start-preschool-trump-students-rules-249cc2fe96b3f996c324e457afe70d48",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the proposed rule requiring Head Start applicants to show citizenship or qualified immigration status.",
+   "placement": "brief"
+  },
+  {
+   "id": 36,
+   "headline": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/hemp-thc-marijuana-ban-congress-e184838f9f8375ead43f1c7a5c7259b2",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the hemp industry's warnings as the federal ban on intoxicating hemp products takes effect Friday.",
+   "placement": ""
+  },
+  {
+   "id": 101,
+   "headline": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the researcher's publication of passport records from six countries' immigration systems.",
+   "placement": "front"
+  },
+  {
+   "id": 798,
+   "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/divided-us-congress-lurches-toward-weekend-government-shutdown-2026-12-10/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's shift to the House's narrower stopgap as the shutdown deadline approaches.",
+   "placement": ""
+  },
+  {
+   "id": 757,
+   "headline": "Israel's Netanyahu loses power, faces uncertain future",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/israels-netanyahu-loses-power-faces-uncertain-future-2026-12-10/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Netanyahu's loss of the premiership after the Knesset backed Eisenkot's government.",
+   "placement": ""
+  },
+  {
+   "id": 799,
+   "headline": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Thursday's roughly 3% drop in stocks amid AI worries and expectations of more rate hikes.",
+   "placement": ""
+  },
+  {
+   "id": 800,
+   "headline": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches lawmakers' criticism of Nvidia's CEO after the classified briefing.",
+   "placement": ""
+  },
+  {
+   "id": 805,
+   "headline": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Attributes the figure of more than 100,000 affected people to a lawmaker, as the headline says.",
+   "placement": "front"
+  },
+  {
+   "id": 749,
+   "headline": "US House backs resolution seeking to end Iran war",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's 213-208 vote on a resolution seeking to end the Iran war without congressional authorization.",
+   "placement": "front"
+  },
+  {
+   "id": 773,
+   "headline": "Defense, surveillance bills stall in US House, a blow to Trump's Republicans",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/defense-policy-surveillance-bills-stall-us-house-2026-12-10/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the failed House procedural vote on the defense bill and the FISA surveillance renewal.",
+   "placement": "more:1"
+  },
+  {
+   "id": 781,
+   "headline": "Trump says US will extend trade truce with China",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributes the trade-truce extension to Trump, as the story does.",
+   "placement": ""
+  },
+  {
+   "id": 717,
+   "headline": "Harry and Meghan among millions whose passport data may have been breached",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the apparent exposure of passport data belonging to public figures, including Harry and Meghan.",
+   "placement": "front"
+  },
+  {
+   "id": 756,
+   "headline": "Microsoft issues emergency fix for critical flaw under active attack",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Microsoft's emergency update for a critical flaw under active attack.",
+   "placement": "more:17"
+  },
+  {
+   "id": 728,
+   "headline": "Four killed in Kyiv car blast, Russian strikes hit Ukraine power grid",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the car blast that killed four people in central Kyiv and Russian strikes on Ukraine's power grid.",
+   "placement": "front"
+  },
+  {
+   "id": 625,
+   "headline": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's plan to vote Friday on the stopgap as the shutdown threat eases.",
+   "placement": ""
+  },
+  {
+   "id": 665,
+   "headline": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's confirmation as prime minister in place of Netanyahu.",
+   "placement": ""
+  },
+  {
+   "id": 667,
+   "headline": "Eisenkot’s Fragile Minority Government Will Face Challenges",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "A fair description of the challenges facing Eisenkot's minority coalition.",
+   "placement": ""
+  },
+  {
+   "id": 652,
+   "headline": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's first cabinet meeting after taking office.",
+   "placement": ""
+  },
+  {
+   "id": 605,
+   "headline": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Thursday's stock decline driven by inflation fears and signs of an AI slowdown.",
+   "placement": "front"
+  },
+  {
+   "id": 613,
+   "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the November inflation report: prices eased for the month but increases remain widespread.",
+   "placement": ""
+  },
+  {
+   "id": 628,
+   "headline": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House vote on a measure to limit the president's power to continue the Iran war.",
+   "placement": "front"
+  },
+  {
+   "id": 619,
+   "headline": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Times' report that the administration is pressing Cuban leaders to accept exile.",
+   "placement": "brief"
+  },
+  {
+   "id": 630,
+   "headline": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the car bomb in central Kyiv, described as an unusual form of attack in the capital.",
+   "placement": ""
+  },
+  {
+   "id": 655,
+   "headline": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the wave of cyberattacks on Australian banks, retailers and a government department.",
+   "placement": ""
+  },
+  {
+   "id": 641,
+   "headline": "The Supreme Court Weighs In on Third-Country Deportations",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "A fair label for a podcast episode on the Supreme Court and third-country deportations.",
+   "placement": ""
+  },
+  {
+   "id": 1009,
+   "headline": "Senate will take up House bill to fund government before shutdown deadline",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's plan to take up the House funding bill before the deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 985,
+   "headline": "Netanyahu ousted as Israeli prime minister as lawmakers back Gadi Eisenkot",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Knesset vote backing Eisenkot and ousting Netanyahu.",
+   "placement": ""
+  },
+  {
+   "id": 1018,
+   "headline": "Unemployment sites in more than a dozen states hit by major cyberattacks",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the cyberattacks on unemployment sites in more than a dozen states.",
+   "placement": ""
+  },
+  {
+   "id": 1017,
+   "headline": "Inflation remains stubbornly high as holiday shopping season hits",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the November inflation figures, which stayed high at 3.7% annually.",
+   "placement": ""
+  },
+  {
+   "id": 1008,
+   "headline": "Stock indexes tumble as Trump blames the Fed",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Thursday's roughly 3% drop in major indexes and Trump's criticism of the Fed.",
+   "placement": ""
+  },
+  {
+   "id": 1007,
+   "headline": "Trump administration seeks to bar children of some immigrants from Head Start programs",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/education/2026/12/10/trump-administration-seeks-bar-children-some-immigrants-head-start-programs/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the proposed rule that would bar some immigrant families' children from Head Start.",
+   "placement": ""
+  },
+  {
+   "id": 987,
+   "headline": "Iranian attack that killed U.S. soldiers wounded more than previously known",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/national-security/2026/12/10/iranian-attack-that-killed-us-troops-left-more-wounded-than-previously-known/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the report that an Iranian attack wounded more U.S. troops than previously disclosed.",
+   "placement": ""
+  },
+  {
+   "id": 994,
+   "headline": "Top Democrat says he will call Rubio to testify before House committee",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the top Democrat's plan to call Rubio to testify about the Nvidia matter.",
+   "placement": ""
+  },
+  {
+   "id": 969,
+   "headline": "Israeli Lawmakers Vote to Oust Netanyahu From Power",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Knesset vote that removed Netanyahu and made Eisenkot prime minister.",
+   "placement": ""
+  },
+  {
+   "id": 966,
+   "headline": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Trump's call with Xi ahead of their meeting next week.",
+   "placement": ""
+  },
+  {
+   "id": 964,
+   "headline": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Nvidia's overhaul of its overseas business announced around Huang's testimony.",
+   "placement": ""
+  },
+  {
+   "id": 952,
+   "headline": "The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the story's account of rising rates, stalled projects and debt fears weighing on the AI boom.",
+   "placement": ""
+  },
+  {
+   "id": 974,
+   "headline": "Stellantis Scraps Sale of Canada Plant After Reaching Deal With Government",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Stellantis' decision to scrap the sale of its Brampton, Ontario, plant after a deal with the government.",
+   "placement": "more:19"
+  },
+  {
+   "id": 204,
+   "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Trump's congratulations to Eisenkot and Netanyahu's vow to fight on.",
+   "placement": "front"
+  },
+  {
+   "id": 164,
+   "headline": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches lawmakers' anger after Huang's testimony despite Nvidia's pledge to overhaul chip sales.",
+   "placement": ""
+  },
+  {
+   "id": 176,
+   "headline": "US inflation steady at 3.7% - here's what is happening with prices",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the November inflation rate of 3.7%.",
+   "placement": "front"
+  },
+  {
+   "id": 187,
+   "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the apparent exposure of passport details of Harry, Meghan and former prime ministers.",
+   "placement": "front"
+  },
+  {
+   "id": 203,
+   "headline": "Car bomb kills Ukrainian general in centre of Kyiv",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the car bomb that killed a Ukrainian general and three others in central Kyiv.",
+   "placement": "front"
+  },
+  {
+   "id": 206,
+   "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Cyclone Kaani's landfall in the Maldives after flooding in Sri Lanka.",
+   "placement": "brief"
+  },
+  {
+   "id": 194,
+   "headline": "What to know about the new US ban on popular hemp products",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "An explanatory headline that matches the story on the new federal hemp ban.",
+   "placement": "brief"
+  },
+  {
+   "id": 214,
+   "headline": "Cubans' mental health at breaking point as US blockade bites",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the BBC's reporting on the mental health toll of Cuba's economic and energy crisis.",
+   "placement": "more:13"
+  },
+  {
+   "id": 596,
+   "headline": "With a potential shutdown looming, Senate will vote on government funding bill",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's planned Friday vote on the funding bill.",
+   "placement": "front"
+  },
+  {
+   "id": 592,
+   "headline": "Hundreds of immigrants join in detention center hunger strikes",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the hunger strikes by immigrant detainees at facilities in several states.",
+   "placement": "more:7"
+  },
+  {
+   "id": 594,
+   "headline": "Trump administration turns to AI to screen civil rights complaints",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Education Department's plans to use AI and contractors to screen civil rights complaints.",
+   "placement": "more:8"
+  },
+  {
+   "id": 287,
+   "headline": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/progress-made-in-avoiding-government-shutdown-as-senate-to-vote-on-house-passed-funding-bill/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Thune's statement that the Senate will move forward with the House-passed funding bill.",
+   "placement": ""
+  },
+  {
+   "id": 274,
+   "headline": "Gadi Eisenkot becomes Israeli leader, ousting Benjamin Netanyahu",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's confirmation as Israel's leader and Netanyahu's ouster.",
+   "placement": "front"
+  },
+  {
+   "id": 284,
+   "headline": "Latest on suspected AI cyberattacks against state unemployment websites",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/unemployment-sites-face-outages-in-more-than-a-dozen-states-in-feared-ai-cyberattack/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the suspected AI-driven cyberattacks on state unemployment websites.",
+   "placement": ""
+  },
+  {
+   "id": 269,
+   "headline": "Stocks tumble as investors fret over inflation and interest rates",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Thursday's stock drop amid inflation and interest-rate worries.",
+   "placement": "front"
+  },
+  {
+   "id": 268,
+   "headline": "Harry, Meghan among millions apparently caught up in passport hack",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the apparent passport breach affecting Harry, Meghan and millions of others.",
+   "placement": "front"
+  },
+  {
+   "id": 271,
+   "headline": "Car explodes in Ukraine's capital Kyiv, killing 4, mayor says",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the car explosion that killed four people in Kyiv.",
+   "placement": ""
+  },
+  {
+   "id": 7,
+   "headline": "Senate Majority Leader John Thune signals government shutdown is all but averted",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Thune's signal that a shutdown is all but averted as the Senate turns to the House bill.",
+   "placement": "front"
+  },
+  {
+   "id": 0,
+   "headline": "'Counterintelligence catastrophe': Lawmakers criticize Huang after hearing",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches lawmakers' criticism of Huang, including the ranking Democrat's 'counterintelligence catastrophe' remark.",
+   "placement": "front"
+  },
+  {
+   "id": 14,
+   "headline": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the outages at state unemployment sites amid reported cybersecurity incidents.",
+   "placement": "front"
+  },
+  {
+   "id": 8,
+   "headline": "Democrats slam proposed USDA change to SNAP benefits",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/democrats-push-back-usda-proposed-rule-change-erode/story?id=138648378",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Democrats' criticism of the proposed USDA change to SNAP eligibility.",
+   "placement": "more:6"
+  },
+  {
+   "id": 13,
+   "headline": "Kamala Harris to endorse Alexandria Ocasio-Cortez for Senate and fundraise for her",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/kamala-harris-endorse-alexandria-ocasio-cortez-senate-fundraise/story?id=138806188",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Harris's planned endorsement of and fundraising for Ocasio-Cortez's Senate bid.",
+   "placement": "more:9"
+  },
+  {
+   "id": 573,
+   "headline": "Netanyahu voted out as Israel’s Prime Minister",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Knesset vote removing Netanyahu as prime minister.",
+   "placement": ""
+  },
+  {
+   "id": 575,
+   "headline": "‘Counterintelligence catastrophe’: Jensen Huang criticized by lawmakers after latest testimony",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches lawmakers' criticism of Huang after his latest testimony.",
+   "placement": "front"
+  },
+  {
+   "id": 574,
+   "headline": "Four dead after car blast and fire in central Kyiv, police say",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the car blast and fire that killed four people in central Kyiv.",
+   "placement": "front"
+  },
+  {
+   "id": 577,
+   "headline": "Pediatricians Advise Earlier Measles Vaccinations for Some Babies",
+   "outlet": "NBC News",
+   "url": "https://www.today.com/video/new-measles-guidance-suggests-earlier-vaccinations-for-babies-275020869748",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the American Academy of Pediatrics' advice on earlier measles shots for some babies.",
+   "placement": "more:22"
+  },
+  {
+   "id": 138,
+   "headline": "Will the US government shut down? Here’s what to know",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "An explanatory headline that matches the story on the shutdown deadline.",
+   "placement": ""
+  },
+  {
+   "id": 119,
+   "headline": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Russian strikes that killed at least 16 people and hit infrastructure across Ukraine.",
+   "placement": "front"
+  },
+  {
+   "id": 115,
+   "headline": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Netanyahu's call for protests against Eisenkot's government.",
+   "placement": "more:11"
+  },
+  {
+   "id": 129,
+   "headline": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the plunge in Asian stock markets amid AI and interest-rate fears.",
+   "placement": "front"
+  },
+  {
+   "id": 122,
+   "headline": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the claim of 20 rebels killed to Colombia's president, as the headline does.",
+   "placement": "more:12"
+  },
+  {
+   "id": 546,
+   "headline": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's confirmation as prime minister.",
+   "placement": ""
+  },
+  {
+   "id": 552,
+   "headline": "French PM Lecornu survives two no-confidence motions in parliament",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the French prime minister's survival of two no-confidence motions.",
+   "placement": "brief"
+  },
+  {
+   "id": 548,
+   "headline": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the WHO's warning about the Taliban ban on women polio vaccinators.",
+   "placement": ""
+  },
+  {
+   "id": 554,
+   "headline": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Kyiv car explosion and Russian strikes on several Ukrainian regions.",
+   "placement": ""
+  },
+  {
+   "id": 834,
+   "headline": "Apparent passport hack has 'implications for British security', Andy Burnham says",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the remark on British security to Andy Burnham, as the story does.",
+   "placement": "front"
+  },
+  {
+   "id": 525,
+   "headline": "Lawmakers downplay shutdown fears as funding fight exposes cracks on Capitol Hill",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/lawmakers-downplay-shutdown-fears-funding-fight-exposes-cracks-capitol-hill",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches lawmakers' comments downplaying shutdown fears amid divisions over funding.",
+   "placement": ""
+  },
+  {
+   "id": 523,
+   "headline": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's fourth passage of an Iran war powers resolution.",
+   "placement": "front"
+  },
+  {
+   "id": 530,
+   "headline": "Trump signs violent crime order, calls for federal task force in 25 cities",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-signs-violent-crime-order-calls-federal-task-force-25-cities",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's executive order on violent crime and the proposed task force for 25 cities.",
+   "placement": "more:3"
+  },
+  {
+   "id": 521,
+   "headline": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-administration-asks-supreme-court-block-9th-circuit-ruling-restoring-venezuelan-tps",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the administration's emergency request asking the Supreme Court to block the ruling restoring Venezuelan TPS.",
+   "placement": "more:4"
+  },
+  {
+   "id": 504,
+   "headline": "Colorado judge halts another voter-approved measure that restricts girls’ sports to females",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/outkick-sports/colorado-judge-halts-another-voter-approved-measure-restricts-girls-sports-females",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Colorado judge's order halting the voter-approved sports measure.",
+   "placement": "more:5"
+  },
+  {
+   "id": 508,
+   "headline": "Cyberattack disrupts major financial company",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the cyberattack that disrupted Principal Financial's services.",
+   "placement": "more:18"
+  },
+  {
+   "id": 515,
+   "headline": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-bestowed-honorary-fbi-special-agent-title-national-academy-graduation",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the honorary FBI special agent title given to Trump at the National Academy graduation.",
+   "placement": ""
+  },
+  {
+   "id": 477,
+   "headline": "Senate Fails To Pass Funding ‘Megabill,’ Narrows Ambitions As Shutdown Looms",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/senate-fails-to-pass-funding-megabill-narrows-ambitions-as-shutdown-looms",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the failure of the Senate's broader funding package and the turn to a narrower bill.",
+   "placement": ""
+  },
+  {
+   "id": 479,
+   "headline": "Israel’s Gadi Eisenkot Teams With Arabs To Oust Netanyahu, Take Over As Prime Minister",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/israels-gadi-eisenkot-teams-with-arabs-to-oust-netanyahu-take-over-as-prime-minister",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's win, which relied in part on votes from the Arab party Ra'am.",
+   "placement": ""
+  },
+  {
+   "id": 476,
+   "headline": "Protect College Sports Act Is All But Dead After House Vote. Here’s What It All Means",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/protect-college-sports-act-is-all-but-dead-after-house-vote-heres-what-it-all-means",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House vote that blocked the Protect College Sports Act.",
+   "placement": "more:2"
+  },
+  {
+   "id": 246,
+   "headline": "AI-Powered Cyberattacks Disrupt Unemployment Systems in At Least 17 States",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/tech/2026/12/10/ai-powered-attacks-disrupt-unemployment-systems-in-at-least-17-states/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the AI-powered cyberattacks on unemployment systems in at least 17 states.",
+   "placement": "front"
+  },
+  {
+   "id": 255,
+   "headline": "Gadi Eisenkot Becomes Israel's Prime Minister — Netanyahu Vows to Topple 'Evil and Dangerous' Government",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/10/gadi-eisenkot-becomes-israels-prime-minister-netanyahu-vows-to-topple-evil-and-dangerous-government/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's confirmation and Netanyahu's vow to topple the new government.",
+   "placement": ""
+  },
+  {
+   "id": 233,
+   "headline": "Trump Administration Revokes Federal Recognition of American Bar Association as Law School Accreditor",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/10/trump-administration-revokes-federal-recognition-of-american-bar-association-as-law-school-accreditor/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Education Department's decision to end the ABA's federal recognition as a law school accreditor.",
+   "placement": ""
+  },
+  {
+   "id": 243,
+   "headline": "Jayapal: If Trump Refuses to 'Shut Down' Iran War, Congress Will 'Take Them to Court'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/10/jayapal-if-trump-refuses-to-shut-down-iran-war-congress-will-take-them-to-court/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Quotes Jayapal's stated plan accurately.",
+   "placement": ""
+  },
+  {
+   "id": 265,
+   "headline": "A Record Number of Illegal Migrants have Chosen to Self Deport",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/immigration/2026/12/10/a-record-number-of-illegal-migrants-have-chosen-to-self-deport/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Cites federal data showing a sharp rise in voluntary departures granted by immigration judges.",
+   "placement": ""
+  },
+  {
+   "id": 220,
+   "headline": "Jeffries on Impeachment: Dems Will Move 'Aggressively on the Accountability Agenda'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/10/jeffries-on-impeachment-dems-will-move-aggressively-on-the-accountability-agenda/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Quotes Jeffries's comment on impeachment accurately.",
+   "placement": ""
+  },
+  {
+   "id": 692,
+   "headline": "Deadly car explosion rocks Ukraine capital Kyiv, mayor says",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/11/world-news/ukraine-capital-kyiv-rocked-by-deadly-car-explosion-mayor-says/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the deadly car explosion in Kyiv.",
+   "placement": ""
+  },
+  {
+   "id": 694,
+   "headline": "Rand Paul eyes 2028 White House bid to take on GOP over ‘forever wars,’ spending and tariffs",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/11/us-news/rand-paul-eyes-2028-white-house-bid-to-take-on-gop-over-forever-wars-spending-and-tariffs/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Rand Paul's comments to the Post about a possible 2028 run.",
+   "placement": "more:10"
+  },
+  {
+   "id": 689,
+   "headline": "Prince Harry and Meghan Markle smile and hold hands at Invictus Games event after security breach exposed passports",
+   "outlet": "NY Post",
+   "url": "https://pagesix.com/2026/12/11/royal-family/prince-harry-meghan-markle-smile-hold-hands-at-invictus-games-event-after-passport-leak/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Harry and Meghan's appearance at an Invictus Games event after the passport breach.",
+   "placement": ""
+  },
+  {
+   "id": 407,
+   "headline": "Shutdown threat dims as Senate poised to pass make-or-break bill before today's deadline",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16361875/Shutdown-threat-Senate-poised-pass-bill.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's move toward passing the House funding bill before the deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 433,
+   "headline": "Netanyahu is OUSTED: Long-serving Israeli Prime Minister loses power to rival Eisenkot",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16360729/Netanyahu-OUSTED-Long-serving-Israeli-Prime-Minister-Eisenkot.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Netanyahu's loss of power to Eisenkot.",
+   "placement": ""
+  },
+  {
+   "id": 423,
+   "headline": "Trump moves to slash nearly $200billion from America's most popular Medicare plan after years of bashing Biden cuts as 'total betrayal of seniors'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16357103/Medicare-Advantage-cuts-funding-Donald-Trump.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story describes two CMS proposals that threaten Medicare Advantage funding, and cites roughly $9 billion a year in alleged overpayments. \"Slash\" states as settled a reduction that is still proposed.",
+   "placement": "stretched"
+  },
+  {
+   "id": 444,
+   "headline": "Nvidia interim CEO gets handed $35m after stepping up into Jensen Huang's CEO seat for just 11 days",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16360779/Nvidia-interim-CEO-payout.html",
+   "category": "Business & Tech",
+   "rating": "Stretched",
+   "reason": "The $35 million is Colette Kress's total stock award, including $15 million for her regular role as finance chief; the additional $20 million recognized her 11 days as interim CEO, and the stock vests over two years.",
+   "placement": "stretched"
+  },
+  {
+   "id": 384,
+   "headline": "US vice president JD Vance condemns 'socialist' NHS as 'worst' in the world saying patients are 'miserable'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16362185/US-vice-president-JD-Vance-condemns-socialist-NHS-worst-world-saying-patients-miserable.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Quotes Vance's criticism of the NHS accurately.",
+   "placement": ""
+  },
+  {
+   "id": 331,
+   "headline": "Passports of royals and ex-PMs hacked: Tech expert reveals gaping holes he found in border systems",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16361261/Passports-royals-PMs-hacked-Tech-border-systems.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the researcher's account of flaws in border systems that exposed passport data.",
+   "placement": ""
+  },
+  {
+   "id": 377,
+   "headline": "Brits flee Maldives as paradise destination is smashed by double cyclone in first major storm to hit in 150 years",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16362307/Brits-flee-Maldives-paradise-destination-smashed-double-cyclone.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the cyclone's impact on the Maldives and tourists cutting trips short.",
+   "placement": ""
+  },
+  {
+   "id": 438,
+   "headline": "John Fetterman weighs in on Fauci feet photos after raunchy pictures of the COVID doctor and his underling fling: 'Six feet apart'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/us-politics/article-16361231/John-Fetterman-weighs-Fauci-feet-photos-raunchy-pictures-COVID-doctor.html",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "The story is that Sen. Fetterman said he did not care about the released Fauci messages. \"Raunchy pictures\" and the \"Six feet apart\" punchline play up the documents instead of reporting what he said.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 915,
+   "headline": "Thune prepares to vote on House-passed stopgap to avoid shutdown",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Thune's preparations for a vote on the House-passed stopgap.",
+   "placement": ""
+  },
+  {
+   "id": 890,
+   "headline": "Netanyahu ousted as Eisenkot confirmed as Israel’s prime minister",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's confirmation as prime minister.",
+   "placement": ""
+  },
+  {
+   "id": 857,
+   "headline": "Turbulent day in Congress leaves chunks of Trump agenda in limbo",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6273549-gop-trump-agenda-limbo-ndaa-farm-bill/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the stalled defense, surveillance and other bills after Thursday's House votes.",
+   "placement": "more:1"
+  },
+  {
+   "id": 869,
+   "headline": "House passes Iran war powers resolution for fourth time",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's fourth passage of an Iran war powers resolution.",
+   "placement": ""
+  },
+  {
+   "id": 888,
+   "headline": "House fails to advance NDAA, FISA Section 702 renewal",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's failure to advance the defense bill and the FISA renewal.",
+   "placement": "more:1"
+  },
+  {
+   "id": 887,
+   "headline": "House advances farm bill with rare help from Democrats",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6272318-house-democrats-gop-farm-bill-assistance/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House vote to advance the farm bill with Democratic support.",
+   "placement": "front"
+  },
+  {
+   "id": 862,
+   "headline": "Huang’s closed-door testimony fails to win over lawmakers",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches lawmakers' dissatisfaction after Huang's closed-door testimony.",
+   "placement": ""
+  },
+  {
+   "id": 870,
+   "headline": "Intoxicating hemp ban posied to take effect",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/newsletters/healthcare/6273460-intoxicating-hemp-ban-posied-to-take-effect/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the federal ban on intoxicating hemp products set to take effect.",
+   "placement": ""
+  },
+  {
+   "id": 711,
+   "headline": "Rep. Chris Deluzio privately says he plans to run for Fetterman’s Senate seat",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/10/chris-deluzio-fetterman-senate-seat-01205164",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Politico's report that Deluzio has privately said he plans to run for Senate.",
+   "placement": ""
+  },
+  {
+   "id": 709,
+   "headline": "Vance and Rubio’s Cold War?",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "A question headline for a podcast discussion of tensions between Vance and Rubio allies; framed as a question, not an assertion.",
+   "placement": ""
+  },
+  {
+   "id": 154,
+   "headline": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Eisenkot's confirmation as prime minister.",
+   "placement": ""
+  },
+  {
+   "id": 153,
+   "headline": "Trump invites Eisenkot to White House, he tells Axios",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Trump's statement to Axios that he invited Eisenkot to the White House.",
+   "placement": "front"
+  },
+  {
+   "id": 155,
+   "headline": "GOP revolt stymies Mike Johnson's final legislative push",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Republican revolt that blocked several bills in the House.",
+   "placement": ""
+  },
+  {
+   "id": 150,
+   "headline": "Trump on Netanyahu's departure: \"It was time\"",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Quotes Trump's remark on Netanyahu's departure accurately.",
+   "placement": ""
+  },
+  {
+   "id": 161,
+   "headline": "U.S. inflation cools sharply as gasoline prices drop",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed",
+   "category": "Business & Tech",
+   "rating": "Stretched",
+   "reason": "Prices fell 0.1% for the month as gasoline dropped, but annual inflation was 3.7%, down from about 4%. Other outlets described the change as slight, and \"cools sharply\" overstates it.",
+   "placement": "stretched"
+  },
+  {
+   "id": 299,
+   "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House vote on the Iran war powers resolution.",
+   "placement": "front"
+  },
+  {
+   "id": 296,
+   "headline": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Friday's drop in oil prices after the House vote and the change of government in Israel.",
+   "placement": "front"
+  },
+  {
+   "id": 297,
+   "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Nscale's financing troubles and pause in construction.",
+   "placement": "more:16"
+  },
+  {
+   "id": 308,
+   "headline": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the November budget deficit figures.",
+   "placement": "more:15"
+  },
+  {
+   "id": 305,
+   "headline": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches lawmakers' criticism of Huang after the closed-door hearing.",
+   "placement": ""
+  },
+  {
+   "id": 565,
+   "headline": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the decline in Nvidia's market value since Huang's return.",
+   "placement": ""
+  },
+  {
+   "id": 567,
+   "headline": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the cyber incident disrupting retirement plan access at Principal Financial.",
+   "placement": "more:18"
+  },
+  {
+   "id": 571,
+   "headline": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches GameStop's stock drop after its share-count proposal.",
+   "placement": ""
+  },
+  {
+   "id": 845,
+   "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Attributes the figure of 100,000 people to a lawmaker, as the headline says.",
+   "placement": "front"
+  },
+  {
+   "id": 842,
+   "headline": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Huang's plan for Nvidia to retain ownership of systems sold to cloud providers.",
+   "placement": "front"
+  },
+  {
+   "id": 837,
+   "headline": "Nvidia’s stock gives back its Huang bump entirely",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Nvidia's stock giving back the gains made after Huang's return.",
+   "placement": ""
+  },
+  {
+   "id": 948,
+   "headline": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Huang's statement that Nvidia will retain ownership of AI cloud systems.",
+   "placement": "front"
+  },
+  {
+   "id": 940,
+   "headline": "After outcry, Chamberlain decides it doesn’t own your data",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Chamberlain's revised terms of service after the outcry.",
+   "placement": "more:20"
+  },
+  {
+   "id": 141,
+   "headline": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the mass exploitation of the critical Windows IIS vulnerability.",
+   "placement": "front"
+  },
+  {
+   "id": 139,
+   "headline": "The passport data of world leaders was exposed by flaws in border systems",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the researcher's findings on flaws in six countries' border systems.",
+   "placement": "front"
+  },
+  {
+   "id": 140,
+   "headline": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the NIH director's comments on the Havana syndrome research.",
+   "placement": "more:23"
+  },
+  {
+   "id": 819,
+   "headline": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the new heart disease prevention guidelines covering the full life course.",
+   "placement": "more:21"
+  },
+  {
+   "id": 811,
+   "headline": "CMS delays consequential rule on trans youth care",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches CMS's delay of the rule on gender-affirming care for minors.",
+   "placement": ""
+  },
+  {
+   "id": 831,
+   "headline": "Astronomers discover the first known “disappearing planet”",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the discovery of a planet whose transits stopped as its orbit shifted.",
+   "placement": "more:24"
+  },
+  {
+   "id": 827,
+   "headline": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the research on oxygenated compounds in vehicle exhaust; \"toxic surprise\" is framing for findings the story describes.",
+   "placement": ""
+  },
+  {
+   "id": 1019,
+   "headline": "Senate turns to House funding bill with hours left to avert a government shutdown",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's turn to the House funding bill ahead of the deadline.",
+   "placement": ""
+  },
+  {
+   "id": 1020,
+   "headline": "Trump congratulates Netanyahu's successor and says they'll meet soon",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/world/article/gadi-eisenkot-sworn-in-as-israeli-prime-minister-after-parliamentary-vote-to-replace-netanyahu-204813100.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Trump's congratulations to Eisenkot and his comment that they will meet soon.",
+   "placement": "front"
+  },
+  {
+   "id": 1021,
+   "headline": "Nvidia's Jensen Huang faces bipartisan criticism after 3-hour classified hearing",
+   "outlet": "Yahoo News",
+   "url": "https://tech.yahoo.com/general/breaking-news/article/nvidia-ceo-jensen-huang-appears-again-before-congress-hell-face-even-tougher-questions-than-before-185856697.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the bipartisan criticism of Huang after the classified hearing.",
+   "placement": ""
+  },
+  {
+   "id": 1026,
+   "headline": "House passes fourth war powers resolution in effort to end Iran war",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/us-house-passes-fourth-war-234353182.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the House's fourth passage of an Iran war powers resolution.",
+   "placement": ""
+  },
+  {
+   "id": 1025,
+   "headline": "Prince Harry and Meghan's passport details appear online in security breach",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/passports-of-prince-harry-and-meghan-sam-altman-bill-gates-and-more-apparently-posted-online-urgent-investigation-launched-102215644.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the apparent exposure of Harry's and Meghan's passport details.",
+   "placement": ""
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "House Advances Farm Bill With Rare Democratic Help",
+   "body": "The House voted 404-17 Thursday to advance the rule for a bipartisan farm bill, with all 208 voting Democrats in support and 17 Republicans opposed, The Hill reported. The bill would delay a requirement that states pay a higher share of SNAP costs, and a final House vote is expected Friday. Senate Democratic Leader Chuck Schumer said that if the House sends the farm bill over, \"the Senate should pass it,\" the AP reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/house/6272318-house-democrats-gop-farm-bill-assistance/"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16361875/Shutdown-threat-Senate-poised-pass-bill.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Conservative Revolt Blocks Defense Bill and Surveillance Renewal",
+   "body": "Fourteen House Republicans joined Democrats to defeat, 197-224, a procedural vote on a package combining the roughly $1.15 trillion National Defense Authorization Act with a renewal of FISA Section 702, The Hill reported. The House plans to revisit the NDAA and FISA next week after concessions were given to conservative holdouts, Axios reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/defense-policy-surveillance-bills-stall-us-house-2026-12-10/"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6273549-gop-trump-agenda-limbo-ndaa-farm-bill/"
+    },
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "House Blocks Trump-Backed College Sports Bill",
+   "body": "The House voted 205-220 against advancing the Protect College Sports Act, which the Senate passed 77-22 in September, the Daily Wire reported. Twelve Republicans joined all but two voting Democrats in opposition, and critics objected to bringing the bill up under a closed rule that barred amendments.",
+   "sources": [
+    {
+     "label": "Daily Wire",
+     "url": "https://www.dailywire.com/news/protect-college-sports-act-is-all-but-dead-after-house-vote-heres-what-it-all-means"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Trump Signs Order Seeking Adult Prosecution of Minors in Gangs",
+   "body": "President Trump signed an executive order Thursday creating a National Compact to Defeat Violent Crime, a joint effort between the Justice Department and state governors covering 25 cities, Fox News reported. Trump said the order \"calls for juveniles who are members of criminal gangs to be charged as adults for violent crimes,\" and it sets out a 30-year mandatory minimum for adults convicted of offenses including drive-by shootings and armed robbery, though an executive order cannot rewrite states' sentencing laws and can serve as a model for participating states.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-signs-violent-crime-order-calls-federal-task-force-25-cities"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Administration Asks Supreme Court to Block Ruling Restoring Venezuelan TPS",
+   "body": "The Trump administration asked the Supreme Court on Thursday to block an appeals court ruling that would restore Temporary Protected Status for hundreds of thousands of Venezuelans, Fox News reported. Solicitor General D. John Sauer warned that about 2,000 detained Venezuelans could otherwise have to be released when the order takes effect Dec. 15.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-administration-asks-supreme-court-block-9th-circuit-ruling-restoring-venezuelan-tps"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Colorado Judge Halts Voter-Approved Girls' Sports Measure",
+   "body": "A Boulder County judge issued a temporary restraining order Thursday blocking Colorado's Proposition 134, which restricts girls' sports to biological females and passed with 52% of the vote last month, Fox News reported. It was the second time in a week that a judge blocked such a voter-approved measure, after a court in Washington state acted against a similar initiative.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/outkick-sports/colorado-judge-halts-another-voter-approved-measure-restricts-girls-sports-females"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Democrats Urge USDA to Drop Proposed SNAP Eligibility Change",
+   "body": "Democrats on the House Education and Workforce Committee urged Agriculture Secretary Brooke Rollins to abandon a proposed rule that USDA estimates could remove 6.3 million people from SNAP in fiscal 2029, ABC News reported. The 30-day comment period ended Wednesday.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/democrats-push-back-usda-proposed-rule-change-erode/story?id=138648378"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Hundreds of Immigrant Detainees Join Hunger Strikes",
+   "body": "Immigrant detainees at facilities in Louisiana, Texas, Virginia, Wisconsin and New Jersey have launched hunger strikes to protest detention conditions, including what they describe as medical neglect, NPR reported. Officials have denied the allegations, and the Department of Homeland Security said ICE continues to provide three meals a day during hunger strikes.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Education Department Plans to Use AI to Screen Civil Rights Complaints",
+   "body": "The Education Department is preparing to use artificial intelligence and outside contractors to help work through a backlog of civil rights complaints, according to federal contracting records reviewed by The Hechinger Report and NPR. The department is set to pay $107 million to two technology companies, and critics worry AI could miss important details in families' complaints.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Harris to Endorse Ocasio-Cortez for Senate",
+   "body": "Former Vice President Kamala Harris will endorse Rep. Alexandria Ocasio-Cortez's 2028 Senate campaign and ask supporters to donate to it, according to a fundraising email seen by ABC News. Harris wrote that she told Ocasio-Cortez she is \"ready to help her any way I can.\"",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/kamala-harris-endorse-alexandria-ocasio-cortez-senate-fundraise/story?id=138806188"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Rand Paul Says He May Challenge His Party in 2028",
+   "body": "Sen. Rand Paul told the New York Post that if he runs for president again, he would campaign against \"forever wars,\" trade wars and excessive spending. Paul, who sought the Republican nomination in 2016, said he expects to decide within about six months.",
+   "sources": [
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/11/us-news/rand-paul-eyes-2028-white-house-bid-to-take-on-gop-over-forever-wars-spending-and-tariffs/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Netanyahu Calls for Protests Against Eisenkot's Government",
+   "body": "After losing power, Netanyahu called on supporters to protest in Tel Aviv on Saturday and vowed to lead \"a daily struggle\" to topple Eisenkot's government, the BBC and Al Jazeera reported. Hundreds of Eisenkot supporters gathered in Tel Aviv to celebrate.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+    },
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Colombia's President Says Strike Killed 20 FARC Dissidents",
+   "body": "Colombian President Abelardo De La Espriella said he personally authorized an airstrike that killed 20 members of a FARC dissident faction in Antioquia, Al Jazeera reported. The announcement came hours after he said four people had been arrested over a drone attack on his helicopter Wednesday.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Cubans' Mental Health Strained as U.S. Fuel Blockade Bites",
+   "body": "A BBC report from Havana described Cubans struggling through prolonged blackouts and food shortages under the U.S. fuel blockade. A study this year found more than half of those surveyed were suffering from depression, though the sample was only in the hundreds.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "European Commission President von der Leyen Rules Out a Third Term",
+   "body": "European Commission President Ursula von der Leyen said she will not seek a third term, The New York Times reported. Her current term runs until 2029.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "U.S. Budget Deficit Reaches $586.6 Billion in First Two Months of Fiscal Year",
+   "body": "The federal budget deficit reached $586.6 billion in the first two months of fiscal 2027, about 28% more than a year earlier, after a November shortfall of $182.6 billion, CNBC reported, citing Treasury data. Net interest costs totaled $107 billion in November.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Nscale Pauses Work on Data Center Amid Financing Troubles",
+   "body": "Nvidia-backed Nscale has paused construction at its flagship Monarch data center campus in West Virginia, where Anthropic has agreed to lease capacity in a deal worth up to $44.6 billion, CNBC reported. Nscale hopes to restart construction early next year once financing is secured.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Microsoft Rushes Emergency Fix for Second IIS Flaw",
+   "body": "Microsoft released an out-of-schedule security update Thursday for a critical flaw in its IIS web server software that attackers are already exploiting, Reuters reported. Researchers at Huntress said exploitation had affected more than 3,000 servers across 2,724 organizations as of Thursday.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/"
+    },
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Principal Financial Outage Disrupts Retirement Account Access",
+   "body": "A cybersecurity incident at Principal Financial Group has disrupted customers' access to retirement and insurance accounts for more than a week, Fox News reported. The company said retirement savings remain secure and that its investigation into whether personal information was affected is ongoing.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company"
+    },
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Stellantis Scraps Sale of Ontario Plant After Deal With Government",
+   "body": "Stellantis dropped plans to sell its assembly plant in Brampton, Ontario, after reaching a three-year agreement with the Canadian government that charts a path back to productive use, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Chamberlain Revises Terms After Outcry Over Data Rights",
+   "body": "Garage door opener maker Chamberlain revised terms of service that had appeared to give it broad rights to customers' content, The Verge reported. The updated terms say customers keep ownership of their content and that AI training on their videos will be opt-in.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Heart Disease Guidelines Urge Prevention Starting Before Birth",
+   "body": "Ten medical societies led by the American Heart Association and American College of Cardiology released guidelines Thursday urging prevention of heart disease across the entire life course, starting before conception and continuing into old age, STAT reported. Heart disease accounts for 1 of every 3 deaths in the United States each year.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Pediatricians Advise Earlier Measles Shots for Some Babies",
+   "body": "The American Academy of Pediatrics advised parents traveling with small children this holiday season to consider an early dose of measles vaccine for some babies, NBC News reported, as measles cases rise across the country.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.today.com/video/new-measles-guidance-suggests-earlier-vaccinations-for-babies-275020869748"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "NIH Director Says 'Havana Syndrome' Research Was Manipulated",
+   "body": "NIH Director Jay Bhattacharya said a federal study of the illnesses known as Havana syndrome was manipulated by parts of the intelligence community to cast doubt on the cases, Ars Technica reported, citing a Politico interview. He called it \"one of the darkest moments in NIH history\" and announced a new investigation by researchers outside the NIH.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Astronomers Find First Known 'Disappearing Planet'",
+   "body": "Astronomers led by UCLA reported that the hot Jupiter TOI-2535 b, about 1,000 light-years away, gradually stopped passing in front of its star, Science Daily reported. The planet has not vanished; the gravity of a neighboring planet is changing the angle of its orbit.",
+   "sources": [
+    {
+     "label": "Science Daily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 161,
+   "supports": "Prices fell 0.1% in November as gasoline prices dropped, but inflation was still 3.7% over the year, down from about 4% in October. Other outlets described the change as a slight easing."
+  },
+  {
+   "id": 444,
+   "supports": "The $35 million is interim CEO Colette Kress's total stock award, including $15 million for her regular role as chief financial officer. The additional $20 million recognized her 11 days as interim CEO, and the stock is paid out over two years."
+  },
+  {
+   "id": 423,
+   "supports": "The story describes two CMS proposals that could reduce Medicare Advantage funding over the next decade, and cites about $9 billion a year in alleged overpayments. \"Moves to slash\" presents a proposed reduction as a decided cut."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 438,
+   "actual": "Sen. John Fetterman told the Daily Mail he did not care about the released messages between Dr. Anthony Fauci and a former aide. \"Raunchy pictures\" and the \"Six feet apart\" punchline play up the documents rather than saying what Fetterman said."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Shutdown",
+   "headline": "Senate Set to Vote Friday on House Stopgap as Shutdown Threat Eases Ahead of Midnight Deadline",
+   "dek": "After Democrats blocked Thune's broader package Wednesday, the Senate turned to the House-passed bill funding most agencies through March 19",
+   "body": [
+    "The Senate is set to vote Friday on the House-passed stopgap funding bill, hours before government funding expires at midnight, as the threat of a shutdown over the weekend recedes. Senate Majority Leader John Thune said Thursday the chamber would move forward with the House measure after Senate Democrats blocked his broader year-end package Wednesday night. \"It's unfortunate we are where we are, but we play the hand we're dealt, and we're going to keep the government open,\" Thune told reporters, according to the AP. \"So we'll try and tee that up and get that done tomorrow, and then we'll see from there.\"",
+    "NBC News reported Friday morning that the first procedural vote on the measure was expected later in the morning, and Reuters reported the Senate had scheduled it for late Friday morning, which if approved could set up a vote on passage later in the day. Reuters reported that Senate Republicans and Democrats alike predicted the bill would pass with strong bipartisan support. The House passed it 344-74 on Wednesday. It would fund most agencies through March 19, when Democrats will control both chambers, and provide full-year money for the Department of Veterans Affairs, military construction and the legislative branch, NPR and the AP reported. Passage would send the bill to President Trump, who said Thursday, \"We're all working to have no shutdown,\" and called the House measure a simple extension that \"maybe... will have to be used,\" the AP reported.",
+    "The narrower bill leaves a long list of priorities unresolved. Thune had wanted to pair funding with a bipartisan farm bill, a renewal of the Section 702 surveillance authority, the annual defense policy bill and more Pentagon money for weapons and munitions. Those priorities \"are now going to have to be handled separately, if at all, just because of the time constraints that we're going to be operating under,\" he said, according to the AP. Senate Democratic Leader Chuck Schumer called the House bill \"a viable solution to avert a shutdown just weeks before our new majority takes office,\" the AP reported.",
+    "The House took up some of those measures on its own Thursday. It voted 404-17 to advance a bipartisan farm bill, with Democratic leaders backing the procedural motion, and a final House vote is expected Friday, The Hill and NPR reported. But a band of conservative Republicans blocked a procedural vote, 197-224, on a package combining the defense policy bill with a renewal of Section 702, The Hill reported, and the House also blocked a college sports bill. The House plans to revisit those bills next week after concessions to conservative holdouts, Axios reported. Negotiations over limiting funding for the Iran war while giving Trump some of the additional military spending he has sought remain unresolved, Reuters reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+    ],
+    [
+     "NBC News live updates",
+     "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-senate-government-shutdown-congress-nvidia-live-updates-rcna614013"
+    ],
+    [
+     "Reuters (via Investing.com)",
+     "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16361875/Shutdown-threat-Senate-poised-pass-bill.html"
+    ],
+    [
+     "Politico",
+     "https://www.politico.com/news/2026/12/10/house-gop-chaos-tanks-defense-bill-fisa-renewal-01204703"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6272318-house-democrats-gop-farm-bill-assistance/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Israel",
+   "headline": "Gadi Eisenkot Sworn In as Israel's Prime Minister After Knesset Votes 58-50 to Oust Netanyahu",
+   "dek": "The former military chief leads a fragile minority coalition; Trump congratulated him and Netanyahu vowed to bring the new government down",
+   "body": [
+    "Gadi Eisenkot, a retired general and former military chief of staff, became Israel's prime minister Thursday night after the Knesset voted 58-50 to approve his government, ending Benjamin Netanyahu's tenure as the country's longest-serving leader, the AP and CBS News reported. Twelve lawmakers abstained, CBS News reported. Eisenkot was sworn in minutes after the vote with his coalition of right-wing, ultra-Orthodox, centrist and left-wing parties, CBS News reported. He leads a minority government, which the AP said leaves it vulnerable to collapse and new elections.",
+    "In his speech, Eisenkot said Israel needed \"new leadership that will close the chapter of October 7, of rupture and division, and begin a new chapter in Israel's history,\" the BBC reported. He pledged to set up a state commission of inquiry into the security failures before the Oct. 7, 2023, Hamas-led attack, to support President Trump's stalled Gaza peace plan and to crack down on settler violence against Palestinians in the occupied West Bank, the AP reported. He also addressed Israel's Arab citizens, saying an attack on them is \"an attack on who we are as a Jewish and democratic state.\" Eight members of the Arab party Ra'am voted for his government, helping give him a majority of those voting, the AP reported. To win over the ultra-Orthodox United Torah Judaism party, Eisenkot agreed to delay decisions on the exemption from military service for most ultra-Orthodox men, a promise he had campaigned on.",
+    "Netanyahu, who led Israel for 19 of the past 30 years, vowed to return. \"I will lead you in a daily struggle against this evil, leftist and dangerous government to topple it, and with the help of God, this will happen much faster than you think,\" he said, according to the AP. He later called on supporters to protest in Tel Aviv on Saturday, the BBC reported. Eisenkot is the first Israeli prime minister of Middle Eastern or North African descent; his parents were from Morocco.",
+    "Trump spoke with Eisenkot by phone Thursday evening. \"It was a great call,\" Trump told Axios. \"I congratulated him. I think he is a really nice guy. We are gonna see each other very soon.\" Trump has invited Eisenkot to the White House, though no date has been set, the BBC reported, and the Jerusalem Post reported that Trump and Eisenkot could meet at Mar-a-Lago as early as this month, according to Yahoo News. Secretary of State Marco Rubio said he had spoken with Israel's new foreign minister, Yair Lapid. Hours after taking office, Eisenkot chaired his first cabinet meeting. In the first Israeli airstrikes on Gaza since he took office, three Palestinians were killed Friday, the BBC reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/israel-election-eisenkot-biography-netanyahu-68b581f88e1b2b9dbbffbb88925bebe6"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+    ],
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/world/article/gadi-eisenkot-sworn-in-as-israeli-prime-minister-after-parliamentary-vote-to-replace-netanyahu-204813100.html"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Markets & Economy",
+   "headline": "Stocks Suffer Worst Day in Nearly Three Weeks as November Inflation Holds at 3.7% and AI Worries Deepen",
+   "dek": "The Dow fell 1,587 points and the S&P 500 lost 2.9% a day after the Fed raised rates; Nvidia dropped nearly 6%",
+   "body": [
+    "U.S. stocks tumbled Thursday after new data showed inflation remains well above the Federal Reserve's target. The Dow Jones Industrial Average fell 1,587 points, or 3.1%, to 49,149, the S&P 500 dropped 2.9% and the Nasdaq composite slid 3%, CBS News reported. The AP said it was the worst day for the market in nearly three weeks and that nearly 95% of S&P 500 stocks fell, leaving the index 9.9% below its all-time high.",
+    "The Labor Department reported Thursday that the consumer price index rose 3.7% in November from a year earlier, down from about 4% in October, the AP reported. Prices fell 0.1% for the month, mostly because of a steep drop in gasoline prices. The BBC reported that gasoline prices fell 8.6% in November, while food prices rose 0.5%. Even so, the annual rate remains far above the Fed's 2% target. The Fed raised its benchmark rate by a quarter point on Wednesday, its second increase since September, and signaled at least two more hikes in 2027, CBS News reported.",
+    "Worries about the artificial intelligence boom added to the pressure. Nvidia shares closed down nearly 6% as CEO Jensen Huang testified behind closed doors to the House Intelligence Committee, and Nvidia-backed Nscale's pause in construction of a $45 billion data center in West Virginia for Anthropic heightened concerns about a slowdown, CBS News reported. \"Given the momentum in the U.S. economy and gradual tightening of the labor market, it is quite plausible that the [Fed] becomes even more hawkish in the next few months,\" said Jonas Goltermann of Capital Economics, adding that this \"raises the prospect of the Fed 'over-tightening'.\" Asian markets also fell Friday, with benchmark indexes in Taiwan and South Korea down 5.3%, Al Jazeera reported. Oil prices moved the other way Friday, falling more than 4% as the House vote on Iran and Netanyahu's ouster raised hopes of de-escalation, CNBC reported."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Cybersecurity",
+   "headline": "AI-Assisted Cyberattacks Hit Unemployment Systems in at Least 17 States; Raskin Says FBI Hack Exposed Data on 100,000 People",
+   "dek": "At least seven states took portals offline; a lawmaker also accused the FBI director of a cover-up of a second breach",
+   "body": [
+    "Cyberattacks have targeted unemployment insurance systems in at least 17 states since last Friday, and at least seven states took their online portals down, according to an official in one affected state who spoke to the AP. The Labor Department's Office of Inspector General said it was investigating \"an artificial intelligence-assisted cyberattack\" on the systems. Inspector General Anthony D'Esposito said the office was working with federal and state partners and was committed to \"holding those responsible accountable,\" ABC News reported. The nature of the AI used in the attacks is not known, and it is not immediately clear whether the attacks on different systems are related, the AP reported.",
+    "An official told the AP there had been spikes in unemployment claims filed in the names of deceased people and an unusual number of changes to claimants' email addresses and banking information. At one point Wednesday evening, the AP found unemployment websites offline in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, though it was not clear all of those outages were related to attacks. South Carolina officials said an unauthorized user accessed the full name, partial Social Security number and wage information of about 2,400 workers through the state's unemployment tax system. The attacks have also hit government payroll systems: officials in Illinois and Iowa said the vendor CGI took down websites to protect information, and Arizona is re-running payroll from two weeks ago, which could mean some workers get the wrong amounts, the AP reported.",
+    "Separately, Rep. Jamie Raskin, the top Democrat on the House Judiciary Committee, said Thursday that a September hack of the FBI's careers and job portal by the ShinyHunters group allowed hackers to steal personal information on at least 100,000 people, TechCrunch and Reuters reported. He said the stolen data included security clearance files of White House staff, federal judges, congressional staff and FBI agents. Raskin also said a second breach in November, affecting the FBI-run National Crime Information Center, was never formally disclosed, and he accused FBI Director Kash Patel of telling personnel to put nothing in writing about the investigation into it. He called on the director to testify. An FBI spokesperson pointed TechCrunch to a post in which the bureau said it notified Congress ahead of the legally required deadline.",
+    "The incidents come amid a broader wave of cyberattacks. Security researchers said a critical flaw in Microsoft's IIS web server software, patched Tuesday, was being exploited by dozens of attackers, and Microsoft issued an emergency fix Thursday for a second IIS flaw, Ars Technica and Reuters reported. In Australia, a wave of cyberattacks has spread to banking, retail and government, The New York Times reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/state-governments-cybersecurity-vulnerability-hacks-e8eeb570a6fc22d015c21898e498d609"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/tech/2026/12/10/ai-powered-attacks-disrupt-unemployment-systems-in-at-least-17-states/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/"
+    ],
+    [
+     "Ars Technica",
+     "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Nvidia",
+   "headline": "Huang Apologizes for 'Poor Judgment About Security' but Lawmakers Leave Classified Hearing Frustrated",
+   "dek": "The top Democrat on House Intelligence called the Nvidia case a 'counterintelligence catastrophe'; Nvidia outlined a plan to retain ownership of cloud systems",
+   "body": [
+    "Nvidia CEO Jensen Huang apologized Thursday for exercising \"poor judgment about security,\" but did little to ease anger on Capitol Hill among lawmakers investigating how some of the company's most advanced chips reached China, the AP reported. Huang appeared for a nearly three-hour classified session with the House Intelligence Committee, his third appearance before Congress in the widening probe. Committee Chairman Rep. Rick Crawford, R-Ark., said he was \"disappointed\" by Huang's inability to answer some questions, while adding that the committee gathered \"new, important information.\"",
+    "Rep. Jim Himes of Connecticut, the committee's top Democrat, called the situation \"a counterintelligence catastrophe.\" \"The retrospective view of what happened here is really a story of negligence on lots of people's parts, including Nvidia's, and certainly on the part of the government, where the government is sending incredibly mixed signals with respect to whether we want to sell these advanced chips to China,\" Himes said, according to NBC News. Republican Rep. Pat Fallon of Texas said, \"There are days in this job where you get sick to your stomach, and this is one of these days.\" Rep. Dan Crenshaw, R-Texas, said the number of times Huang said he \"didn't recall\" was \"pretty substantial,\" NBC News reported, though Fallon said Huang answered questions this time rather than saying he did not know, ABC News reported.",
+    "In prepared remarks, Huang said, \"I want to begin by taking responsibility.\" \"My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security. So did my handling of my devices,\" he said, adding that he had seen no evidence the devices were compromised, \"but that is not the standard.\" He also said, \"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China.\" Huang has said he does not believe Alice Huang, a former executive at the cloud company Megaspeed, is a Chinese spy, ABC News reported.",
+    "Huang also laid out a new business model for regional cloud providers: Nvidia would supply complete systems and \"retain ownership of them for their entire useful life,\" with periodic inspections and software to verify where its chips are, The Verge and TechCrunch reported. \"A cloud provider cannot resell systems it does not own,\" his remarks said. Fallon questioned why the steps were not taken sooner. Nvidia shares closed down nearly 6% Thursday, CBS News reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+    ],
+    [
+     "The Verge",
+     "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Iran War",
+   "headline": "House Passes Iran War Powers Resolution 213-208, With Four Republicans Joining Democrats",
+   "dek": "It was the fourth time the House approved such a measure; the nonbinding resolution now heads to the Senate",
+   "body": [
+    "The House on Thursday voted 213-208 for a resolution directing President Trump to remove U.S. forces from hostilities against Iran unless Congress authorizes the military action, Reuters and Fox News reported. Four Republicans joined Democrats in support, Reuters reported. It was the fourth time the House has passed an Iran war powers resolution, Fox News and The Hill reported, and The New York Times noted it was the 22nd time lawmakers had voted on a resolution directing the president to end the war or win authorization for it.",
+    "The measure was introduced by Rep. Thomas Massie, R-Ky., one of the most outspoken Republican critics of military operations against Iran without congressional authorization. It is a concurrent resolution, which is not binding and does not have the force of law, CNBC reported. The White House has opposed it, citing \"immediate, material risks to U.S. forces and missions.\" Before the vote, House Foreign Affairs Chairman Rep. Brian Mast, R-Fla., argued that ending hostilities would not guarantee Iran stops being aggressive toward the United States and its allies, Fox News reported.",
+    "The vote came weeks before Democrats take control of both chambers on Jan. 3. Democrats, who will hold 56 Senate seats and at least 260 House seats, have vowed to end the war, which began with U.S. and Israeli attacks on Feb. 28, Reuters reported. The measure now goes to the Senate, where lawmakers face a narrowing window before the current Congress ends, Fox News reported. Oil prices fell more than 4% Friday as the vote and the change of government in Israel raised hopes of de-escalation, CNBC reported."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Cybersecurity",
+   "headline": "Researcher Publishes Passport Records of Harry, Meghan, World Leaders and Tech Executives From Six Countries' Border Systems",
+   "dek": "Nigeria confirmed a breach of its migration database; Britain said it was urgently investigating the apparent leak of U.K. nationals' passports",
+   "body": [
+    "A self-described ethical hacker says he has published passport images of celebrities, world leaders and public figures, including OpenAI chief Sam Altman and Prince Harry and his wife, Meghan, after accessing millions of personal records in the immigration systems of six countries, the AP and CBS News reported. Cybersecurity researcher Eaton Zveare posted the images on his blog, saying he obtained them from systems in Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana. The Nigerian government confirmed a large-scale breach of its migration database.",
+    "The British government said it was urgently investigating the apparent leak of the passports of U.K. nationals, including Harry and former Prime Ministers Tony Blair and Boris Johnson. Passport or visa details posted by Zveare also appear to include Microsoft founder Bill Gates, actress Angelina Jolie, Indian Prime Minister Narendra Modi, French President Emmanuel Macron, Queen Mary of Denmark and German President Frank-Walter Steinmeier, the AP reported. Some details are blurred in the published images, whose authenticity has not been verified by the AP. OpenAI confirmed Altman was affected and said he has replaced his passport, Ars Technica reported.",
+    "Zveare said the findings were the result of more than a year of effort to secure the world's borders against \"newly discovered API vulnerabilities that, in a nutshell, gave me control over the borders of multiple countries,\" and that in some cases he had the power to approve or refuse visa applications. He said he reported the vulnerabilities to the affected countries as much as a year ago before presenting his findings at a conference in London this week. Ars Technica reported that in two cases Zveare found signs that other actors had already accessed exposed systems. Nigeria said the \"cyberattack\" occurred in 2025 while it was updating its immigration system, and that it has since strengthened its systems after the 2025 breach, the BBC reported. U.K. Defence Secretary Wes Streeting said the details \"weren't gained from U.K. systems, but it is a reminder of the importance of security.\""
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/"
+    ],
+    [
+     "Ars Technica",
+     "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+    ],
+    [
+     "Sky News",
+     "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Ukraine",
+   "headline": "Car Bomb Kills Four in Central Kyiv, Including a Ukrainian General, as Russian Strikes Hit Cities Across Ukraine",
+   "dek": "Prosecutors are treating the blast as a terrorist attack; the general was the highest-ranking Ukrainian officer killed in more than a decade, military sources told the BBC",
+   "body": [
+    "Four people were killed when a car exploded and set two vehicles ablaze in downtown Kyiv on Friday, and a fifth person was injured, police and the city's mayor said, NBC News and the BBC reported. Ukraine's Prosecutor General's Office said the blast was an act of terrorism and that an investigation was underway, the AP reported. Military sources told the BBC that Brig. Gen. Serhi Sirchenko, deputy commander of North Operational Command, was among those killed in what appeared to be a targeted bombing on Velyka Zhytomyrska Street. The BBC said he was the highest-ranking Ukrainian officer killed in more than a decade; the last was Maj. Gen. Serhiy Kulchytsky, whose helicopter was shot down in 2014.",
+    "Witnesses initially assumed the explosion was part of a missile strike, even though there was no air raid alert, the BBC reported. Hours earlier, Kyiv was hit by ballistic missiles with little warning, killing two people in the city and damaging the Southern Bridge. Kyiv Mayor Vitali Klitschko said the car explosion was not related to the missile attacks, NBC News reported.",
+    "A Russian attack on the Kyiv region Friday morning killed two people and wounded seven, hours after Russian forces fired 16 ballistic missiles at the area, officials said, according to the AP. The U.S. Embassy in Kyiv issued a security alert, stayed shut and told staff to work from home. At least five people were killed Friday in a strike on the southern city of Zaporizhzhia, where the regional head said Russia had targeted public transport, and others were killed in Sumy and Dnipro, the BBC reported. Al Jazeera reported that Russian strikes killed at least 16 people across Ukraine."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-kyiv-embassy-ballistic-missiles-78b77d819e3b19773f01337bd4335d73"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "President Trump said Thursday that the United States and China will extend a trade truce set to expire Jan. 10, ahead of his meeting with President Xi Jinping at next week's G20 summit in Florida. China's Foreign Ministry confirmed Friday that Xi will attend the summit but did not confirm the extension.",
+   "label": "AP",
+   "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc"
+  },
+  {
+   "text": "A federal ban on intoxicating hemp products, including most store-bought THC gummies, drinks and vapes, takes effect Friday. Hemp packages will be limited to no more than 0.4 milligrams of total THC, far below the roughly 10 milligrams in a typical serving.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o"
+  },
+  {
+   "text": "The Trump administration proposed a rule requiring Head Start programs to verify that a child and at least one parent or guardian are U.S. citizens, nationals or \"qualified aliens.\" HHS estimates about 5,000 Head Start and 2,000 Early Head Start slots would be affected; comments are due Jan. 11.",
+   "label": "AP",
+   "url": "https://apnews.com/article/head-start-preschool-trump-students-rules-249cc2fe96b3f996c324e457afe70d48"
+  },
+  {
+   "text": "Cyclone Kaani made landfall in the Maldives on Friday after the Indian Ocean nation declared a state of national disaster, with about 4,000 people moved to shelters. Days earlier, the storm brought floods and landslides to Sri Lanka.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o"
+  },
+  {
+   "text": "The New York Times reported that the Trump administration has pressed top Cuban leaders to go into exile in Turkey, suggesting the U.S. could otherwise launch an operation like the one that captured Venezuela's Nicolás Maduro. Cuban leaders have largely resisted, and some doubt Washington would follow through while it is at war with Iran, according to people familiar with the matter cited by the Times.",
+   "label": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html"
+  },
+  {
+   "text": "French Prime Minister Sébastien Lecornu survived two no-confidence votes Friday as he tries to steer his 2027 budget through a divided National Assembly.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget"
+  }
+ ]
+}
