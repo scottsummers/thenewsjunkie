@@ -1,0 +1,900 @@
+{
+ "date": "2026-12-11",
+ "slug": "2026-12-11-evening",
+ "seq": 2,
+ "label": "Friday, December 11, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:53 PM ET",
+ "pull": {
+  "headlines_pulled": 832,
+  "feeds_ok": 41,
+  "outlets": 31,
+  "window": "published since 6 a.m. ET on Friday, Dec. 11",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "This edition uses a smaller sample of about 50 headlines, balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above about 10% of the sample.",
+  "sampling_long": "Headlines published since 6 a.m. Eastern on Friday were collected from 42 RSS feeds covering 31 outlets (the Guardian's feed returned an error). For this edition the sample was cut to 49 rated headlines, down from roughly 150 in recent editions, chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24, Sky News), right-leaning outlets (Fox News, Daily Wire, Breitbart, New York Post), tabloid-style outlets (Daily Mail, The Daily Beast), The Hill, Axios and business, tech and science outlets. No single outlet makes up more than about 10% of the sample (the largest share is 10.2%, held by AP). With a sample this small, the rating counts swing more from edition to edition. Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above about 10%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 45,
+   "headline": "Senators are on the clock as they try to avert a possible government shutdown",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: the Senate voted to begin consideration of the House bill Friday, with final approval on track before the midnight deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 33,
+   "headline": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches what police said: a 19-year-old killed one person and wounded another in what the police chief called a targeted attack on the Muslim community.",
+   "placement": "front"
+  },
+  {
+   "id": 15,
+   "headline": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said Putin agreed to New Year's and Orthodox Christmas ceasefires and finalized a prisoner exchange of 3,404 people.",
+   "placement": "front"
+  },
+  {
+   "id": 21,
+   "headline": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the ruling: a divided D.C. Circuit panel upheld an order blocking the Pentagon from punishing Kelly over the video.",
+   "placement": "front"
+  },
+  {
+   "id": 52,
+   "headline": "Trump invites Israel’s Eisenkot to the White House as both sides seek to mend ties",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/eisenkot-knesset-israel-netanyahu-gaza-iran-hamas-98f50807e9e2bd59c347516d4854ce88",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: a White House official said Trump invited Eisenkot during a call, and both sides signaled they want to repair ties.",
+   "placement": "front"
+  },
+  {
+   "id": 620,
+   "headline": "US Senate advances stopgap bill to avert weekend government shutdown",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/us-senate-advances-stopgap-bill-avert-weekend-government-shutdown-2026-12-11/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: the Senate voted 85-14 Friday to advance the House-passed stopgap, as other outlets also reported.",
+   "placement": "front"
+  },
+  {
+   "id": 651,
+   "headline": "Harry and Meghan among millions whose passport data may have been breached",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Britain said it was investigating after a researcher's disclosure exposed records linked to Harry, Meghan and millions of travelers; \"may have been\" fits the unconfirmed scope.",
+   "placement": "front"
+  },
+  {
+   "id": 676,
+   "headline": "Principal Financial's shares fall 8% as outage disrupts 401(k) access at major companies",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/principal-financial-outage-disrupts-retirement-plan-access-several-companies-2026-12-10/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Principal's shares fell 8% Friday as employers including American Express disclosed 401(k) blackout periods.",
+   "placement": "front"
+  },
+  {
+   "id": 619,
+   "headline": "Fed policymakers express concerns about inflation path",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Richmond Fed President Barkin and Chicago Fed President Goolsbee both voiced concern that inflation could rise further.",
+   "placement": "brief"
+  },
+  {
+   "id": 551,
+   "headline": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: the justices agreed Friday to decide whether the administration's U.S. attorney appointments violate the federal vacancies law.",
+   "placement": "more:2"
+  },
+  {
+   "id": 553,
+   "headline": "Milwaukee Shooting Follows Over 70 Attacks on U.S. Mosques This Year",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reporting, which puts the Milwaukee attack in the context of more than 70 attacks on U.S. mosques this year, citing CAIR data.",
+   "placement": "front"
+  },
+  {
+   "id": 560,
+   "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump announced the holiday ceasefires and the Kremlin confirmed Putin proposed them during the call.",
+   "placement": "front"
+  },
+  {
+   "id": 815,
+   "headline": "Pentagon can’t punish Sen. Kelly for message to troops, appeals court rules",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the D.C. Circuit ruling barring the Pentagon from punishing Kelly for the video message to troops.",
+   "placement": "front"
+  },
+  {
+   "id": 814,
+   "headline": "U.S. to decertify 10 organ donation groups in largest ever crackdown",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/health/2026/12/11/us-decertify-10-organ-donation-groups-largest-ever-crackdown/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: HHS said it will decertify 10 organ procurement organizations, which the story says is the largest such crackdown.",
+   "placement": "more:3"
+  },
+  {
+   "id": 799,
+   "headline": "Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: a senior U.S. official told the Journal the civil nuclear deal won't be finalized unless Saudi Arabia joins the Abraham Accords.",
+   "placement": "front"
+  },
+  {
+   "id": 138,
+   "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: officials said Russian attacks killed 29 people Friday, and Zelenskyy called the Zaporizhzhia bus strike \"insane\" and \"savage.\"",
+   "placement": "front"
+  },
+  {
+   "id": 129,
+   "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: a researcher released redacted passport images he said belong to Harry, Meghan and former prime ministers; \"appear to\" fits what is confirmed.",
+   "placement": "front"
+  },
+  {
+   "id": 521,
+   "headline": "For nine days, millions of Americans have been locked out of their retirement accounts",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Principal customers have been unable to access retirement accounts since the company took systems offline on Dec. 3.",
+   "placement": "front"
+  },
+  {
+   "id": 523,
+   "headline": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: authorities said a 19-year-old gunman targeted the mosque, killing one person and wounding another.",
+   "placement": "front"
+  },
+  {
+   "id": 206,
+   "headline": "Senate advances bill to avoid shutdown, teeing up final vote",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: the Senate voted 85-14 to invoke cloture on the House bill, setting up a final vote.",
+   "placement": "front"
+  },
+  {
+   "id": 190,
+   "headline": "Gunman in Milwaukee Islamic center shooting is dead, wore white supremacist symbols, police say",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/watch-authorities-hold-press-conference-on-milwaukee-islamic-center-shooting/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches what police said: the gunman died and wore ballistic armor bearing a swastika.",
+   "placement": "front"
+  },
+  {
+   "id": 13,
+   "headline": "House passes farm bill that delays SNAP cuts for 2 years",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: the House passed the five-year farm bill 376-43, delaying SNAP cuts from the 2025 tax law for two years.",
+   "placement": "brief"
+  },
+  {
+   "id": 3,
+   "headline": "More than 31 million Nutribullet blenders voluntarily recalled",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/GMA/Food/31-million-nutribullet-blenders-voluntarily-recalled-potential-laceration/story?id=138843010",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: the CPSC announced a voluntary recall of more than 31 million Nutribullet 600 and 900 series blenders.",
+   "placement": "brief"
+  },
+  {
+   "id": 507,
+   "headline": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the 2-1 appeals ruling upholding the order that blocks Hegseth from retaliating against Kelly.",
+   "placement": "front"
+  },
+  {
+   "id": 512,
+   "headline": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: the CDC adopted a new standard definition and now counts all 17 measles deaths reported by states.",
+   "placement": "brief"
+  },
+  {
+   "id": 76,
+   "headline": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: the regional governor said a Russian strike on a municipal bus in Zaporizhzhia killed 20 and wounded 11.",
+   "placement": "front"
+  },
+  {
+   "id": 476,
+   "headline": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: on his first full day, Eisenkot pledged to enlarge the military and reserves and met Netanyahu, now opposition leader.",
+   "placement": "front"
+  },
+  {
+   "id": 696,
+   "headline": "World's oldest person, Ethel Caterham, dies aged 117",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Ethel Caterham, the world's oldest person, died at 117, as LongeviQuest and the BBC also reported.",
+   "placement": "more:1"
+  },
+  {
+   "id": 452,
+   "headline": "Shooting at Milwaukee Islamic center leaves 2 dead, including suspected shooter in 'targeted attack'",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: police said one victim and the suspect, shot by an armed bystander, died in what they called a targeted attack.",
+   "placement": "front"
+  },
+  {
+   "id": 467,
+   "headline": "Republicans delay their own food stamp reform to pass watered-down farm bill",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/americas-farmers-notch-major-victory-house-passes-sweeping-agricultural-overhaul-snap-funding",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: the bill passed 376-43 with bipartisan support; \"watered-down\" adopts conservative critics' complaint that it left out extra SNAP work and citizenship rules.",
+   "placement": "stretched"
+  },
+  {
+   "id": 424,
+   "headline": "Putin Agrees To Holiday Ceasefires In Call With Trump",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/putin-agrees-to-holiday-ceasefires-in-call-with-trump",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said Putin agreed to ceasefires for New Year's and Orthodox Christmas during their call.",
+   "placement": "front"
+  },
+  {
+   "id": 158,
+   "headline": "Angelina Jolie, Bill Gates, Prince Harry, Sam Altman Among Millions Whose Passport info was Dumped by Hacker",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/entertainment/2026/12/11/angelina-jolie-bill-gates-prince-harry-sam-altman-among-millions-whose-passport-info-was-dumped-by-hacker/",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: the researcher says he accessed records of millions but published images of a set of public figures' passports, not millions of people's data.",
+   "placement": "stretched"
+  },
+  {
+   "id": 165,
+   "headline": "Both Sides of the Aisle Blast Nvidia Boss Jensen Huang After House Intelligence Committee Hearing",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/tech/2026/12/11/both-sides-of-the-aisle-blast-nvidia-boss-jensen-huang-after-house-intelligence-committee-hearing/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Republicans and Democrats both criticized Huang's answers after the classified House Intelligence Committee session.",
+   "placement": "more:5"
+  },
+  {
+   "id": 600,
+   "headline": "Milwaukee mosque shooter, 19, ID’d — wore swastika-marked ballistic armor in deadly, ‘targeted’ attack: police",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/11/us-news/crazed-shooter-19-in-swastika-marked-ballistic-armor-guns-down-1-outside-milwaukee-mosque-authorities/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: police said they were still working to positively identify the gunman; the name came from unnamed sources, though police did describe the swastika-marked armor.",
+   "placement": "stretched"
+  },
+  {
+   "id": 602,
+   "headline": "Pols, broadcasters blast FIFA-Netflix deal on World Cup rights: ‘Sucker punch to fans’",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/11/business/pols-broadcasters-blast-fifa-netflix-deal-on-world-cup-rights-sucker-punch-to-fans/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: the National Association of Broadcasters and elected officials criticized the deal, and the quote comes from the broadcasters' group.",
+   "placement": "more:4"
+  },
+  {
+   "id": 321,
+   "headline": "Passport hack that took months would be done in one DAY by AI: Stark warning from expert who exposed gaping holes in border system",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16363863/Passport-hack-AI-expert-border-system.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: the researcher said his months-long manual work could have been done in under a day with current AI models; the headline attributes it as his warning.",
+   "placement": "front"
+  },
+  {
+   "id": 353,
+   "headline": "Trump says 'productive' phone call with Putin sealed Christmas ceasefire... but not for Ukaine",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16363273/trump-putin-ukraine-christmas-ceasefire.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: the truces are in Ukraine and Kyiv said it supports them; they cover Orthodox Christmas, not Ukraine's Dec. 25 Christmas, which is still being discussed.",
+   "placement": "stretched"
+  },
+  {
+   "id": 257,
+   "headline": "Trump One-Ups Melania With New Ceasefire Deal",
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-one-ups-melania-with-new-ceasefire-deal",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Clickbait: the story is about Trump's announced holiday ceasefire; framing it as Trump \"one-upping\" the first lady is not what the news is.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 259,
+   "headline": "Trump, 80, Sparks Health Concerns With Bizarre Rambles",
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-80-sparks-health-concerns-with-bizarre-rambles",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: the \"health concerns\" come from one psychologist's interpretation of Trump's remarks, not from medical findings or new reporting on his health.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 706,
+   "headline": "Live updates: Scott lifts objection to government funding bill after Trump weighs in",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Scott dropped his hold on a fast final vote after Trump urged that the daylight saving push not cause a shutdown.",
+   "placement": "front"
+  },
+  {
+   "id": 705,
+   "headline": "Fed governor on Trump’s email: ‘I read it and deleted it’",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/business/6276118-waller-deleted-trump-email/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Waller said at an Atlantic Council forum that he read and deleted Trump's email urging rate cuts.",
+   "placement": "brief"
+  },
+  {
+   "id": 114,
+   "headline": "Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: two U.S. officials and a regional source told Axios the IRGC rejected the offer of Gulf-funded medicine.",
+   "placement": "more:0"
+  },
+  {
+   "id": 215,
+   "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: the FDA approved Foundayo for Type 2 diabetes after clearing it for weight management in April.",
+   "placement": "brief"
+  },
+  {
+   "id": 223,
+   "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: people familiar with the bidding said Netflix bid about $3.8 billion, and Fox confirmed it lost the rights.",
+   "placement": "more:4"
+  },
+  {
+   "id": 497,
+   "headline": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: the stock fell as the incident left customers locked out of 401(k) accounts for a ninth day.",
+   "placement": "front"
+  },
+  {
+   "id": 697,
+   "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: the Southaven mayor said the 64-foot wall around the plant feeding SpaceX's data centers is meant to reduce noise.",
+   "placement": "more:6"
+  },
+  {
+   "id": 102,
+   "headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: NASA restored Voyager 1's data after the team reset the spacecraft's flight data subsystem.",
+   "placement": "more:7"
+  },
+  {
+   "id": 687,
+   "headline": "CMS delays consequential rule on trans youth care",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: CMS pushed the deadline for its rule on gender-affirming care for minors to Dec. 31, 2027.",
+   "placement": "more:8"
+  },
+  {
+   "id": 692,
+   "headline": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the University of Michigan mouse study, in which diabetic mice regained normal blood sugar on intermittent fasting despite a high-fat diet.",
+   "placement": "more:9"
+  }
+ ],
+ "more": [
+  {
+   "section": "World",
+   "headline": "Iran's Revolutionary Guard Rejects U.S. Offer of Gulf-Funded Medicine",
+   "body": "The Trump administration offered through the United Arab Emirates to help deliver $200 million to $300 million worth of U.S.-made medicine, paid for by Gulf countries, to ease shortages in Iran amid a flu outbreak, two U.S. officials and a regional source told Axios. The proposal included gasoline shipments and a 72-hour pause in attacks on ships in the Strait of Hormuz. Iran's Revolutionary Guard called it an \"insult\" and said Iran can make its own medicine, the officials said.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Ethel Caterham, the World's Oldest Person, Dies at 117",
+   "body": "Ethel Caterham, a British woman considered the world's oldest person since 2025, died Thursday at a care home in Surrey at age 117, Sky News and the BBC reported. Born on Aug. 21, 1909, she survived Covid-19 at 110 and kept driving until she was 97, the BBC reported.",
+   "sources": [
+    {
+     "label": "Sky News",
+     "url": "https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752"
+    },
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.com/news/articles/cj1dv1576x6qo"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Supreme Court Agrees to Review Trump's Workaround for U.S. Attorneys",
+   "body": "The Supreme Court agreed Friday to decide whether the Trump administration can keep its picks in charge of U.S. attorney's offices without Senate confirmation, The New York Times and NBC News reported. The cases involve John Sarcone in the Northern District of New York and Sigal Chattah in Nevada, whom the administration named first assistant U.S. attorneys after their 120-day acting terms ran out. Lower courts, including three appeals courts, have ruled against the maneuver, NBC News reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
+    },
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. National",
+   "headline": "HHS to Decertify 10 Organ Donation Groups in Largest Crackdown Yet",
+   "body": "The Department of Health and Human Services said it will decertify 10 organ procurement organizations, including groups serving Los Angeles, Houston and Washington, D.C., The Washington Post reported. The Post called it the largest crackdown yet on the network of nonprofits that manages organ donations across the country.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/health/2026/12/11/us-decertify-10-organ-donation-groups-largest-ever-crackdown/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Netflix Wins U.S. Rights to the 2030 and 2034 Men's World Cups",
+   "body": "Netflix bid about $3.8 billion to outbid Amazon and a joint Fox-Univision bid for the U.S. rights to the 2030 and 2034 men's World Cups, people familiar with the matter told CNBC. Fox, which has held the rights for the last three tournaments, said FIFA told it the rights would not be renewed. The National Association of Broadcasters called the move behind a paywall \"a sucker punch to American sports fans,\" the New York Post reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+    },
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/11/business/pols-broadcasters-blast-fifa-netflix-deal-on-world-cup-rights-sucker-punch-to-fans/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Lawmakers in Both Parties Criticize Huang After Classified Hearing",
+   "body": "Republicans and Democrats criticized Nvidia CEO Jensen Huang's answers after a closed-door House Intelligence Committee session Thursday, his third appearance before Congress in recent weeks, Breitbart reported, citing Politico. \"The naivete of Nvidia's CEO is remarkable and stunning,\" said Rep. Pat Fallon, R-Texas.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/tech/2026/12/11/both-sides-of-the-aisle-blast-nvidia-boss-jensen-huang-after-house-intelligence-committee-hearing/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "SpaceX Building 64-Foot Wall Around Power Plant for Its Mississippi Data Centers",
+   "body": "SpaceX plans a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers, which the city's mayor said is meant to reduce noise after neighbors' complaints, TechCrunch reported. The mayor said the wall is expected to be in place by the end of January.",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "NASA Restores Contact With Voyager 1 After Resetting a Computer",
+   "body": "Voyager 1 stopped sending science and engineering data on Nov. 14, though it kept sending a carrier signal, Ars Technica reported. NASA said Thursday that data resumed after the team reset the spacecraft's flight data subsystem. Voyager 1 launched in September 1977.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "CMS Delays Rule on Gender-Affirming Care for Minors to End of 2027",
+   "body": "The Centers for Medicare and Medicaid Services will delay a final rule that would require hospitals receiving Medicare and Medicaid funding to stop certain gender-affirming procedures for minors, pushing the deadline to Dec. 31, 2027, STAT reported. An agency official did not explain the delay.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Intermittent Fasting Restored Normal Blood Sugar in Diabetic Mice, Study Finds",
+   "body": "Diabetic mice regained normal blood sugar after several weeks of intermittent fasting, even while eating a high-fat diet, University of Michigan researchers reported in Molecular Metabolism, Science Daily reported. The researchers said more study is needed to know whether the findings apply to people.",
+   "sources": [
+    {
+     "label": "Science Daily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 353,
+   "supports": "Trump said Putin agreed to ceasefires in Ukraine from Dec. 31 to Jan. 2 and Jan. 6 to 8, the Orthodox Christmas period. Ukraine's own Christmas on Dec. 25 is not yet covered, though Trump said Dec. 24-26 was being considered and Zelenskyy said Ukraine supports the proposed pauses."
+  },
+  {
+   "id": 158,
+   "supports": "The researcher says he accessed records of millions of people through six countries' immigration systems and published redacted passport images of a set of public figures. The story does not say millions of people's data was dumped publicly."
+  },
+  {
+   "id": 600,
+   "supports": "Police described the 19-year-old's swastika-marked ballistic armor and called the attack targeted, but said they were still working to positively identify him. The name in the story came from unnamed sources, not police."
+  },
+  {
+   "id": 467,
+   "supports": "The House passed the farm bill 376-43 with bipartisan support. The story reports that Freedom Caucus conservatives objected that it left out extra SNAP work and citizenship requirements; \"watered-down\" adopts the critics' view."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 257,
+   "actual": "Trump said Putin agreed to two holiday ceasefires and finalized a prisoner exchange. The story mentions the first lady's earlier role in a local ceasefire, but nothing shows Trump was competing with her."
+  },
+  {
+   "id": 259,
+   "actual": "The story rests on one psychologist's interpretation of Trump's recent remarks. It reports no new medical information about the president's health."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Shutdown",
+   "headline": "Senate Clears Way for Final Vote on Stopgap After Rick Scott Lifts Daylight Saving Hold",
+   "dek": "An 85-14 procedural vote put the House-passed bill funding most agencies through March 19 on track to pass before the midnight deadline",
+   "body": [
+    "The Senate voted 85-14 on Friday to advance the House-passed stopgap funding bill, putting Congress on track to avoid a government shutdown when funding runs out at midnight, CBS News and the AP reported. A final vote was still pending Friday evening. The bill would fund most agencies at current levels through March 19 and provide full-year money for the legislative branch, military construction and the Department of Veterans Affairs, CBS News reported. If it passes, it goes to President Trump, who has signaled he will sign it, NBC News reported.",
+    "The last major obstacle came from Sen. Rick Scott, R-Fla., who for several hours withheld the unanimous consent needed to hold a quick final vote while he pressed for a vote on his bill to make daylight saving time permanent, CNBC reported. Trump backed Scott's Sunshine Protection Act on Truth Social but wrote, \"we don't want to do anything to stop the Senate from taking its focus off of keeping the Government open.\" A Scott spokesperson said just after 5 p.m. ET that the senator had spoken with Trump and Majority Leader John Thune and agreed to lift his hold, though he expects a vote on his bill before the end of the year, CNBC and The Hill reported.",
+    "Fourteen senators, 10 Democrats and four Republicans including Scott, voted against advancing the bill, Fox News and Axios reported. Democrats had faced pressure from activists to hold out for limits on money for the Iran war, but Republicans blocked an effort by Sen. Tammy Duckworth, D-Ill., to force a vote on cutting off funding for offensive operations, NBC News and CNBC reported. Senate Democratic Leader Chuck Schumer said Democrats would take up the measure after they take control of Congress in January.",
+    "The narrower bill leaves Thune's other year-end priorities, including the annual defense policy bill and tighter chip export controls, for later, CNBC reported. \"It all came down to getting agreement on Iran,\" Sen. John Hoeven, R-N.D., told reporters, according to CBS News. Both chambers have about five working days left on the schedule, Axios reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/government/us-senate-advances-stopgap-bill-avert-weekend-government-shutdown-2026-12-11/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+    ],
+    [
+     "Fox News live updates",
+     "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Milwaukee",
+   "headline": "Gunman Wearing Swastika-Marked Armor Kills One Outside Milwaukee Mosque in 'Targeted Attack,' Police Say",
+   "dek": "The 19-year-old suspect died after an armed bystander shot him; the FBI is assisting the investigation",
+   "body": [
+    "A 19-year-old gunman killed one person and wounded another outside the Islamic Dawah Center in Milwaukee on Friday afternoon in what Police Chief Jeffrey Norman called \"a targeted attack on the Muslim community,\" the AP and NPR reported. Police said the suspect stopped his car around 1:18 p.m. local time, got out and began firing as he walked into the parking lot, Fox News reported. A person who saw the shooting shot the suspect, \"stopping the threat,\" Norman said, and the suspect died at a hospital. \"It's actually heroic, and we're grateful as he prevented others from harm,\" the chief said, according to the AP.",
+    "Police recovered multiple firearms, including rifles, magazines and \"ballistic armor with a swastika on it,\" Norman said. Norman said he was aware of videos circulating on social media that appear to show a livestream of the shooting but did not confirm whether the suspect filmed it, NPR reported. Police said they were still working to positively identify the suspect, and the FBI is assisting.",
+    "\"We stand with you, and we are heartbroken. This type of hate and violence should not be in this community,\" Norman said. Mayor Cavalier Johnson called the shooting \"an attack on our entire city.\" The wounded victim remained hospitalized, NPR reported. The New York Times reported that the shooting follows more than 70 attacks on U.S. mosques this year, citing data from the Council on American-Islamic Relations."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/video/watch-authorities-hold-press-conference-on-milwaukee-islamic-center-shooting/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Ukraine",
+   "headline": "Trump Says Putin Agreed to Two Holiday Cease-Fires as Russian Attacks Kill 29 Across Ukraine",
+   "dek": "The pauses would cover New Year's and Orthodox Christmas; Zelenskyy said Ukraine supports cease-fires proposed by the American president",
+   "body": [
+    "President Trump said Friday that Russian President Vladimir Putin agreed in a phone call to two holiday ceasefires in Ukraine, from Dec. 31 through Jan. 2 and from Jan. 6 through Jan. 8, the Orthodox Christmas period, the AP reported. Trump called it a \"very productive conversation\" and said a pause on Dec. 24, 25 and 26 was \"being considered by both sides.\" Putin aide Yuri Ushakov said Putin proposed the ceasefires during the 45-minute call, the seventh between the two leaders this year, the AP and BBC reported. The leaders also finalized a prisoner exchange agreed in Abu Dhabi that would return 3,404 prisoners, 1,702 from each side, on Dec. 15-16, the AP and The Daily Wire reported.",
+    "Zelenskyy said later Friday that Ukraine supported ceasefires \"proposed by the American president\" and that the dates under discussion were Dec. 24-26, Dec. 31-Jan. 2 and Jan. 6-8, the BBC reported. Putin said the call also produced a commitment from Trump to free a Russian journalist arrested this month by the Department of Homeland Security, the AP reported. The AP described the agreements as a modest step that falls short of the lasting peace Trump has sought.",
+    "The announcement came on a deadly day. Russian attacks killed 29 people across Ukraine on Friday, officials said, including a strike on a municipal bus in Zaporizhzhia that killed 20 and wounded 11, the BBC and Al Jazeera reported. Zelenskyy called it \"an absolutely insane, savage Russian strike\" and said the Russians could not have been unaware of what they were targeting. In Kyiv, a car bomb killed four people, including Brig. Gen. Serhiy Sirchenko, the deadliest incident involving senior military figures in the country in years, the BBC reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia"
+    ],
+    [
+     "Daily Wire",
+     "https://www.dailywire.com/news/putin-agrees-to-holiday-ceasefires-in-call-with-trump"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Courts",
+   "headline": "Appeals Court Rules Pentagon Can't Punish Sen. Mark Kelly Over Video Urging Troops to Refuse Illegal Orders",
+   "dek": "Hegseth vowed to appeal the 2-1 ruling: \"See you at the Supreme Court\"",
+   "body": [
+    "A divided panel of the U.S. Court of Appeals for the D.C. Circuit ruled 2-1 on Friday that Defense Secretary Pete Hegseth cannot punish Sen. Mark Kelly, D-Ariz., a retired Navy captain, for appearing in a video that urged troops to refuse illegal orders, the AP and NBC News reported. The court upheld a lower-court order blocking the Pentagon from enforcing Kelly's censure and a review of his retired rank and pay while his lawsuit goes forward. The court called Kelly's statement \"an accurate statement of military policy and the law\" and found Hegseth's effort \"legally and factually unsupportable,\" NBC News reported.",
+    "Kelly called the decision \"a victory for the Constitution and for the First Amendment rights of millions of retired servicemembers.\" Hegseth answered on X: \"Of course we will appeal. See you at the Supreme Court. Sedition is sedition.\" Kelly and five other Democratic lawmakers appeared in the November 2025 video, after which Trump accused them of sedition \"punishable by DEATH,\" the AP reported.",
+    "Kelly, widely seen as a potential 2028 presidential candidate, sued in January to block the censure, the AP reported. U.S. District Judge Richard Leon ruled in February that Pentagon officials had violated Kelly's First Amendment rights, and the administration appealed. The Washington Post reported that Kelly and the other veterans in Congress had reminded service members they could resist orders they believed to be unlawful."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Cybersecurity",
+   "headline": "Researcher's Border-System Hack Exposed Passports of Royals and Leaders; 401(k) Outage at Principal Hits Ninth Day",
+   "dek": "Britain is investigating the passport exposure; Principal's shares fell 8% as employers froze 401(k) changes",
+   "body": [
+    "Britain said Friday it was urgently investigating a potential breach of British nationals' data after an independent security researcher, Eaton Zveare, disclosed flaws in immigration systems in six countries that exposed records linked to Prince Harry, Meghan and millions of other travelers, Reuters reported. Zveare said he exploited weaknesses in systems run by Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka, and he published redacted images of passports he said belong to public figures including former British prime ministers Tony Blair and Boris Johnson, along with visa applications for French President Emmanuel Macron and OpenAI's Sam Altman, the BBC reported. He said the flaws have since been fixed.",
+    "Nigeria's immigration agency said the incident occurred in 2025 during system upgrades and maintenance and that the vulnerabilities had been addressed, Reuters reported. British Prime Minister Andy Burnham said that although it happened in another country, \"it still has implications for British security.\" Zveare told the BBC the work took months using \"purely manual, old-fashioned tools and techniques,\" adding, \"If I'd used the current [AI] models, they could have found this stuff in under a day,\" a warning the Daily Mail also highlighted.",
+    "In the U.S., Principal Financial Group's shares fell 8% Friday as an outage at the 401(k) provider stretched into a ninth day, Reuters and MarketWatch reported. The company said it noticed \"suspicious activity\" in its technology systems on Dec. 2 and took its customer-facing systems offline the next day, NPR reported, and it says retirement savings are secure and remain invested. American Express, McCormick and other employers have disclosed \"blackout\" periods restricting workers from making changes to their accounts, Reuters reported. Principal has not said whether the incident was a cyberattack or when service will be restored, NPR and Reuters reported. \"That's not much comfort to someone who needs access to their retirement account to pay a bill,\" said Karen Friedman of the Pension Rights Center, according to NPR."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16363863/Passport-hack-AI-expert-border-system.html"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/business/principal-financial-outage-disrupts-retirement-plan-access-several-companies-2026-12-10/"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+    ],
+    [
+     "MarketWatch",
+     "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Israel",
+   "headline": "Trump Invites Eisenkot to White House as New Israeli Government Moves to Curb Settler Violence",
+   "dek": "On his first full day, Eisenkot pledged a bigger military and met Netanyahu, who vowed to bring the government down",
+   "body": [
+    "President Trump invited new Israeli Prime Minister Gadi Eisenkot to the White House during a call after the Knesset approved his government Thursday, a White House official said Friday, as both leaders signaled interest in repairing a relationship that had soured under Benjamin Netanyahu, the AP reported. The timing of the visit was not immediately clear. Eisenkot said he and Trump agreed to stay in regular, close contact.",
+    "On his first full day in office, Eisenkot vowed to increase the size of the military and expand the reserves, and he met Netanyahu, now leader of the opposition, France 24 reported. Netanyahu urged his supporters to protest the new government and vowed to bring it down, the AP reported. \"The time for talk has ended. The time for action has arrived,\" Eisenkot said. He has pledged to set up, within weeks, a state commission of inquiry into the security failures before Hamas' Oct. 7, 2023, attack.",
+    "The new defense minister, Avigdor Liberman, said he would reinstate rules allowing the administrative detention of Israeli settlers accused of violence against Palestinians, a tool Netanyahu's government had curtailed, the AP reported. World leaders, including British Prime Minister Andy Burnham, congratulated Eisenkot, and the United Arab Emirates invited Foreign Minister Yair Lapid to visit.",
+    "Separately, The Wall Street Journal reported, citing a senior U.S. official, that the United States won't finalize a multibillion-dollar civil nuclear agreement with Saudi Arabia unless Riyadh joins the Abraham Accords, the U.S.-brokered agreements normalizing relations with Israel."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/eisenkot-knesset-israel-netanyahu-gaza-iran-hamas-98f50807e9e2bd59c347516d4854ce88"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "The House passed a five-year farm bill 376-43 on Friday that would delay SNAP cuts from President Trump's 2025 tax and spending law for two years, allow year-round sales of E15 ethanol fuel and restore country-of-origin labeling for beef. The Senate supports it but could run out of time to vote before the holiday break.",
+   "label": "ABC News",
+   "url": "https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397"
+  },
+  {
+   "text": "Richmond Fed President Thomas Barkin and Chicago Fed President Austan Goolsbee, both incoming voting members of the Fed's rate-setting committee, signaled Friday that they remain concerned inflation will rise further. Neither said they were fazed by Thursday's stock sell-off after this week's rate hike.",
+   "label": "Reuters",
+   "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
+  },
+  {
+   "text": "Fed Governor Christopher Waller said Friday he read and deleted an email from President Trump urging central bank officials to cut interest rates. The message was sent days before the Fed raised rates by a quarter point.",
+   "label": "The Hill",
+   "url": "https://thehill.com/business/6276118-waller-deleted-trump-email/"
+  },
+  {
+   "text": "The CDC on Friday acknowledged all 17 measles deaths reported by states this year, after months of disputing that several were caused by the virus. The agency adopted a new standard definition of measles-associated deaths.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113"
+  },
+  {
+   "text": "The FDA approved Eli Lilly's GLP-1 pill Foundayo for Type 2 diabetes on Friday, expanding its use beyond weight management, for which it was cleared in April.",
+   "label": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+  },
+  {
+   "text": "More than 31 million Nutribullet 600 and 900 series blenders were voluntarily recalled over laceration and burn hazards, after more than 1,350 incident reports since 2012, including 330 injuries, the Consumer Product Safety Commission said.",
+   "label": "ABC News",
+   "url": "https://abcnews.com/GMA/Food/31-million-nutribullet-blenders-voluntarily-recalled-potential-laceration/story?id=138843010"
+  }
+ ]
+}
