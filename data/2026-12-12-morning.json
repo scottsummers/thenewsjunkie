@@ -1,0 +1,2148 @@
+{
+ "date": "2026-12-12",
+ "slug": "2026-12-12-morning",
+ "seq": 0,
+ "label": "Saturday, December 12, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 8:07 AM ET",
+ "pull": {
+  "headlines_pulled": 623,
+  "feeds_ok": 41,
+  "outlets": 27,
+  "window": "published since 4 p.m. ET on Friday, Dec. 11",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "The sample is balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above 8% of the sample.",
+  "sampling_long": "Headlines published since 4 p.m. Eastern on Friday were collected from 42 RSS feeds covering 32 outlets (the Guardian's feed returned an error; the feeds of The Daily Beast, Sky News, Politico and Science Daily had no items dated in the window; and Deutsche Welle's items could not be dated), leaving 623 headlines from 27 outlets. The 144 rated headlines were then chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Daily Wire, Breitbart, New York Post), the tabloid-style Daily Mail, The Hill, Axios, Yahoo News and business, tech and science outlets. With The Daily Beast's feed empty in this window, the sample has fewer left-leaning tabloid headlines than usual. No single outlet makes up more than 8% of the sample (the largest share is 7.6%, held by AP, Reuters, Daily Mail). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 16,
+   "headline": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's 82-14 vote Friday night sending the stopgap to Trump hours before the midnight deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 12,
+   "headline": "Huge blast levels Serbian explosives factory, killing 7 and injuring over 1,300",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches officials' toll of at least seven dead and more than 1,300 injured in the blasts at the plant near Belgrade.",
+   "placement": "front"
+  },
+  {
+   "id": 11,
+   "headline": "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches police accounts of the 19-year-old gunman who killed one person and wounded another outside the mosque.",
+   "placement": "front"
+  },
+  {
+   "id": 45,
+   "headline": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Zelenskyy's renewed invitation, which came a day after Trump announced the holiday ceasefires.",
+   "placement": "front"
+  },
+  {
+   "id": 24,
+   "headline": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/us-attorney-sigal-chattah-supreme-court-trump-0a22621e9eb6c82488ce786a9e687fac",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the court's agreement to hear the disputes over Trump's picks for U.S. attorney in Nevada and upstate New York.",
+   "placement": "front"
+  },
+  {
+   "id": 26,
+   "headline": "Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/supreme-court-immigration-trump-59975399036a21d3ed57fd6d9e2c3ebd",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Justice Kagan's temporary order pausing the appeals court ruling on protections for Venezuelans.",
+   "placement": "front"
+  },
+  {
+   "id": 22,
+   "headline": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Gov. Wes Moore's emergency declaration, the first by any governor over the attacks.",
+   "placement": "front"
+  },
+  {
+   "id": 39,
+   "headline": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's memorandum ordering federal agencies to inventory and assess internet-facing systems.",
+   "placement": "front"
+  },
+  {
+   "id": 23,
+   "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/spain-carles-puigdemont-catalonia-separatist-return-6f0ba566cfe7df5fdc41b813be4ab6d6",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Puigdemont's return to Barcelona after an amnesty ruling ended his criminal case.",
+   "placement": "front"
+  },
+  {
+   "id": 52,
+   "headline": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/luigi-mangione-sentencing-letter-unitedhealthcare-ceo-196be03fd87ed31e949f86a86cc1cb7e",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the prosecutors' sentencing filing, which compares the killing to terrorism.",
+   "placement": ""
+  },
+  {
+   "id": 43,
+   "headline": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/oldest-person-ethel-caterham-dies-21cbdbb8165cd2b84b695c26b9c7076b",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches Ethel Caterham's death at 117 and the title of world's oldest person passing to an American.",
+   "placement": "brief"
+  },
+  {
+   "id": 471,
+   "headline": "US Senate passes stopgap bill to avert weekend government shutdown",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's passage of the stopgap before funding lapsed at midnight.",
+   "placement": "front"
+  },
+  {
+   "id": 467,
+   "headline": "Blasts at Serbian defence facility kill seven, injure 1,300",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the toll of seven killed and about 1,300 injured given by Belgrade police.",
+   "placement": "front"
+  },
+  {
+   "id": 477,
+   "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/police-respond-shooting-milwaukee-islamic-center-ap-reports-2026-12-11/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches police descriptions of the gunman's swastika-marked armor and his death after an armed person shot him.",
+   "placement": "front"
+  },
+  {
+   "id": 488,
+   "headline": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Putin's agreement to ceasefires over New Year and Orthodox Christmas, which Moscow confirmed.",
+   "placement": "front"
+  },
+  {
+   "id": 487,
+   "headline": "Supreme Court to weigh Trump bid to keep allies as top federal prosecutors",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/supreme-court-weigh-trump-bid-keep-allies-top-federal-prosecutors-2026-12-11/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the court's decision to hear the administration's bid to keep its chosen top prosecutors.",
+   "placement": "front"
+  },
+  {
+   "id": 478,
+   "headline": "US Senate passes funding bill that also gives Trump control over Copyright Office",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the funding bill's provision letting the president appoint the head of the Copyright Office.",
+   "placement": "front"
+  },
+  {
+   "id": 485,
+   "headline": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches breaches reported by Ryanair, Wizz Air and Jet2 involving a third-party payment processor.",
+   "placement": "front"
+  },
+  {
+   "id": 504,
+   "headline": "Trump’s DOJ clears path to exclude migrants without legal status from US census",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/trumps-doj-clears-path-exclude-migrants-without-legal-status-us-census-2026-12-11/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Justice Department's withdrawal of a 1988 opinion on counting people without legal status; \"clears path\" fits, since no final census rule has been set.",
+   "placement": "more:0"
+  },
+  {
+   "id": 490,
+   "headline": "US calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/autos-transportation/us-calls-mexicos-manufacturing-practices-unreasonable-actionable-under-trade-2026-12-12/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the trade representative's Section 301 finding against Mexico's manufacturing practices.",
+   "placement": "more:16"
+  },
+  {
+   "id": 486,
+   "headline": "US to require export licenses for quantum-related tech amid encryption fears",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the new export-license requirement for some quantum-related technology.",
+   "placement": "more:17"
+  },
+  {
+   "id": 484,
+   "headline": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches OpenAI's launch of GPT-6.3 Astra as it competes with Anthropic.",
+   "placement": "more:15"
+  },
+  {
+   "id": 416,
+   "headline": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate vote that sent the bill to Trump, who has said he will sign it.",
+   "placement": "front"
+  },
+  {
+   "id": 410,
+   "headline": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches police statements on the killing, the wounded victim and the gunman's death.",
+   "placement": "front"
+  },
+  {
+   "id": 407,
+   "headline": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the court's decision to review the U.S. attorney appointments.",
+   "placement": "front"
+  },
+  {
+   "id": 432,
+   "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the holiday ceasefires announced by Trump and the Kremlin.",
+   "placement": "front"
+  },
+  {
+   "id": 419,
+   "headline": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the provision giving the president power over the Copyright Office and Democrats' concerns about AI.",
+   "placement": "front"
+  },
+  {
+   "id": 399,
+   "headline": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Maryland's emergency declaration as the number of affected states grew.",
+   "placement": "front"
+  },
+  {
+   "id": 401,
+   "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the researcher's account of reaching passport records of world leaders and public figures.",
+   "placement": ""
+  },
+  {
+   "id": 406,
+   "headline": "Trump Expands Use of Political Appointees Across Federal Government",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the report on Trump placing more appointees who do not need Senate confirmation in agencies.",
+   "placement": "more:2"
+  },
+  {
+   "id": 415,
+   "headline": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the toll to the Houthi health ministry, as the story does.",
+   "placement": "more:8"
+  },
+  {
+   "id": 413,
+   "headline": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Netanyahu's vow to fight the new government; the \"last stand\" line is framed as a possibility, not a fact.",
+   "placement": "more:9"
+  },
+  {
+   "id": 608,
+   "headline": "Congress averted a shutdown during the holiday season, punting the bigger fights",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the compromise that kept the government open and left larger fights for next year.",
+   "placement": "front"
+  },
+  {
+   "id": 610,
+   "headline": "One killed in ‘targeted attack’ on Milwaukee Islamic center, police chief says",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the police chief's account of the attack and the weapons and armor recovered.",
+   "placement": "front"
+  },
+  {
+   "id": 611,
+   "headline": "Supreme Court to hear case on Trump’s U.S. attorney picks",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the court's decision to hear the case.",
+   "placement": "front"
+  },
+  {
+   "id": 613,
+   "headline": "U.S. to decertify 10 organ donation groups in largest ever crackdown",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/health/2026/12/11/us-decertify-10-organ-donation-groups-largest-ever-crackdown/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches federal officials' plan to decertify 10 organ procurement organizations.",
+   "placement": "more:21"
+  },
+  {
+   "id": 602,
+   "headline": "Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/12/major-irregularities-were-found-taylor-farms-plant-linked-cyclospora-outbreak/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches Mexican inspection records describing sanitation problems at the plant.",
+   "placement": "more:22"
+  },
+  {
+   "id": 603,
+   "headline": "ICE detainees staging hunger strikes, protests to decry conditions, advocates say",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Attributes the reports of hunger strikes and protests to advocates, as the story does.",
+   "placement": "more:5"
+  },
+  {
+   "id": 600,
+   "headline": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Trump's announcement of the ceasefires and prisoner swap after his call with Putin.",
+   "placement": "front"
+  },
+  {
+   "id": 595,
+   "headline": "Vance Warns of ‘Revolution’ if GOP Rejects Populism",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Vance's warning in an interview that the U.S. could face a \"revolution\" if Republicans do not embrace populist policies.",
+   "placement": ""
+  },
+  {
+   "id": 591,
+   "headline": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the financial details and executives' hopes for new model launches.",
+   "placement": "more:15"
+  },
+  {
+   "id": 590,
+   "headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches SoftBank's sale of SkyVault over a possible link to Alice Huang.",
+   "placement": "more:14"
+  },
+  {
+   "id": 589,
+   "headline": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches frustration among Tesla shareholders after the SpaceX-Tesla merger talks ended.",
+   "placement": ""
+  },
+  {
+   "id": 146,
+   "headline": "Senate passes funding bill to avert US government shutdown",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's 82-14 passage before the deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 144,
+   "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches police calling it a targeted attack on the Muslim community.",
+   "placement": "front"
+  },
+  {
+   "id": 149,
+   "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the footage and residents' accounts of the blast.",
+   "placement": "front"
+  },
+  {
+   "id": 153,
+   "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches statements from both Kyiv and Moscow backing the ceasefires.",
+   "placement": "front"
+  },
+  {
+   "id": 136,
+   "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the breach counts of about 500,000 Ryanair and 75,000 Jet2 passengers.",
+   "placement": "front"
+  },
+  {
+   "id": 137,
+   "headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "An explainer question that the story sets out to answer.",
+   "placement": ""
+  },
+  {
+   "id": 389,
+   "headline": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the toll officials reported.",
+   "placement": "front"
+  },
+  {
+   "id": 390,
+   "headline": "What we know about the Milwaukee Islamic center shooting",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Summarizes what is known, as the headline promises.",
+   "placement": "front"
+  },
+  {
+   "id": 391,
+   "headline": "For nine days, millions of Americans have been locked out of their retirement accounts",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the Principal outage, which entered its ninth day.",
+   "placement": "front"
+  },
+  {
+   "id": 387,
+   "headline": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the reporting on people with eating disorders getting harmful advice from chatbots.",
+   "placement": "more:23"
+  },
+  {
+   "id": 183,
+   "headline": "Senate passes House bill to avoid government shutdown",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate's passage of the House bill.",
+   "placement": "front"
+  },
+  {
+   "id": 179,
+   "headline": "More than 1,000 injured in Serbian explosives factory blast",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the injury count given by officials.",
+   "placement": "front"
+  },
+  {
+   "id": 180,
+   "headline": "Federal prosecutors seek life sentence for Luigi Mangione",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the prosecutors' filing seeking life in prison.",
+   "placement": "brief"
+  },
+  {
+   "id": 186,
+   "headline": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the toll and the suspect's death.",
+   "placement": "front"
+  },
+  {
+   "id": 192,
+   "headline": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributes the account of slowed probes to Commerce officials and sources, as the story does.",
+   "placement": "more:14"
+  },
+  {
+   "id": 191,
+   "headline": "Iran orders second nationwide shutdown this week to conserve energy",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/iran-orders-second-nationwide-shutdown-this-week-to-conserve-energy/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Iran's second energy-saving shutdown order this week.",
+   "placement": "more:12"
+  },
+  {
+   "id": 0,
+   "headline": "Senate passes funding bill to avert shutdown, sending measure to Trump",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate vote sending the bill to Trump.",
+   "placement": "front"
+  },
+  {
+   "id": 2,
+   "headline": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the police chief's description of a targeted attack.",
+   "placement": "front"
+  },
+  {
+   "id": 10,
+   "headline": "Supreme Court temporarily stays ruling that would reinstate TPS for Venezuelans",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the administrative stay, which is not a ruling on the merits.",
+   "placement": "front"
+  },
+  {
+   "id": 8,
+   "headline": "Troops will see lower increase in housing benefits in 2027",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/troops-lower-increase-housing-benefits-2027/story?id=138848472",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the 2.3% average increase, below this year's 4.2%.",
+   "placement": "more:6"
+  },
+  {
+   "id": 377,
+   "headline": "Senate passes funding bill to avoid government shutdown",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate vote.",
+   "placement": "front"
+  },
+  {
+   "id": 373,
+   "headline": "One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/nightly-news/video/one-killed-another-injured-in-targeted-attack-on-milwaukee-s-islamic-da-wa-center-275143237858",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the toll and police description of the attack.",
+   "placement": "front"
+  },
+  {
+   "id": 382,
+   "headline": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches at least nine states' marketplaces going offline after unusual activity.",
+   "placement": "front"
+  },
+  {
+   "id": 378,
+   "headline": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Saturday's runoffs in Louisiana's 5th and 6th districts.",
+   "placement": "brief"
+  },
+  {
+   "id": 383,
+   "headline": "What we know about the deadly Milwaukee Islamic Da’wa Center shooting",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Summarizes what is known, as the headline promises.",
+   "placement": "front"
+  },
+  {
+   "id": 120,
+   "headline": "US Senate passes bill to avert government shutdown, sending it to Trump",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate vote.",
+   "placement": "front"
+  },
+  {
+   "id": 119,
+   "headline": "Serbia live: Blasts tear through explosives factory, at least seven killed",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the reported toll and evacuations.",
+   "placement": "front"
+  },
+  {
+   "id": 104,
+   "headline": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the agreement; the question is posed, not answered as fact.",
+   "placement": "front"
+  },
+  {
+   "id": 108,
+   "headline": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Puigdemont's return after nine years abroad.",
+   "placement": "front"
+  },
+  {
+   "id": 113,
+   "headline": "Pregnant woman and husband among six killed in Israeli attacks on Gaza",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the deaths to medical sources, as the story does.",
+   "placement": "more:10"
+  },
+  {
+   "id": 112,
+   "headline": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story does not establish that right-wing rhetoric drove the attack; investigators have not described a motive beyond targeting Muslims.",
+   "placement": "stretched"
+  },
+  {
+   "id": 121,
+   "headline": "Hezbollah supporters close Beirut roads overnight before planned march",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the overnight road closures before Saturday's planned march.",
+   "placement": "more:11"
+  },
+  {
+   "id": 360,
+   "headline": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate vote.",
+   "placement": "front"
+  },
+  {
+   "id": 359,
+   "headline": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches police descriptions of the gunman and the attack.",
+   "placement": "front"
+  },
+  {
+   "id": 357,
+   "headline": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the reported fatalities and hundreds of injuries.",
+   "placement": "front"
+  },
+  {
+   "id": 352,
+   "headline": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the EU's preliminary agreement on a 22nd package.",
+   "placement": "front"
+  },
+  {
+   "id": 336,
+   "headline": "Anti-white racism, rape allegation, residency questions cloud final two midterm races to decide House split",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/anti-white-racism-rape-allegation-residency-questions-cloud-final-two-midterm-races-decide-house-split",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story says Democrat Chauna Banks faced criticism over \"racially charged remarks\"; the headline states \"anti-white racism\" as fact.",
+   "placement": "stretched"
+  },
+  {
+   "id": 337,
+   "headline": "Who goes next? Trump’s Cabinet faces exit pressure before Dem Senate takeover",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-cabinet-faces-exit-pressure-dem-senate-takeover",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "The story is openly about speculation over possible Cabinet departures, as the headline signals.",
+   "placement": ""
+  },
+  {
+   "id": 345,
+   "headline": "A high school prank: 'That's the plan,' McClintock says as Congress rams through spending bill",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/high-school-prank-thats-plan-mcclintock-says-congress-rams-through-spending-bill",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches McClintock's quoted comparison.",
+   "placement": ""
+  },
+  {
+   "id": 347,
+   "headline": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's order closing federal agencies on Dec. 24; the Santa framing is light.",
+   "placement": "brief"
+  },
+  {
+   "id": 346,
+   "headline": "Letitia James passes on 2028 Senate run, avoiding primary clash with AOC",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches James's announcement that she will not run for the Senate.",
+   "placement": "more:3"
+  },
+  {
+   "id": 329,
+   "headline": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story reports criticism of Rep. Ro Khanna's family trust, which he says he does not manage; \"shady trade allegations\" goes further than the story does.",
+   "placement": "stretched"
+  },
+  {
+   "id": 344,
+   "headline": "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/health/world-famous-blue-zone-may-be-vanishing-researchers-blame-3-changes",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Hedged with \"may be,\" matching research on rising mortality and metabolic disease in Nicoya.",
+   "placement": ""
+  },
+  {
+   "id": 316,
+   "headline": "The Deadly European Medical Care Democrats Want In The U.S.",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/the-deadly-european-medical-care-democrats-want-in-the-u-s",
+   "category": "Science & Health",
+   "rating": "Stretched",
+   "reason": "An opinion piece about waiting lists in Britain and Europe; it does not show the care is \"deadly\" or that Democrats broadly want a European system.",
+   "placement": "stretched"
+  },
+  {
+   "id": 319,
+   "headline": "Beyond 2026, What Do Voters Actually Want?",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/beyond-2026-what-do-voters-actually-want",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the interview about a Manhattan Institute post-midterm poll.",
+   "placement": ""
+  },
+  {
+   "id": 159,
+   "headline": "Police Chief: Milwaukee Mosque Attacker a 19-Year-Old with Numerous Guns, Swastika on Bullet-Proof Vest",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/2nd-amendment/2026/12/11/police-chief-milwaukee-mosque-attacker-a-19-year-old-with-numerous-guns-swastika-on-bullet-proof-vest/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the police chief's description of the attacker and his gear.",
+   "placement": "front"
+  },
+  {
+   "id": 161,
+   "headline": "Milwaukee Police Chief Praises Good Guy with Gun Who Shot Alleged Mosque Attacker Dead",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/2nd-amendment/2026/12/11/milwaukee-police-chief-praises-good-guy-with-gun-who-shot-alleged-mosque-attacker-dead/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the police chief's praise for the armed person who shot the attacker.",
+   "placement": "front"
+  },
+  {
+   "id": 162,
+   "headline": "Hegseth Vows Supreme Court Appeal over Mark Kelly: 'Sedition Is Sedition'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/national-security/2026/12/11/hegseth-vows-supreme-court-appeal-mark-kelly-sedition/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Hegseth's post vowing a Supreme Court appeal.",
+   "placement": "more:1"
+  },
+  {
+   "id": 157,
+   "headline": "DOW on Reported Hacks on U.S. Cyber Command: We Experienced 'Planned Interruptions'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/national-security/2026/12/11/dow-on-reported-hacks-on-u-s-cyber-command-we-experienced-planned-interruptions/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the department's response to reports of a Cyber Command hack.",
+   "placement": ""
+  },
+  {
+   "id": 164,
+   "headline": "Poll: Just 4% Want Congress to Prioritize Investigating Trump",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/11/poll-just-4-want-congress-to-prioritize-investigating-trump/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Leaves out the 34% who said investigations and the cost of living should be treated equally.",
+   "placement": "stretched"
+  },
+  {
+   "id": 172,
+   "headline": "Netanyahu Calls for Mass Protest to ‘Save Our Country’ — Vows to Bring Down Gadi Eisenkot’s Government",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/11/netanyahu-calls-for-mass-protest-to-save-our-country-vows-to-bring-down-gadi-eisenkots-government/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Netanyahu's call for a Saturday protest and his vow to bring down the government.",
+   "placement": "more:9"
+  },
+  {
+   "id": 166,
+   "headline": "Illegal Lyft Driver Accused of Rape Was Being Tracked by ICE",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/crime/2026/12/11/illegal-lyft-driver-accused-of-rape-was-being-tracked-by-ice/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches local reports that ICE was tracking the man charged; the charges are presented as accusations.",
+   "placement": ""
+  },
+  {
+   "id": 458,
+   "headline": "Trump gives federal workers an early Christmas present with executive order",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/12/us-news/trump-plays-santa-gives-federal-workers-an-early-christmas-present-with-executive-order/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's order closing federal agencies on Dec. 24.",
+   "placement": ""
+  },
+  {
+   "id": 461,
+   "headline": "Americans can now apply for new passports entirely online through new program",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/12/us-news/americans-can-now-apply-for-new-passports-entirely-online-through-new-program/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story says select groups of eligible citizens can now apply online, not all Americans.",
+   "placement": "stretched"
+  },
+  {
+   "id": 443,
+   "headline": "Sweeping subpoena tied to murky businesses of Ilhan Omar’s husband came from IRS criminal investigator",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/12/us-news/sweeping-subpoena-tied-to-ilhan-omars-husband-came-from-irs-criminal-investigator/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the reported source of the subpoena; the story describes a probe, not charges.",
+   "placement": ""
+  },
+  {
+   "id": 442,
+   "headline": "American teen, sister found buried beneath concrete in Mexico after vanishing on ATV trip",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/12/world-news/american-teen-and-mexican-born-sibling-found-dead-in-mexico/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches authorities' account of the sisters' deaths in Ciudad Juarez.",
+   "placement": ""
+  },
+  {
+   "id": 460,
+   "headline": "Second hunter in a week attacked by grizzly bear in Montana",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/12/us-news/montana-hunter-attacked-by-grizzly-bear-in-second-incident-in-a-week/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches state wildlife officials' account of the second attack.",
+   "placement": ""
+  },
+  {
+   "id": 448,
+   "headline": "Effective Altruism planted journalist behind TIME’s Dario Amodei ‘Person of the Year’ cover",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/12/us-news/effective-altruism-planted-journalist-behind-times-dario-amodei-person-of-the-year-cover/",
+   "category": "Business & Tech",
+   "rating": "Stretched",
+   "reason": "The story shows the writer's past ties to an effective-altruism-funded journalism group, not that he was \"planted\"; the group and TIME deny any role.",
+   "placement": "stretched"
+  },
+  {
+   "id": 451,
+   "headline": "Wanna know what ChatGPT looks like? AI users asked bots to take a selfie — the results are wild",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/12/tech/ai-users-task-chatgpt-with-generating-selfies/",
+   "category": "Business & Tech",
+   "rating": "Clickbait",
+   "reason": "\"The results are wild\" teases instead of saying what the AI images showed.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 294,
+   "headline": "Government shutdown narrowly avoided as Republican Senate rebels get in line after Trump's pleading",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16361235/trump-government-shutdown-avoided.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The Senate passed the bill 82-14 with broad support from both parties; \"rebels get in line after Trump's pleading\" overstates what the story describes.",
+   "placement": "stretched"
+  },
+  {
+   "id": 258,
+   "headline": "Moment apocalyptic explosion tears through Serbian arms factory with 1,000 people taken to hospital and many feared dead - as defence minister warns it may have been 'sabotage'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16364331/Massive-explosion-levels-Serbian-chemical-factory-apocalyptic-scenes-fires-rage-night-hundreds-rushed-hospital.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the toll and the defense minister's comment that sabotage had not been ruled out.",
+   "placement": "front"
+  },
+  {
+   "id": 232,
+   "headline": "Victim of deadly Milwaukee Islamic Center attack identified as security guard, 21, who was working his very first shift there as cops investigate possible writings of teen shooter who livestreamed bloodshed",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16363681/milwaukee-islamic-center-shooting.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the identification of the victim cited in the story.",
+   "placement": "front"
+  },
+  {
+   "id": 300,
+   "headline": "Burnham warns passport leaks of royals and ex-PMs have 'security implications'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16362631/Burnham-passport-leaks-Royals-PMs-security-cyber-hacking-AI.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Burnham's warning about the passport leaks.",
+   "placement": ""
+  },
+  {
+   "id": 255,
+   "headline": "Passport hack that took months would be done in one DAY by AI: Stark warning from expert who exposed gaping holes in border system",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16363863/Passport-hack-AI-expert-border-system.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributes the AI warning to the researcher, as the story does.",
+   "placement": ""
+  },
+  {
+   "id": 270,
+   "headline": "Hackers obtain personal details of Ryanair, Jet2 and Wizz Air customers as cyber criminals continue to wreak havoc after data breaches at Gumtree, Boots and Hargreaves Lansdown",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16364323/Hackers-obtain-personal-details-Ryanair-Jet-2-Wizz-Air.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the airline breaches and the other UK incidents listed.",
+   "placement": "front"
+  },
+  {
+   "id": 310,
+   "headline": "Trump singles out JD Vance with 'career ending' question at glitzy Congressional Ball",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16363711/trump-jd-vance-career-ending-question.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's \"career ender\" remark at the Congressional Ball.",
+   "placement": ""
+  },
+  {
+   "id": 313,
+   "headline": "Secret Service scrambles during 'painfully frustrating' episode as Biden blurts out 'I think I'm going to run again' to reporter on packed Amtrak train",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16363113/joe-biden-amtrak-train-interview.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story says Biden joked that he might run again; \"blurts out\" presents a joke as a slip.",
+   "placement": "stretched"
+  },
+  {
+   "id": 297,
+   "headline": "Top Democrat suggests it is 'fascist' to want to feel safe on public transit in wake of Jacky Liang's stomping murder on NYC subway",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16362497/jacky-liang-nyc-subway-murder-democrat-safety-fascist.html",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "The comment came from a local Democratic Socialists of America committee co-chair, not a \"top Democrat.\"",
+   "placement": "clickbait"
+  },
+  {
+   "id": 303,
+   "headline": "US vice president JD Vance condemns 'socialist' NHS as 'worst' in the world saying patients are 'miserable'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16362185/US-vice-president-JD-Vance-condemns-socialist-NHS-worst-world-saying-patients-miserable.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Vance's remarks on Sean Hannity's podcast.",
+   "placement": ""
+  },
+  {
+   "id": 286,
+   "headline": "Punch the monkey lay dying beside his beloved IKEA toy orangutan during his final moments, mayor reveals, as the little macaque loved by the world died aged 16 months",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16362693/Punch-monkey-toy-orangutan-final-moments.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the mayor's account of Punch's final moments and his age.",
+   "placement": ""
+  },
+  {
+   "id": 568,
+   "headline": "Senate passes bill to avoid government shutdown hours before deadline",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate vote hours before the deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 566,
+   "headline": "What we know about the Milwaukee mosque shooting",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Summarizes what is known, as the headline promises.",
+   "placement": "front"
+  },
+  {
+   "id": 572,
+   "headline": "Kelly’s big victory: Court rules Pentagon can’t punish senator over video",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the appeals court ruling in Kelly's favor.",
+   "placement": "more:1"
+  },
+  {
+   "id": 574,
+   "headline": "Trump holds up Saudi nuclear deal over Israel",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches reports that Trump is insisting on Saudi-Israel ties before a civil nuclear deal.",
+   "placement": "more:13"
+  },
+  {
+   "id": 578,
+   "headline": "CDC updates measles death count to 17, matches state reporting",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the CDC's updated count of 17 measles deaths.",
+   "placement": "more:20"
+  },
+  {
+   "id": 581,
+   "headline": "30 states plus DC push back federal Medicaid work requirements to July",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the delay announced by 30 states and Washington, D.C.",
+   "placement": "more:4"
+  },
+  {
+   "id": 583,
+   "headline": "Carville now expecting Trump to leave office on April 15",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6275811-carville-predicts-trump-resignation-tax-day/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Attributes the prediction to Carville, as the story does.",
+   "placement": ""
+  },
+  {
+   "id": 563,
+   "headline": "Mike Johnson’s chaotic final days on shutdown sum up his Speakership",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "An analysis whose framing fits the week it describes.",
+   "placement": ""
+  },
+  {
+   "id": 575,
+   "headline": "Fed governor on Trump’s email: ‘I read it and deleted it’",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/business/6276118-waller-deleted-trump-email/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Waller's quoted remark about Trump's email.",
+   "placement": "more:18"
+  },
+  {
+   "id": 135,
+   "headline": "AI-fueled chaos marches into everyday life",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the run of hacks, outages and breaches the story describes.",
+   "placement": "front"
+  },
+  {
+   "id": 614,
+   "headline": "Congress averts a shutdown for now. Another funding deadline looms in March.",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the stopgap's passage and the March deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 619,
+   "headline": "U.S. reportedly pressing Cuban leaders to go into exile or face military intervention",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/us-steps-pressure-change-cuban-031811008.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Attributes the reports to The New York Times and The Atlantic, as the story does.",
+   "placement": "more:7"
+  },
+  {
+   "id": 615,
+   "headline": "Deadly Milwaukee mosque shooting follows a year of attacks on U.S. houses of worship",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/police-respond-to-reports-of-shooting-at-milwaukee-islamic-center-202311301.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the story's account of the shooting and earlier attacks on houses of worship.",
+   "placement": "front"
+  },
+  {
+   "id": 622,
+   "headline": "Commerce officials say Nvidia CEO's clout with Trump may have slowed investigations",
+   "outlet": "Yahoo News",
+   "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributes the account to Commerce officials, as the story does.",
+   "placement": ""
+  },
+  {
+   "id": 207,
+   "headline": "Senate passes funding bill, averting government shutdown with hours to spare",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Senate vote that averted a shutdown.",
+   "placement": "front"
+  },
+  {
+   "id": 213,
+   "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the researcher's account of flaws in six countries' border systems.",
+   "placement": ""
+  },
+  {
+   "id": 217,
+   "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the FDA approval for Type 2 diabetes.",
+   "placement": "brief"
+  },
+  {
+   "id": 206,
+   "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the growing questions about Trump's role in Huang's return.",
+   "placement": ""
+  },
+  {
+   "id": 210,
+   "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the warnings from American Express and McCormick about the Principal outage.",
+   "placement": "front"
+  },
+  {
+   "id": 219,
+   "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Attributes the winning bid to people familiar with the matter, as the story does.",
+   "placement": "brief"
+  },
+  {
+   "id": 364,
+   "headline": "Congress avoided a government shutdown — but get ready for more budget battles next year",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the outlook for more budget fights after Democrats take control.",
+   "placement": "front"
+  },
+  {
+   "id": 370,
+   "headline": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the stock drop and the ninth day of the 401(k) lockout.",
+   "placement": "front"
+  },
+  {
+   "id": 369,
+   "headline": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Nvidia's supply change and an analyst's revenue estimate.",
+   "placement": ""
+  },
+  {
+   "id": 131,
+   "headline": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches STAT's analysis of pay for top health care CEOs.",
+   "placement": "more:19"
+  },
+  {
+   "id": 132,
+   "headline": "Discord is ditching Electron for a new Rust-based client",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Discord's move to a Rust-based client.",
+   "placement": ""
+  },
+  {
+   "id": 134,
+   "headline": "VMware now requires “entitlement-verified logins” to access support articles",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Broadcom's new login requirement for VMware support articles.",
+   "placement": ""
+  },
+  {
+   "id": 588,
+   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches OpenAI's claims for the new model.",
+   "placement": "more:15"
+  },
+  {
+   "id": 586,
+   "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the new C2PA check in Google's detector.",
+   "placement": ""
+  },
+  {
+   "id": 562,
+   "headline": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the robot unveiled by the Zoox co-founder's startup.",
+   "placement": ""
+  },
+  {
+   "id": 561,
+   "headline": "Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the stopgap's three-month health extensions and what was left out.",
+   "placement": "front"
+  },
+  {
+   "id": 560,
+   "headline": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches researchers' growing discussion of a cure for multiple myeloma.",
+   "placement": "more:24"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Justice Department Withdraws Opinion Requiring Census to Count Immigrants Without Legal Status",
+   "body": "The Justice Department's Office of Legal Counsel withdrew a 1988 opinion that said people in the country without legal status must be counted when House seats are apportioned, Reuters and Politico reported. The move clears a path for the administration to try to exclude them but does not itself set a census rule.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/legal/government/trumps-doj-clears-path-exclude-migrants-without-legal-status-us-census-2026-12-11/"
+    },
+    {
+     "label": "Politico",
+     "url": "https://www.politico.com/news/2026/12/11/trump-census-undocumented-immigrants-doj-01207242"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Hegseth Vows Supreme Court Appeal After Court Blocks Punishment of Sen. Kelly",
+   "body": "A divided D.C. Circuit panel ruled 2-1 Friday that Sen. Mark Kelly, D-Ariz., is likely to win his First Amendment lawsuit, leaving in place an order that bars the Pentagon from cutting his military retirement grade or pay. Defense Secretary Pete Hegseth wrote on X: \"Of course we will appeal. See you at the Supreme Court. Sedition is sedition.\"",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/national-security/2026/12/11/hegseth-vows-supreme-court-appeal-mark-kelly-sedition/"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Trump Has Expanded His Use of Political Appointees Across Agencies",
+   "body": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian workforce has shrunk, The New York Times reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Letitia James Won't Run for Schumer's Senate Seat",
+   "body": "New York Attorney General Letitia James said Friday she will not run for the U.S. Senate in 2028 after Chuck Schumer said he will not seek re-election, narrowing the possible primary field for Rep. Alexandria Ocasio-Cortez, who has already announced a run.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "30 States and D.C. Delay Medicaid Work Requirement Removals Until July",
+   "body": "A majority of Medicaid expansion states, along with Washington, D.C., will wait until July to remove people from Medicaid for failing to meet the new federal work requirements, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "ICE Detainees Staging Hunger Strikes and Protests, Advocates Say",
+   "body": "Immigrants held at facilities around the country allege they are being given moldy food, kept in detention longer and exposed to medical neglect, advocates told the Washington Post.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Military Housing Allowances to Rise 2.3% in 2027",
+   "body": "The Pentagon said basic housing allowances will rise an average of 2.3% on Jan. 1, well below this year's 4.2% increase and 2025's 5.4%, ABC News reported. The new rates cover about 1 million service members.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/troops-lower-increase-housing-benefits-2027/story?id=138848472"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "U.S. Reportedly Pressing Cuban Leaders to Leave or Face Military Action",
+   "body": "The Trump administration has urged Cuban leaders to go into exile under threat of military intervention, The New York Times and The Atlantic reported separately Friday, with The Atlantic saying an incursion could come before the end of the year, according to a report carried by Yahoo News.",
+   "sources": [
+    {
+     "label": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/us-steps-pressure-change-cuban-031811008.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+   "body": "The Houthis blamed Saudi Arabia for the attack, which came days after the Iran-backed group struck a major skyscraper in the Saudi capital, The New York Times reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Netanyahu Calls for Mass Protest Against Eisenkot's New Government",
+   "body": "Former Prime Minister Benjamin Netanyahu urged supporters to rally in Tel Aviv on Saturday night to \"save our country\" and vowed to bring down Prime Minister Gadi Eisenkot's government, Breitbart reported. The New York Times wrote that the fight could be the last stand of Israel's great political survivor.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/11/netanyahu-calls-for-mass-protest-to-save-our-country-vows-to-bring-down-gadi-eisenkots-government/"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israeli Strikes Kill at Least Six in Gaza, Including a Pregnant Woman",
+   "body": "Israeli attacks across the Gaza Strip killed at least six Palestinians on Saturday, including a pregnant woman and her husband in a tent camp in al-Mawasi, medical sources told the Wafa news agency, Al Jazeera reported. Doctors delivered the baby.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Hezbollah Supporters Close Beirut Roads Ahead of March",
+   "body": "Hezbollah supporters blocked roads in Beirut overnight with burning tires after clashes with security forces near the government's headquarters, as protests over an explosives case entered their 12th day, Al Jazeera reported. A march was planned for Saturday afternoon.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Iran Orders Second Nationwide Shutdown This Week to Save Energy",
+   "body": "Iran ordered a second national holiday in a week to curb energy use, after one on Wednesday, CBS News reported. Officials say they need to cut the country's energy consumption by 20%.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/video/iran-orders-second-nationwide-shutdown-this-week-to-conserve-energy/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Trump Holding Out for Saudi-Israel Ties Before Nuclear Deal",
+   "body": "President Trump is sticking to his demand that Saudi Arabia establish diplomatic relations with Israel before it can get U.S. civil nuclear technology as part of an energy deal, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Commerce Officials Say Huang's Clout With Trump Slowed Nvidia-Related Probes",
+   "body": "Top Commerce Department officials said Nvidia CEO Jensen Huang's ties to President Trump led the agency to move slowly as export enforcement officers looked into links between alleged Chinese smugglers and the chipmaker, CBS News reported. Separately, SoftBank sold the data-center startup SkyVault, which Huang had talked up to Masayoshi Son, over a possible link to Alice Huang, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/"
+    },
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "OpenAI Releases GPT-6.3 Astra, Which It Says Understands Video and Audio Directly",
+   "body": "OpenAI is rolling out GPT-6.3 Astra, a more efficient flagship model that it says can process audio and video natively for the first time, The Verge reported. The Wall Street Journal reported that OpenAI executives acknowledged a poor reception for GPT-6.2 Astra and are counting on new models to speed up sales growth.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+    },
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "U.S. Finds Mexico's Manufacturing Practices Actionable Under Trade Law",
+   "body": "The U.S. Trade Representative's office said Mexico's manufacturing practices are unreasonable and restrict U.S. commerce, making them actionable under Section 301 of the Trade Act of 1974, and said it would propose a response later, Reuters reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/autos-transportation/us-calls-mexicos-manufacturing-practices-unreasonable-actionable-under-trade-2026-12-12/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "U.S. to Require Export Licenses for Some Quantum Technology",
+   "body": "The Commerce Department will require export licenses for some quantum-related semiconductor technology amid concerns about encryption, Reuters reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Fed's Waller Says He Read and Deleted Trump's Email on Rate Cuts",
+   "body": "Federal Reserve Governor Christopher Waller said Friday that he read and then deleted a message in which President Trump urged central bank officials to cut interest rates, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/business/6276118-waller-deleted-trump-email/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Health Care CEOs Averaged $17 Million in Pay, Analysis Finds",
+   "body": "CEOs of 237 top health care companies made an average of $17 million in fiscal 2025, up 19% from 2024, according to a STAT analysis reported by Ars Technica. Six made $100 million or more.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "CDC Raises U.S. Measles Death Count to 17",
+   "body": "The CDC updated its count of U.S. measles deaths to 17 on Friday, matching state health departments' tallies after a dispute over how a measles death is defined, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "U.S. to Decertify 10 Organ Donation Groups",
+   "body": "Federal officials plan to decertify 10 organ procurement organizations, the largest such crackdown ever, the Washington Post reported.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/health/2026/12/11/us-decertify-10-organ-donation-groups-largest-ever-crackdown/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Mexican Inspectors Found 'Major' Problems at Plant Linked to Cyclospora Outbreak",
+   "body": "Mexican records obtained by the Washington Post describe sanitation problems at a Taylor Farms facility that allegedly processed lettuce linked to the U.S. outbreak.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/12/major-irregularities-were-found-taylor-farms-plant-linked-cyclospora-outbreak/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Chatbots Gave Harmful Advice to People With Eating Disorders",
+   "body": "NPR reported on people with eating disorders who turned to AI chatbots for diet and exercise advice, including a 22-year-old now in treatment for anorexia who said she trusted the chatbot's guidance before she knew she was ill.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Myeloma Researchers Begin Talking About a Cure",
+   "body": "New treatments have some multiple myeloma researchers discussing a cure for the blood cancer, a word that once seemed out of reach, STAT reported.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 294,
+   "supports": "The Senate passed the bill 82-14 with broad support from both parties. The last holdout, Sen. Rick Scott, lifted his hold after speaking with Trump and Majority Leader John Thune. The story points mainly to threats Trump made on Monday, so \"rebels get in line after Trump's pleading\" overstates what it describes."
+  },
+  {
+   "id": 112,
+   "supports": "Sen.-elect Abdul El-Sayed of Michigan said the attacker was radicalized by anti-Muslim rhetoric online, and the story reviews that rhetoric. But investigators have not described a motive beyond calling it a targeted attack on the Muslim community, so the question headline goes beyond what is known."
+  },
+  {
+   "id": 336,
+   "supports": "The story says Democrat Chauna Banks has faced criticism over \"racially charged remarks,\" and that Republican Blake Miguez faced a 2007 rape allegation that led to no charges and that he denies. The headline states \"anti-white racism\" as fact rather than as critics' description."
+  },
+  {
+   "id": 329,
+   "supports": "Rep. Ro Khanna said he backs a full ban on stock trading by members of Congress and does not trade himself; the criticism concerns a family trust set up by his wife's parents that he says he does not manage. The story reports criticism, not allegations of improper trades, and \"far-left\" is the outlet's label."
+  },
+  {
+   "id": 316,
+   "supports": "The opinion piece argues that government-run systems in Britain and Europe have long waits, citing the NHS's 7.38 million-case waiting list. It does not show that the care is \"deadly\" or that Democrats broadly want a European-style system."
+  },
+  {
+   "id": 164,
+   "supports": "In the Washington Post-Ipsos poll, 4% said investigating the administration should be the bigger priority, 53% chose reducing the cost of living and 34% said the two should be treated equally. The headline leaves out the 34%."
+  },
+  {
+   "id": 461,
+   "supports": "The General Services Administration said select groups of eligible citizens can now apply for passports entirely online. The headline suggests the option is open to all Americans."
+  },
+  {
+   "id": 448,
+   "supports": "The story says TIME's cover writer has ties to the Tarbell Center for AI Journalism, which gets most of its money from a nonprofit linked to the effective altruism movement. Tarbell says its relationship with him was one grant and a guest talk, and TIME says it does not partner with Tarbell. The story shows links, not that he was \"planted.\""
+  },
+  {
+   "id": 313,
+   "supports": "The story, citing a New York Times reporter's account, says Biden \"joked\" that he might run again in 2028. \"Blurts out\" presents a joke as a slip."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 451,
+   "actual": "Reddit users asked ChatGPT to make \"selfie\" images of itself and of them, with mixed and sometimes odd results. \"The results are wild\" teases rather than says what the images showed."
+  },
+  {
+   "id": 297,
+   "actual": "The comment came from a 28-year-old co-chair of a committee of the Philadelphia Democratic Socialists of America, not a Democratic Party leader. Calling him a \"top Democrat\" invites outrage the story does not support."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Shutdown",
+   "headline": "Senate Passes Stopgap 82-14, Averting a Shutdown Hours Before the Deadline and Sending the Bill to Trump",
+   "dek": "The House-passed bill funds most agencies through March 19; it carries no limits on the Iran war and gives the president power over the Copyright Office",
+   "body": [
+    "The Senate voted 82-14 late Friday to pass the House's stopgap spending bill, averting a government shutdown hours before funding was set to lapse at midnight and sending the measure to President Trump, the AP, CBS News and Reuters reported. The bill keeps most agencies funded at current levels through March 19 and provides full-year money for the legislative branch, military construction and the Department of Veterans Affairs, CBS News reported. Trump has indicated he will sign it, the AP reported; no signing had been announced as of early Saturday.",
+    "Final passage was delayed for several hours by Sen. Rick Scott, R-Fla., who withheld the unanimous consent needed for a quick final vote while he pressed for a vote on his bill to make daylight saving time permanent, CNBC reported. Trump backed Scott's bill on Truth Social but wrote, \"we don't want to do anything to stop the Senate from taking its focus off of keeping the Government open.\" A Scott spokesperson said just after 5 p.m. ET that the senator had agreed to lift his hold after speaking with Trump and Majority Leader John Thune, but \"expects a vote on his bill before the end of the year.\"",
+    "The measure places no restrictions on the war with Iran, The New York Times and the BBC reported. Republicans blocked an effort led by Sen. Tammy Duckworth, D-Ill., to force a vote on an amendment ending funding for offensive military operations in Iran, and Senate Democratic Leader Chuck Schumer said Democrats would \"move quickly after Jan. 3\" once they control Congress, CNBC reported. The bill also lets the president appoint the director of the Library of Congress's Copyright Office, clearing the way for Trump to replace Shira Perlmutter, whom his administration has spent 19 months trying to remove, Reuters reported. The New York Times said the change has stoked Democratic worries about how copyright rules will treat AI.",
+    "Health provisions were pared back. The bill extends expiring Medicare programs and doctor pay rates for three months but leaves out a larger bipartisan health package, which House Republicans hope to pass as a separate bill next week, STAT reported. The next deadline, March 19, falls after Democrats take control of both chambers. The Washington Post wrote that the last-minute compromise reflected a shared wish by Trump, outgoing GOP leaders and Democrats to avoid an immediate high-stakes confrontation, and MarketWatch said more budget battles are coming next year."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html"
+    ],
+    [
+     "STAT",
+     "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Serbia",
+   "headline": "Blasts at Serbian Explosives Factory Kill at Least 7 and Injure More Than 1,300",
+   "dek": "The predawn explosions at the Prva Iskra plant in Baric damaged homes and forced evacuations; officials have not ruled out sabotage",
+   "body": [
+    "A series of explosions at an explosives factory near Belgrade early Saturday killed at least seven people and injured more than 1,300, Belgrade police official Ivan Cvijovic said, according to the AP and Reuters. The first blast struck around 3:30 a.m. at the Prva Iskra plant in the town of Baric, about 18 miles from the capital, and was followed by several smaller explosions, CBS News reported. A firefighter was among the dead. The blasts ripped through nearby houses and forced residents to evacuate.",
+    "Luka Causic, head of the Interior Ministry's emergency sector, said more than 1,000 people had been injured and 122 remained in hospitals, CBS News reported. A senior Interior Ministry official told the BBC that \"a very large part of the town\" had been damaged. Defense Minister Bratislav Gasic said a \"small number\" of employees were at the plant at the time, and the Daily Mail reported that he had not ruled out sabotage. The cause has not been determined."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/c9772gv4elk3o"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16364331/Massive-explosion-levels-Serbian-chemical-factory-apocalyptic-scenes-fires-rage-night-hundreds-rushed-hospital.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Milwaukee",
+   "headline": "Police Describe Swastika-Marked Armor Worn by Gunman Who Killed a Man Outside Milwaukee Mosque",
+   "dek": "The 19-year-old attacker was shot dead by an armed person outside the Islamic Da'wa Center; police call it a targeted attack on the Muslim community",
+   "body": [
+    "A 19-year-old gunman wearing ballistic armor with a swastika on it killed one person and wounded another outside a Milwaukee mosque Friday afternoon in what Police Chief Jeffrey Norman called \"a targeted attack on the Muslim community,\" the AP and the BBC reported. Shortly after 1 p.m., as worshippers gathered for prayers, the suspect got out of a vehicle next to the Islamic Da'wa Center's parking lot and immediately began shooting, the chief said, according to Yahoo News. An armed person at the scene shot the gunman, who later died; Norman called that person's actions \"heroic\" and said they prevented more casualties, the BBC reported.",
+    "Police recovered multiple firearms, including rifles, as well as magazines and the swastika-marked armor, the Washington Post reported. The BBC reported that the gunman livestreamed the attack. ABC News and NBC News, citing sources, identified the suspect as 19-year-old Kaiden Fitterer, and the Daily Mail reported that police were working to authenticate writings that may have been his. CBS News, citing a relative, identified the man killed as David Alston, the BBC reported.",
+    "Officials in several cities, including New York and Los Angeles, said they were stepping up security for Muslim communities, Al Jazeera reported. Abdul El-Sayed of Michigan, who was elected to the Senate last month, called the attacker a \"terrorist\" radicalized by anti-Muslim rhetoric online, the outlet reported. Police have not publicly described a motive beyond calling it a targeted attack on the Muslim community."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/"
+    ],
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/us/article/police-respond-to-reports-of-shooting-at-milwaukee-islamic-center-202311301.html"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16363681/milwaukee-islamic-center-shooting.html"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/police-respond-shooting-milwaukee-islamic-center-ap-reports-2026-12-11/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Ukraine",
+   "headline": "Zelenskyy Invites Trump to Ukraine Again as Kyiv and Moscow Back Holiday Ceasefires",
+   "dek": "Putin agreed to pauses over New Year and Orthodox Christmas, a swap of thousands of prisoners is set for next week, and the EU agreed on new sanctions",
+   "body": [
+    "Ukrainian President Volodymyr Zelenskyy said early Saturday that he had again invited President Trump to visit Ukraine so he could \"see and hear for himself what Ukrainians really think,\" the AP reported. The invitation came a day after Trump said Russian President Vladimir Putin had agreed to two holiday ceasefires and completed arrangements for an exchange of thousands of prisoners next week. Trump has not visited Ukraine during either of his terms.",
+    "Trump said Putin agreed to pauses from Dec. 31 to Jan. 2 and from Jan. 6 to 8, the Orthodox Christmas period, and that both sides were weighing a halt from Dec. 24 to 26, Reuters reported. Moscow later confirmed the agreement, and Zelenskyy said Ukraine supported it, the BBC reported. Al Jazeera noted that the announcement followed one of the most violent days of the war, now in its fifth year.",
+    "Separately, the European Union reached a preliminary agreement on its 22nd package of sanctions against Russia, including visa bans on Russian combatants and limits on Russian athletes and cultural officials representing their country, France 24 reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    ],
+    [
+     "France24",
+     "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Supreme Court",
+   "headline": "Supreme Court Will Hear Fight Over Trump's U.S. Attorney Picks and Pauses Ruling on Venezuelan Protections",
+   "dek": "The justices took up cases from Nevada and upstate New York; a separate order keeps protections for Venezuelans on hold while the court considers the dispute",
+   "body": [
+    "The Supreme Court agreed Friday to decide whether the Trump administration lawfully kept its choices for U.S. attorney in Nevada and upstate New York in charge without Senate confirmation, the AP and Reuters reported. Federal law lets acting U.S. attorneys serve 120 days; the administration then kept some of its picks in place by naming them first assistant, and lower courts ruled that Sigal Chattah in Nevada and John Sarcone in the Northern District of New York were not lawfully serving, NBC News reported. Similar disputes have played out in Los Angeles, New Mexico and New Jersey, where Trump's former personal lawyer Alina Habba resigned after an appeals court found she was serving unlawfully, the AP reported. Politico said arguments are likely in March or April, with a decision expected by the end of June.",
+    "In a separate order Friday, Justice Elena Kagan temporarily paused an appeals court ruling that found the administration unlawfully ended temporary protected status for Venezuelans, the AP and ABC News reported. The administrative stay is not a decision on the merits, and the challengers have until Dec. 18 to respond. The Justice Department said the lower-court ruling could require the release of about 2,000 Venezuelans in immigration detention and block more than 300 removal orders, the AP reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/us-attorney-sigal-chattah-supreme-court-trump-0a22621e9eb6c82488ce786a9e687fac"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/supreme-court-weigh-trump-bid-keep-allies-top-federal-prosecutors-2026-12-11/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290"
+    ],
+    [
+     "Politico",
+     "https://www.politico.com/news/2026/12/11/supreme-court-donald-trump-us-attorneys-cases"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/supreme-court-immigration-trump-59975399036a21d3ed57fd6d9e2c3ebd"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Cybersecurity",
+   "headline": "Maryland Declares Emergency and Trump Orders Federal Cyber Review as Attacks Spread to State Health Exchanges",
+   "dek": "At least nine states' insurance marketplaces went offline Friday, a 401(k) outage entered its ninth day, and European airlines reported breaches affecting 575,000 passengers",
+   "body": [
+    "Maryland Gov. Wes Moore on Friday became the first governor to declare a state of emergency over the cyberattacks that have shut down government web portals across the country, the AP reported. Moore said he is deploying Maryland National Guard members who specialize in cybersecurity and called on the federal government to regulate artificial intelligence. The AP reported that the attacks have hit unemployment or payment systems in more than a dozen states; The New York Times put the number of affected states at 25 or more, and said some officials have attributed the attacks to AI.",
+    "President Trump on Friday signed a memorandum ordering federal civilian agencies to inventory their internet-facing systems within 30 days and to assess and fix the risks they find, according to the White House and the AP. By Friday night, health insurance marketplaces in at least nine states, including New Jersey, Oregon, Illinois and Georgia, were showing errors or \"emergency\" maintenance notices, and most of those states extended enrollment deadlines, NBC News reported. The federal Centers for Medicare and Medicaid Services said several state exchanges had been taken offline because of \"unusual activity\" and that the federal exchange was still working.",
+    "Customers of Principal Financial Group, one of the largest 401(k) providers, have been unable to reach their accounts online for nine days after the company detected \"suspicious activity\" on Dec. 2, NPR reported; Principal says retirement savings remain invested. Ryanair, Wizz Air and Jet2 said Friday that personal data on more than 575,000 passengers was stolen in breaches centered on a third-party payment processor, though no payment information was taken, CNBC and the BBC reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6"
+    ],
+    [
+     "White House memorandum",
+     "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Spain",
+   "headline": "Catalan Separatist Puigdemont Returns to Spain After Nine Years in Exile",
+   "dek": "An amnesty ruling ended his criminal case, but he comes home as conservatives who oppose independence negotiate a government in Madrid",
+   "body": [
+    "Carles Puigdemont, who led Catalonia's failed 2017 independence bid, flew into Barcelona from Brussels on Saturday, ending nine years of self-imposed exile, the AP and Al Jazeera reported. His return was made possible by a Supreme Court decision in late November to apply an amnesty law and shelve the remaining criminal case against him, Al Jazeera reported. He was due to attend a ceremony at the regional parliament and later visit his hometown of Amer.",
+    "Puigdemont fled to Belgium in 2017 to avoid arrest on rebellion charges after organizing a referendum that Spanish courts deemed illegal. His Junts party helped give Prime Minister Pedro Sanchez a second term in 2023 in exchange for the amnesty. But the conservative People's Party and far-right Vox, which both oppose independence and have pledged to repeal the amnesty, won a majority in November's snap election and are negotiating a government, Al Jazeera reported. Puigdemont has promised to unveil plans for a new independence drive on Dec. 17."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/spain-carles-puigdemont-catalonia-separatist-return-6f0ba566cfe7df5fdc41b813be4ab6d6"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.com/news/articles/cjr4g9q5k1eko"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Federal prosecutors are seeking life in prison for Luigi Mangione, who is due to be sentenced next week, likening the killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism in a court filing early Saturday. They wrote that Mangione \"committed a heinous act of violence to make a political point.\"",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/"
+  },
+  {
+   "text": "Ethel Caterham of Britain, the world's oldest person, has died at 117 at her care home southwest of London. The title passes to an American.",
+   "label": "AP",
+   "url": "https://apnews.com/article/oldest-person-ethel-caterham-dies-21cbdbb8165cd2b84b695c26b9c7076b"
+  },
+  {
+   "text": "President Trump signed an executive order closing federal executive departments and agencies on Thursday, Dec. 24, giving many federal workers a four-day Christmas weekend.",
+   "label": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order"
+  },
+  {
+   "text": "Louisiana holds runoffs Saturday in its 5th and 6th congressional districts, the final House races of the 2026 midterms. Trump would have won both districts by about 30 points in 2024.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911"
+  },
+  {
+   "text": "The FDA approved Eli Lilly's GLP-1 pill Foundayo for Type 2 diabetes on Friday, expanding its use beyond weight management, for which it was cleared in April.",
+   "label": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+  },
+  {
+   "text": "Netflix won U.S. broadcast rights to the 2030 and 2034 men's World Cups with a bid of about $3.8 billion, beating Amazon and a joint Fox-Univision bid, people familiar with the matter told CNBC. FIFA and Netflix have not confirmed the deal.",
+   "label": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+  }
+ ]
+}
