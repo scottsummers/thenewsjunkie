@@ -1,0 +1,2116 @@
+{
+ "date": "2026-12-13",
+ "slug": "2026-12-13-morning",
+ "seq": 0,
+ "label": "Sunday, December 13, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 8:06 AM ET",
+ "pull": {
+  "headlines_pulled": 565,
+  "feeds_ok": 41,
+  "outlets": 29,
+  "window": "published since 4 p.m. ET on Saturday, Dec. 12",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "The sample is balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above 8% of the sample.",
+  "sampling_long": "Headlines published since 4 p.m. Eastern on Saturday were collected from 42 RSS feeds covering 32 outlets (the Guardian's feed returned an error; The Verge's feed had no items dated in the window; and Deutsche Welle's items could not be dated), leaving 565 headlines from 29 outlets, many of them sports results, which are excluded. The 141 rated headlines were then chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR, Sky News), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Daily Wire, Breitbart, New York Post), tabloid-style outlets (Daily Mail, The Daily Beast), The Hill, Politico, Axios, Yahoo News and business, tech and science outlets. No single outlet makes up more than 8% of the sample (the largest share is 7.1%, held by Reuters). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 30,
+   "headline": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the recovery of two more bodies Sunday, which raised the confirmed death toll to 13.",
+   "placement": "front"
+  },
+  {
+   "id": 5,
+   "headline": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Republican wins in Louisiana's 5th and 6th District runoffs, the last House races of the midterms.",
+   "placement": "front"
+  },
+  {
+   "id": 7,
+   "headline": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Judge Ana Reyes's preliminary injunction keeping East Potomac Golf Course open while the lawsuit proceeds.",
+   "placement": "front"
+  },
+  {
+   "id": 19,
+   "headline": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/mosque-milwaukee-gunman-attack-killing-cair-3eafc6c93d83aa463b01d92f7d2e2edf",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches mosque leaders' praise for volunteer guard Dawud \"David\" Alston, who they said saved lives.",
+   "placement": "more:1"
+  },
+  {
+   "id": 9,
+   "headline": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the conclusion of talks on a deal to cut or eliminate tariffs on more than 95% of trade, and Modi's praise of Carney's Davos speech.",
+   "placement": "front"
+  },
+  {
+   "id": 21,
+   "headline": "Pope Leo XIV announces his first new cardinals, adding 7 new ‘princes’ of the church",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/vatican-pope-leo-xiv-new-cardinals-ec51a3d2f8da7bee630fb37b912b1a39",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Pope Leo XIV's Sunday announcement of seven new cardinals, his first.",
+   "placement": "front"
+  },
+  {
+   "id": 20,
+   "headline": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/japan-monarchy-emperor-aiko-takaichi-politics-right-wing-e02aef112dd236c4657c0aee72beb908",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the new succession rules that exclude Princess Aiko and the marches and petitions by her supporters.",
+   "placement": "more:8"
+  },
+  {
+   "id": 26,
+   "headline": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/haiti-security-evacuation-carrefour-fb94f250eb33c06bffce2424f96b8e18",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the boat evacuation of thousands from Carrefour as Salvadoran troops and Haitian forces fight gangs.",
+   "placement": "brief"
+  },
+  {
+   "id": 27,
+   "headline": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the upcoming Trump-Xi dinner and the Nvidia espionage dispute and chip-control push that complicate it.",
+   "placement": "front"
+  },
+  {
+   "id": 415,
+   "headline": "Death toll from Serbian blasts rises to 13, government seeks cause",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the death toll rising to 13 and the government's investigation into the cause.",
+   "placement": "front"
+  },
+  {
+   "id": 429,
+   "headline": "Republicans win Louisiana runoffs to settle final balance in US House",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/louisiana-runoffs-settle-final-balance-us-house-2026-12-12/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the two Republican runoff wins that set the final House count.",
+   "placement": "front"
+  },
+  {
+   "id": 419,
+   "headline": "Judge deals blow to Trump's Washington golf course project",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/judge-deals-blow-trumps-washington-golf-course-project-2026-12-13/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the injunction blocking the administration from closing the course for Trump's planned overhaul.",
+   "placement": "front"
+  },
+  {
+   "id": 428,
+   "headline": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/trump-urges-zelenskiy-go-moscow-peace-negotiations-ft-reports-2026-12-12/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Trump's account of telling Zelenskiy to \"get the deal done\" on the eve of the G20.",
+   "placement": "front"
+  },
+  {
+   "id": 423,
+   "headline": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the concluded Canada-India deal, including tariff-rate quotas for Canadian pulse crops and pension-fund investment.",
+   "placement": "front"
+  },
+  {
+   "id": 457,
+   "headline": "Pope Leo to appoint seven new cardinals in February, including New York archbishop",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/pope-leo-appoint-seven-new-cardinals-february-including-new-york-archbishop-2026-12-13/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Feb. 22 consistory for seven new cardinals, including New York Archbishop Ronald Hicks.",
+   "placement": "front"
+  },
+  {
+   "id": 479,
+   "headline": "Weakened Trump goes to G20 in Florida in search of win",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/weakened-trump-goes-g20-florida-search-win-2026-12-13/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the story's analysis that Trump arrives at the summit politically weakened after the midterms and seeking a win.",
+   "placement": "front"
+  },
+  {
+   "id": 501,
+   "headline": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/africa/armed-men-fired-nigerian-opposition-leader-atikus-convoy-campaign-says-2026-12-13/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Atiku campaign's account of gunmen firing on his convoy; the headline attributes the claim.",
+   "placement": "brief"
+  },
+  {
+   "id": 513,
+   "headline": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/transactional/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-10-billion-ft-reports-2026-12-13/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the Financial Times report, attributed in the headline, that AstraZeneca is near a roughly $10 billion deal for Rhythm.",
+   "placement": "more:16"
+  },
+  {
+   "id": 421,
+   "headline": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly shooting",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/right-wing-firebrand-lang-detained-after-fleeing-riot-site-deadly-shooting-2026-12-13/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches police accounts of Lang being among six people detained after a pickup truck fled a protest scene and struck an officer.",
+   "placement": "more:0"
+  },
+  {
+   "id": 372,
+   "headline": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the injunction keeping the course open indefinitely while the case is heard.",
+   "placement": "front"
+  },
+  {
+   "id": 376,
+   "headline": "Midterms End With Republican Victories in Louisiana House Runoffs",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Firment's and Miguez's runoff wins in heavily Republican districts.",
+   "placement": "front"
+  },
+  {
+   "id": 384,
+   "headline": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Tel Aviv protest by Netanyahu supporters; the story also notes a rally backing the new government.",
+   "placement": "front"
+  },
+  {
+   "id": 392,
+   "headline": "Death Toll Rises to 13 in Serbia Explosions",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the death toll rising to 13.",
+   "placement": "front"
+  },
+  {
+   "id": 386,
+   "headline": "Canada and India Reach Sweeping Trade Deal",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the agreement Carney called \"historic,\" covering 95% of two-way trade.",
+   "placement": "front"
+  },
+  {
+   "id": 380,
+   "headline": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Archbishop Hicks's inclusion among Leo's first seven cardinals.",
+   "placement": "front"
+  },
+  {
+   "id": 381,
+   "headline": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the story's account of detained scholars on both sides ahead of the Trump-Xi meeting.",
+   "placement": "front"
+  },
+  {
+   "id": 373,
+   "headline": "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the story on mosques weighing costly security or volunteer guards after the attack.",
+   "placement": "more:1"
+  },
+  {
+   "id": 378,
+   "headline": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the account of Ukraine's seizure of the Russian research vessel.",
+   "placement": "more:9"
+  },
+  {
+   "id": 551,
+   "headline": "Blast at explosives factory in Serbia kills at least 11, injures more than 1,700",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matched the toll of at least 11 dead at publication; the toll has since risen to 13.",
+   "placement": "front"
+  },
+  {
+   "id": 553,
+   "headline": "Israelis take to streets after election of Eisenkot in support and protest",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the rival Tel Aviv rallies for and against the new government.",
+   "placement": "front"
+  },
+  {
+   "id": 552,
+   "headline": "Rallies worldwide honor Jacky Liang, Chinese chef who was killed on N.Y. subway",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the rallies held on \"National Jacky Liang Day\" in the U.S., Europe and Asia.",
+   "placement": "front"
+  },
+  {
+   "id": 550,
+   "headline": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Zelensky disputing he was \"ungrateful\" and urging Trump to visit Ukraine.",
+   "placement": "front"
+  },
+  {
+   "id": 556,
+   "headline": "Authorities search for answers in deadly attack on Milwaukee Islamic center",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/12/day-after-deadly-attack-milwaukee-islamic-center-gathers-prayer/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the investigation into the gunman, who police say brought guns and armor bearing a swastika.",
+   "placement": "more:1"
+  },
+  {
+   "id": 549,
+   "headline": "Spying is a growth industry as nations face threats from Russia, doubts about U.S.",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/13/spying-is-growth-industry-nations-face-threats-russia-doubts-about-us/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the story on Sweden, Canada, Japan and others building or expanding intelligence agencies.",
+   "placement": "more:13"
+  },
+  {
+   "id": 547,
+   "headline": "Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matched the toll at publication (11 dead); the toll has since risen to 13.",
+   "placement": "front"
+  },
+  {
+   "id": 545,
+   "headline": "Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the story's account of investigators questioning AI executives in the probe of Shanghai's former party chief.",
+   "placement": "more:14"
+  },
+  {
+   "id": 546,
+   "headline": "These Two Women Are Driving Europe’s Rightward Shift",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the story on Giorgia Meloni and Marine Le Pen and how their relationship could shape Europe's politics.",
+   "placement": ""
+  },
+  {
+   "id": 137,
+   "headline": "Republicans win last two House seats of midterms following Louisiana runoffs",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the two Republican runoff wins, which close out the midterms.",
+   "placement": "front"
+  },
+  {
+   "id": 141,
+   "headline": "What we know about the deadly Serbia factory blast",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches an explainer on the blasts, the 13 dead and the investigation.",
+   "placement": "front"
+  },
+  {
+   "id": 142,
+   "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Carney's announcement that most bilateral tariffs will be cut or eliminated.",
+   "placement": "front"
+  },
+  {
+   "id": 143,
+   "headline": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Cuban migrant's account of being deported to the Central African Republic.",
+   "placement": ""
+  },
+  {
+   "id": 128,
+   "headline": "Palace warning over Andrew bankers' North Korea links",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the emails, seen by the BBC, showing the Palace passed on a 2019 warning about Andrew's business contacts.",
+   "placement": "more:15"
+  },
+  {
+   "id": 129,
+   "headline": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the renewed search for MH370; the question is posed, not answered as fact.",
+   "placement": ""
+  },
+  {
+   "id": 138,
+   "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the family's call for unity at a Brooklyn vigil as rallies were held across the U.S.",
+   "placement": "front"
+  },
+  {
+   "id": 357,
+   "headline": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches LongeviQuest's confirmation of Naomi Whitehead, 116, as the world's oldest person.",
+   "placement": "brief"
+  },
+  {
+   "id": 358,
+   "headline": "Protest against Israel's new government leads to arrests",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the arrests of protesters who blocked Tel Aviv's main highway.",
+   "placement": "front"
+  },
+  {
+   "id": 362,
+   "headline": "New law bans Japanese princess from becoming empress, prompting protests",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the law excluding Princess Aiko and the protests it set off.",
+   "placement": "more:8"
+  },
+  {
+   "id": 363,
+   "headline": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches mosque leaders' tribute to the slain volunteer guard.",
+   "placement": "more:1"
+  },
+  {
+   "id": 359,
+   "headline": "He went to buy a couch; that's when he found out he could be sent back to prison",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the story of a man who learned while shopping that a court case could send him back to prison.",
+   "placement": ""
+  },
+  {
+   "id": 365,
+   "headline": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches a discussion with political reporters about Ocasio-Cortez's Senate bid.",
+   "placement": ""
+  },
+  {
+   "id": 159,
+   "headline": "At least 13 dead, more than 1,700 injured in blasts at explosives factory",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the toll of at least 13 dead and more than 1,700 injured.",
+   "placement": "front"
+  },
+  {
+   "id": 163,
+   "headline": "Judge orders D.C. golf course and park to remain open indefinitely",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the order keeping the golf course and park open indefinitely.",
+   "placement": "front"
+  },
+  {
+   "id": 164,
+   "headline": "GOP win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches CBS News projections of GOP wins in both Louisiana runoffs.",
+   "placement": "front"
+  },
+  {
+   "id": 165,
+   "headline": "Democrats flipped 49 House seats. Here's the breakdown.",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches a breakdown of the 49 House seats Democrats flipped.",
+   "placement": "more:3"
+  },
+  {
+   "id": 158,
+   "headline": "Did GOP efforts to redistrict the House turn into a dummymander?",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/dummymander-republican-redistricting-congress-trump/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Poses a question the analysis then examines; matches its finding that Republicans lost many of the districts they redrew.",
+   "placement": "more:3"
+  },
+  {
+   "id": 169,
+   "headline": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the joint announcement of a deal to reduce or eliminate tariffs on more than 95% of trade.",
+   "placement": "front"
+  },
+  {
+   "id": 0,
+   "headline": "Republicans win 2 runoffs in Louisiana in final 2026 House races: AP projects",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the AP projections of Republican wins in both runoffs.",
+   "placement": "front"
+  },
+  {
+   "id": 1,
+   "headline": "Community honors volunteer security guard killed in attack at Islamic center",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the Saturday rally honoring 21-year-old guard Dawud \"David\" Alston.",
+   "placement": "more:1"
+  },
+  {
+   "id": 2,
+   "headline": "Family of skier killed in California avalanche files lawsuit against guides",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/wireStory/family-backcountry-skier-killed-california-avalanche-files-lawsuit-138881305",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the lawsuit filed by the family of one of nine skiers killed in the February avalanche.",
+   "placement": "more:7"
+  },
+  {
+   "id": 345,
+   "headline": "Republicans win two House runoffs in Louisiana, NBC News projects",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches NBC News projections of GOP wins in both runoffs.",
+   "placement": "front"
+  },
+  {
+   "id": 351,
+   "headline": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the start of three days of national mourning and the casualty figures.",
+   "placement": "front"
+  },
+  {
+   "id": 348,
+   "headline": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the ruling keeping East Potomac Park and its courses open indefinitely.",
+   "placement": "front"
+  },
+  {
+   "id": 349,
+   "headline": "Thousands march for chef who died after Brooklyn subway beating",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches video of thousands marching in honor of Liang.",
+   "placement": "front"
+  },
+  {
+   "id": 354,
+   "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Vance's remarks to business leaders at the G20 roundtable in Doral.",
+   "placement": "more:2"
+  },
+  {
+   "id": 353,
+   "headline": "Family of slain Brooklyn chef arrives for funeral after joint effort by Trump and Mamdani",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the family's arrival after Trump approved visas requested by Mayor Mamdani.",
+   "placement": "front"
+  },
+  {
+   "id": 102,
+   "headline": "Serbia mourns as factory explosions death toll rises to 13",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the recovery of two more bodies and the declaration of national mourning.",
+   "placement": "front"
+  },
+  {
+   "id": 104,
+   "headline": "Nigerian presidential candidate survives assassination attempt, party says",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the ADC party's account of an attack on Atiku Abubakar's convoy; the headline attributes it.",
+   "placement": "brief"
+  },
+  {
+   "id": 106,
+   "headline": "India, Canada announce trade deal: How do they each gain?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches an explainer on what each country gains from the agreement.",
+   "placement": "front"
+  },
+  {
+   "id": 112,
+   "headline": "Trump sets a ‘back to basics’ approach for G20 summit",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the story's description of Trump's pared-down G20 agenda.",
+   "placement": "front"
+  },
+  {
+   "id": 119,
+   "headline": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's statement that Putin will join by video and Zelenskyy's complaint about Ukraine's exclusion.",
+   "placement": "front"
+  },
+  {
+   "id": 122,
+   "headline": "US Senator displays bomb casing decorated for Christmas",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches video of the decorated bomb casing in Sen. James Lankford's office and the criticism of it.",
+   "placement": ""
+  },
+  {
+   "id": 124,
+   "headline": "Hezbollah supporters protest in Lebanon for 12th straight day",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches video of a 12th consecutive day of protests by Hezbollah supporters.",
+   "placement": "more:10"
+  },
+  {
+   "id": 338,
+   "headline": "Serbia begins three days of national mourning after deadly explosives plant blast",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the start of three days of national mourning.",
+   "placement": "front"
+  },
+  {
+   "id": 339,
+   "headline": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the G20 plans: Putin by video, a dinner with Xi and no invitation for Zelensky.",
+   "placement": "front"
+  },
+  {
+   "id": 341,
+   "headline": "Iran's Mojtaba Khamenei declines title of top religious authority",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches state media's report that Mojtaba Khamenei rejected calls to act as a marja.",
+   "placement": "brief"
+  },
+  {
+   "id": 331,
+   "headline": "French Green Party members approve alliance with far-left Mélenchon",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Greens' vote to back Mélenchon's 2027 candidacy.",
+   "placement": "more:12"
+  },
+  {
+   "id": 340,
+   "headline": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+   "outlet": "France24",
+   "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Houthis' claim of new strikes on Saudi targets.",
+   "placement": "brief"
+  },
+  {
+   "id": 522,
+   "headline": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the emergency caesarean delivery after the baby's parents were killed in an airstrike.",
+   "placement": "more:11"
+  },
+  {
+   "id": 523,
+   "headline": "Three days of mourning begin after deadly blast at Serbia explosives factory",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the start of national mourning in Serbia.",
+   "placement": "front"
+  },
+  {
+   "id": 303,
+   "headline": "Trump and Xi Jingping to meet again after Nvidia scandal exposes tensions",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-xi-jinping-meet-nvidia-scandal-exposes-tensions",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the planned Trump-Xi dinner, their first meeting since the Nvidia scandal.",
+   "placement": "front"
+  },
+  {
+   "id": 313,
+   "headline": "Judge blocks Trump admin from closing historic DC public golf park amid legal fight over renovation projects",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/judge-blocks-trump-admin-closing-historic-dc-public-golf-park-amid-legal-fight-renovation-projects",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the preliminary injunction keeping the public golf course open.",
+   "placement": "front"
+  },
+  {
+   "id": 314,
+   "headline": "American woman, 116, becomes world's oldest living person, credits God for longevity",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/lifestyle/american-woman-116-becomes-worlds-oldest-living-person-credits-god-longevity",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches Naomi Whitehead's new title and her statement crediting God.",
+   "placement": "brief"
+  },
+  {
+   "id": 321,
+   "headline": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Firment's win in the 5th District as Republicans head into the House minority.",
+   "placement": "front"
+  },
+  {
+   "id": 322,
+   "headline": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Miguez's win over Chauna Banks; the story cites her Instagram post invoking \"black men shackled.\"",
+   "placement": "front"
+  },
+  {
+   "id": 311,
+   "headline": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "\"Launch UFO probe\" overstates one congressman's records-preservation letters and a Canadian committee study; the \"egg-shaped objects\" and \"levitating materials\" are claims in his letter, not findings.",
+   "placement": "stretched"
+  },
+  {
+   "id": 317,
+   "headline": "White farmers score under-the-radar discrimination win that could open doors for generations: 'Final straw'",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/white-farmers-score-under-radar-discrimination-win-could-open-doors-generations-final-straw",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the settlement ending race- and sex-based preferences in two USDA programs, won by the Texas Farm Bureau and two farmers.",
+   "placement": "more:5"
+  },
+  {
+   "id": 307,
+   "headline": "Mamdani’s history of mourning inmates looms over his apology for delayed response to subway horror",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/mamdani-history-mourning-inmates-looms-apology-delayed-response-subway-horror",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the story's account of criticism of Mamdani's delayed response alongside his record on Rikers inmates.",
+   "placement": ""
+  },
+  {
+   "id": 300,
+   "headline": "Trump Drew A Red Line For Islamists Killing Christians — And They Just Crossed It",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/trump-drew-a-red-line-for-islamists-killing-christians-and-they-just-crossed-it",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the story's account of continuing attacks on Christians in Nigeria despite Trump's threats and U.S. strikes.",
+   "placement": ""
+  },
+  {
+   "id": 302,
+   "headline": "Unfair Play: Judge Sidelines Voters And Gags Lawyers In Girls’ Sports Fight",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/unfair-play-judge-sidelines-voters-and-gags-lawyers-in-girls-sports-fight",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The judge granted a preliminary injunction pausing the initiative and barred \"misgendering\" in the case. \"Sidelines voters\" and \"gags lawyers\" go beyond a temporary order and a limit on specific terms.",
+   "placement": "stretched"
+  },
+  {
+   "id": 298,
+   "headline": "How Trump Can End Europe’s Tech Shakedown Once And For All",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/how-trump-can-end-europes-tech-shakedown-once-and-for-all",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "An opinion headline that matches the argument made in the piece.",
+   "placement": ""
+  },
+  {
+   "id": 147,
+   "headline": "Thousands Rally Against Israel's Eisenkot Government — Netanyahu: ‘We've Only Just Begun’",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/12/thousands-rally-against-israels-eisenkot-government-netanyahu-weve-only-just-begun/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Tel Aviv protest and Netanyahu's \"We've only just begun\" message.",
+   "placement": "front"
+  },
+  {
+   "id": 148,
+   "headline": "JD Vance: Socialists Like Mamdani Sell Retribution",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/12/jd-vance-socialists-like-mamdani-sell-retribution/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Vance's line that socialists are \"selling retribution.\"",
+   "placement": "more:2"
+  },
+  {
+   "id": 150,
+   "headline": "NPR: Calls for Justice for Liang Can Be 'Problematic', Without Education, People Think Policing and Punishment Best Chance at Justice",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/12/npr-calls-for-justice-for-liang-can-be-problematic-without-education-people-think-policing-and-punishment-best-chance-at-justice/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The NPR host said such calls are \"not as nakedly problematic\" as other scripts but \"trickier to unpack.\" The headline drops the qualifier.",
+   "placement": "stretched"
+  },
+  {
+   "id": 152,
+   "headline": "GOP Rep. Alford: We Have 'Critically Low' Munitions Levels",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/12/gop-rep-alford-we-have-critically-low-munitions-levels/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Rep. Mark Alford's comment on C-SPAN that munitions are at \"critically low\" levels.",
+   "placement": ""
+  },
+  {
+   "id": 153,
+   "headline": "California Logs 393 Flu Deaths as CDC Still Rates Season Severity 'Low'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/health/2026/12/12/california-logs-393-flu-deaths-as-cdc-still-rates-season-severity-low/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches California's reported 393 flu deaths and the CDC's \"low\" severity rating.",
+   "placement": "more:20"
+  },
+  {
+   "id": 155,
+   "headline": "Principal Financial Tells Employers It Cannot Say When Locked 401(k) Accounts Reopen",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/tech/2026/12/12/principal-financial-tells-employers-it-cannot-say-when-locked-401k-accounts-reopen/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Principal's statement to employers that it has no date for restoring access.",
+   "placement": "more:17"
+  },
+  {
+   "id": 402,
+   "headline": "Putin praises Melania Trump’s humanitarian work, courts US first lady to ‘come to Russia’",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/13/us-news/putin-praises-melania-trumps-humanitarian-work/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Putin's remarks praising Melania Trump and his joking invitation.",
+   "placement": ""
+  },
+  {
+   "id": 404,
+   "headline": "Virginia Giuffre describes performing sex act on ex-Prince Andrew in Epstein’s NYC ‘dungeon’: tapes",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/13/us-news/virginia-giuffre-describes-performing-sex-act-on-ex-prince-andrew-in-epsteins-nyc-dungeon/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the newly surfaced tapes in which Giuffre describes the encounter; Andrew has denied her claims.",
+   "placement": ""
+  },
+  {
+   "id": 405,
+   "headline": "Princess Aiko fans take to streets in fury over law blocking her from becoming Japan’s empress",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/13/world-news/princess-aiko-fans-take-to-streets-in-japan-over-law-blocking-her-from-becoming-empress/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the protests by Princess Aiko's supporters over the succession law.",
+   "placement": "more:8"
+  },
+  {
+   "id": 406,
+   "headline": "Serbia still investigating cause of blasts at factory explosive plant that killed 11, injured 1,700",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/13/world-news/serbia-investigating-cause-of-explosives-factory-blast-that-killed-11-injured-1700/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the ongoing investigation; the toll cited was current when published.",
+   "placement": "front"
+  },
+  {
+   "id": 407,
+   "headline": "Super El Niño’s expected collapse could open door to more active 2027 Atlantic hurricane season",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/13/us-news/super-el-ninos-expected-collapse-could-open-door-to-more-active-2027-atlantic-hurricane-season/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches forecasters' view that a fading El Niño could favor a busier 2027 hurricane season; the headline says \"could.\"",
+   "placement": "more:22"
+  },
+  {
+   "id": 412,
+   "headline": "Airline passengers ship luggage to their destinations to dodge soaring baggage fees",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/13/lifestyle/airline-passengers-ship-luggage-to-their-destinations-to-dodge-soaring-baggage-fees/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the trend of travelers shipping bags to avoid airline fees.",
+   "placement": ""
+  },
+  {
+   "id": 413,
+   "headline": "Judge blocks Trump’s DC golf course redo in latest setback for president’s Washington revamp",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/13/us-news/federal-judge-blocks-trump-washington-dc-golf-course-renovation/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the injunction blocking the golf course overhaul.",
+   "placement": "front"
+  },
+  {
+   "id": 241,
+   "headline": "Serbia says probe into deadly blast will have 'no exceptions' as Russian ally refuses to rule out sabotage after 13 died and 1770 were injured including 20 Chinese workers",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16365903/Serbia-deadly-blast-Russian-ally-sabotage-Chinese.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the defense minister's refusal to rule out sabotage, the vow of \"no exceptions\" and the casualty figures.",
+   "placement": "front"
+  },
+  {
+   "id": 238,
+   "headline": "Trump tells Zelensky to meet Putin in Moscow as he angrily rejects plea to invite Ukrainian leader to G20 summit",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16365893/Trump-tells-Zelensky-Moscow-meet-Putin.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Trump publicly called the call \"a very good tone\" and urged a deal; the Moscow advice comes from a Financial Times report. Nothing in the story shows him \"angrily\" rejecting a plea to invite Zelensky.",
+   "placement": "stretched"
+  },
+  {
+   "id": 229,
+   "headline": "Israel protests descend into chaos: Netanyahu urges supporters to 'rise up and make voices heard' after election defeat as more than 30 arrested and thousands march through streets",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16366027/Israel-protests-arrested-march-streets-Netanyahu-election.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches Netanyahu's call to protest, the 30-plus arrests and the marches; \"chaos\" is the outlet's word for clashes, fires and a blocked highway.",
+   "placement": "front"
+  },
+  {
+   "id": 269,
+   "headline": "Warning that thousands of Social Security payments could be held up as cyberattacks force officials to take systems offline",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16365541/Social-security-payments-held-cyberattacks.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story is about the Social Security Administration cutting data links to state unemployment systems, which could slow jobless claims. It does not report Social Security payments being held up.",
+   "placement": "stretched"
+  },
+  {
+   "id": 285,
+   "headline": "Cause of NYC sightseeing helicopter crash that killed 6 revealed as investigators confirm how a common bird brought down the whole aircraft",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16362763/NYC-sightseeing-helicopter-crash-caused-revealed.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the NTSB's final report finding that bird strikes brought down the helicopter.",
+   "placement": "more:6"
+  },
+  {
+   "id": 286,
+   "headline": "Trump calls 12-year-old 'sick and demented' after the juvenile murder suspect's dark past was revealed",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16364723/new-york-city-subway-attack-kid-knife-suspects.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's Truth Social post using the words \"sick and demented.\"",
+   "placement": ""
+  },
+  {
+   "id": 292,
+   "headline": "Sick fundraiser for Milwaukee mosque shooter shut down as its far-right organizer praises attack as 'patriotic stand' against 'invasion'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16364551/milwaukee-mosque-shooter-jake-lang-fundraiser.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the shutdown of the fundraiser and its organizer's praise for the attack.",
+   "placement": "more:0"
+  },
+  {
+   "id": 257,
+   "headline": "Chicago moves to strip iconic park of its name after 145 years in woke Obama-linked plan that would honor a very different Jackson",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16365691/Chicago-Jackson-park-change-woke-Obama-plan.html",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "The proposal would rename Jackson Park for the Rev. Jesse Jackson, and the story itself says the name on the signs \"may barely change.\" \"Strip of its name\" and \"woke\" invite outrage the facts do not support.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 244,
+   "headline": "Survival of the richest: How the world's billionaires are building nuclear-proof bunkers and buying up swathes of land in safe havens such as New Zealand",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16364887/Survival-richest-worlds-billionaires-building-nuclear-proof-bunkers-buying-swathes-land-safe-havens-New-Zealand.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches a feature on billionaires buying bunkers and land in places like New Zealand.",
+   "placement": ""
+  },
+  {
+   "id": 182,
+   "headline": "Trump, 80, Fuels Fresh Health Concerns With Peculiar Walk",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/donald-trump-80-fuels-fresh-health-concerns-with-peculiar-walking-habit",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story describes video of Trump tapping his leg while walking. It cites no doctors or new health information behind the \"fresh health concerns.\"",
+   "placement": "stretched"
+  },
+  {
+   "id": 183,
+   "headline": "Trump Goon’s Meltdown in Meeting With World Leader Leaked",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-goon-howard-lutnicks-meltdown-in-meeting-with-world-leader-mark-carney-leaked",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Withholds the names (Commerce Secretary Howard Lutnick and Canada's Mark Carney) and calls a cabinet member a \"goon.\" The account comes from a Globe and Mail report citing industry sources.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 185,
+   "headline": "Swastika-Toting Killer Dedicated Mosque Attack to Political Pundit",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/swastika-toting-killer-dedicated-mosque-attack-to-political-pundit-piers-morgan",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches police statements that the suspect cited a TV pundit as inspiration and the swastika on his gear.",
+   "placement": "more:1"
+  },
+  {
+   "id": 181,
+   "headline": "Longtime Trump Nemesis Returns to U.S. With Defiant Message",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/obsessed/longtime-donald-trump-nemesis-rosie-odonnell-returns-to-us-with-defiant-message",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Withholds who returned (Rosie O'Donnell) to draw clicks; the \"defiant message\" was a TikTok saying she is back in New York and staying.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 176,
+   "headline": "Trump Takes Natalie for Make-a-Wish Kid-Style Plane Ride",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/donald-trump-takes-natalie-harp-for-make-a-wish-kid-style-plane-ride",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story reports that aide Natalie Harp was among the group aboard the new Air Force One. The \"Make-a-Wish kid\" framing is mockery the story does not support.",
+   "placement": "stretched"
+  },
+  {
+   "id": 180,
+   "headline": "Pentagon Pete’s Daddy Takes Petty Swipe at Son’s Nemesis",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/pete-hegseths-father-takes-petty-swipe-at-sons-nemesis-sen-mark-kelly",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Brian Hegseth's post aimed at Sen. Mark Kelly; \"petty\" is the outlet's opinion.",
+   "placement": ""
+  },
+  {
+   "id": 527,
+   "headline": "Trump says Putin will join G20 via Zoom",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's statement that Putin will join by Zoom.",
+   "placement": "front"
+  },
+  {
+   "id": 529,
+   "headline": "Republican wins Louisiana runoff for Letlow seat",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the projected Firment win for Letlow's seat.",
+   "placement": "front"
+  },
+  {
+   "id": 530,
+   "headline": "Republican wins Fields’s redistricted House seat in Louisiana",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the projected Miguez win in the redrawn 6th District.",
+   "placement": "front"
+  },
+  {
+   "id": 533,
+   "headline": "Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Vance's speech declaring the end of globalism and comparing Trump to Reagan.",
+   "placement": "more:2"
+  },
+  {
+   "id": 536,
+   "headline": "Bill Gates predicts ‘heightened level’ of cyberattacks within the next year",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Gates's prediction to CNBC of heightened cyberattacks in the next year.",
+   "placement": "more:18"
+  },
+  {
+   "id": 540,
+   "headline": "Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's thanks to Xi for helping Liang's family travel.",
+   "placement": "front"
+  },
+  {
+   "id": 526,
+   "headline": "Democrats push Jon Ossoff toward a 2028 presidential run",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Democrats urging Sen. Jon Ossoff to run in 2028.",
+   "placement": "more:4"
+  },
+  {
+   "id": 414,
+   "headline": "Inside Democrats’ race to go viral in 2028",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the story on 2028 Democratic hopefuls building digital operations.",
+   "placement": "more:4"
+  },
+  {
+   "id": 127,
+   "headline": "This Christmas, AI could spoil Santa's magic",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the story on chatbots answering kids' questions about Santa; the headline says \"could.\"",
+   "placement": ""
+  },
+  {
+   "id": 558,
+   "headline": "Serbia begins 3 days of mourning as investigators probe deadly factory blasts",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/serbias-top-security-officials-meet-094830944.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the national mourning and the investigation into the cause.",
+   "placement": "front"
+  },
+  {
+   "id": 559,
+   "headline": "Thousands rally against Israel's new government after Netanyahu's call to protest",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/netanyahu-says-weve-only-just-113644575.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the Reuters report of thousands protesting at Netanyahu's urging.",
+   "placement": "front"
+  },
+  {
+   "id": 560,
+   "headline": "NYC helicopter crash exposes safety gaps investigators flagged 15 years ago",
+   "outlet": "Yahoo News",
+   "url": "https://nypost.com/2026/12/13/us-news/deadly-nyc-helicopter-tour-crash-into-hudson-river-caused-by-bird-strike-ntsb-report/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches the NTSB's finding that the FAA still lacks bird-strike standards it recommended 15 years ago.",
+   "placement": "more:6"
+  },
+  {
+   "id": 561,
+   "headline": "Nvidia and trade issues overshadow Trump's upcoming dinner with Xi",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-xi-prepare-meet-again-050620786.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches the AP report that Nvidia and trade disputes hang over the Trump-Xi dinner.",
+   "placement": "front"
+  },
+  {
+   "id": 171,
+   "headline": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches investors' questions ahead of BP's strategy day about its Iran-war windfall.",
+   "placement": "more:19"
+  },
+  {
+   "id": 172,
+   "headline": "Auto industry slump gives booming defense sector a hiring boost",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches the RENK CEO's comment that auto layoffs are easing defense hiring.",
+   "placement": ""
+  },
+  {
+   "id": 173,
+   "headline": "Trump signs funding bill to avoid government shutdown",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches Trump's signing of the stopgap Saturday.",
+   "placement": "brief"
+  },
+  {
+   "id": 342,
+   "headline": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "An advice-column headline that matches the reader's question.",
+   "placement": ""
+  },
+  {
+   "id": 126,
+   "headline": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the story on surveillance efforts to predict El Niño-driven outbreaks.",
+   "placement": "more:22"
+  },
+  {
+   "id": 524,
+   "headline": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches Pioneer Works's apology for hosting the Palantir party.",
+   "placement": ""
+  },
+  {
+   "id": 514,
+   "headline": "Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches trial results suggesting fecal microbiota capsules may lower complication risk; the headline says \"may.\"",
+   "placement": "more:21"
+  },
+  {
+   "id": 515,
+   "headline": "At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches STAT's ASH roundup on Beam's sickle cell candidate and myeloma advances.",
+   "placement": ""
+  },
+  {
+   "id": 516,
+   "headline": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches research using fossilized vomit to study plesiosaur behavior.",
+   "placement": ""
+  },
+  {
+   "id": 517,
+   "headline": "Creatine may help build muscle and strength even without exercise",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches the Texas A&M study finding gains in adults 45-65 without structured exercise; the headline says \"may.\"",
+   "placement": "more:23"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Far-Right Activist Jake Lang Detained After Protest Near Milwaukee Mosque",
+   "body": "Police said six people were detained after a pickup truck fled a protest near the Islamic center where a gunman killed a volunteer guard on Friday; an officer was struck as it fled. Lang was among those detained, the Daily Mail and Reuters reported. A fundraiser Lang started for the gunman's family was shut down.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/us/right-wing-firebrand-lang-detained-after-fleeing-riot-site-deadly-shooting-2026-12-13/"
+    },
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16364551/milwaukee-mosque-shooter-jake-lang-fundraiser.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Mosque Leaders Praise Slain Volunteer Guard; Mosques Nationwide Weigh Security",
+   "body": "Leaders of the Milwaukee Islamic Dawah Center said 21-year-old Dawud \"David\" Alston saved lives by rushing toward the gunman, and called for the attack to be treated as terrorism, the AP reported. The New York Times reported that mosques across the country are weighing costly security or relying on volunteer guards.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/mosque-milwaukee-gunman-attack-killing-cair-3eafc6c93d83aa463b01d92f7d2e2edf"
+    },
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Vance Tells Business Leaders the 'Era of Globalism Is Over'",
+   "body": "Speaking at a G20 business roundtable in Doral, Vice President JD Vance urged business leaders to do more to uplift working-class people and compared Trump's economic approach to Ronald Reagan's, NBC News and The Hill reported. He warned that socialists are \"selling retribution.\"",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/"
+    },
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/12/jd-vance-socialists-like-mamdani-sell-retribution/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "A Breakdown of the 49 House Seats Democrats Flipped",
+   "body": "CBS News broke down the seats Democrats flipped on Nov. 3, from Northeastern suburbs to South Texas, and separately examined how Republicans lost many of the districts they had redrawn mid-decade.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/dummymander-republican-redistricting-congress-trump/"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Democrats Urge Ossoff Toward 2028 as Hopefuls Build Digital Teams",
+   "body": "A growing number of Democrats are pressing Sen. Jon Ossoff of Georgia to run for president after his reelection, The Hill reported, while Politico reported that 2028 hopefuls are building up their digital operations.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/"
+    },
+    {
+     "label": "Politico",
+     "url": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Texas Farmers' Settlement Ends Race-Based Preferences in Two USDA Programs",
+   "body": "The Texas Farm Bureau and two farmers reached a settlement that ends preferences based on race or sex in two congressionally mandated USDA assistance programs, Fox News reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/white-farmers-score-under-radar-discrimination-win-could-open-doors-generations-final-straw"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "NTSB: Bird Strikes Brought Down Hudson River Sightseeing Helicopter",
+   "body": "In its final report on the April 2025 crash that killed six, the NTSB said the helicopter hit at least four birds, and that the FAA should adopt the tougher bird-strike standards the safety board recommended 15 years ago, the AP reported.",
+   "sources": [
+    {
+     "label": "AP (via Yahoo News)",
+     "url": "https://nypost.com/2026/12/13/us-news/deadly-nyc-helicopter-tour-crash-into-hudson-river-caused-by-bird-strike-ntsb-report/"
+    },
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16362763/NYC-sightseeing-helicopter-crash-caused-revealed.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S. Politics & Law",
+   "headline": "Family of Skier Killed in Sierra Nevada Avalanche Sues Guides",
+   "body": "The family of one of nine backcountry skiers killed in a February avalanche sued Blackbird Mountain Guides, alleging the guides ignored signs of unsafe conditions, ABC News reported.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/family-backcountry-skier-killed-california-avalanche-files-lawsuit-138881305"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Japanese Princess's Fans Protest a Law Barring Her From the Throne",
+   "body": "Supporters of Princess Aiko, the emperor's only child, have marched in Tokyo and gathered more than 120,000 petition signatures after Prime Minister Sanae Takaichi pushed through rules keeping succession male-only, the AP reported.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/japan-monarchy-emperor-aiko-takaichi-politics-right-wing-e02aef112dd236c4657c0aee72beb908"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "How Ukraine Seized a Russian Research Vessel in the Arctic",
+   "body": "The New York Times reported on how Ukrainians took the Russian research ship Professor Molchanov, describing it as a way to recoup a small part of what Russia has taken from Ukraine.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Hezbollah Supporters Protest for a 12th Straight Day in Lebanon",
+   "body": "The protests, which have included clashes with security forces, began after the government referred a truck explosives case to a special criminal court, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Doctors in Gaza Deliver Baby After Parents Killed in Airstrike",
+   "body": "Doctors at a Gaza hospital delivered a baby by emergency caesarean overnight after his parents were killed in an Israeli airstrike, Sky News reported.",
+   "sources": [
+    {
+     "label": "Sky News",
+     "url": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "French Greens Back Mélenchon for 2027",
+   "body": "Members of France's Green Party voted to support far-left leader Jean-Luc Mélenchon's 2027 presidential candidacy, and Greens leader Marine Tondelier withdrew from the race, France 24 reported.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Nations Build New Spy Agencies Amid Russia Fears and Doubts About U.S.",
+   "body": "Sweden, Canada and Japan are among countries creating intelligence agencies, and others such as Germany are adding capabilities, The Washington Post reported.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/13/spying-is-growth-industry-nations-face-threats-russia-doubts-about-us/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Xi's Purge of Shanghai Party Boss Tied to Clashes Over AI Policy",
+   "body": "Investigators looking into Shanghai's former party chief have questioned executives at AI companies, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Palace Passed On 2019 Warning About Andrew's Bankers' North Korea Links",
+   "body": "Buckingham Palace privately alerted a European prime minister after learning that bankers close to Andrew Mountbatten-Windsor had traveled to North Korea, according to emails seen by the BBC.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "AstraZeneca Nears $10 Billion Deal for Obesity Drugmaker Rhythm, FT Reports",
+   "body": "AstraZeneca is close to buying Rhythm Pharmaceuticals for about $10 billion, Reuters reported, citing the Financial Times.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/legal/transactional/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-10-billion-ft-reports-2026-12-13/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Principal Can't Say When Locked 401(k) Accounts Will Reopen",
+   "body": "Principal Financial told employers it has no date for restoring customers' online access to retirement accounts and is running security checks before systems come back, Breitbart reported.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/tech/2026/12/12/principal-financial-tells-employers-it-cannot-say-when-locked-401k-accounts-reopen/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Bill Gates Predicts a 'Heightened Level' of Cyberattacks",
+   "body": "Gates told CNBC that AI-fueled cyberattacks could come weekly within the next year in a \"nightmare scenario,\" The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "BP Investors Await Plans for Its Iran-War Windfall",
+   "body": "BP lays out its longer-term strategy in New York on Tuesday, CEO Meg O'Neill's first major chance to explain what it will do with this year's windfall, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "California Records 393 Flu Deaths as CDC Rates Season 'Low'",
+   "body": "California has recorded 393 flu deaths and more than 15,300 hospitalizations this season, even as federal trackers rate severity as low, Breitbart reported, citing state data.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/health/2026/12/12/california-logs-393-flu-deaths-as-cdc-still-rates-season-severity-low/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Fecal Microbiota Capsules May Cut Complications in Blood Cancer Care",
+   "body": "A Fred Hutch trial tested whether fecal microbiota capsules could help prevent severe graft-versus-host disease, STAT reported from the ASH meeting.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Fading El Niño Could Mean a Busier 2027 Hurricane Season",
+   "body": "Forecasters expect the strong El Niño to weaken before the 2027 Atlantic season, which could remove a major obstacle to storm formation, the New York Post reported; Ars Technica examined how El Niño can also trigger disease outbreaks.",
+   "sources": [
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/13/us-news/super-el-ninos-expected-collapse-could-open-door-to-more-active-2027-atlantic-hurricane-season/"
+    },
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Creatine May Build Strength in Middle-Aged Adults Even Without Exercise",
+   "body": "A 12-week Texas A&M study of adults 45 to 65 found creatine helped them gain lean tissue and strength without a structured workout routine, Science Daily reported.",
+   "sources": [
+    {
+     "label": "Science Daily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 238,
+   "supports": "Trump publicly called the call \"a very good tone\" and urged a deal; the Moscow advice comes from a Financial Times report. Nothing in the story shows him \"angrily\" rejecting a plea to invite Zelensky."
+  },
+  {
+   "id": 269,
+   "supports": "The story is about the Social Security Administration cutting data links to state unemployment systems, which could slow jobless claims. It does not report Social Security payments being held up."
+  },
+  {
+   "id": 311,
+   "supports": "\"Launch UFO probe\" overstates one congressman's records-preservation letters and a Canadian committee study; the \"egg-shaped objects\" and \"levitating materials\" are claims in his letter, not findings."
+  },
+  {
+   "id": 302,
+   "supports": "The judge granted a preliminary injunction pausing the initiative and barred \"misgendering\" in the case. \"Sidelines voters\" and \"gags lawyers\" go beyond a temporary order and a limit on specific terms."
+  },
+  {
+   "id": 150,
+   "supports": "The NPR host said such calls are \"not as nakedly problematic\" as other scripts but \"trickier to unpack.\" The headline drops the qualifier."
+  },
+  {
+   "id": 182,
+   "supports": "The story describes video of Trump tapping his leg while walking. It cites no doctors or new health information behind the \"fresh health concerns.\""
+  },
+  {
+   "id": 176,
+   "supports": "The story reports that aide Natalie Harp was among the group aboard the new Air Force One. The \"Make-a-Wish kid\" framing is mockery the story does not support."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 183,
+   "actual": "Withholds the names (Commerce Secretary Howard Lutnick and Canada's Mark Carney) and calls a cabinet member a \"goon.\" The account comes from a Globe and Mail report citing industry sources."
+  },
+  {
+   "id": 181,
+   "actual": "Withholds who returned (Rosie O'Donnell) to draw clicks; the \"defiant message\" was a TikTok saying she is back in New York and staying."
+  },
+  {
+   "id": 257,
+   "actual": "The proposal would rename Jackson Park for the Rev. Jesse Jackson, and the story itself says the name on the signs \"may barely change.\" \"Strip of its name\" and \"woke\" invite outrage the facts do not support."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Serbia",
+   "headline": "Serbia Mourns as Death Toll From Explosives Factory Blasts Rises to 13",
+   "dek": "More than 1,700 were hurt and the entire town of Baric was evacuated; officials have not ruled out sabotage as they search for a cause",
+   "body": [
+    "Rescuers recovered two more bodies on Sunday from houses near the Prva Iskra explosives plant in Baric, raising the confirmed death toll from Saturday's blasts to 13, the AP, Reuters and Al Jazeera reported. More than 1,700 people were injured; Al Jazeera put the figure at at least 1,772. Serbia began three days of national mourning on Sunday, NBC News reported. The plant, about 18 miles from Belgrade, made TNT and other high explosives, according to the AP.",
+    "The first blast struck around 3:40 a.m. Saturday and was followed by several smaller explosions; a local seismology institute recorded a 2.8 magnitude tremor, CBS News reported. About 6,000 residents of Baric, the entire town, were evacuated, and Luka Causic, head of Serbia's emergency sector, said life will no longer be possible there because most of the houses were wiped out, the AP reported. Caretaker Health Minister Zlatibor Loncar said patients arrived at hospitals every 26 seconds on Saturday.",
+    "The cause is not known. Acting President Aleksandar Cupic urged people to avoid speculation and convened the National Security Council on Sunday, Al Jazeera reported. Caretaker Defense Minister Bratislav Gasic said sabotage has not been ruled out as organized-crime prosecutors investigate, and said \"the responsibility of every individual must be established, without exception,\" NBC News reported. The AP noted that Russia has criticized Serbia, its traditional ally, after Serbian-made ammunition ended up in Ukraine's hands, and The Wall Street Journal reported that the factory has contributed to Ukraine's arsenal."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16365903/Serbia-deadly-blast-Russian-ally-sabotage-Chinese.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Midterms",
+   "headline": "Republicans Win Both Louisiana House Runoffs as the 2026 Midterms Come to a Close",
+   "dek": "Gabe Firment and Blake Miguez take the last two seats; Democrats will hold the House 260-175 when the new Congress meets in January",
+   "body": [
+    "Republicans won the final two House contests of the 2026 midterms on Saturday, taking both Louisiana runoffs, the AP, CBS News and Reuters reported. State Rep. Gabe Firment defeated Democratic state Rep. Pat Moore in the 5th District, succeeding Rep. Julia Letlow, a Republican who was elected to the Senate. State Sen. Blake Miguez defeated Democrat Chauna Banks in the 6th District, replacing Rep. Cleo Fields, a Black Democrat who chose to retire after his majority-Black district was redrawn to favor Republicans, CBS News reported.",
+    "The results give Republicans a net gain of one seat in Louisiana after the GOP redrew the state's map in May, a move enabled by an April Supreme Court ruling that weakened a key part of the Voting Rights Act, CBS News reported. Democrats will enter the new Congress with 260 seats to 175 for Republicans; the BBC reported that it is the largest House majority since 1992 and that Democrats will also control the Senate, 56-44. President Trump, who endorsed both Republicans, congratulated them on Truth Social: \"So proud of them — They will be fantastic new Members of Congress!\""
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/louisiana-runoffs-settle-final-balance-us-house-2026-12-12/"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "G20",
+   "headline": "Trump Hosts the G20 at His Doral Resort With Putin Joining by Zoom, Zelenskyy Left Out and a Dinner With Xi Ahead",
+   "dek": "Trump says he told Zelenskyy to \"get the deal done\"; the White House expects no announcements from Tuesday's dinner with Xi",
+   "body": [
+    "World leaders gather Monday and Tuesday for the Group of 20 summit that President Trump is hosting at his Trump National Doral Miami golf resort, Al Jazeera reported. Trump told reporters Saturday that Russian President Vladimir Putin \"will be going through Zoom,\" while Foreign Minister Sergei Lavrov leads Russia's delegation in person; Moscow had not immediately confirmed Putin's participation. No Ukrainian officials are expected to attend, Reuters reported. \"See, there's a difference: Russia's a member of the G20, Zelenskiy's not,\" Trump said.",
+    "Trump said his call with Ukrainian President Volodymyr Zelenskyy on Friday had \"a very good tone\" and that he told him, \"You gotta get the deal done,\" Reuters reported. Zelenskyy wrote that they spoke for 50 minutes, that he had accepted the holiday ceasefires Trump proposed and that the war's largest prisoner exchange is being prepared. The Financial Times, as cited by Reuters, reported that the call was contentious and that Trump urged Zelenskyy to go to Moscow for direct talks. Zelenskyy told Sky News that leaving Ukraine out means it \"is not in the centre of their agenda.\"",
+    "Trump and Chinese President Xi Jinping will hold a dinner on Tuesday after the summit, their fourth face-to-face meeting in less than seven months, the AP reported. A U.S.-China trade truce expires Jan. 10, and tensions over alleged Chinese espionage involving Nvidia hang over the talks; the White House said no major announcements are expected. The New York Times reported that Trump is expected to press Xi on detained U.S. scholars. U.S. officials said Trump would sign a trade agreement with Vietnam on Monday, Reuters reported."
+   ],
+   "sources": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/trump-urges-zelenskiy-go-moscow-peace-negotiations-ft-reports-2026-12-12/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/weakened-trump-goes-g20-florida-search-win-2026-12-13/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/"
+    ],
+    [
+     "France24",
+     "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-xi-jinping-meet-nvidia-scandal-exposes-tensions"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Israel",
+   "headline": "Thousands Protest Israel's New Eisenkot Government at Netanyahu's Urging; Dozens Arrested",
+   "dek": "Police used water cannon as protesters blocked a Tel Aviv highway, while a rally nearby backed the new prime minister",
+   "body": [
+    "Thousands of right-wing demonstrators rallied in Tel Aviv on Saturday night against Prime Minister Gadi Eisenkot's new government after former Prime Minister Benjamin Netanyahu urged protests, Reuters reported. Dozens were arrested as they blocked a highway overnight, and police, some on horseback, used water cannon to disperse crowds. The New York Times reported that protesters clashed with police and shouted anti-Arab slogans. The Daily Mail reported that police released 30 of those arrested under restrictive conditions on Sunday.",
+    "\"We've only just begun,\" Netanyahu wrote on Telegram. In a video played at the rally he accused Eisenkot of breaking promises not to cooperate with Arab-led parties, on which Eisenkot's minority government relies for support or tolerance in parliament, Reuters reported; his critics say that rhetoric stokes racism. Nearby, a rally organized by families of victims of the Oct. 7 attack backed the new government, The Washington Post reported, and NPR described the pro-government gathering as the larger of the two."
+   ],
+   "sources": [
+    [
+     "Reuters (via Yahoo News)",
+     "https://www.yahoo.com/news/articles/netanyahu-says-weve-only-just-113644575.html"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/12/thousands-rally-against-israels-eisenkot-government-netanyahu-weve-only-just-begun/"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16366027/Israel-protests-arrested-march-streets-Netanyahu-election.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Washington",
+   "headline": "Judge Blocks Trump's Plan to Close and Rebuild a Historic D.C. Public Golf Course",
+   "dek": "A preliminary injunction keeps East Potomac Golf Course and the surrounding park open while the lawsuit proceeds",
+   "body": [
+    "U.S. District Judge Ana Reyes on Saturday ordered the government to keep East Potomac Golf Course \"open and accessible to the public\" while a lawsuit plays out, blocking President Trump's plan to close it and build a championship-style course, the AP, CBS News and NBC News reported. The suit was brought by the DC Preservation League and two local golfers. Trump had announced in October that the course and East Potomac Park would close Nov. 15, CBS News reported, and testimony at a recent hearing indicated the park would be closed for 51 months, according to the AP.",
+    "The administration argued the site had to close for safety reasons, citing flooding from a deteriorating seawall, NBC News reported; the order makes an exception for the seawall area, where repairs are needed. \"How the Government keeps the Course open is for NPS, not the Court,\" Reyes wrote. \"A golfer who wants to tee up should find the Course open and operational, just as before the challenged closure decision.\" The AP called the ruling the latest setback for Trump's plans to remake the capital."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/litigation/judge-deals-blow-trumps-washington-golf-course-project-2026-12-13/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/judge-blocks-trump-admin-closing-historic-dc-public-golf-park-amid-legal-fight-renovation-projects"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/13/us-news/federal-judge-blocks-trump-washington-dc-golf-course-renovation/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Trade",
+   "headline": "Canada and India Conclude a Free Trade Deal Covering More Than 95% of Their Trade",
+   "dek": "Carney and Modi, both looking to rely less on the U.S., announced the pact in Ottawa two years after expelling each other's diplomats",
+   "body": [
+    "Canada and India on Saturday concluded negotiations on a comprehensive trade agreement that would reduce or eliminate tariffs on more than 95% of trade between them, Prime Ministers Mark Carney and Narendra Modi announced in Ottawa, the AP, CBS News and Reuters reported. The two countries aim to sign the deal next year; it still faces a legal review and debate in Canada's Parliament, Reuters reported. The pact comes two years after the countries expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
+    "Canada's trade minister, Maninder Sidhu, told Reuters that India agreed to tariff-free quotas for Canadian pulse crops such as lentils and yellow peas, and that tariffs on aerospace exports were eliminated; the deal also includes Canadian pension fund investments in India. India said it protects its dairy and farm sectors. Both leaders are trying to diversify away from the U.S. after President Trump's tariffs, Reuters reported. Modi praised Carney's Davos speech, saying the world needs \"not new blocs, but new partnerships.\""
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "New York",
+   "headline": "Rallies Across the U.S. Honor Jacky Liang as His Family Arrives From China for His Funeral",
+   "dek": "The slain chef's relatives called for unity; Trump approved their visas at Mayor Mamdani's request",
+   "body": [
+    "Rallies and vigils were held across the U.S. on Saturday, declared \"National Jacky Liang Day,\" to honor Jie Cai \"Jacky\" Liang, the Chinese immigrant chef who died after being beaten at a Brooklyn subway station last month, The Washington Post and the BBC reported. The Post said events were also held in Europe and Asia. At a Brooklyn vigil, Liang's family called for unity; his cousin Jiming Wu said, \"When all the chopsticks, 20 chopsticks, stick together, it's hard to break it,\" according to the BBC.",
+    "Members of Liang's family arrived in New York from China after President Trump approved a request for their visas from Mayor Zohran Mamdani, NBC News reported, and Trump thanked Chinese President Xi Jinping for helping, The Hill reported. The funeral is set for Friday. Three minors have been charged in the attack; prosecutors are not pursuing hate-crime charges, and critics, including Trump, say the possible punishment for the youngest is too light, the BBC reported."
+   ],
+   "sources": [
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Vatican",
+   "headline": "Pope Leo XIV Names His First Cardinals, Including New York's Archbishop",
+   "dek": "The seven new cardinals will be created on Feb. 22, more than a year and a half after Leo's election",
+   "body": [
+    "Pope Leo XIV on Sunday announced his first new cardinals, seven churchmen who will join the body that will one day elect his successor, the AP and Reuters reported. They include New York Archbishop Ronald Hicks, who like Leo was born in Chicago's south suburbs; Paris Archbishop Laurent Ulrich; and Archbishop Filippo Iannone, Leo's replacement at the Vatican's bishops office. Leo will create them at a consistory on Feb. 22, at the start of a Feb. 22-25 meeting of the world's cardinals in Rome.",
+    "Leo, 71, was elected on May 8, 2025, and surprised many Vatican watchers by waiting more than a year to name cardinals, the AP reported. In that time several cardinals have turned 80 and lost their vote in a future conclave."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/vatican-pope-leo-xiv-new-cardinals-ec51a3d2f8da7bee630fb37b912b1a39"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/pope-leo-appoint-seven-new-cardinals-february-including-new-york-archbishop-2026-12-13/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Naomi Whitehead of Greenville, Pennsylvania, 116, has been confirmed as the world's oldest person by LongeviQuest after the death of Britain's Ethel Caterham at 117. She is the first American to hold the title in more than a decade.",
+   "label": "NPR",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116"
+  },
+  {
+   "text": "Haiti evacuated thousands of people by boat on Saturday from Carrefour, a city of about 500,000 next to Port-au-Prince, where Salvadoran troops and Haitian forces are battling gangs.",
+   "label": "AP",
+   "url": "https://apnews.com/article/haiti-security-evacuation-carrefour-fb94f250eb33c06bffce2424f96b8e18"
+  },
+  {
+   "text": "Nigerian opposition presidential candidate Atiku Abubakar survived what his party called an assassination attempt when armed men fired on his convoy in Port Harcourt on Saturday.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
+  },
+  {
+   "text": "Yemen's Houthis said they carried out several strikes on Saudi Arabia on Saturday, targeting Riyadh, the port of Jeddah and a pipeline. Yemeni authorities reported four deaths in a Houthi attack on coast guards in Aden.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+  },
+  {
+   "text": "Iran's supreme leader, Mojtaba Khamenei, rejected calls from some clerics and supporters to act as a marja, a top authority in Shia Islam, state media reported. He has not appeared in public since his appointment.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority"
+  },
+  {
+   "text": "President Trump signed the stopgap spending bill on Saturday, averting a shutdown. It funds most agencies through March 19 and gives full-year funding to the legislative branch, military construction and Veterans Affairs.",
+   "label": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+  }
+ ]
+}
