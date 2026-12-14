@@ -1,0 +1,2147 @@
+{
+ "date": "2026-12-14",
+ "slug": "2026-12-14-morning",
+ "seq": 0,
+ "label": "Monday, December 14, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 8:05 AM ET",
+ "pull": {
+  "headlines_pulled": 621,
+  "feeds_ok": 41,
+  "outlets": 27,
+  "window": "published since 6:30 p.m. ET on Sunday, Dec. 13",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "This edition rates a sample of 143 headlines, balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above about 8% of the sample.",
+  "sampling_long": "Headlines published since 6:30 p.m. Eastern on Sunday, after the previous edition, were collected from 42 RSS feeds. The Guardian's feed returned an error, Deutsche Welle's items could not be dated, and the Daily Wire, TechCrunch and Science Daily feeds had nothing new in the window. That left 621 headlines from 27 outlets, many of them sports results, topic pages and British and Australian local stories, which are excluded. The sample was cut to 143 rated headlines, chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Breitbart, New York Post), tabloid-style outlets (Daily Mail, The Daily Beast), aggregators (Yahoo News), The Hill, Politico, Axios, and business, tech and health outlets (CNBC, MarketWatch, The Verge, Ars Technica, STAT). Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's own published summary and on other outlets' reporting of the same story. No single outlet makes up more than about 8% of the sample (the largest share is 7.0%, held by AP and Reuters). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above about 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 7,
+   "headline": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/los-angeles-nithya-raman-socialist-mayor-325dce3273208b3eb6320822950808d8",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Raman was sworn in Sunday as Los Angeles' 44th mayor and the city's first democratic socialist mayor.",
+   "placement": ""
+  },
+  {
+   "id": 8,
+   "headline": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/yemen-saudi-iran-houthis-economy-attacks-be2cb778c44a74cd82f2d111e61c953c",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The crown prince is skipping the Miami summit as Houthi attacks, including a strike on a Riyadh skyscraper, weigh on the Saudi economy.",
+   "placement": "front"
+  },
+  {
+   "id": 9,
+   "headline": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Eisenkot's Cabinet unanimously approved a state commission of inquiry into the Oct. 7, 2023, security failures.",
+   "placement": "front"
+  },
+  {
+   "id": 10,
+   "headline": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-hanoi-vietnam-tower-1111155cdc3fc03ac0f65692c1612b12",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Documents reviewed by the AP show Hanoi approved plans for the $920 million tower after an unusually swift review.",
+   "placement": "front"
+  },
+  {
+   "id": 11,
+   "headline": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The summit includes a leaders' dinner at Mar-a-Lago, while Saudi Crown Prince Mohammed bin Salman skips it, Putin joins by video and South Africa was barred.",
+   "placement": "front"
+  },
+  {
+   "id": 12,
+   "headline": "Man killed and suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/bloomington-indiana-active-shooter-mall-37d52d737f3b52ede38c9a0b17575ca2",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A man was killed at College Mall in Bloomington, the suspect fled and nearby Indiana University went into lockdown.",
+   "placement": "brief"
+  },
+  {
+   "id": 16,
+   "headline": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: State media said the quake in Gansu killed at least 62 people as rescuers searched in below-freezing temperatures.",
+   "placement": "front"
+  },
+  {
+   "id": 21,
+   "headline": "Iran claims drone attack on air base in Kuwait used by the US military, and other Mideast news",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/iran-kuwait-us-houthis-hormuz-war-december-14-2026-9d5855ef7062f7467c6221480a054218",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Iran's Revolutionary Guard said it targeted a U.S. drone control center at Kuwait's Ali Al Salem Air Base; Kuwait said it was responding to a hostile drone attack.",
+   "placement": "front"
+  },
+  {
+   "id": 41,
+   "headline": "Americans’ frustration with elevated prices hits a year-end high, a new AP-NORC poll finds",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/new-year-congress-cost-living-prices-democrats-dd005da8be564dcf83e0e0e09de5276e",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The AP-NORC poll found 66% named prices and costs as a priority for government, up from 57% a year ago.",
+   "placement": "more:1"
+  },
+  {
+   "id": 30,
+   "headline": "BP agrees to sell its North Sea operations for $3.6 billion",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/bp-north-sea-oil-gas-sale-serica-79af7cd1778303d6d56ed1a5c9f83c35",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: BP agreed to sell its North Sea operations to Serica Energy for up to $3.6 billion, ending more than six decades there.",
+   "placement": "more:16"
+  },
+  {
+   "id": 482,
+   "headline": "Trump White House plots to run out clock on Democratic investigations, sources say",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/trump-white-house-plots-run-out-clock-democratic-investigations-sources-say-2026-12-14/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Three people familiar with the plans said the White House aims to prolong subpoena fights, potentially until Trump's term ends.",
+   "placement": "more:0"
+  },
+  {
+   "id": 483,
+   "headline": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/uk/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Burnham said the FSB was 'almost certainly' behind the June attack on a British energy-sector target, and Britain sanctioned the unit.",
+   "placement": "front"
+  },
+  {
+   "id": 484,
+   "headline": "Trump gathers world leaders in south Florida for G20 summit",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump is hosting G20 leaders at his Doral resort, with Xi attending and Putin joining by video.",
+   "placement": ""
+  },
+  {
+   "id": 506,
+   "headline": "EU adopts sanctions against Iran over French supermarket cyber attack",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The EU adopted sanctions after France blamed Iran's Revolutionary Guards for October attacks that overheated supermarket refrigerators.",
+   "placement": "front"
+  },
+  {
+   "id": 502,
+   "headline": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he would probably have to veto the defense bill if it restricted military action against Iran 'because we may go offensive.'",
+   "placement": "front"
+  },
+  {
+   "id": 520,
+   "headline": "Japan business mood hits 35-year high, cementing case for higher BOJ rates",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Bank of Japan's tankan survey showed business sentiment at its highest in more than 35 years.",
+   "placement": "more:17"
+  },
+  {
+   "id": 503,
+   "headline": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: IndiGo cancelled 287 flights, affecting more than 51,000 passengers, and blamed a global Microsoft outage.",
+   "placement": "front"
+  },
+  {
+   "id": 540,
+   "headline": "Macron's government survives further no-confidence votes over budget",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/french-government-survives-latest-no-confidence-vote-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Prime Minister Sebastien Lecornu's government survived two more no-confidence votes Monday morning as it forces the budget through.",
+   "placement": "more:12"
+  },
+  {
+   "id": 480,
+   "headline": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/eu-countries-politically-agree-22nd-package-russia-sanctions-diplomats-say-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: EU diplomats said member states reached political agreement on the 22nd sanctions package against Russia.",
+   "placement": "front"
+  },
+  {
+   "id": 513,
+   "headline": "China's Xi says EU's trade diversification push should not mean excluding China",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/chinas-xi-meets-eus-costa-von-der-leyen-miami-2026-12-13/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: In talks with EU leaders, Xi said Europe's efforts to diversify trade should not mean cutting China out, as other outlets also reported.",
+   "placement": "more:14"
+  },
+  {
+   "id": 424,
+   "headline": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Three Trump deputies are running an inquiry into Fed Governor Lisa Cook, whom Trump is trying to fire over unproven mortgage-fraud accusations.",
+   "placement": "front"
+  },
+  {
+   "id": 433,
+   "headline": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Eisenkot moved quickly to launch the Oct. 7 inquiry, which will in part examine Netanyahu's actions.",
+   "placement": "front"
+  },
+  {
+   "id": 435,
+   "headline": "Xi Warns Europe Not to Try to Cut China Out",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Xi played down Europe's trade complaints and warned against cutting China out, per the summary.",
+   "placement": "more:14"
+  },
+  {
+   "id": 437,
+   "headline": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The story covers mosque fires in the Rio Grande Valley against a backdrop of anti-Muslim rhetoric this year.",
+   "placement": ""
+  },
+  {
+   "id": 421,
+   "headline": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Azure problems were mostly resolved by Monday morning and did not appear to be caused by a breach, a month after an earlier major disruption.",
+   "placement": "front"
+  },
+  {
+   "id": 423,
+   "headline": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: BP agreed a $3.6 billion sale of its last North Sea business.",
+   "placement": "more:16"
+  },
+  {
+   "id": 452,
+   "headline": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The U.K. prime minister blamed Russia for a cyberattack on the energy sector, amid warnings of more hybrid attacks in 2027.",
+   "placement": "front"
+  },
+  {
+   "id": 429,
+   "headline": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The story reports that some rare earth prices outside China have soared and supply disruptions could hit chip production, raising the stakes for the Xi meeting.",
+   "placement": "more:20"
+  },
+  {
+   "id": 442,
+   "headline": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Burnham vowed to speak out if Putin appears virtually at the G20 in Florida.",
+   "placement": ""
+  },
+  {
+   "id": 605,
+   "headline": "Trump drops Jamie Dimon from JPMorgan suit, accuses bank of defamation",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump's revised lawsuit no longer names Jamie Dimon and accuses JPMorgan of defamation over closed accounts.",
+   "placement": "more:7"
+  },
+  {
+   "id": 602,
+   "headline": "Microsoft outage sparks hundreds of flight cancellations",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Microsoft outage led to hundreds of flight cancellations; Microsoft said it found no sign of a breach.",
+   "placement": "front"
+  },
+  {
+   "id": 603,
+   "headline": "In show of force, Hezbollah supporters paralyze parts of Beirut",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Hezbollah supporters blocked parts of Beirut after two weeks of protests against a move to curb the group's weapons.",
+   "placement": "more:10"
+  },
+  {
+   "id": 604,
+   "headline": "Earthquake kills at least 61 in northwest China",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The 5.4-magnitude quake in Gansu killed at least 61 and injured at least 120, according to state media at the time.",
+   "placement": "front"
+  },
+  {
+   "id": 590,
+   "headline": "Meta, Microsoft Suffer Outages Across Services",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Tens of thousands of users could not reach Meta and Microsoft services during widespread outages.",
+   "placement": "front"
+  },
+  {
+   "id": 596,
+   "headline": "World Leaders Descend on Trump’s Florida Resorts With Few Deals Lined Up",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/world-leaders-descend-on-trumps-florida-resorts-with-few-deals-lined-up-9f22d687",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Foreign officials are keeping expectations low for deals as Trump hosts the summit at his properties.",
+   "placement": "front"
+  },
+  {
+   "id": 591,
+   "headline": "Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is.",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The story reports that employees are building AI into their work while their bosses are still looking for the payoff.",
+   "placement": ""
+  },
+  {
+   "id": 600,
+   "headline": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/pro/central-banking/ecb-and-boe-expected-to-match-feds-hike-but-not-its-guidance-d0a2c83e",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The ECB and BOE are expected to raise rates Thursday, matching the Fed, but not to signal more increases in 2027.",
+   "placement": "more:17"
+  },
+  {
+   "id": 601,
+   "headline": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Ifo lowered its German growth forecasts, citing inflation driven by the Iran war.",
+   "placement": ""
+  },
+  {
+   "id": 599,
+   "headline": "How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/iran-uk-airbase-attack-plan-872c1b6c",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The story ties a failed attack on a U.K. air base to Iran widening its covert campaign against the West.",
+   "placement": ""
+  },
+  {
+   "id": 129,
+   "headline": "Anthropic boss says 'we don't know how' AI models work",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Amodei told CBS's 60 Minutes, 'We don't know how they work,' comparing AI to 'growing a plant.'",
+   "placement": "more:18"
+  },
+  {
+   "id": 135,
+   "headline": "Geminid meteor shower peaks in one of the most active displays of the year",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The Royal Museums Greenwich says the Geminids peak on the night of Dec. 14 with up to 120 meteors an hour.",
+   "placement": "brief"
+  },
+  {
+   "id": 139,
+   "headline": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Martin, Canada's prime minister from 2003 to 2006, died at 88, his family said.",
+   "placement": "brief"
+  },
+  {
+   "id": 142,
+   "headline": "Burnham says he will call out Putin if he joins G20 via video",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Burnham said he would stay in the room and 'unequivocally call out' Russia's invasion if Putin joins by video.",
+   "placement": "front"
+  },
+  {
+   "id": 144,
+   "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: An ACLED report found more than 15,400 conflict deaths in Nigeria in the year to Nov. 30, second only to Ukraine.",
+   "placement": "more:13"
+  },
+  {
+   "id": 146,
+   "headline": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Chief of the Defence Staff Sir Richard Knighton said Russia is likely to step up hybrid warfare but wants to avoid war with NATO.",
+   "placement": "front"
+  },
+  {
+   "id": 149,
+   "headline": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: More than 280 IndiGo flights were cancelled after the Azure outage, so 'more than 200' is accurate.",
+   "placement": "front"
+  },
+  {
+   "id": 138,
+   "headline": "TV star Lee Majors hailed as 'true professional' after death at 87",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Majors died at 87, his wife confirmed, and fellow actors paid tribute.",
+   "placement": "brief"
+  },
+  {
+   "id": 416,
+   "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Eisenkot's government approved the independent inquiry Netanyahu had long put off.",
+   "placement": "front"
+  },
+  {
+   "id": 417,
+   "headline": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The briefing covers the G20 opening and the White House panel hearing on firing Fed Governor Lisa Cook.",
+   "placement": "front"
+  },
+  {
+   "id": 418,
+   "headline": "Meat grown from animal cells is showing up on menus. What is it?",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The story explains lab-grown meat, now on some restaurant menus, and the opposition it faces.",
+   "placement": "more:24"
+  },
+  {
+   "id": 420,
+   "headline": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: State media reported at least 62 dead and 121 injured; rescuers searched in temperatures around 27 F.",
+   "placement": "front"
+  },
+  {
+   "id": 160,
+   "headline": "U.K. accuses Russia of energy sector cyberattack",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Britain said Russia was 'almost certainly' behind a June cyberattack on its energy sector and sanctioned FSB Center 16.",
+   "placement": "front"
+  },
+  {
+   "id": 161,
+   "headline": "What to know as G20 summit kicks off at Trump's Doral resort",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The guide covers the summit schedule, including Trump's private dinner with Xi on Tuesday.",
+   "placement": "front"
+  },
+  {
+   "id": 165,
+   "headline": "Hawley moves to ban U.S. AI tech exports and diversions to China",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Hawley is introducing the No AI Chips to China Act to bar exports or diversion of AI technology to China.",
+   "placement": "more:2"
+  },
+  {
+   "id": 167,
+   "headline": "Medicaid fraying under Trump's work rules: \"This is ridiculous\"",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The story reports that work rules under Trump's 2025 law are starting to affect Medicaid enrollees, with the number of uninsured expected to rise by more than 5 million by 2034.",
+   "placement": "more:22"
+  },
+  {
+   "id": 168,
+   "headline": "Canadian pilot who dropped leaflets over Cuba arrested in South Florida",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Steven Myrlea, who dropped leaflets over Havana, was arrested in Polk County on charges including battery on an officer.",
+   "placement": ""
+  },
+  {
+   "id": 180,
+   "headline": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The piece lists takeaways from Amodei's 60 Minutes interview on AI risks and benefits.",
+   "placement": "more:18"
+  },
+  {
+   "id": 162,
+   "headline": "Man who remotely orchestrated robberies sentenced to death",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A Japanese court sentenced Yuki Watanabe to death for remotely directing the 'Luffy' robberies, one of which killed a person.",
+   "placement": "more:15"
+  },
+  {
+   "id": 0,
+   "headline": "Trump to host leaders, including Xi Jinping, for G20 summit at his Florida resort",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump is hosting world leaders, including Xi, at his Doral resort for his first G20 of his second term.",
+   "placement": "front"
+  },
+  {
+   "id": 2,
+   "headline": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Technology/wireStory/british-leader-russia-cyberattack-uk-energy-sector-june-138898600",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Burnham said the U.K. is 'almost certain' the FSB carried out the June attack; the Kremlin called the claim groundless.",
+   "placement": "front"
+  },
+  {
+   "id": 6,
+   "headline": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889520",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Raman took the oath Sunday as the 44th mayor of Los Angeles.",
+   "placement": "brief"
+  },
+  {
+   "id": 1,
+   "headline": "Teen suspects in Brooklyn chef subway killing due back in court",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Three teenagers charged in Jacky Liang's death were due in court Monday.",
+   "placement": ""
+  },
+  {
+   "id": 411,
+   "headline": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said leaders would 'be respectful' as Putin prepares to join virtually and some European leaders vow to confront him.",
+   "placement": "front"
+  },
+  {
+   "id": 413,
+   "headline": "Oklahoma police chief and all officers resign amid backlash over elderly woman’s arrest",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Howe, Oklahoma's police chief and all officers resigned after bodycam video showed an officer use pepper spray and a Taser on a 70-year-old woman.",
+   "placement": "brief"
+  },
+  {
+   "id": 414,
+   "headline": "Nithya Raman sworn in as L.A. mayor, urges Angelenos to raise expectations",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/video/nithya-raman-sworn-in-as-l-a-mayor-urges-angelenos-to-raise-expectations-275210309999",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The video report shows Raman sworn in and urging Angelenos to raise their expectations of city government.",
+   "placement": ""
+  },
+  {
+   "id": 415,
+   "headline": "San Francisco woman fatally shot by off-duty CBP officer",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/video/san-francisco-woman-fatally-shot-by-off-duty-cbp-officer-275214405559",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: San Francisco police said an off-duty CBP officer shot and killed a 50-year-old woman in a road-rage incident.",
+   "placement": ""
+  },
+  {
+   "id": 96,
+   "headline": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Judge Tarek Bitar summoned 30 people, including ex-Prime Minister Hassan Diab, over the 2020 port explosion.",
+   "placement": "more:11"
+  },
+  {
+   "id": 97,
+   "headline": "Hospital struck in Taiz as fighting intensifies across Yemen",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Taiz officials said Houthi shelling killed five civilians and hit a hospital as fighting intensified.",
+   "placement": ""
+  },
+  {
+   "id": 100,
+   "headline": "Six killed in military helicopter crash in Indonesia",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: An Indonesian military helicopter crashed in West Java, killing six soldiers.",
+   "placement": "brief"
+  },
+  {
+   "id": 102,
+   "headline": "Why has Iran struck Kuwait’s airbase again?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The explainer covers the IRGC's latest strike on Ali Al Salem air base and its stated reasons.",
+   "placement": "front"
+  },
+  {
+   "id": 104,
+   "headline": "UK accuses Russia of cyberattack on energy sector this summer",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The U.K. accused Russia of a June cyberattack on energy infrastructure and sanctioned an FSB unit.",
+   "placement": "front"
+  },
+  {
+   "id": 112,
+   "headline": "US Measles outbreak hits Amish community",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: A Pennsylvania Amish community is the center of the largest U.S. measles outbreak in 35 years.",
+   "placement": "more:21"
+  },
+  {
+   "id": 107,
+   "headline": "China, Japan and South Korea bring competing interests to G20",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The piece lays out the differing interests China, Japan and South Korea bring to the G20.",
+   "placement": ""
+  },
+  {
+   "id": 393,
+   "headline": "Israel’s new PM vows to have Hamas ‘destroyed or disarmed’ within 18 months",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Eisenkot vowed Monday to have Hamas 'destroyed or disarmed' within 18 months.",
+   "placement": "front"
+  },
+  {
+   "id": 375,
+   "headline": "Actors and influencers in China see their faces stolen for AI content",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The report says some Chinese production companies are using actors' and influencers' faces in AI content without permission.",
+   "placement": ""
+  },
+  {
+   "id": 377,
+   "headline": "Trump gathers world leaders in Florida for G20 summit, Zelensky not invited",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump is hosting G20 leaders in South Florida, and Zelensky was not invited.",
+   "placement": ""
+  },
+  {
+   "id": 388,
+   "headline": "French PM faces raft of new no-confidence votes as he desperately tries to force through budget",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Lecornu faced a series of no-confidence votes Monday as he forces the 2027 budget through parliament.",
+   "placement": "more:12"
+  },
+  {
+   "id": 382,
+   "headline": "Iran says oil tankers hit naval mines in Strait of Hormuz",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The headline attributes the claim to Iran: the IRGC navy said tankers struck mines and caught fire.",
+   "placement": ""
+  },
+  {
+   "id": 395,
+   "headline": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Von der Leyen and Costa pressed Xi for 'tangible and lasting results' on trade in Miami talks.",
+   "placement": "more:14"
+  },
+  {
+   "id": 349,
+   "headline": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Ivanka Trump said she is 'not considering' the U.N. ambassador role after her father floated her name.",
+   "placement": "more:3"
+  },
+  {
+   "id": 350,
+   "headline": "EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBP figures obtained by Fox show 19 months with no Border Patrol releases and a record-low start to the fiscal year for encounters.",
+   "placement": "more:9"
+  },
+  {
+   "id": 353,
+   "headline": "Chinese 3D printers used at US nuclear weapons lab as Pentagon ban on foreign tech looms",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/chinese-3d-printers-us-nuclear-weapons-lab-pentagon-ban-foreign-tech-looms",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Los Alamos report shows researchers used a Bambu Lab printer for a national security project before a Pentagon purchasing ban.",
+   "placement": ""
+  },
+  {
+   "id": 355,
+   "headline": "Female athletes' attorneys rip Seattle judge who blocked girls' sports measure in new emergency request",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/outkick-sports/female-athletes-attorneys-rip-seattle-judge-blocked-girls-sports-measure-emergency-request",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Lawyers for female athletes filed an emergency motion challenging Judge Maureen McKee's injunction against Initiative 638.",
+   "placement": ""
+  },
+  {
+   "id": 360,
+   "headline": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The story previews trade disputes and diplomatic friction as Trump hosts the summit at Doral.",
+   "placement": ""
+  },
+  {
+   "id": 364,
+   "headline": "Watchdog report blows lid off H-1B visa system 'spin' exposing what critics have long warned: 'Kabuki theatre'",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/watchdog-report-blows-lid-h1b-visa-system-spin-exposing-critics-warned-kabuki-theatre",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story is based on an analysis by the Center for Immigration Studies, an immigration advocacy group, of FOIA data covering fiscal years 2021 to 2024, which found that H-1B workers were paid less than Americans in the same roles. \"Watchdog report blows lid off\" and \"exposing\" present one advocacy group's reading of the data as settled fact; the story includes no other analysis of the same numbers.",
+   "placement": "stretched"
+  },
+  {
+   "id": 371,
+   "headline": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump met Saudi Defense Minister Khalid bin Salman at Doral, discussing Houthi attacks and the Abraham Accords.",
+   "placement": "front"
+  },
+  {
+   "id": 373,
+   "headline": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Talarico said in a post and sermon that ICE would detain the Holy Family and lock baby Jesus in the Dilley detention center.",
+   "placement": "more:4"
+  },
+  {
+   "id": 156,
+   "headline": "Emmer: Jeffries Has 'an Island of Misfit Toys' — 'Don't Even Know if They Can Work Together'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/13/emmer-jeffries-has-an-island-of-misfit-toys-dont-even-know-if-they-can-work-together/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Emmer said on Fox that Jeffries has 'an island of misfit toys' and doubted they could work together.",
+   "placement": "more:6"
+  },
+  {
+   "id": 157,
+   "headline": "Kennedy: No One Would Give American-Enriched Uranium to Iran — I Look at Our Advanced Chips in the Same Way",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/13/kennedy-no-one-would-give-american-enriched-uranium-to-iran-i-look-at-our-advanced-chips-in-the-same-way/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: On 'Meet the Press,' Kennedy compared Nvidia chips reaching China to giving U.S.-enriched uranium to Iran.",
+   "placement": "more:2"
+  },
+  {
+   "id": 457,
+   "headline": "Bessent implores Congress to renew warrantless spy power despite conservative revolt",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/us-news/scott-bessent-implores-congress-to-renew-fisa-warrantless-spy-power-amid-conservative-hardline-revolt/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: In a letter to congressional leaders, Bessent urged renewal of FISA Section 702 amid conservative opposition.",
+   "placement": "more:5"
+  },
+  {
+   "id": 463,
+   "headline": "FTC nominee faces uphill battle for confirmation as messy succession crisis looms: sources",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/business/ftc-nominee-faces-uphill-battle-for-confirmation-as-messy-succession-crisis-looms-sources/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Sources say FTC nominee Chris Mufarrige faces a hard path to confirmation as the commission is short of members.",
+   "placement": ""
+  },
+  {
+   "id": 466,
+   "headline": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on ‘combat duty’ as leaders arrive for G20",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/world-news/putin-warns-europe-touts-satan-2-nuclear-missile-on-combat-duty-as-leaders-arrive-for-g20/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Putin said the Sarmat ('Satan 2') ICBM is on combat duty and Russia is ready if Europe attacks.",
+   "placement": ""
+  },
+  {
+   "id": 467,
+   "headline": "Israel’s new government approves Oct. 7 state inquiry; Likud blasts plan",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Cabinet approved the Oct. 7 state inquiry, and Likud called it biased and political.",
+   "placement": "front"
+  },
+  {
+   "id": 469,
+   "headline": "Police blast Netanyahu ally’s face with water cannon as ousted PM urges Israelis to ‘rise up’",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/world-news/police-blast-netanyahu-allys-face-with-water-cannon-as-ousted-pm-urges-israelis-to-rise-up/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Police turned a water cannon on Itamar Ben-Gvir at a Tel Aviv protest after Netanyahu urged supporters to demonstrate.",
+   "placement": "front"
+  },
+  {
+   "id": 462,
+   "headline": "NYers paid $313K to trash unused COVID hand sanitizer pols stockpiled in dirty waste of taxpayer dough",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/us-news/nyers-paid-313k-to-trash-unused-covid-hand-sanitizer-on-waste-of-taxpayer-dough/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Records show the state paid $313,000 to dispose of 61 pallets of unused sanitizer stored at the Capitol complex.",
+   "placement": ""
+  },
+  {
+   "id": 476,
+   "headline": "James Talarico ripped for claim Holy Family would be locked up as illegal immigrants: ‘Should ask for a refund on his seminary degree’",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/us-news/texas-sen-elect-james-talarico-claims-ice-would-lock-up-baby-jesus-if-holy-family-came-to-america/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Republicans and conservatives criticized Talarico's Holy Family remarks, including the quoted jab.",
+   "placement": "more:4"
+  },
+  {
+   "id": 228,
+   "headline": "Russia hacked Britain's power network this summer, Burnham reveals as he vows to 'call out' Putin at G20",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16366835/Russian-spies-staged-cyber-attack.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "The government said the FSB \"almost certainly\" carried out an attack on a \"small-scale target\" in the energy sector in June that had a limited impact and posed no risk of blackouts; the story itself says the spies \"tried\" to hack the grid. \"Russia hacked Britain's power network\" suggests a breach of the grid as a whole, which the story does not support.",
+   "placement": "stretched"
+  },
+  {
+   "id": 304,
+   "headline": "Prospective MAGA heir JD Vance says US could experience 'revolution' if Republicans do not adopt his vision for the future of the party",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16366451/MAGA-heir-JD-Vance-US-experience-revolution-Republicans-vision.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Vance told The Wall Street Journal, 'unless we solve the problems that I'm identifying, we will have a revolution in this country.'",
+   "placement": ""
+  },
+  {
+   "id": 312,
+   "headline": "Trump warns he may 'finish it all up' in Iran while floating Ivanka or Melania as next UN ambassador: 'There would be peace all over the world'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/us-politics/article-16367179/trump-ivanka-melania-ambassador.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump floated Melania or Ivanka for U.N. ambassador and said the U.S. may 'finish it all up' in Iran.",
+   "placement": "more:3"
+  },
+  {
+   "id": 284,
+   "headline": "Putin praises Melania Trump for her humanitarian efforts and jokes she could join Russian government",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16367663/Putin-praises-Melania-Trump-humanitarian-efforts-jokes-join-Russian-government.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Putin praised Melania Trump's humanitarian work and joked she could work in Russia.",
+   "placement": ""
+  },
+  {
+   "id": 296,
+   "headline": "Trump says he expects G20 leaders to be 'respectful' of Putin after Burnham vowed to confront Russian leader if he joins Miami summit by video link",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16367555/Trump-expects-G20-leaders-respectful-Putin-Burnham-vowed-confront-Russian-leader.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he expects leaders to be 'respectful' toward Putin after Burnham vowed to confront him.",
+   "placement": ""
+  },
+  {
+   "id": 344,
+   "headline": "Ultra-woke Minneapolis goes from bad to worse as council approves massive cuts to police force… just one week after chief cop was shot dead in lawless city",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16366651/Minneapolis-council-approves-massive-cuts.html",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "The City Council's Budget Committee, not the full council, approved about $5.7 million in police funding cuts that could put 81 civilian jobs at risk; the mayor and police leaders oppose them. \"Ultra-woke,\" \"lawless city\" and \"massive\" are the outlet's labels, and the story gives no total budget to measure \"massive\" against.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 261,
+   "headline": "Russia to ramp up cyber attacks on Europe next year, spy chief warns",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16366899/Russia-cyber-attacks-Europe-spy.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "The warning comes from Chief of the Defence Staff Air Chief Marshal Sir Richard Knighton, the head of the armed forces, who is presenting a declassified intelligence assessment. He is not a \"spy chief,\" as the headline says.",
+   "placement": "stretched"
+  },
+  {
+   "id": 265,
+   "headline": "Britain 'will not be ready for war in 1,000 days', new report warns",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16366691/Britain-not-ready-war-1000-days-new-report-warns.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A cross-party report concludes Britain's forces will miss their 1,000-day war-readiness target without drastic action.",
+   "placement": ""
+  },
+  {
+   "id": 290,
+   "headline": "Dozens dead in China after powerful earthquake destroys 'more than 6,000 homes' - as desperate search and rescue mission underway",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16367435/Dozens-dead-China-earthquake-destroys-homes.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: At least 61 were reported dead and more than 6,000 homes destroyed as the search continued.",
+   "placement": "front"
+  },
+  {
+   "id": 202,
+   "headline": "Insiders Deliver Damning Verdict on Trump’s Dream Summit",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/insiders-deliver-damning-verdict-on-trumps-dream-summit",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The story summarizes a Bloomberg report that leaders are skipping the summit, trade deals are slipping away and hopes for progress on Ukraine are fading. It quotes no insiders giving a \"verdict\"; \"damning verdict\" is the outlet's framing of that report.",
+   "placement": "stretched"
+  },
+  {
+   "id": 204,
+   "headline": "Trump Unravels in First Big Meeting With Bonkers 4-Min Rant",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-unravels-in-first-big-meeting-with-bonkers-4-min-rant",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Trump spent several minutes at a meeting with the Saudi defense minister complaining that Democrats want to cut off war funding while \"we're winning the war.\" The story quotes those remarks, but \"unravels\" and \"bonkers\" are the outlet's labels; nothing in the story shows a breakdown.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 205,
+   "headline": "Trump’s Boast Gets Stark Reality Check on His Big Day",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trumps-war-boast-backfires-as-iranian-military-strikes-on-eve-of-g20-summit",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The story contrasts Trump's claim that the U.S. has already won in Iran with Iran's claimed drone attack in Kuwait the next day.",
+   "placement": ""
+  },
+  {
+   "id": 207,
+   "headline": "Foreign Trump Tower Gets Approved Hours Before Trade Deal",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/vietnam-trump-tower-gets-approved-hours-before-trade-deal",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Vietnam approved the Trump Tower plans days before the scheduled Monday signing of the trade pact, and paperwork was handed over Sunday.",
+   "placement": "front"
+  },
+  {
+   "id": 209,
+   "headline": "Trump Insults World Leaders Ahead of G20 Meetings",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-insults-world-leaders-ahead-of-g20-meetings",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Trump said after landing that many leaders \"have become friends of mine. Can't say all of them, but many of them have.\" Calling that an insult to world leaders turns an offhand remark into a slight the story does not show.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 211,
+   "headline": "Ivanka Embarrasses Dad Trump After He Floats Her for Top Job",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/ivanka-embarrasses-dad-donald-trump-after-he-floats-her-for-top-job",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Ivanka Trump turned down the U.N. idea politely, saying she was \"deeply touched by the President's kind words.\" Nothing in the story shows the president was embarrassed; \"embarrasses\" is the outlet's spin on a polite no.",
+   "placement": "stretched"
+  },
+  {
+   "id": 212,
+   "headline": "White House Throws MAGA Lawyer Under the Bus Over Blood Feud",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/white-house-throws-maga-lawyer-alina-habba-under-the-bus-over-blood-feud-with-ric-grenell",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "The New York Times reported that White House investigators found Alina Habba Mildon's corruption allegations against Ric Grenell unsubstantiated. That is the result of an inquiry. \"Throws under the bus\" suggests a betrayal for political reasons, which the story does not show.",
+   "placement": "stretched"
+  },
+  {
+   "id": 216,
+   "headline": "Putin Goon Gets VIP Welcome Ahead of Trump’s Big Summit",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/putin-goon-gets-vip-welcome-ahead-of-trumps-big-summit",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Lavrov landed to a small honor cordon with Russian and U.S. flags. The story itself says other visiting officials got receptions of about the same size and Xi got a larger one, which undercuts the \"VIP welcome\" claim. \"Goon\" is name-calling, not reporting.",
+   "placement": "stretched"
+  },
+  {
+   "id": 217,
+   "headline": "Trump Goon Faces Angry Revolt From Within",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-goon-markwayne-mullin-faces-angry-revolt-from-within-dhs",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Politico reported grumbling about Homeland Security Secretary Markwayne Mullin and anonymous doubts about whether he will last, mostly over his travel. That is internal discontent, not an \"angry revolt.\" \"Goon\" is name-calling.",
+   "placement": "stretched"
+  },
+  {
+   "id": 583,
+   "headline": "GOP looks to salvage pieces of Trump agenda before losing Congress",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6276240-congressional-defense-spending-stalls/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Republicans are trying to pass pieces of Trump's agenda before Democrats take control of Congress in January.",
+   "placement": "more:6"
+  },
+  {
+   "id": 584,
+   "headline": "McMahon says Democratic Congress can help with ‘hard reset’ on education",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/education/6275433-mcmahon-education-department-democratic-majorities-school-choice/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: McMahon said a Democratic Congress could help with the Education Department's 'hard reset.'",
+   "placement": ""
+  },
+  {
+   "id": 585,
+   "headline": "Ivanka Trump ‘not considering’ UN ambassador role after president’s suggestion",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Ivanka Trump said she is not considering the U.N. role after the president's suggestion.",
+   "placement": "more:3"
+  },
+  {
+   "id": 586,
+   "headline": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he would meet the Saudi defense minister and leaders of Italy and France at the summit.",
+   "placement": ""
+  },
+  {
+   "id": 587,
+   "headline": "Johnson debating if he’d be a ‘bigger influence on things’ outside of Congress",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Johnson said on Fox News Sunday he is weighing whether he would have more influence outside Congress.",
+   "placement": ""
+  },
+  {
+   "id": 588,
+   "headline": "Senior US officials believe there is ‘good chance’ of trade deal with India",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Senior U.S. officials told NewsNation there is a 'good chance' of a trade deal with India.",
+   "placement": ""
+  },
+  {
+   "id": 477,
+   "headline": "Khanna, Pritzker, Newsom? The left looks for a 2028 standard-bearer.",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/14/progressive-democrats-2028-presidential-primary-01208305",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Several Democrats are courting Ocasio-Cortez's base for the 2028 primary.",
+   "placement": ""
+  },
+  {
+   "id": 121,
+   "headline": "Exclusive: Trump influencer Alex Bruesewitz warns GOP: You flunked social media during midterms",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/14/exclusive-trump-influencer-alex-bruesewitz-warns-gop-you-flunked-social-media-during-midterms",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Bruesewitz is releasing data showing Democrats dominated social media in the midterms and says the GOP must change.",
+   "placement": ""
+  },
+  {
+   "id": 122,
+   "headline": "Vance's holiday charm offensive has an eye on 2028",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/14/vances-holiday-charm-offensive-has-an-eye-on-2028",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Vance is hosting donors and party insiders over the holidays in gatherings with an eye to 2028.",
+   "placement": ""
+  },
+  {
+   "id": 123,
+   "headline": "Scoop: House Dems hit with early pressure for AI crackdown",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: An AI safety group is running ads in incoming House Democrats' districts urging a freeze on AI development.",
+   "placement": ""
+  },
+  {
+   "id": 125,
+   "headline": "White House counsel clears Grenell of wrongdoing in pay-for-play Kennedy Center case",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The White House counsel's office could not verify the pay-for-play allegation against Grenell.",
+   "placement": "more:8"
+  },
+  {
+   "id": 126,
+   "headline": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A senior Saudi official said Prince Khalid bin Salman would urge Trump to ease tensions with Iran.",
+   "placement": "front"
+  },
+  {
+   "id": 188,
+   "headline": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Hassett letter told Cook's lawyers there is no active DOJ criminal investigation into her.",
+   "placement": "front"
+  },
+  {
+   "id": 189,
+   "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump said the U.S. 'may go offensive and just finish it all up' while threatening to veto a restrictive defense bill.",
+   "placement": "front"
+  },
+  {
+   "id": 191,
+   "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Rio Tinto plans an extra $4 billion in copper projects, and its CEO still sees data-center demand.",
+   "placement": "more:19"
+  },
+  {
+   "id": 197,
+   "headline": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump said a deal with India is 'very close' after India finalized a trade deal with Canada.",
+   "placement": "front"
+  },
+  {
+   "id": 198,
+   "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Sun PhuQuoc Airways ordered up to 20 777-9s a day before the planned U.S.-Vietnam trade signing.",
+   "placement": "front"
+  },
+  {
+   "id": 193,
+   "headline": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Klay Group's Aadil Ebrahim argued Nvidia cutting its guidance could help chip stocks find a bottom.",
+   "placement": ""
+  },
+  {
+   "id": 398,
+   "headline": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: With the post-IPO quiet period over, the banks that underwrote Anthropic's offering are starting coverage, and their advice is to buy.",
+   "placement": ""
+  },
+  {
+   "id": 403,
+   "headline": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Morgan Stanley's Mike Wilson says signs such as falling 2-year yields suggest hawkish Fed expectations have peaked, creating a buying chance for stocks.",
+   "placement": ""
+  },
+  {
+   "id": 589,
+   "headline": "Xbox walks back profanity suspensions over GTA 6 achievement",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Microsoft is retracting suspensions given to players reported over the profane GTA VI achievement.",
+   "placement": ""
+  },
+  {
+   "id": 120,
+   "headline": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The story reports Google's court-approved $10 million purchase of bankrupt Spirit Airlines' employee data for AI training and urges the FTC to curb such sales; 'vultures' is a figure of speech.",
+   "placement": ""
+  },
+  {
+   "id": 574,
+   "headline": "What does it mean to be ‘cured’ of a cancer?",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The column looks at how researchers at the ASH meeting are talking about 'cure' in blood cancers and sickle cell disease.",
+   "placement": ""
+  },
+  {
+   "id": 577,
+   "headline": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: In an injury trial, Monster relied on studies funded through a shell company that found its drinks do not endanger the heart.",
+   "placement": "more:23"
+  },
+  {
+   "id": 578,
+   "headline": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The story examines how safety-net hospitals like Parkland are testing AI with fewer resources.",
+   "placement": ""
+  },
+  {
+   "id": 613,
+   "headline": "Entire Oklahoma town police force quits after officer tases 70-year-old woman",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/entire-police-department-in-small-oklahoma-town-resigns-after-officer-pepper-sprayed-and-tasered-70-year-old-woman-120954308.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Howe, Okla., officials said the four-officer police department resigned after outcry over the Taser video.",
+   "placement": ""
+  },
+  {
+   "id": 611,
+   "headline": "Merriam-Webster's word of the year captures a growing fear about AI",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/merriam-websters-2026-word-of-the-year-is-agency-heres-why-092933997.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Merriam-Webster chose 'agency,' saying it captures 'fresh anxieties' as AI grows more able to act on its own.",
+   "placement": "brief"
+  },
+  {
+   "id": 608,
+   "headline": "White House reportedly plans to run out the clock on Democratic probes, sources say",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-white-house-plots-run-110501014.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Reuters report, carried by Yahoo, cites three people familiar with the White House strategy; 'reportedly' flags the sourcing.",
+   "placement": "more:0"
+  },
+  {
+   "id": 616,
+   "headline": "Instagram, Facebook and Whatsapp go down for some users",
+   "outlet": "Yahoo News",
+   "url": "https://tech.yahoo.com/social-media/breaking-news/article/instagram-facebook-and-whatsapp-down-for-users-meta-says-people-are-having-trouble-accessing-services-072319546.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Instagram, Facebook and WhatsApp went down for tens of thousands of users before Meta resolved the outage.",
+   "placement": "front"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "White House Plans to Run Out the Clock on Democratic Investigations, Sources Say",
+   "body": "The White House is preparing to challenge subpoenas in court, control how agencies respond to lawmakers and limit what private companies share once Democrats take over Congress in January, with the aim of dragging out disputes possibly until Trump's term ends, three people familiar with the plans told Reuters. \"Can we run out the clock through litigation? Yes, we can,\" one said.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/legal/government/trump-white-house-plots-run-out-clock-democratic-investigations-sources-say-2026-12-14/"
+    },
+    {
+     "label": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-white-house-plots-run-110501014.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Poll: Two-Thirds of Americans Want Washington to Focus on Lowering Costs",
+   "body": "About two-thirds of U.S. adults want the federal government to prioritize lowering costs in 2027, up from 57% a year ago, a new AP-NORC poll found. About two-thirds also say they have little or no confidence the government can make progress on the country's problems.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/new-year-congress-cost-living-prices-democrats-dd005da8be564dcf83e0e0e09de5276e"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Hawley Introduces Bill to Bar AI Chip and Technology Exports to China",
+   "body": "Sen. Josh Hawley, R-Mo., is introducing the No AI Chips to China Act, which would prohibit exporting or diverting AI technology to China and ban U.S. investment in Chinese AI, CBS News reported. On \"Meet the Press,\" Sen. John Kennedy, R-La., compared advanced chips reaching China to giving U.S.-enriched uranium to Iran, Breitbart reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/"
+    },
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/clips/2026/12/13/kennedy-no-one-would-give-american-enriched-uranium-to-iran-i-look-at-our-advanced-chips-in-the-same-way/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Ivanka Trump Says She Is Not Considering the U.N. Ambassador Job",
+   "body": "After President Trump floated his daughter Ivanka, as well as first lady Melania Trump, as possible successors to U.N. Ambassador Mike Waltz, who is to become White House press secretary, Ivanka Trump said she is \"not considering the role\" and wants to focus on her family in Miami, Fox News and The Hill reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/"
+    },
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/us-politics/article-16367179/trump-ivanka-melania-ambassador.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Talarico's Remarks on ICE and the Holy Family Draw Republican Criticism",
+   "body": "Texas Sen.-elect James Talarico, a Democrat, said in a sermon and on X that if the Holy Family came to America today, Joseph would be picked up by ICE and baby Jesus \"would be locked in a cell at the Dilley Detention Center,\" prompting criticism from Republicans and conservatives, Fox News and the New York Post reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today"
+    },
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/14/us-news/texas-sen-elect-james-talarico-claims-ice-would-lock-up-baby-jesus-if-holy-family-came-to-america/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Bessent Urges Congress to Renew Warrantless Surveillance Power",
+   "body": "Treasury Secretary Scott Bessent wrote to congressional leaders urging renewal of Section 702 of the Foreign Intelligence Surveillance Act, saying it helps Treasury trace sanctions-evasion networks, as conservatives push back, the New York Post reported.",
+   "sources": [
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/14/us-news/scott-bessent-implores-congress-to-renew-fisa-warrantless-spy-power-amid-conservative-hardline-revolt/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Republicans Try to Salvage Parts of Trump's Agenda Before Losing Congress",
+   "body": "Republican lawmakers are trying to pass pieces of President Trump's agenda before Democrats take control of Congress in January, but time is running short, The Hill reported. House GOP Whip Tom Emmer said on Fox that incoming Speaker Hakeem Jeffries has \"an island of misfit toys,\" Breitbart reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6276240-congressional-defense-spending-stalls/"
+    },
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/clips/2026/12/13/emmer-jeffries-has-an-island-of-misfit-toys-dont-even-know-if-they-can-work-together/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump Drops Jamie Dimon From His JPMorgan Lawsuit",
+   "body": "President Trump's lawyers filed a revised lawsuit against JPMorgan that no longer names CEO Jamie Dimon and accuses the bank of defamation; the suit says the bank improperly closed Trump's accounts after the Jan. 6 attack, The Washington Post reported.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "White House Counsel Finds No Proof of Pay-for-Play Claim Against Grenell",
+   "body": "The White House counsel's office could not verify a multimillion-dollar pay-for-play allegation against former Kennedy Center head Ric Grenell, Axios reported.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "CBP Data Show 19 Straight Months of No Border Patrol Releases",
+   "body": "U.S. Customs and Border Protection recorded 54,950 nationwide encounters in October and November, the lowest start to a fiscal year since the combined data began, according to figures obtained by Fox News Digital ahead of their release Monday.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Hezbollah Supporters Block Roads in Beirut in a Show of Force",
+   "body": "After two weeks of widening protests against a government move to crack down on Hezbollah's weapons, the group's supporters paralyzed parts of Beirut, The Washington Post reported.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Lebanese Judge Summons Ex-Prime Minister Over 2020 Beirut Port Blast",
+   "body": "Judge Tarek Bitar summoned 30 people, including former Prime Minister Hassan Diab and former ministers, over the 2020 explosion that killed more than 220 people. No one has been punished for the blast, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "French Government Survives More No-Confidence Votes in Budget Fight",
+   "body": "French Prime Minister Sebastien Lecornu survived two more no-confidence votes Monday as he uses a constitutional power to force the 2027 budget through parliament before the holidays, Reuters and France 24 reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/french-government-survives-latest-no-confidence-vote-2026-12-14/"
+    },
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Report Ranks Nigeria Second Only to Ukraine for Conflict Deaths in 2026",
+   "body": "More than 15,400 people were killed in conflict-related violence in Nigeria in the year to Nov. 30, about 42 a day, according to the conflict monitor ACLED, the BBC reported.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Xi Tells EU Leaders Trade Diversification Should Not Mean Cutting Out China",
+   "body": "In talks in Miami, European Commission President Ursula von der Leyen and European Council President Antonio Costa pressed Xi Jinping for \"tangible and lasting results\" on trade. Xi played down Europe's complaints, even as its trade deficit with China tops $1 billion a day, France 24, Reuters and The New York Times reported.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/china/chinas-xi-meets-eus-costa-von-der-leyen-miami-2026-12-13/"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Japanese Court Sentences 'Luffy' Robbery Ringleader to Death",
+   "body": "A Japanese court sentenced Yuki Watanabe, 42, to death for remotely orchestrating a series of violent robberies, one of which killed a person. Public broadcaster NHK said it was the first death sentence for robberies resulting in a single death, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "BP Sells Its North Sea Business for Up to $3.6 Billion",
+   "body": "BP agreed to sell its North Sea operations, five production hubs employing about 1,100 people, to Serica Energy, ending more than six decades in the region, the AP and The New York Times reported. The deal is expected to close by the end of 2027.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/bp-north-sea-oil-gas-sale-serica-79af7cd1778303d6d56ed1a5c9f83c35"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Japanese Business Mood Hits a 35-Year High",
+   "body": "The Bank of Japan's tankan survey showed business sentiment at its highest in more than 35 years, strengthening the case for a rate increase at the central bank's meeting ending Friday, Reuters reported. The Wall Street Journal reported that the European Central Bank and the Bank of England are expected to raise rates Thursday.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/"
+    },
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/pro/central-banking/ecb-and-boe-expected-to-match-feds-hike-but-not-its-guidance-d0a2c83e"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Anthropic's Amodei: 'We Don't Know How' AI Models Work",
+   "body": "In a 60 Minutes interview, Anthropic CEO Dario Amodei said AI development is \"more like growing a plant than it is like designing a bridge\" and called for an \"ethos of deep concern about safety,\" CBS News and the BBC reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"
+    },
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Rio Tinto Plans an Extra $4 Billion in Copper Projects",
+   "body": "Rio Tinto will invest an additional $4 billion in copper over the next few years, and CEO Simon Trott told CNBC that data centers remain an opportunity despite the AI sell-off.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Rare Earth Shortages Raise the Stakes for the Trump-Xi Meeting",
+   "body": "China's export curbs have pushed the price of yttrium outside China to more than 100 times its price inside the country, and broader restrictions are due Jan. 10, The New York Times reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Amish Community at Center of Largest U.S. Measles Outbreak in 35 Years",
+   "body": "An Amish community of about 45,000 people in Pennsylvania has become the center of the largest U.S. measles outbreak in 35 years, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Medicaid Work Rules Begin to Bite",
+   "body": "Work requirements in Trump's 2025 tax-and-domestic-policy law are starting to affect Medicaid enrollees. About 24 million beneficiaries or applicants will have to work, attend school or volunteer, and the number of uninsured is expected to rise by more than 5 million by 2034, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Monster Fought a Teen's Heart-Injury Lawsuit With Studies It Paid For",
+   "body": "In an injury trial over a teenager whose heart stopped after years of drinking Monster, the company relied on studies, funded through a shell company, that found its drinks do not endanger the heart, STAT reported.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Lab-Grown Meat Starts Showing Up on Menus",
+   "body": "Cultivated meat, grown from animal cells without live animals, is entering some restaurants and meeting questions and some opposition, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 228,
+   "supports": "The government said the FSB \"almost certainly\" carried out an attack on a \"small-scale target\" in the energy sector in June that had a limited impact and posed no risk of blackouts; the story itself says the spies \"tried\" to hack the grid. \"Russia hacked Britain's power network\" suggests a breach of the grid as a whole, which the story does not support."
+  },
+  {
+   "id": 364,
+   "supports": "The story is based on an analysis by the Center for Immigration Studies, an immigration advocacy group, of FOIA data covering fiscal years 2021 to 2024, which found that H-1B workers were paid less than Americans in the same roles. \"Watchdog report blows lid off\" and \"exposing\" present one advocacy group's reading of the data as settled fact; the story includes no other analysis of the same numbers."
+  },
+  {
+   "id": 202,
+   "supports": "The story summarizes a Bloomberg report that leaders are skipping the summit, trade deals are slipping away and hopes for progress on Ukraine are fading. It quotes no insiders giving a \"verdict\"; \"damning verdict\" is the outlet's framing of that report."
+  },
+  {
+   "id": 211,
+   "supports": "Ivanka Trump turned down the U.N. idea politely, saying she was \"deeply touched by the President's kind words.\" Nothing in the story shows the president was embarrassed; \"embarrasses\" is the outlet's spin on a polite no."
+  },
+  {
+   "id": 212,
+   "supports": "The New York Times reported that White House investigators found Alina Habba Mildon's corruption allegations against Ric Grenell unsubstantiated. That is the result of an inquiry. \"Throws under the bus\" suggests a betrayal for political reasons, which the story does not show."
+  },
+  {
+   "id": 216,
+   "supports": "Lavrov landed to a small honor cordon with Russian and U.S. flags. The story itself says other visiting officials got receptions of about the same size and Xi got a larger one, which undercuts the \"VIP welcome\" claim. \"Goon\" is name-calling, not reporting."
+  },
+  {
+   "id": 217,
+   "supports": "Politico reported grumbling about Homeland Security Secretary Markwayne Mullin and anonymous doubts about whether he will last, mostly over his travel. That is internal discontent, not an \"angry revolt.\" \"Goon\" is name-calling."
+  },
+  {
+   "id": 261,
+   "supports": "The warning comes from Chief of the Defence Staff Air Chief Marshal Sir Richard Knighton, the head of the armed forces, who is presenting a declassified intelligence assessment. He is not a \"spy chief,\" as the headline says."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 204,
+   "actual": "Trump spent several minutes at a meeting with the Saudi defense minister complaining that Democrats want to cut off war funding while \"we're winning the war.\" The story quotes those remarks, but \"unravels\" and \"bonkers\" are the outlet's labels; nothing in the story shows a breakdown."
+  },
+  {
+   "id": 209,
+   "actual": "Trump said after landing that many leaders \"have become friends of mine. Can't say all of them, but many of them have.\" Calling that an insult to world leaders turns an offhand remark into a slight the story does not show."
+  },
+  {
+   "id": 344,
+   "actual": "The City Council's Budget Committee, not the full council, approved about $5.7 million in police funding cuts that could put 81 civilian jobs at risk; the mayor and police leaders oppose them. \"Ultra-woke,\" \"lawless city\" and \"massive\" are the outlet's labels, and the story gives no total budget to measure \"massive\" against."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "G20 Summit",
+   "headline": "Trump Opens G20 at His Doral Resort, Urging Leaders to Be 'Respectful' as Putin Dials In",
+   "dek": "Xi is attending, with a private Trump-Xi dinner set for Tuesday; Britain's Burnham vows to call out Russia's invasion, Zelenskyy was not invited and Saudi Arabia's crown prince stays home",
+   "body": [
+    "World leaders gathered Monday at President Trump's Trump National Doral golf club near Miami for the start of the two-day Group of 20 summit, with opening sessions on growth and deregulation before the leaders travel to Trump's Mar-a-Lago resort in Palm Beach for dinner, the AP reported. The talks are expected to touch on governance of artificial intelligence, trade and the war in Ukraine. It is Trump's first G20 summit of his second term, and a White House official said Trump is expected to announce a trade agreement with Vietnam during the summit, ABC News reported.",
+    "Russian President Vladimir Putin will take part by video after declining to attend in person, with Foreign Minister Sergey Lavrov leading Russia's delegation. British Prime Minister Andy Burnham said he would \"stay in the room and unequivocally call out Russia's illegal invasion of Ukraine\" rather than walk out, the BBC reported. Asked about that, Trump said, \"I'm sure they'll be respectful.\" Kremlin spokesman Dmitry Peskov said Putin would give a speech and noted that Trump had \"urged all participants to exercise decency,\" the AP reported. NBC News reported that French President Emmanuel Macron also signaled he would press Ukraine's case.",
+    "Ukrainian President Volodymyr Zelenskyy was not invited. \"Zelenskyy is not a member of the G20,\" Trump said, though leaders of 15 non-member countries were invited and South African President Cyril Ramaphosa was barred, the AP reported. Saudi Crown Prince Mohammed bin Salman is also skipping the summit as Houthi attacks weigh on the kingdom. Trump is scheduled to host Chinese President Xi Jinping for a private dinner Tuesday. A senior U.S. official described it as a \"fairly unscripted meeting\" to take stock of a trade truce that expires in early January, and the White House does not expect announcements, CBS News reported. The Wall Street Journal reported that foreign officials are keeping their expectations for deals low."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/yemen-saudi-iran-houthis-economy-attacks-be2cb778c44a74cd82f2d111e61c953c"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/world/world-leaders-descend-on-trumps-florida-resorts-with-few-deals-lined-up-9f22d687"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "China",
+   "headline": "Earthquake in Northwest China Kills at Least 62 as Rescuers Search Rubble in Freezing Cold",
+   "dek": "About 41 people are believed trapped in Gansu province; Xi, in Miami for the G20, ordered a thorough search and told officials to keep survivors warm",
+   "body": [
+    "A strong earthquake struck Huining County in northwestern China's Gansu province at 5:13 a.m. local time Monday, killing at least 62 people and injuring 121, according to state media, NPR reported in an AP story. Officials said 60 people died and 116 were injured in Gansu, and two died and five were injured in the neighboring Ningxia region. State media put the magnitude at 5.8; the U.S. Geological Survey measured it at 5.4.",
+    "Rescuers searched for about 41 people believed trapped, in temperatures around 27 degrees Fahrenheit (minus 3 Celsius) at midday. Footage on state broadcaster CCTV showed whole buildings collapsed into piles of stone and snow on the rubble. Xinhua said more than 900 rescuers, 202 vehicles and 26 dogs were deployed, and authorities were sending winter tents, stoves and heavy coats. The Daily Mail reported that more than 6,000 homes were destroyed.",
+    "Chinese President Xi Jinping, who is in Miami for the G20 summit, told rescuers to search thoroughly and to make sure those affected are \"kept warm in the cold weather,\" according to CCTV. Local authorities limited road access to emergency crews and banned gatherings to film or livestream from the area, as well as unauthorized drone flights."
+   ],
+   "sources": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16367435/Dozens-dead-China-earthquake-destroys-homes.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Israel",
+   "headline": "Israel's New Government Approves a State Inquiry Into Oct. 7 Failures, a Probe Netanyahu Long Refused",
+   "dek": "Eisenkot says the commission will cover about a decade before the attack, including his own years as military chief; Likud calls it a \"biased, political commission\"",
+   "body": [
+    "Israel's new government unanimously approved a state commission of inquiry on Monday into the security failures surrounding the Hamas-led attack of Oct. 7, 2023, which killed about 1,200 people, most of them civilians, and saw 251 taken hostage, the AP reported. It is the most significant step yet by Prime Minister Gadi Eisenkot's government, which took office days ago. Former Prime Minister Benjamin Netanyahu had refused to open an inquiry while the country was at war.",
+    "Eisenkot, a retired army general who lost a son in the Gaza war, said the inquiry will cover about a decade before the attack, including the four years he served as military chief of staff. \"We cannot erase the failures of the past and we cannot erase the pain of the war, but we can take responsibility for our past and our future,\" he said. The New York Times reported that the investigation will in part examine Netanyahu's actions in office.",
+    "Netanyahu's Likud party dismissed it as a \"biased, political commission whose conclusions are already known in advance,\" the AP reported. Eisenkot's government, narrowly approved by parliament on Thursday, holds a minority of Knesset seats. The New York Post reported that police turned a water cannon on far-right politician Itamar Ben-Gvir at a Tel Aviv protest Saturday night after Netanyahu urged supporters to demonstrate against the new government. France 24 reported that Eisenkot also vowed Monday to have Hamas \"destroyed or disarmed\" within 18 months."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/14/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/14/world-news/police-blast-netanyahu-allys-face-with-water-cannon-as-ousted-pm-urges-israelis-to-rise-up/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Cybersecurity",
+   "headline": "U.K. Says Russia's FSB Was 'Almost Certainly' Behind a June Cyberattack on Its Energy Sector",
+   "dek": "Britain sanctions the spy unit and warns of more Russian hybrid attacks in 2027; the EU, separately, sanctions Iran over attacks on French supermarket freezers",
+   "body": [
+    "Britain said Monday that Russia's FSB security service was \"almost certainly\" behind a cyberattack on a target in its energy sector in June, calling it \"the first Russian state-inspired attack on U.K. energy infrastructure,\" ABC News and CBS News reported. The government gave few details but said the attack had only a limited impact and did not threaten the energy supply; Security Minister Dan Jarvis said the target was \"small-scale.\" Britain sanctioned FSB Center 16, which it said was also likely behind a December 2025 cyberattack on Poland's energy system. Kremlin spokesman Dmitry Peskov called the accusation \"absolutely groundless.\"",
+    "The disclosure came as Prime Minister Andy Burnham flew to the G20. Britain does \"not seek escalation with Russia,\" he said, \"but we will defend our interests robustly,\" CBS News reported. Chief of the Defence Staff Air Chief Marshal Sir Richard Knighton told the BBC that Russia is likely to step up attacks on Ukraine and hybrid warfare against Europe next year, but that it is \"very clear\" Putin wants to avoid a war with NATO. A newly declassified assessment by Britain's Joint Intelligence Committee reached the same conclusion, CBS reported.",
+    "In Brussels, the European Union adopted sanctions against Iran after French officials blamed its Revolutionary Guards for October cyberattacks that raised the temperature of refrigerators and freezers at hundreds of French supermarkets as high as 50 degrees Celsius (122 F), causing fires and spoiling food, Reuters reported. EU countries also reached political agreement on a 22nd package of sanctions against Russia, which would activate a visa ban for Russian combatants, diplomats told Reuters."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Technology/wireStory/british-leader-russia-cyberattack-uk-energy-sector-june-138898600"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/uk/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says-2026-12-14/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/middle-east/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-2026-12-14/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/eu-countries-politically-agree-22nd-package-russia-sanctions-diplomats-say-2026-12-14/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Iran War",
+   "headline": "Trump Says U.S. 'May Go Offensive and Just Finish It All Up' in Iran, Threatens Veto Over War Limits",
+   "dek": "Iran's Revolutionary Guard says it struck a U.S. drone center at a Kuwaiti air base; Kuwait calls the attack a \"dangerous escalation\"",
+   "body": [
+    "President Trump said Sunday he would likely have to veto the annual defense authorization bill if it restricted military action against Iran, \"because we may go offensive and just finish it all up,\" Reuters and CNBC reported. He spoke at his Doral club at the start of a meeting with Saudi Defense Minister Prince Khalid bin Salman. CNBC reported that Trump did not announce a decision to resume strikes but called efforts to curb the war \"unpatriotic.\" The House voted 213-208 last week for a war-powers resolution directing Trump to withdraw U.S. forces from hostilities against Iran unless Congress authorizes them, and Sen. Tammy Duckworth, D-Ill., said she would vote against the defense bill without limits on offensive operations.",
+    "On Monday, Iran's state news agency IRNA, citing the Revolutionary Guard, said it had targeted a \"radio command-and-control center for American drones\" at Kuwait's Ali Al Salem Air Base. The Kuwaiti military said it was responding to a hostile drone attack but gave no details, the AP reported, and Kuwait's Foreign Ministry called the attack a \"dangerous escalation.\" IRNA said it followed a reported U.S. airstrike late Sunday on a telecommunications tower on Hengam Island in the Strait of Hormuz.",
+    "Axios reported, citing a senior Saudi official, that Prince Khalid planned to urge Trump to ease tensions with Iran. Trump told reporters the Houthis \"should not be doing what they're doing to Saudi Arabia\" and that \"we're going to have to maybe do something,\" Fox News reported. In Yemen, the Houthis said an airstrike they blamed on Saudi Arabia hit a hospital in Hodeida province, killing at least seven people, the AP reported."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/iran-kuwait-us-houthis-hormuz-war-december-14-2026-9d5855ef7062f7467c6221480a054218"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Tech",
+   "headline": "Microsoft Cloud Outage Forces IndiGo to Cancel Hundreds of Flights as Meta's Apps Also Go Down",
+   "dek": "Microsoft says it found no sign of a breach; Instagram, Facebook and WhatsApp were restored overnight",
+   "body": [
+    "An outage of Microsoft's Azure cloud platform forced IndiGo, India's largest airline, to cancel 287 flights on Monday, affecting more than 51,000 passengers during the busy year-end travel season, Reuters reported. The airline said the outage disrupted reservations and check-ins. India's civil aviation ministry said about 12% of IndiGo's scheduled Monday flights were cancelled, with Delhi and Mumbai hit hardest, the BBC reported. IndiGo said its systems had been restored.",
+    "Microsoft said it had found no indication that the outage was caused by a cybersecurity breach, The Washington Post reported, and the BBC said the outage was attributed to a software fault. The New York Times reported that the Azure problems were mostly resolved by Monday morning, a month after an earlier major disruption.",
+    "Separately, Meta's Instagram, Facebook and WhatsApp went down for tens of thousands of users starting around 11 p.m. ET Sunday, with more than 32,000 problem reports for Instagram on DownDetector, Yahoo News reported. \"We resolved the issue as quickly as possible, and we apologize for any inconvenience,\" Meta said, and its status page showed all issues resolved by 3 a.m. ET. The Wall Street Journal reported that tens of thousands of users were unable to reach Meta and Microsoft services."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
+    ],
+    [
+     "Yahoo News",
+     "https://tech.yahoo.com/social-media/breaking-news/article/instagram-facebook-and-whatsapp-down-for-users-meta-says-people-are-having-trouble-accessing-services-072319546.html"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Federal Reserve",
+   "headline": "Trump Adviser's Letter Says There Is No DOJ Criminal Probe of Fed Governor Lisa Cook as White House Panel Meets",
+   "dek": "Cook's lawyer says that undercuts any \"cause\" to fire her; she was not expected to attend Monday's hearing",
+   "body": [
+    "A White House panel weighing whether President Trump can fire Federal Reserve Governor Lisa Cook \"for cause\" was set to hold a hearing Monday. A letter from one of its three members, National Economic Council Director Kevin Hassett, told Cook's lawyers that \"there is no active DOJ criminal investigation into you,\" CNBC reported. The New York Times reported that a trio of Trump deputies is conducting the inquiry into Cook, whom Trump has been trying to fire over unproven accusations of mortgage fraud.",
+    "\"If there is not even probable cause to charge Governor Cook, there certainly cannot be legal 'cause' to remove her,\" her attorney, Abbe Lowell, responded. Cook has acknowledged designating two homes as her primary residence on mortgage applications but denies any attempt to defraud lenders. CNBC reported that Cook seemed unlikely to attend after the panel refused her lawyers' demand to see the evidence beforehand. Hassett said the evidence would be provided only if she attended, and he rejected their demand that he step aside.",
+    "In June, the Supreme Court rejected Trump's appeal of a lower-court order blocking his first attempt to fire Cook, but it never ruled on whether the alleged fraud, which predates her time as a governor, was sufficient cause for removal, CNBC reported."
+   ],
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Trade",
+   "headline": "Vietnam Fast-Tracks a $920 Million Trump Tower and Announces a Boeing Order Ahead of a Trade Pact Signing",
+   "dek": "Trump and Vietnamese President To Lam are expected to sign the deal at Doral on Monday; the U.S. trade representative says Vietnam will scrap tariffs on U.S. industrial goods",
+   "body": [
+    "Vietnamese authorities approved plans for a $920 million Trump Tower in Hanoi after an unusually swift review, according to documents reviewed by the AP. Citing those documents, the Daily Beast reported that seven ministries, 10 municipal agencies and the Communist Party's central leadership office weighed in between Dec. 3 and 10, that Hanoi's city authorities signed off Friday, and that Vietnamese President To Lam was present Sunday when the approval paperwork was handed to the developers. At 1,181 feet, the tower would be Hanoi's tallest. It will be built by local developers, and Trump's business will earn licensing fees, the Daily Beast reported, citing Reuters.",
+    "Boeing and Sun PhuQuoc Airways announced an order Sunday for up to 20 777-9 jets, a day before Trump and To Lam are expected to sign a trade agreement at the G20 summit at Doral, CNBC reported. U.S. Trade Representative Jamieson Greer told Fox News Sunday that Vietnam will scrap tariffs on all U.S. industrial goods and nearly all American farm products. In November, Greer's office proposed tariffs of up to 35% on Vietnamese imports and said it would consider 20% if a deal addressed U.S. concerns.",
+    "Two Vietnamese officials told The New York Times last week that the tower was meant in part to persuade Trump to accept lower tariffs, the Daily Beast reported. Trump also said Sunday that a trade deal with India is \"very close,\" after India finalized a trade pact with Canada, CNBC reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-hanoi-vietnam-tower-1111155cdc3fc03ac0f65692c1612b12"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html"
+    ],
+    [
+     "The Daily Beast",
+     "https://www.thedailybeast.com/vietnam-trump-tower-gets-approved-hours-before-trade-deal"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Nithya Raman was sworn in Sunday as the 44th mayor of Los Angeles and the city's first democratic socialist mayor, after unseating Mayor Karen Bass. Her twin children administered the oath on the steps of City Hall, and she urged residents to \"raise your expectations for city government.\"",
+   "label": "ABC News",
+   "url": "https://abcnews.com/Politics/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889520"
+  },
+  {
+   "text": "A man was killed in a shooting Sunday afternoon at College Mall in Bloomington, Indiana. The suspect fled, and nearby Indiana University went into lockdown.",
+   "label": "AP",
+   "url": "https://apnews.com/article/bloomington-indiana-active-shooter-mall-37d52d737f3b52ede38c9a0b17575ca2"
+  },
+  {
+   "text": "The police chief and all officers in Howe, Oklahoma, a town of fewer than 1,000 people, resigned after bodycam video showed an officer pepper-spraying a 70-year-old woman and using a Taser on her three times during a traffic stop. Town officials said they will consider whether to keep a local police force.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321"
+  },
+  {
+   "text": "Paul Martin, Canada's prime minister from 2003 to 2006, has died at 88, his family said. Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service.\"",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
+  },
+  {
+   "text": "Lee Majors, star of \"The Six Million Dollar Man\" and \"The Fall Guy,\" has died at 87, his wife confirmed.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o"
+  },
+  {
+   "text": "Merriam-Webster named \"agency\" its 2026 word of the year, saying it captures \"fresh anxieties and a new resolve\" as AI grows more capable of acting on its own.",
+   "label": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/merriam-websters-2026-word-of-the-year-is-agency-heres-why-092933997.html"
+  },
+  {
+   "text": "An Indonesian military helicopter crashed in West Java province, killing six soldiers and injuring another.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia"
+  },
+  {
+   "text": "The Geminid meteor shower peaks on the night of Dec. 14, with up to 120 meteors an hour under dark skies, according to the Royal Museums Greenwich.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o"
+  }
+ ]
+}
