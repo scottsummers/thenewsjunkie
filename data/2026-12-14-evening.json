@@ -1,0 +1,894 @@
+{
+ "date": "2026-12-14",
+ "slug": "2026-12-14-evening",
+ "seq": 2,
+ "label": "Monday, December 14, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:48 PM ET",
+ "pull": {
+  "headlines_pulled": 877,
+  "feeds_ok": 41,
+  "outlets": 29,
+  "window": "published since 6 a.m. ET on Monday, Dec. 14",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "This edition uses a smaller sample of 50 headlines, balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above about 8% of the sample.",
+  "sampling_long": "Headlines published since 6 a.m. Eastern on Monday were collected from 42 RSS feeds (the Guardian's feed returned an error, and the Politico and Deutsche Welle feeds had nothing datable in the window), leaving 877 headlines from 29 outlets, many of them sports results, shopping posts and British and Australian local stories, which are excluded. The sample was cut to 50 rated headlines, chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Daily Wire, Breitbart, New York Post), tabloid-style outlets (Daily Mail, The Daily Beast), an aggregator (Yahoo News), The Hill, Axios and business, tech and science outlets. Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's own published summary and on other outlets' reporting of the same story. No single outlet makes up more than about 8% of the sample (the largest share is 8.0%, held by AP and Reuters). With a sample this small, the rating counts swing more from edition to edition. Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above about 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 29,
+   "headline": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said the U.S. and Vietnam signed a deal that includes purchases of more than 20 Boeing 777s and an end to nearly all tariffs on American goods.",
+   "placement": "front"
+  },
+  {
+   "id": 24,
+   "headline": "Judge dismisses classified leak case against ex-FBI Director James Comey",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Judge Trevor McFadden dismissed the leak case, ruling the Justice Department missed the statute of limitations.",
+   "placement": "front"
+  },
+  {
+   "id": 22,
+   "headline": "Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: With no noted dissents or explanation, the justices left in place appeals rulings upholding the Texas and Louisiana laws.",
+   "placement": "front"
+  },
+  {
+   "id": 75,
+   "headline": "White House says there is no active criminal investigation of the Fed's Lisa Cook on day of hearing",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-lisa-cook-federal-reserve-fraud-413246012a94b7d5f376428007e14562",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A White House letter released by Cook's lawyers says 'there is no active DOJ criminal investigation' of her, sent days before Monday's hearing.",
+   "placement": "front"
+  },
+  {
+   "id": 634,
+   "headline": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Xi said trade imbalances should be fixed through cooperation, not restrictions, right after Trump defended his tariffs; the two are to discuss extending their trade truce Tuesday.",
+   "placement": "front"
+  },
+  {
+   "id": 622,
+   "headline": "US and India sign trade deal",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/india/us-india-sign-trade-deal-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: U.S. and Indian officials signed a trade deal on the summit sidelines; Trump said it was worth more than $500 billion, though few details were released.",
+   "placement": "front"
+  },
+  {
+   "id": 677,
+   "headline": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The headline attributes the claim to Iran, which said tankers struck mines and caught fire; U.S. Central Command has said no ships have hit mines in the strait's traffic lanes.",
+   "placement": "front"
+  },
+  {
+   "id": 670,
+   "headline": "Wall Street indexes fall 1% as AI concerns persist",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: U.S. stock indexes fell about 1% Monday as worries over artificial-intelligence spending persisted.",
+   "placement": "more:5"
+  },
+  {
+   "id": 576,
+   "headline": "Congress Votes to Legalize Supersonic Flight Over U.S.",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Congress passed a bill directing the FAA to set noise-based standards for civil supersonic flight over land; the story notes it could take years before passengers benefit.",
+   "placement": "more:1"
+  },
+  {
+   "id": 563,
+   "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The story reports that Director of National Intelligence Jay Clayton and Vance adviser Cliff Sims spoke with a lawyer advising Nvidia's board, according to people familiar with the talks.",
+   "placement": "more:4"
+  },
+  {
+   "id": 857,
+   "headline": "More unemployment offices go dark amid major cyberattacks",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/14/jobless-benefit-offices-additional-states-go-dark/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The story reports more state unemployment-benefit offices taken offline amid a wave of cyberattacks.",
+   "placement": "more:6"
+  },
+  {
+   "id": 861,
+   "headline": "Oklahoma town’s police force quits after officer used Taser on 70-year-old",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Oklahoma town's police force resigned after an officer used a Taser on a 70-year-old woman.",
+   "placement": "more:0"
+  },
+  {
+   "id": 839,
+   "headline": "Five Takeaways From the First Day of the G-20 Summit",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A takeaways piece on the summit's first day at Trump's Florida golf club; the headline describes it accurately.",
+   "placement": "front"
+  },
+  {
+   "id": 842,
+   "headline": "U.K. Accuses Russia of Cyberattack Against Energy Sector",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Britain accused Russia's FSB of a cyberattack on its energy sector in June.",
+   "placement": "more:9"
+  },
+  {
+   "id": 154,
+   "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Putin told the summit by video that the war was not an invasion, and Burnham had just urged him to end the killing.",
+   "placement": "front"
+  },
+  {
+   "id": 158,
+   "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Russia's Defense Ministry confirmed ceasefires over Christmas, New Year and Orthodox Christmas.",
+   "placement": "front"
+  },
+  {
+   "id": 542,
+   "headline": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The NPR segment covers the G20 at Trump's Doral club and the White House hearing on Lisa Cook.",
+   "placement": "front"
+  },
+  {
+   "id": 539,
+   "headline": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Chief Raoni Metuktire, the Kayapó leader who campaigned for the Amazon, died at an estimated age of 94.",
+   "placement": "brief"
+  },
+  {
+   "id": 226,
+   "headline": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Buffett's will gives each employee with at least six months at Berkshire's Omaha headquarters at least $100,000.",
+   "placement": "brief"
+  },
+  {
+   "id": 10,
+   "headline": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A three-member panel of administration officials held a closed-door hearing Monday on whether there is cause to remove Cook.",
+   "placement": "front"
+  },
+  {
+   "id": 526,
+   "headline": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Ohio confirmed the measles death of an unvaccinated 17-year-old in Wayne County, which NBC says brings the U.S. toll this year to 18.",
+   "placement": "brief"
+  },
+  {
+   "id": 529,
+   "headline": "Trump administration and federal worker unions reach settlement over DOGE cuts",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Unions and the administration filed a tentative settlement that rescinds DOGE-era layoff plans and gives fired workers rehiring preference; a judge must still approve it.",
+   "placement": "brief"
+  },
+  {
+   "id": 114,
+   "headline": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: President Abelardo de la Espriella said at least 13 people were killed when gunmen opened fire at a home in Cauca.",
+   "placement": "brief"
+  },
+  {
+   "id": 501,
+   "headline": "Live: Trump says ‘it takes two to tango’ as he defends Putin at G20 over Ukraine war",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said 'it takes two to tango' and that Ukraine also has a responsibility to end the war, pushing back on European criticism of Putin.",
+   "placement": "front"
+  },
+  {
+   "id": 455,
+   "headline": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A U.S. official said all attempted IRGC drone attacks on U.S. forces in Kuwait were intercepted and denied Iran's claims of damage.",
+   "placement": "front"
+  },
+  {
+   "id": 450,
+   "headline": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A tanker of Russian diesel that sat off the U.S. coast for weeks is rerouting to Brazil, and the story describes the Trump-Putin diesel arrangement as having collapsed.",
+   "placement": "more:10"
+  },
+  {
+   "id": 476,
+   "headline": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said Russia agreed to a Dec. 24-26 Christmas ceasefire, in addition to New Year and Orthodox Christmas pauses.",
+   "placement": "front"
+  },
+  {
+   "id": 198,
+   "headline": "Britain Says it Detected 'First Known Cyber-Attack' by Russia Against its Energy System",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/europe/2026/12/14/britain-says-it-detected-first-known-cyber-attack-by-russia-against-its-energy-system/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Downing Street said the FSB's Centre 16 was 'almost certainly' behind what it called the first known offensive Russian state cyberattack on Britain, aimed at its energy system.",
+   "placement": "more:9"
+  },
+  {
+   "id": 189,
+   "headline": "One of America's Largest 401(k) Providers Remains Offline 12 Days After Cyberattack",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/tech/2026/12/14/one-of-americas-largest-401k-providers-remains-offline-12-days-after-cyberattack/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Principal Financial's customer systems were still largely inaccessible 12 days after it flagged suspicious activity.",
+   "placement": "more:7"
+  },
+  {
+   "id": 608,
+   "headline": "Trump says charges will be refiled against Comey after judge throws out classified leak case",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/us-news/trump-says-charges-will-be-refiled-against-comey-after-judge-throws-out-classified-leak-case/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he expects the charges against Comey to be refiled and complained he cannot win in a Washington court.",
+   "placement": "front"
+  },
+  {
+   "id": 602,
+   "headline": "Associated Press shuts down major California office after 120 years amid ‘shrinking revenue’",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/14/us-news/ap-shutting-down-historic-san-francisco-bureau-after-120-years/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The AP is closing its San Francisco bureau after more than 120 years, according to a former AP reporter who cited shrinking revenue.",
+   "placement": "more:3"
+  },
+  {
+   "id": 349,
+   "headline": "Trump's flashy Miami summit derails as he scolds world leaders ganging up on him over endless wars and gets cozy with Xi Jinping… while Putin boldly defends Ukraine invasion",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16368273/Trump-world-leaders-Miami-summit.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "The story describes Burnham, von der Leyen and other leaders confronting Putin's video address, and Trump telling speakers they ran over their allotted time. It does not show the summit 'derailing'; the sessions and bilateral signings went ahead, and Trump's 'scolding' was about speakers running long.",
+   "placement": "stretched"
+  },
+  {
+   "id": 365,
+   "headline": "Trump judge torches third case against James Comey in humiliating blow to president's vengeance crusade",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16369419/Trump-judge-torches-case-against-James-Comey-humiliating-blow-presidents-vengeance-crusade.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Judge Trevor McFadden did dismiss the case on statute-of-limitations grounds, and it follows a Virginia case thrown out earlier. But he left the door open to a grand jury indictment, and 'humiliating blow to president's vengeance crusade' is the outlet's characterization rather than something the ruling or the story establishes.",
+   "placement": "stretched"
+  },
+  {
+   "id": 377,
+   "headline": "Eric Trump loses $1 billion in crypto crash - 80 percent of his fortune",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16368709/eric-trump-crypto-crash-fortune.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Citing a Forbes analysis, the story says Eric Trump's net worth fell from $1.3 billion to about $270 million as American Bitcoin's shares and crypto prices slid.",
+   "placement": "more:8"
+  },
+  {
+   "id": 265,
+   "headline": "Trump, 80, Forgets Which World Leaders He Invited to Dinner",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-80-forgets-which-world-leaders-he-invited-to-dinner",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "The story is about Trump not naming specific business leaders when asked who besides world leaders would attend his Mar-a-Lago dinner; he did refer to the world leaders, including Vietnam's, sitting next to him. Nothing in the story shows him forgetting which world leaders he invited.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 270,
+   "headline": "Trump, 80, Struggles to Keep His Eyes Open at G20",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-80-struggles-to-keep-his-eyes-open-at-g20-summit-at-trump-national-doral-miami-florida",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The story describes footage of Trump appearing to nod off during the roughly four-hour opening session; the headline matches that account.",
+   "placement": ""
+  },
+  {
+   "id": 278,
+   "headline": "Snubbed World Leader Shames Trump With Pointed Message",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/volodymyr-zelensky-shames-donald-trump-with-pointed-message",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "The unnamed 'snubbed world leader' is Ukraine's Zelensky, who posted that U.S. deliveries of interceptor missiles were being 'slow-walked' and asked partners to raise it at the G20. His post criticizes delivery delays; it does not name Trump, and 'shames Trump' is the outlet's framing, withholding who and what to draw the click.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 812,
+   "headline": "Trump says he may veto any defense bill with Iran restrictions",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he may veto the defense authorization bill if Congress restricts U.S. military operations against Iran.",
+   "placement": "front"
+  },
+  {
+   "id": 748,
+   "headline": "Trump says Turkey agreed to remove S-400s in exchange for F-35 jets",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said after meeting Erdoğan that Turkey agreed to give up its Russian S-400 system in order to buy F-35s.",
+   "placement": "front"
+  },
+  {
+   "id": 137,
+   "headline": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said Putin agreed to add a Dec. 24-26 ceasefire, and Axios reports a large prisoner exchange is expected this week.",
+   "placement": "front"
+  },
+  {
+   "id": 444,
+   "headline": "Trump Warns U.S. Will Only Lose War In Iran If Dems Get In The Way",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/trump-warns-u-s-will-only-lose-war-in-iran-if-dems-get-in-the-way",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump said 'the only way we can lose the war is if the Democrats say we're not going to let you finish it off.'",
+   "placement": "front"
+  },
+  {
+   "id": 428,
+   "headline": "Trump Closes G20 Opener With Trade Deal Doubleheader",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/trump-announces-massive-trade-deal-with-india",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump signed trade deals with India and Vietnam on the summit's first day.",
+   "placement": ""
+  },
+  {
+   "id": 235,
+   "headline": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Oracle beat estimates and raised guidance; CNBC reports its cloud revenue jumped about 80%.",
+   "placement": "more:5"
+  },
+  {
+   "id": 248,
+   "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Meta's WhatsApp, Instagram and Facebook had widespread problems early Monday before service recovered.",
+   "placement": "brief"
+  },
+  {
+   "id": 520,
+   "headline": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A bipartisan group of four senators asked the Commerce Department to end certain export licenses that let Nvidia sell AI chips to China and Southeast Asia.",
+   "placement": "more:4"
+  },
+  {
+   "id": 744,
+   "headline": "A fresh wave of AI-led hacks hit dozens of US government websites",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Security firms detected attacks on at least 80 government systems exploiting a newly disclosed Microsoft web-server flaw, using an AI-powered hacking tool.",
+   "placement": "more:6"
+  },
+  {
+   "id": 819,
+   "headline": "The EPA is about to pull the plug on 30 years of environmental records",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The EPA plans to shut its searchable web archive on Dec. 31, which researchers say holds decades of records.",
+   "placement": "more:2"
+  },
+  {
+   "id": 713,
+   "headline": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Early flu activity in Washington and Oregon overlaps with H5N1 bird flu outbreaks there, raising concern about the viruses swapping genes.",
+   "placement": "more:11"
+  },
+  {
+   "id": 870,
+   "headline": "Seated next to Trump, Xi calls out 'protectionism' as tensions surface at G20",
+   "outlet": "Yahoo News",
+   "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Xi criticized 'protectionism' in his opening remarks while seated next to Trump.",
+   "placement": "front"
+  },
+  {
+   "id": 728,
+   "headline": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Simulations published in Monthly Notices of the Royal Astronomical Society suggest a possible planet beyond Neptune of up to about twice Earth's mass; it has not been observed.",
+   "placement": "more:12"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Oklahoma Town's Police Force Resigns After Taser Arrest of 70-Year-Old",
+   "body": "The police force of a small Oklahoma town resigned after an officer used a Taser on a 70-year-old woman, The Washington Post reported.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Congress Votes to Legalize Supersonic Flight Over the U.S.",
+   "body": "Congress passed a bill directing the FAA to set new noise-based standards for civil flights faster than the speed of sound over land, The New York Times reported, though it could be years before passengers can take them.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "EPA Plans to Shut Its Searchable Web Archive Dec. 31",
+   "body": "The Environmental Protection Agency is preparing to take down its searchable web archive at year's end, jeopardizing tens of thousands of historical records, researchers and public health advocates told The Verge. The EPA did not say why.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "AP to Close Its San Francisco Bureau After More Than 120 Years",
+   "body": "The Associated Press is closing its San Francisco newsroom later this month, according to a retired AP reporter who cited \"steadily shrinking revenue,\" the New York Post reported.",
+   "sources": [
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/14/us-news/ap-shutting-down-historic-san-francisco-bureau-after-120-years/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "White House Aides Helped Reassure Nvidia About Huang, Report Says",
+   "body": "Director of National Intelligence Jay Clayton and Vice President Vance's national security adviser, Cliff Sims, spoke with a lawyer advising Nvidia's board, The New York Times reported. Separately, a bipartisan group of four senators urged an immediate halt to export licenses that let Nvidia sell AI chips to China and Southeast Asia, MarketWatch reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+    },
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Stocks Fall About 1% on AI Worries; Oracle Jumps After Hours",
+   "body": "U.S. stock indexes fell about 1% Monday as concerns about artificial-intelligence spending persisted, Reuters reported. After the bell, Oracle beat estimates and issued strong guidance, with cloud revenue up about 80%, and its stock rose in extended trading, CNBC reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Hackers Hit Government Websites and State Jobless Systems",
+   "body": "Security firms detected attacks on at least 80 government systems exploiting a newly disclosed flaw in Microsoft's web-server software, some using an AI-powered hacking tool, TechCrunch reported. The Washington Post reported that more state unemployment offices have gone offline amid the attacks.",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    },
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/14/jobless-benefit-offices-additional-states-go-dark/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Principal's 401(k) Systems Still Largely Offline 12 Days After Cyber Incident",
+   "body": "Principal Financial Group's customer website, app and portals remained largely inaccessible Monday, 12 days after the company flagged suspicious activity on its network, leaving savers unable to check balances or withdraw funds, Breitbart reported, citing The Wall Street Journal.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/tech/2026/12/14/one-of-americas-largest-401k-providers-remains-offline-12-days-after-cyberattack/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Eric Trump's Fortune Falls About 80% in Crypto Slide, Forbes Analysis Finds",
+   "body": "Eric Trump's net worth has fallen from about $1.3 billion to roughly $270 million as shares of his American Bitcoin mining company and crypto prices slid, according to a Forbes analysis reported by the Daily Mail.",
+   "sources": [
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16368709/eric-trump-crypto-crash-fortune.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Britain Blames Russia's FSB for Summer Cyberattack on Energy Sector",
+   "body": "Britain accused Russia's FSB of what it called the first known offensive Russian state cyberattack against the U.K., targeting its energy system during the summer, and sanctioned the agency's Centre 16; officials said the impact was limited and energy supply was never threatened.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0"
+    },
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/europe/2026/12/14/britain-says-it-detected-first-known-cyber-attack-by-russia-against-its-energy-system/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Tanker of Russian Diesel Diverts to Brazil as U.S. Arrangement Falters",
+   "body": "A tanker carrying about 300,000 barrels of Russian diesel that sat off the U.S. East Coast for weeks is now headed to Brazil, Fox News reported, underscoring the collapse of an effort to bring Russian fuel into U.S. ports under an October Trump-Putin agreement.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Early Flu Season Overlaps With Bird Flu in the Pacific Northwest",
+   "body": "An early flu season in Washington and Oregon is coinciding with H5N1 bird flu outbreaks there, raising experts' worries that the two viruses could swap genes, STAT reported.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Simulations Sketch a Possible Earth-Size Planet Beyond Neptune",
+   "body": "Astronomers using computer simulations estimate that a still-unseen planet up to about twice Earth's mass could explain unusual orbits of icy bodies beyond Neptune, according to a study in Monthly Notices of the Royal Astronomical Society.",
+   "sources": [
+    {
+     "label": "Science Daily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 349,
+   "supports": "The story describes Burnham, von der Leyen and other leaders confronting Putin's video address, and Trump telling speakers they ran over their allotted time. It does not show the summit 'derailing'; the sessions and bilateral signings went ahead, and Trump's 'scolding' was about speakers running long."
+  },
+  {
+   "id": 365,
+   "supports": "Judge Trevor McFadden did dismiss the case on statute-of-limitations grounds, and it follows a Virginia case thrown out earlier. But he left the door open to a grand jury indictment, and 'humiliating blow to president's vengeance crusade' is the outlet's characterization rather than something the ruling or the story establishes."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 278,
+   "actual": "The unnamed 'snubbed world leader' is Ukraine's Zelensky, who posted that U.S. deliveries of interceptor missiles were being 'slow-walked' and asked partners to raise it at the G20. His post criticizes delivery delays; it does not name Trump, and 'shames Trump' is the outlet's framing, withholding who and what to draw the click."
+  },
+  {
+   "id": 265,
+   "actual": "The story is about Trump not naming specific business leaders when asked who besides world leaders would attend his Mar-a-Lago dinner; he did refer to the world leaders, including Vietnam's, sitting next to him. Nothing in the story shows him forgetting which world leaders he invited."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "G20 Summit",
+   "headline": "Europeans Confront Putin at Trump's G20 as Trump Signs Trade Deals With Vietnam and India",
+   "dek": "Putin, speaking by video, denied invading Ukraine; Xi warned against protectionism from the seat next to Trump; Trump said Turkey will give up its Russian S-400s to get F-35s",
+   "body": [
+    "The Group of 20 summit opened Monday at President Trump's Trump National Doral resort near Miami with a sharp clash over Russia's war in Ukraine. British Prime Minister Andy Burnham condemned Russia's \"illegal invasion\" and urged Vladimir Putin to end the killing now, the BBC reported, and European Commission President Ursula von der Leyen told Putin, \"You chose to start this war... So you can end it any day. Why not today?\" according to the Daily Mail. Putin, who addressed the leaders by video link, denied that Russia had invaded Ukraine, criticized Western sanctions and said Moscow was \"ready to work towards settling the Ukrainian conflict.\" Trump pushed back on the Europeans, saying \"it takes two to tango\" and that Ukraine also bears responsibility for ending the war, France 24 reported.",
+    "Trade tensions also surfaced. Chinese President Xi Jinping, speaking right after Trump defended his tariffs as a driver of U.S. investment, said \"protectionism cannot protect or nurture new industries or new jobs\" and that trade imbalances should be addressed by expanding cooperation rather than restricting trade, Reuters reported. Trump and Xi are due to discuss extending their trade truce, which expires Jan. 10, at a meeting Tuesday as the summit wraps up.",
+    "Trump used the sidelines to sign two trade agreements. He said the deal with Vietnam includes a Vietnamese airline's purchase of more than 20 Boeing 777s, more than $2.6 billion in U.S. farm purchases and an end to nearly all tariffs on American goods, the AP reported; the AP noted Vietnam approved plans for a $920 million Trump Tower in Hanoi on Friday. Hours later he signed a deal with India's Narendra Modi that he said was worth more than $500 billion, though few details were released, PBS and the Daily Wire reported. After meeting Turkish President Recep Tayyip Erdoğan, Trump said Turkey had agreed to give up its Russian-made S-400 air defense system in order to buy American F-35 fighter jets, The Hill reported."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/india/us-india-sign-trade-deal-2026-12-14/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/"
+    ],
+    [
+     "Yahoo News",
+     "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Russia-Ukraine",
+   "headline": "Russia Confirms Holiday Ceasefires as Trump Says Putin Agreed to Add Christmas",
+   "dek": "The pauses would cover Western Christmas, New Year and Orthodox Christmas; Zelensky, not invited to Miami, says U.S. interceptor deliveries are being 'slow-walked'",
+   "body": [
+    "Russia's Defense Ministry said Monday that Moscow will observe ceasefires in Ukraine over Christmas, New Year and Orthodox Christmas, which the BBC reported will run in three 48-hour stretches: Dec. 24-25, Dec. 31-Jan. 1 and Jan. 6-7. Kyiv had already agreed to the idea, which came out of a phone call between Trump and Putin last week.",
+    "Trump announced at the G20 that Putin had agreed to his request to add what he called \"the more traditional Christmas,\" which he described as a complete ceasefire Dec. 24, 25 and 26, Fox News reported. Envoy Jared Kushner wrote on X that if fully observed, the pauses \"would represent the most extensive holiday pause in fighting since the war began in 2022.\" Axios reported that Russia and Ukraine are expected to carry out their largest prisoner exchange of the war later this week, with more than 3,400 people to be released.",
+    "Ukrainian President Volodymyr Zelensky, who was not invited to the summit, wrote that U.S. deliveries of interceptor missiles were being \"slow-walked again — now not only for Patriots, but also for Nasams,\" and said an explanation blaming software problems for a delay until January was \"hard to take seriously,\" the BBC reported. He urged G20 partners to raise the issue at the summit."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Justice",
+   "headline": "Judge Dismisses Classified Leak Case Against James Comey; Trump Says Charges Will Be Refiled",
+   "dek": "A Trump-appointed judge ruled prosecutors missed the deadline but left room for a grand jury indictment",
+   "body": [
+    "A federal judge in Washington on Monday dismissed the Justice Department's case accusing former FBI Director James Comey of authorizing a leak of classified information to a reporter. U.S. District Judge Trevor McFadden, a Trump appointee, ruled that prosecutors had missed the statute of limitations, the AP reported. The department had bypassed a grand jury in October and filed an unusual charging document known as a waiverless information.",
+    "McFadden found that the 10-year limit for national-security crimes that prosecutors sought to use applies only to a grand jury indictment, the New York Post reported, and he wrote that the ruling \"does not bar a grand jury from investigating Comey or a timely indictment against him.\" The charges stemmed from a 2016 New York Times article that prosecutors alleged was based on classified information.",
+    "Speaking at the G20, Trump said he expects the charges to be refiled and complained, \"It's impossible for us to win in a Washington court.\" The ruling is the latest setback in the government's efforts to prosecute Comey; an earlier case in Virginia was thrown out after a judge found the prosecutor who brought it had been unlawfully appointed."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/14/us-news/trump-says-charges-will-be-refiled-against-comey-after-judge-throws-out-classified-leak-case/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Supreme Court",
+   "headline": "Supreme Court Leaves Texas and Louisiana Ten Commandments Laws in Place",
+   "dek": "The justices turned away challenges without comment, leaving the classroom displays in effect",
+   "body": [
+    "The Supreme Court on Monday declined to take up challenges to laws in Texas and Louisiana that require the Ten Commandments to be displayed in public school classrooms, the AP reported. With no noted dissents or written explanation, the justices left in place appeals court decisions in favor of the laws. Families in both states had challenged the displays under the First Amendment, while the states argued the commandments have historical significance and teachers are not required to use them in lessons.",
+    "The decision does not set a new nationwide precedent, the AP noted, but follows a series of rulings favoring religious-liberty claims; the court struck down a similar Kentucky law in 1980. The ACLU, which represented Texas families, urged the state to repeal its law, while Louisiana Attorney General Liz Murrill applauded the outcome and said the laws remain in effect. Texas's incoming Democratic attorney general, Nathan Johnson, who takes office in January, has declined to defend the state's measure."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Iran War",
+   "headline": "U.S. Says It Intercepted Iranian Drones Aimed at Troops in Kuwait as Trump Threatens Defense Bill Veto",
+   "dek": "Iran said the attack answered a U.S. strike on Hengam Island; Trump says Democrats are the only way the U.S. could lose the war",
+   "body": [
+    "U.S. forces intercepted all of the Iranian drones launched at American troops in Kuwait at dawn Monday, a U.S. official told Fox News Digital, calling Iranian claims of damage at Ali Al Salem Air Base \"false.\" Iran's Revolutionary Guard said the attack responded to a U.S. airstrike on Iran's Hengam Island in the Strait of Hormuz, and Kuwait's Foreign Ministry condemned it.",
+    "Iran also said tankers had struck mines and caught fire in the strait, Reuters reported; U.S. Central Command has said that no ships have hit mines in the strait's recognized traffic lanes. On Sunday, Trump said he may veto the annual defense authorization bill if Congress restricts military operations against Iran, after the House passed its fourth war powers resolution, The Hill reported. \"The only way we can lose the war is if the Democrats say 'we're not going to let you finish it off,'\" Trump said, according to the Daily Wire."
+   ],
+   "sources": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/"
+    ],
+    [
+     "Daily Wire",
+     "https://www.dailywire.com/news/trump-warns-u-s-will-only-lose-war-in-iran-if-dems-get-in-the-way"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Federal Reserve",
+   "headline": "White House Panel Holds Hearing on Firing Fed's Lisa Cook After Saying She Faces No Criminal Probe",
+   "dek": "Cook's lawyer called the closed-door session 'an ambush' and said she would not attend",
+   "body": [
+    "A three-member panel of Trump administration officials held a closed-door hearing Monday on whether there is cause to fire Federal Reserve Governor Lisa Cook over allegations of mortgage fraud, ABC News reported. The panel of National Economic Council Director Kevin Hassett, Labor Secretary Keith Sonderling and EEOC Chair Andrea Lucas is expected to send Trump a written recommendation. The hearing follows a Supreme Court ruling in June that Trump's earlier attempt to remove Cook did not give her adequate notice or a chance to respond.",
+    "Days before the hearing, the White House told Cook in a letter that \"there is no active DOJ criminal investigation\" into her, the AP reported. Her lawyer, Abbe Lowell, responded that if there is not even probable cause to charge her, \"there certainly cannot be legal 'cause' to remove her,\" and he has called the hearing \"an ambush\" that she would not attend. Cook denies wrongdoing. The AP noted that even if Trump removes her, the incoming Democratic Senate majority would have a say over any replacement."
+   ],
+   "sources": [
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-lisa-cook-federal-reserve-fraud-413246012a94b7d5f376428007e14562"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Ohio reported its first measles death in decades, an unvaccinated 17-year-old in Wayne County, as the state nears 500 cases; NBC News said the death brings the U.S. toll this year to 18 amid the worst outbreak since 1991.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607"
+  },
+  {
+   "text": "The Trump administration and federal worker unions reached a tentative settlement that rescinds DOGE-era layoff and reorganization plans, gives fired workers a rehiring preference and requires public notice before future cuts of 10 or more employees. A federal judge must still approve it.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566"
+  },
+  {
+   "text": "Warren Buffett's will leaves at least $100,000 to every employee with at least six months at Berkshire Hathaway's Omaha headquarters, along with $100 million for his wife and $20 million for each of his three children.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/"
+  },
+  {
+   "text": "Gunmen killed at least 13 people and wounded seven at a home in Colombia's Cauca province early Monday, President Abelardo de la Espriella said, ordering an expedited investigation; the attackers were not identified.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
+  },
+  {
+   "text": "Chief Raoni Metuktire, the Kayapó leader whose lip plate and feathered headdress made him a global symbol of the fight to protect the Amazon, died at an estimated age of 94.",
+   "label": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+  },
+  {
+   "text": "Meta's Instagram, Facebook and WhatsApp suffered widespread problems early Monday, with more than 180,000 outage reports for Instagram, before service was largely restored.",
+   "label": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+  }
+ ]
+}
