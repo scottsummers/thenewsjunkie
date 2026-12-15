@@ -1,0 +1,2145 @@
+{
+ "date": "2026-12-15",
+ "slug": "2026-12-15-morning",
+ "seq": 0,
+ "label": "Tuesday, December 15, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 8:27 AM ET",
+ "pull": {
+  "headlines_pulled": 607,
+  "feeds_ok": 41,
+  "outlets": 26,
+  "window": "published since 6:30 p.m. ET on Monday, Dec. 14",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "This edition rates a sample of 145 headlines, balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above about 8% of the sample.",
+  "sampling_long": "Headlines published since 6:30 p.m. Eastern on Monday, around the time of the previous edition, were collected from 42 RSS feeds. The Guardian's feed returned an error, Deutsche Welle's items could not be dated, and the Daily Wire, Sky News, STAT and Ars Technica feeds had nothing new in the window. That left 607 headlines from 26 outlets, many of them sports results, topic pages and British and Australian local stories, which are excluded. The sample was cut to 145 rated headlines, chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Breitbart, New York Post), tabloid-style outlets (Daily Mail, The Daily Beast), aggregators (Yahoo News), The Hill, Politico, Axios, and business, tech and science outlets (CNBC, MarketWatch, The Verge, TechCrunch, Science Daily). Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's own published summary and on other outlets' reporting of the same story. No single outlet makes up more than about 8% of the sample (the largest share is 7.6%, held by AP and Reuters). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above about 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 13,
+   "headline": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The AP reports leaders at the opening session were divided over AI governance, trade and Ukraine, with Xi warning against protectionism.",
+   "placement": ""
+  },
+  {
+   "id": 14,
+   "headline": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The AP says the fourth Trump-Xi meeting comes amid new tensions over alleged Chinese spying on Nvidia, tighter chip controls and a trade truce that expires next month.",
+   "placement": "front"
+  },
+  {
+   "id": 15,
+   "headline": "California Supreme Court indicates governor is 1 vote short in bid to commute death sentences",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/california-newsom-death-penalty-commutations-55872e87eb8d265cf111a37351d066e9",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The chief justice's letter said three justices support Newsom's universal commutation and two oppose it; four votes are needed.",
+   "placement": "front"
+  },
+  {
+   "id": 18,
+   "headline": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: State media reported at least 62 dead, and officials said crews had finished two rounds of searches and the rescue was largely complete by Monday evening.",
+   "placement": "more:15"
+  },
+  {
+   "id": 31,
+   "headline": "ICE officers testify Bay Area detentions were greenlighted with heart emoji not arrest order",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/ice-agents-san-francisco-testimony-a9529e03f6123494ca37f0695b4ef9cf",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: ICE officers testified in federal court that a supervisor's heart emoji in a Microsoft Teams chat, not an arrest order, was enough to detain people.",
+   "placement": "brief"
+  },
+  {
+   "id": 32,
+   "headline": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-663ea8e596690cf77f04656b5598c39f",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Rescuers restored ventilation to the 27th of 32 levels as they tried to reach dozens of workers trapped since Sunday's blast.",
+   "placement": "front"
+  },
+  {
+   "id": 11,
+   "headline": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-5d71aa2f48b47100e920600e673c1eae",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Buffett's will, filed in court, leaves money to family members and longtime employees at Berkshire Hathaway's headquarters.",
+   "placement": "brief"
+  },
+  {
+   "id": 47,
+   "headline": "The next Congress inherits a looming Social Security crisis. And the clock is ticking",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/social-security-retirement-trust-fund-congress-60863956664248c2ff907ab04b5c8395",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The AP lays out the Social Security trust fund's projected shortfall and says the next Congress inherits the problem, though it calls it a partial funding gap rather than a collapse.",
+   "placement": "more:6"
+  },
+  {
+   "id": 49,
+   "headline": "2 planes clip tails on the ground at New York’s JFK Airport, injuring 3",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/jfk-airport-planes-collide-new-york-d8b5a120990f054a3068c2cf3c04264b",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The tails of an El Al Dreamliner and an Endeavor Air regional jet made contact on the ground just after midnight; three people had minor injuries.",
+   "placement": "front"
+  },
+  {
+   "id": 51,
+   "headline": "Venezuela releases some prisoners after Rodríguez announces pardons for more than 1,000 people",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/venezuela-delcy-rodriguez-pardon-prisoners-6a31c9dd274ade7b7fa1b005322f10f4",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Venezuela began releasing prisoners after acting President Delcy Rodríguez pardoned more than 1,000 people charged in political cases.",
+   "placement": "front"
+  },
+  {
+   "id": 52,
+   "headline": "North Korea to adopt 'decisive' steps toward bolstering its nuclear forces at upcoming meeting",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/north-korea-nuclear-forces-us-south-ee4e1f570dafdd946c17921ca610a438",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: North Korea said an upcoming party meeting will adopt steps to strengthen its nuclear forces, as France 24 and CBS News also reported.",
+   "placement": "more:8"
+  },
+  {
+   "id": 481,
+   "headline": "Exclusive: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Two people familiar with the matter said Nvidia told Chinese customers it is suspending shipments of four AI chips it is allowed to sell under U.S. export rules.",
+   "placement": "front"
+  },
+  {
+   "id": 477,
+   "headline": "Ukraine, Russia to hold largest-ever prisoner swap over next two days",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Belarus's state news agency said the largest exchange of the war would take place Tuesday and Wednesday; Trump has said about 1,702 prisoners per side.",
+   "placement": "front"
+  },
+  {
+   "id": 549,
+   "headline": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Russia's Defense Ministry said it would observe a ceasefire from 00:01 Moscow time on Dec. 24 to 00:01 on Dec. 26.",
+   "placement": "front"
+  },
+  {
+   "id": 515,
+   "headline": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-approval-holds-near-career-low-americans-see-divided-nation-reutersipsos-2026-12-14/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The poll found 32% approve of Trump, unchanged for six straight polls and near his career low of 31%, and 52% said more divides Americans than unites them.",
+   "placement": "brief"
+  },
+  {
+   "id": 524,
+   "headline": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A takeaways piece on the first day of the G20 at Trump's Doral resort, including European leaders' criticism of Putin.",
+   "placement": ""
+  },
+  {
+   "id": 546,
+   "headline": "Venezuela grants amnesty to more than 1,000 detainees",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/americas/venezuela-grants-amnesty-more-than-1000-detainees-2026-12-14/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Rodríguez pardoned more than 1,000 people, including more than 300 in prison, as Washington pressed for the release of political prisoners.",
+   "placement": "front"
+  },
+  {
+   "id": 494,
+   "headline": "No contact with 50 miners trapped in India coal mine over 40 hours after blast",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/india/least-50-remain-trapped-indian-coal-mine-after-sunday-explosion-2026-12-15/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Officials said rescuers had been unable to make contact with about 50 miners more than 40 hours after the explosion.",
+   "placement": "front"
+  },
+  {
+   "id": 534,
+   "headline": "Bank of Japan set to hike rates to 31-year high, signal more to come",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/markets/asia/bank-japan-set-hike-rates-31-year-high-signal-more-come-2026-12-15/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Reuters reports the Bank of Japan is expected to raise interest rates to their highest level in 31 years and signal more increases.",
+   "placement": ""
+  },
+  {
+   "id": 519,
+   "headline": "Colombia cuts spending amid widening deficit, severs ties with Cuba and Nicaragua",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/americas/colombia-announces-further-spending-cuts-tackle-widening-fiscal-deficit-2026-12-15/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Colombia announced further spending cuts to tackle a widening deficit and cut diplomatic ties with Cuba and Nicaragua, which The Wall Street Journal also reported.",
+   "placement": "more:14"
+  },
+  {
+   "id": 472,
+   "headline": "Tails of two planes collide on ground at New York's JFK airport; three people slightly hurt",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/two-aircraft-collide-taxiway-new-yorks-jfk-airport-cnn-reports-2026-12-15/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The tails of two planes made contact on the ground at JFK and three people suffered minor injuries.",
+   "placement": "front"
+  },
+  {
+   "id": 473,
+   "headline": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Reuters previews Tuesday's Trump-Xi talks at the G20 as their trade truce nears its Jan. 10 expiration.",
+   "placement": "front"
+  },
+  {
+   "id": 426,
+   "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Times reports that Director of National Intelligence Jay Clayton and Cliff Sims, Vance's national security adviser, spoke with a lawyer advising Nvidia's board, citing people with knowledge of the talks.",
+   "placement": "front"
+  },
+  {
+   "id": 427,
+   "headline": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Times reports the state Supreme Court indicated it was prepared to reject Newsom's request for more than half of the 548 people on death row.",
+   "placement": "front"
+  },
+  {
+   "id": 437,
+   "headline": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump announced preliminary trade agreements with India and Vietnam that ease tariff threats while leaving significant trade barriers in place.",
+   "placement": ""
+  },
+  {
+   "id": 423,
+   "headline": "What to Expect From Trump and Xi’s Next Meeting",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A preview of the Trump-Xi meeting at the G20 that notes even the White House is lowering expectations.",
+   "placement": ""
+  },
+  {
+   "id": 421,
+   "headline": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Times reports that as government subsidies fade, weak consumer spending is exposing the depth of China's economic troubles.",
+   "placement": ""
+  },
+  {
+   "id": 419,
+   "headline": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Most of Buffett's wealth went to charity, but his will also names employees, journalists and a bridge partner.",
+   "placement": ""
+  },
+  {
+   "id": 440,
+   "headline": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Times reports that U.S. sanctions and an oil blockade, on top of decades of central planning, have collapsed Cuban food production.",
+   "placement": ""
+  },
+  {
+   "id": 439,
+   "headline": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Times describes Vance warning executives about socialism and a video from Rubio's office seen as hinting at his ambitions, previewing a possible 2028 contest.",
+   "placement": ""
+  },
+  {
+   "id": 595,
+   "headline": "Minnesota’s governor blasts Trump administration for pausing disaster aid",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/15/minnesota-blasts-trump-administration-pausing-disaster-aid/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Minnesota's governor criticized the administration's halt of FEMA funds, which state officials said came without official notice or consultation.",
+   "placement": "front"
+  },
+  {
+   "id": 598,
+   "headline": "Democratic Senate report alleges improper meddling by DOJ in immigration courts",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/15/democratic-senate-report-alleges-improper-meddling-by-doj-immigration-courts/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Senate Judiciary Committee report from Democrats alleges improper Justice Department pressure on immigration courts.",
+   "placement": "more:4"
+  },
+  {
+   "id": 601,
+   "headline": "California’s high court says it may reject Newsom’s death row mass commutation",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The court indicated it may not approve a blanket commutation for prisoners who also have felony convictions beyond their capital crimes.",
+   "placement": "front"
+  },
+  {
+   "id": 599,
+   "headline": "Fed up with Flock, some cities are banning all license-plate readers",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/14/first-flock-drew-ire-now-cities-are-rethinking-all-license-plate-readers/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Post reports some cities are banning license-plate readers altogether over concerns about police tracking people's movements.",
+   "placement": ""
+  },
+  {
+   "id": 594,
+   "headline": "Venezuela’s acting president announces sweeping pardon of more than 1,000 people",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Rodríguez described it as the largest pardon in the country's history, covering more than 1,000 people.",
+   "placement": "front"
+  },
+  {
+   "id": 596,
+   "headline": "Feds say they fixed loan forgiveness errors. Some borrowers are still in limbo.",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/education/2026/12/15/they-can-finally-separate-their-student-debt-forgiveness-is-another-matter/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Education Department says it fixed errors in public service loan forgiveness, but it is unclear whether some married borrowers who consolidated loans decades ago will get relief.",
+   "placement": ""
+  },
+  {
+   "id": 591,
+   "headline": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump and Modi oversaw a deal under which India plans to buy $500 billion in U.S. goods over five years; tariff details were not released.",
+   "placement": ""
+  },
+  {
+   "id": 590,
+   "headline": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Journal reconstructs the hours aboard the Tara Gas, a tanker struck twice by Iranian missiles.",
+   "placement": ""
+  },
+  {
+   "id": 588,
+   "headline": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: November data showed investment and property weakening while exports held up, consistent with CNBC and Reuters reports.",
+   "placement": "more:17"
+  },
+  {
+   "id": 584,
+   "headline": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: DeepSeek upgraded its main model using both Nvidia and Huawei chips, the Journal reports.",
+   "placement": ""
+  },
+  {
+   "id": 585,
+   "headline": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: AstraZeneca agreed to buy Rhythm Pharmaceuticals, which makes treatments for rare forms of obesity, in a deal worth up to $11.2 billion.",
+   "placement": "more:19"
+  },
+  {
+   "id": 581,
+   "headline": "General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: General Atomics plans a $600 million investment to restart Reaper drone production after U.S. losses in the Iran war.",
+   "placement": ""
+  },
+  {
+   "id": 128,
+   "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump told reporters 'it takes two to tango,' saying Zelensky must also work on peace, after European leaders criticized Putin.",
+   "placement": "front"
+  },
+  {
+   "id": 129,
+   "headline": "What's at stake as Trump and Xi meet for the fourth time this year?",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: An explainer on the challenges facing the fourth Trump-Xi meeting of the year.",
+   "placement": ""
+  },
+  {
+   "id": 130,
+   "headline": "Oklahoma town reels after police force quits following violent traffic stop",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Howe, Okla., canceled holiday events after its police force resigned over the violent arrest of a 70-year-old driver.",
+   "placement": ""
+  },
+  {
+   "id": 132,
+   "headline": "Judge throws out classified leak case against former FBI boss James Comey",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Judge Trevor McFadden dismissed the case, ruling that the Justice Department missed a 10-year deadline.",
+   "placement": "more:2"
+  },
+  {
+   "id": 134,
+   "headline": "Venezuela pardons more than 1,000 people detained over political protests",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Rodríguez pardoned about 1,000 people charged over 'acts of violence and political destabilisation'; more than 300 were in prison.",
+   "placement": "front"
+  },
+  {
+   "id": 133,
+   "headline": "Hope and anguish as Indian miners remain trapped since Sunday",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: More than 50 miners remain trapped as families wait and rescuers struggle with poor visibility and toxic gases.",
+   "placement": "front"
+  },
+  {
+   "id": 140,
+   "headline": "Guterres laments deepening conflict and division in farewell to United Nations",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Guterres told the General Assembly he was leaving with a 'heavy heart' amid multiplying conflicts, climate change and uncontrolled AI.",
+   "placement": "more:11"
+  },
+  {
+   "id": 118,
+   "headline": "Will the Nvidia scandal help rival chip makers?",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: An analysis of whether rivals can win market share from Nvidia, which holds more than 76% of the AI chip market, during the scandal.",
+   "placement": "front"
+  },
+  {
+   "id": 409,
+   "headline": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Putin said Moscow is open to a settlement but faced harsh criticism from European leaders.",
+   "placement": "front"
+  },
+  {
+   "id": 411,
+   "headline": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump Media shareholders approved a merger with fusion company TAE Technologies; NPR reports few in finance or fusion understand the rationale.",
+   "placement": "more:22"
+  },
+  {
+   "id": 408,
+   "headline": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Super Micro sharply increased its lobbying, hiring top firms, as scrutiny of chip smuggling grew, NPR reports.",
+   "placement": ""
+  },
+  {
+   "id": 410,
+   "headline": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Indiana enacted a law, pushed by business leaders, that threatens the tax-exempt status of large hospital systems that exceed state price limits.",
+   "placement": "more:24"
+  },
+  {
+   "id": 158,
+   "headline": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Port Authority said two aircraft tails made contact on the terminal ramp at about 12:11 a.m., causing three non-life-threatening injuries.",
+   "placement": "front"
+  },
+  {
+   "id": 160,
+   "headline": "Banned Nvidia chips now powering some Chinese defense projects",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Procurement records analyzed by Strider Technologies show China's military sought Nvidia chips, including restricted types, for more than 300 projects.",
+   "placement": "front"
+  },
+  {
+   "id": 163,
+   "headline": "17-year-old accused of killing Jacky Liang pleads not guilty",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A 17-year-old pleaded not guilty to murder and manslaughter in the subway death of chef Jacky Liang and will be prosecuted as an adult.",
+   "placement": "brief"
+  },
+  {
+   "id": 174,
+   "headline": "Oklahoma officer repeatedly tases, pepper-sprays 70-year-old woman",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/oklahoma-officer-repeatedly-tases-pepper-sprays-70-year-old-woman/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS reports the town's police force resigned after an officer pepper-sprayed and repeatedly tased a 70-year-old woman.",
+   "placement": ""
+  },
+  {
+   "id": 177,
+   "headline": "Massive storm causes Florida flooding, Midwestern snow and hundreds of canceled flights",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/massive-storm-causes-florida-flooding-midwestern-snow-hundreds-canceled-flights/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The storm brought flooding to Florida, snow to the Plains and Midwest, and hundreds of flight cancellations.",
+   "placement": "brief"
+  },
+  {
+   "id": 179,
+   "headline": "Philadelphia will host 2028 Democratic National Convention",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/dnc-2028-philadelphia/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The DNC chose Philadelphia for its Aug. 7-10, 2028, convention.",
+   "placement": "brief"
+  },
+  {
+   "id": 0,
+   "headline": "Some advocates step up as guardians for children of deported parents",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/immigration-crackdown-advocates-step-guardians-children-deported-parents/story?id=138914148",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: ABC profiles advocates who have become guardians for children whose parents were deported.",
+   "placement": ""
+  },
+  {
+   "id": 2,
+   "headline": "Pope calls for ban on autonomous weapons and binding global rules on AI",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Pope Leo XIV called for an outright ban on lethal autonomous weapons and binding, verifiable rules on AI in his World Day of Peace message.",
+   "placement": "brief"
+  },
+  {
+   "id": 6,
+   "headline": "Iran live updates: Tankers attacked in Strait of Hormuz, UKMTO says",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The live updates report attacks on tankers in the Strait of Hormuz, citing the UKMTO maritime agency, as U.S.-Iran talks remain stalled.",
+   "placement": "more:9"
+  },
+  {
+   "id": 8,
+   "headline": "Supreme Court to weigh Calif. governor's move to change hundreds of death sentences",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The court asked for more submissions by Friday after indicating Newsom is one vote short.",
+   "placement": "front"
+  },
+  {
+   "id": 1,
+   "headline": "'Arbitrary limitations' placed on psychologists' access Christa Pike, attorneys say",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Pike's attorneys argue the Tennessee Department of Correction is placing 'arbitrary limitations' on psychologists who want to evaluate her.",
+   "placement": ""
+  },
+  {
+   "id": 402,
+   "headline": "Two planes collide on JFK airport tarmac, minor injuries reported",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: An El Al 787 and an Endeavor Air CRJ-900 collided on the ground at JFK; three passengers had minor injuries.",
+   "placement": "front"
+  },
+  {
+   "id": 404,
+   "headline": "I don’t like or respect some of you, Trump tells world leaders at G20",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: At the Mar-a-Lago dinner Trump said, 'A few of them I do not like... There are a few I don't respect even in the slightest.'",
+   "placement": "front"
+  },
+  {
+   "id": 405,
+   "headline": "Parents speak out on hero security guard in Milwaukee mosque shooting",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A video report in which the parents of the security guard credited with acting during the Milwaukee mosque shooting speak about him.",
+   "placement": ""
+  },
+  {
+   "id": 87,
+   "headline": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The quote in the headline is attributed to analyst Einar Tangen; the story previews Tuesday's Trump-Xi dinner, their fourth meeting this year.",
+   "placement": "front"
+  },
+  {
+   "id": 93,
+   "headline": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Rescue teams were racing to reach at least 50 miners 36 hours after the explosion and had not made contact.",
+   "placement": "front"
+  },
+  {
+   "id": 99,
+   "headline": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera's takeaways cover Trump's complaint about long speeches, absences from the summit and clashes over Ukraine.",
+   "placement": ""
+  },
+  {
+   "id": 101,
+   "headline": "Thousands displaced by earthquake in northwest China face extreme cold",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: More than 7,000 people were relocated after the quake, and temperatures fell to about minus 4 C (24 F).",
+   "placement": "more:15"
+  },
+  {
+   "id": 102,
+   "headline": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Nakilat said its Al Kharsaah carrier was struck by an 'unidentified object' in the strait; no crew members were injured.",
+   "placement": "more:9"
+  },
+  {
+   "id": 103,
+   "headline": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A senior army source told Al Jazeera that at least 150 RSF fighters were killed; the headline reports the strike, and the toll is attributed to the source.",
+   "placement": "more:10"
+  },
+  {
+   "id": 107,
+   "headline": "Venezuelan political prisoners freed after mass pardon",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Hundreds of detainees were freed after Rodríguez pardoned more than 1,000 people.",
+   "placement": "front"
+  },
+  {
+   "id": 380,
+   "headline": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Saxony-Anhalt premier Ulrich Siegmund of the AfD pledged a hardline immigration agenda, including a 'remigration' office.",
+   "placement": "more:12"
+  },
+  {
+   "id": 381,
+   "headline": "Meta fined €275 million by French watchdog over online advertising practices",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: French regulators fined Meta 275 million euros for abusing its dominant position in online advertising.",
+   "placement": "more:20"
+  },
+  {
+   "id": 383,
+   "headline": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Officials warn the blasts that killed 14 people near Belgrade could strain an already tight TNT supply.",
+   "placement": ""
+  },
+  {
+   "id": 388,
+   "headline": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 reports about 1,200 pardons, including hundreds of people in custody; other outlets put the figure at more than 1,000.",
+   "placement": "front"
+  },
+  {
+   "id": 389,
+   "headline": "European leaders confront Putin over Ukraine war at G20 summit",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: European leaders urged Putin to end the war after he defended the invasion by video; Trump said Kyiv must also agree to a deal.",
+   "placement": ""
+  },
+  {
+   "id": 390,
+   "headline": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: North Korea said it would overhaul its nuclear strategy in response to growing U.S.-South Korea-Japan military cooperation.",
+   "placement": "more:8"
+  },
+  {
+   "id": 355,
+   "headline": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/lawyer-15-year-old-suspect-claims-jacky-liang-escalated-deadly-subway-clash-before-beating-death",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The headline attributes the claim to defense attorney Robert Marinelli; the story also describes video showing teens taunting Liang.",
+   "placement": ""
+  },
+  {
+   "id": 363,
+   "headline": "New blood test could catch a deadly cancer before it’s too late, researchers say",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/health/new-blood-test-catch-deadly-cancer-before-too-late-researchers-say",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: A blood test from University of Copenhagen researchers detected 89% of colorectal cancer cases in a study.",
+   "placement": "more:25"
+  },
+  {
+   "id": 366,
+   "headline": "UFO file includes 2006 email to White House official claiming US recovered 'alien body' near Canadian border",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/ufo-file-includes-2006-email-white-house-official-claiming-us-recovered-alien-body-near-canadian-border",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A newly released Bush Library email contains the claim, and the headline attributes it rather than presenting it as fact.",
+   "placement": ""
+  },
+  {
+   "id": 370,
+   "headline": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Trump-Xi meeting comes amid the Nvidia scandal and a Jan. 10 deadline tied to China's rare-earth export controls.",
+   "placement": ""
+  },
+  {
+   "id": 373,
+   "headline": "Putin commits staggering sums to war machine as Trump seeks to end the bloodshed",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: An EU report says Russia's 2027 budget commits 44% of federal spending to defense, security and policing.",
+   "placement": ""
+  },
+  {
+   "id": 375,
+   "headline": "Hemp industry faces 'apocalyptic existential crisis' as new federal THC cap wipes out shelves",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/culture/federal-hemp-thc-ban-hits-retailers",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A new federal cap of 0.4 milligrams of THC per package has cleared many hemp products from shelves; 'apocalyptic' is an industry source's word.",
+   "placement": ""
+  },
+  {
+   "id": 376,
+   "headline": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Two aircraft collided on a taxiway at JFK and three injuries were reported.",
+   "placement": "front"
+  },
+  {
+   "id": 379,
+   "headline": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Buffett's will includes gifts to family members and longtime Berkshire Hathaway employees.",
+   "placement": ""
+  },
+  {
+   "id": 144,
+   "headline": "Trump, Greer Ink Trade Deals with Vietnam, India at G20 in Florida",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/14/trump-greer-ink-trade-deals-with-india-vietnam-at-g20-in-florida/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump signed a deal with Vietnam, and Trade Representative Greer signed an interim agreement with India on the G20 sidelines.",
+   "placement": ""
+  },
+  {
+   "id": 145,
+   "headline": "Trump Says Russia, Ukraine Agree to 'Complete Ceasefire' for Christmas",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/14/trump-russia-ukraine-complete-ceasefire-christmas-g20-summit/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The headline attributes the 'complete ceasefire' to Trump, who said Russia and Ukraine agreed to a pause from Dec. 24 through Dec. 26.",
+   "placement": "front"
+  },
+  {
+   "id": 147,
+   "headline": "Democrats Pick Battleground Pennsylvania to Host 2028 National Convention",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/14/democrats-pick-battleground-pennsylvania-host-2028-national-convention/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The DNC will hold its 2028 convention in Philadelphia, Aug. 7-10.",
+   "placement": ""
+  },
+  {
+   "id": 152,
+   "headline": "Hezbollah Protesters Lay Siege to Lebanon’s Central Bank and Interior Ministry",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/middle-east/2026/12/14/hezbollah-protesters-siege-lebanons-central-bank-interior-ministry/",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: Hezbollah supporters massed around the central bank and the Interior Ministry, blocked roads and threw barricades and bins into the street, and a placard declared the bank closed. That is a blockade-style street protest; \"lay siege\" suggests a sustained encirclement that the story does not describe.",
+   "placement": "stretched"
+  },
+  {
+   "id": 450,
+   "headline": "Trump claims he and Biden haven’t talked ‘in a long time’ after ex-president suggested they’d spoken in past year",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/15/us-news/trump-claims-he-and-biden-havent-talked-in-a-long-time-after-ex-president-suggested-theyd-spoken-in-past-year/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he had not spoken to Biden 'in a long time' after Biden indicated they had talked within the past year.",
+   "placement": "more:3"
+  },
+  {
+   "id": 456,
+   "headline": "Mamdani admin warned to find cuts in massive NYC budget as fiscal turbulence looms",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/15/us-news/mamdani-has-refused-to-reveal-savings-as-comptroller-sounds-economic-alarms/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Comptroller Mark Levine urged the Mamdani administration to say how it will meet savings goals in the city's $130 billion budget.",
+   "placement": ""
+  },
+  {
+   "id": 459,
+   "headline": "Trump singles out Friedrich Merz during G20 banquet speech after German chancellor blasted Putin over Ukraine war",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/15/us-news/trump-singles-out-friedrich-merz-during-g20-banquet-speech-after-german-chancellor-blasted-putin-over-ukraine-war/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: At the banquet Trump praised Merz's speech as the strongest, saying, 'You really went after somebody today.'",
+   "placement": "front"
+  },
+  {
+   "id": 460,
+   "headline": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/15/us-news/brazil-grabs-russian-diesel-after-tankers-abandon-us-coast-as-trump-putin-deal-crumbles/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A tanker of Russian diesel stalled off the U.S. coast was rerouted to Brazil, underscoring the collapse of an effort to bring Russian fuel into U.S. ports.",
+   "placement": ""
+  },
+  {
+   "id": 462,
+   "headline": "Mexican influencer Carlos Aguilar León gunned down while livestreaming",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/15/world-news/carlos-aguilar-leon-mexican-tiktok-influencer-gunned-down-while-livestreaming/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Mexican authorities said Carlos Aguilar León was shot and killed during a Facebook livestream in Irapuato.",
+   "placement": ""
+  },
+  {
+   "id": 463,
+   "headline": "ISIS terrorist linked to 2019 Manbij bombing that killed 4 Americans captured in major Syrian raid",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/15/world-news/isis-terrorist-linked-to-2019-manbij-bombing-captured-in-syria/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CENTCOM confirmed Syrian forces captured ISIS operative Suleiman al-Agal, whom it links to the 2019 Manbij bombing that killed four Americans.",
+   "placement": "more:13"
+  },
+  {
+   "id": 263,
+   "headline": "Revealed: Russian cyber attack took UK power plant offline in summer",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16369029/Russian-cyber-attack-took-UK-power-plant-offline.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The story says a small power generator was knocked offline by a Russian cyberattack in June, which Downing Street called the first known attack of its kind.",
+   "placement": ""
+  },
+  {
+   "id": 272,
+   "headline": "Burnham's G20 'call out' leaves Putin unmoved after Trump sends PM to back of class",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16368657/Burnham-relegated-G20-family-photo-Putin-gets-prized-second-speaking-slot-meeting-straight-Trump.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: Putin went ahead with his address after Burnham condemned the invasion, and Burnham stood in the back row of the leaders' photo. The story does not show that Trump chose where Burnham stood; \"Trump sends PM to back of class\" turns photo placement into a deliberate snub.",
+   "placement": "stretched"
+  },
+  {
+   "id": 282,
+   "headline": "Two passenger planes collide on tarmac at JFK airport, sparking emergency response and leaving three people with minor injuries",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16370253/planes-collide-tarmac-JFK-airport-Delta-El-Al.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: An El Al 787 and a Delta Connection regional jet collided on a taxiway at JFK, leaving three people with minor injuries.",
+   "placement": "front"
+  },
+  {
+   "id": 294,
+   "headline": "Moment Trump tears into leaders at G20 opening night: 'Some I don't like... a few I don't respect in the slightest'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16370337/Moment-Trump-tears-leaders-G20-opening-night-dont-like-dont-respect-slightest.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Video shows Trump saying there are a few leaders 'I don't respect even in the slightest'; 'tears into' is strong, but the quote supports it.",
+   "placement": ""
+  },
+  {
+   "id": 311,
+   "headline": "Newsom's plan to commute all death penalty sentences derailed as California Supreme Court declares it may block cases of worst killers",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16370021/Newsom-death-penalty-California-Supreme-Court.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: In a letter, the chief justice said three justices support Newsom's proposal and two oppose it, with four votes needed, and the court gave the parties until Friday to submit more information. The plan has hit a setback, but \"derailed\" presents a preliminary signal as a final outcome.",
+   "placement": "stretched"
+  },
+  {
+   "id": 322,
+   "headline": "Trump vows to refile charges against James Comey after judge torches third case in humiliating blow to president's vengeance crusade",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16369419/Trump-judge-torches-case-against-James-Comey-humiliating-blow-presidents-vengeance-crusade.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: A judge dismissed the case because prosecutors missed the 10-year statute of limitations, and Trump said he would refile it. \"Humiliating blow\" and \"vengeance crusade\" are the outlet's characterizations, not facts reported in the story.",
+   "placement": "stretched"
+  },
+  {
+   "id": 329,
+   "headline": "Incredulous Trump denies speaking with Biden despite claims by former president: 'I don't want to embarrass him'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16369575/Trump-denies-speaking-Biden-president.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump denied speaking with Biden recently, saying, 'I don't want to embarrass him.'",
+   "placement": ""
+  },
+  {
+   "id": 345,
+   "headline": "Warren Buffett left behind $28m for his trusted employees - including favorite journalists and bridge player",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16369117/Warren-Buffett-28m-employees-favorite-journalists-bridge-player.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Buffett's will left about $28 million to extended family, employees, two journalists and his bridge partner.",
+   "placement": ""
+  },
+  {
+   "id": 353,
+   "headline": "Trump's flashy Miami summit derails as he scolds world leaders ganging up on him over endless wars and gets cozy with Xi Jinping… while Putin boldly defends Ukraine invasion",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16368273/Trump-world-leaders-Miami-summit.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: European leaders criticized Putin, Trump told speakers to keep their remarks short, and he warmly greeted Xi at dinner. The sessions went ahead as scheduled; nothing in the story shows the summit \"derailed\" or that leaders were \"ganging up on\" Trump.",
+   "placement": "stretched"
+  },
+  {
+   "id": 198,
+   "headline": "Trump Gets Brutally Fact-Checked by His Own Top Goon",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-gets-brutally-fact-checked-by-his-own-trade-representative",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Trump called the India pact a $500 billion deal \"signed today\"; Trade Representative Jamieson Greer then issued a statement saying the ceremony marked a milestone toward an interim agreement, with $500 billion in Indian purchases projected over five years. That is a clarification, not a \"brutal\" fact-check, and \"goon\" is name-calling.",
+   "placement": "stretched"
+  },
+  {
+   "id": 201,
+   "headline": "Trump, 80, Makes Awkward Move During Banquet Toast",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-80-makes-awkward-move-during-banquet-toast",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump left the stage after his toast as a waiter approached with a glass; 'awkward' is a fair description of the moment the story shows.",
+   "placement": ""
+  },
+  {
+   "id": 204,
+   "headline": "Trump Cornered on Secret Calls With His Nemesis",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-cornered-on-secret-calls-with-his-nemesis",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Biden told a reporter he had spoken with Trump sometime in the past year; Trump said they had not spoken \"in a long time.\" The story establishes no \"secret calls,\" and Trump was answering a reporter's question, not \"cornered.\"",
+   "placement": "stretched"
+  },
+  {
+   "id": 208,
+   "headline": "ICE Agents Forced to Admit Jaw-Dropping Emoji Secret Under Oath",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/markwayne-mullins-ice-agents-forced-to-admit-shocking-heart-emoji-secret-under-oath",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: ICE officers testified, under a judge's order, that a supervisor's heart emoji in a Teams chat was enough for them to make an arrest. The facts are accurate, but \"jaw-dropping secret\" holds back the actual finding to draw clicks.",
+   "placement": "stretched"
+  },
+  {
+   "id": 212,
+   "headline": "Trump Torches World Leaders in Wild Mar-a-Lago Dinner Speech",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-torches-world-leaders-at-g20-in-wild-mar-a-lago-dinner-speech",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: Trump said he does not like a few leaders and does not respect a few \"even in the slightest,\" while calling most of them \"unbelievable people\" and toasting them. \"Torches\" overstates a mixed toast.",
+   "placement": "stretched"
+  },
+  {
+   "id": 217,
+   "headline": "Kaitlan Collins Exposes Unhinged Change in Trump",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/kaitlan-collins-exposes-unhinged-change-in-trump",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Kaitlan Collins said on CNN that Trump seems \"emboldened\" compared with his first term, pointing to his hosting the G20 at his own golf club. Nothing in the story describes an \"unhinged\" change; the headline dresses up routine TV analysis as a revelation.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 223,
+   "headline": "Sleepy Trump Unravels in Public at Summit He Organized Himself",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/sleepy-trump-unravels-in-public-at-summit-he-organized-himself",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Nearly three hours into the opening session, Trump urged leaders to keep their speeches short and cut the lunch break. \"Sleepy\" and \"unravels\" are the outlet's labels; the story describes no breakdown.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 225,
+   "headline": "Trump Launches Crackpot Rant as His Own Judge Clears Comey",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/donald-trump-launches-crackpot-rant-as-his-own-judge-clears-james-comey",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Judge Trevor McFadden, a Trump nominee, dismissed the case because the deadline for charges had passed, and Trump complained that the Washington venue was unfair. \"Crackpot rant\" is a label, and \"his own judge\" casts a judge with a lifetime appointment as Trump's.",
+   "placement": "stretched"
+  },
+  {
+   "id": 563,
+   "headline": "Trump tells G20 leaders he doesn’t respect some of them ‘even the slightest’",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: At the Mar-a-Lago dinner Trump said there were some leaders he does not respect 'even in the slightest.'",
+   "placement": ""
+  },
+  {
+   "id": 565,
+   "headline": "Trump faces ethics questions as world leaders gather at his Miami resort",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6280209-trump-hosts-g20-doral-resort/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill reports that holding the summit at Trump's resort, where some leaders are staying, raises ethics questions.",
+   "placement": ""
+  },
+  {
+   "id": 566,
+   "headline": "Trump puts Mamdani in a bind with Jacky Liang pressure campaign",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6280445-trump-jacky-liang-attack-progressive-politicians/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill reports Trump's calls for a tougher response to Jacky Liang's death are putting New York liberals, including Mamdani, in a difficult spot.",
+   "placement": ""
+  },
+  {
+   "id": 570,
+   "headline": "Lutnick won’t share private conversations with Trump during Nvidia hearing: Report",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Citing a report, The Hill says Lutnick will not discuss private conversations with Trump at his Senate Banking hearing on Nvidia.",
+   "placement": "front"
+  },
+  {
+   "id": 573,
+   "headline": "House passes healthcare package, sending it to Senate",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The House passed the bipartisan Health Care Extenders and Improvement Act 358-6, sending it to the Senate.",
+   "placement": "more:1"
+  },
+  {
+   "id": 578,
+   "headline": "Senate advances farm bill that delays SNAP cuts",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6279522-senate-farm-bill-snap-cuts-e15-gasoline-ethanol/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Senate voted 83-6 to advance a five-year farm bill that delays SNAP cuts for two years.",
+   "placement": "more:0"
+  },
+  {
+   "id": 467,
+   "headline": "Josh Hawley is praying about America. And maybe his political future.",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/15/josh-hawley-fast-prayer-2028-future-01210892",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Hawley will host a fasting and prayer service in Washington as he weighs a White House bid.",
+   "placement": ""
+  },
+  {
+   "id": 466,
+   "headline": "For 2028, electability matters less to voters than you might think",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/15/poll-2028-electability-voters-01210221",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Politico poll found voters in both parties would rather pick someone who agrees with them than the candidate with the best chance of winning.",
+   "placement": ""
+  },
+  {
+   "id": 108,
+   "headline": "Exclusive: OpenAI pitches new federal, global AI agencies",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Altman and Brockman will pitch Congress and the administration on a new federal AI agency with an international counterpart, an OpenAI executive told Axios.",
+   "placement": ""
+  },
+  {
+   "id": 109,
+   "headline": "The Affordable Care Act exchanges are shrinking",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/15/affordable-care-act-exchanges-shrinking",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: An analysis found individual marketplace enrollment fell by more than 5 million this year, the largest drop since the exchanges opened.",
+   "placement": "more:23"
+  },
+  {
+   "id": 110,
+   "headline": "The deputy UN ambassador giving Trump a \"headache\"",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/15/un-deputy-ambassador-trump",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Advisers called deputy U.N. ambassador Tammy Bruce a 'headache,' and the headline puts the word in quotation marks.",
+   "placement": ""
+  },
+  {
+   "id": 112,
+   "headline": "Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: House Democrats are circulating a draft letter urging Jeffries to back Sen. Slotkin's proposed joint select committee on AI.",
+   "placement": ""
+  },
+  {
+   "id": 181,
+   "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Pfizer's 2027 guidance came in below expectations, with a $5 billion revenue hit expected from patent expirations.",
+   "placement": "more:18"
+  },
+  {
+   "id": 183,
+   "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Apple began shipping Mac minis assembled at its Houston facility to U.S. customers.",
+   "placement": "more:21"
+  },
+  {
+   "id": 185,
+   "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Pentagon CIO Kirsten Davies, Trump's pick for the top cyber job, disclosed Anthropic stock months after helping blacklist the company, CNBC found in federal records.",
+   "placement": "more:7"
+  },
+  {
+   "id": 187,
+   "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Nvidia closed at $123.62 Monday, below its Nov. 20 price, the last close before Huang's return was announced.",
+   "placement": "front"
+  },
+  {
+   "id": 192,
+   "headline": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Oracle's fiscal second-quarter results beat estimates, it issued strong guidance, and its shares rose after hours.",
+   "placement": "more:16"
+  },
+  {
+   "id": 193,
+   "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A letter reviewed by CNBC shows Exxon told Sens. Warren and Whitehouse that an 'excessive' windfall tax would cut investment and raise fuel costs.",
+   "placement": ""
+  },
+  {
+   "id": 197,
+   "headline": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Fixed-asset investment fell 8.9% in the first 11 months, and retail sales and industrial output missed forecasts.",
+   "placement": "more:17"
+  },
+  {
+   "id": 399,
+   "headline": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Buffett left nearly all of his estate to charity, and the column looks at other details in his will.",
+   "placement": ""
+  },
+  {
+   "id": 396,
+   "headline": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Citing a published report, MarketWatch says Nvidia gave Amazon 364 days to pay for GPU deliveries.",
+   "placement": "front"
+  },
+  {
+   "id": 400,
+   "headline": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: JPMorgan and Jefferies lowered their 2027 targets for the S&P 500.",
+   "placement": ""
+  },
+  {
+   "id": 580,
+   "headline": "State AGs sue to block federal rule governing sports betting on prediction markets",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Twenty-four state attorneys general sued to block a CFTC rule that would let prediction markets offer sports contracts.",
+   "placement": "more:5"
+  },
+  {
+   "id": 557,
+   "headline": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Britain's competition regulator told Meta to allow third-party AI agents on WhatsApp after Instinct said it had to stop serving users there.",
+   "placement": "more:20"
+  },
+  {
+   "id": 562,
+   "headline": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Oracle said it is 'fully funded' for its fiscal 2027-2030 investment cycle; 'thumbs its nose' is colorful but reflects the company's message to skeptics.",
+   "placement": "more:16"
+  },
+  {
+   "id": 555,
+   "headline": "One of the biggest assumptions about dark matter may be wrong",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The story describes research questioning 'naturalness,' a principle physicists use to judge dark matter candidates; the headline hedges with 'may.'",
+   "placement": ""
+  },
+  {
+   "id": 602,
+   "headline": "Western leaders press Putin to end the war in Ukraine at Trump's G20",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-gathers-world-leaders-south-063403553.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A Reuters report on Western leaders pressing Putin at the G20 to end the war, highlighting divisions with Trump.",
+   "placement": "front"
+  },
+  {
+   "id": 605,
+   "headline": "White House freezes all disaster aid to Minnesota amid fraud investigation",
+   "outlet": "Yahoo News",
+   "url": "https://www.cnn.com/2026/12/14/politics/trump-administration-halts-disaster-aid-minnesota",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: An internal FEMA email told staff to stop obligating funds to Minnesota while the administration investigates alleged fraud.",
+   "placement": "front"
+  },
+  {
+   "id": 606,
+   "headline": "Citation dropped against 70-year-old tased in viral Oklahoma traffic stop",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/entire-police-department-in-small-oklahoma-town-resigns-after-officer-pepper-sprayed-and-tasered-70-year-old-woman-120954308.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Choctaw Nation dismissed the citation, saying the officer was not authorized to exercise police authority on the reservation.",
+   "placement": "brief"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Senate Advances Farm Bill That Delays SNAP Cuts",
+   "body": "The Senate voted 83-6 to advance a five-year reauthorization of farm programs that would delay cuts to the Supplemental Nutrition Assistance Program for two years, a major concession to Democrats, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6279522-senate-farm-bill-snap-cuts-e15-gasoline-ethanol/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "House Passes Bipartisan Health Care Package, 358-6",
+   "body": "The House passed the Health Care Extenders and Improvement Act under a fast-track procedure, sending it to the Senate, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Judge Dismisses Third Comey Case; Trump Says It Will Be Refiled",
+   "body": "U.S. District Judge Trevor McFadden dismissed the classified-leak case against former FBI Director James Comey, ruling the Justice Department missed a 10-year deadline. Trump called the ruling \"very unfair,\" the BBC reported.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump Says He Hasn't Talked to Biden 'in a Long Time'",
+   "body": "Asked about Joe Biden's remark that the two had spoken within the past year, Trump said, \"No, I haven't spoken to him in a long time,\" adding, \"I don't wanna embarrass him,\" the New York Post reported.",
+   "sources": [
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/15/us-news/trump-claims-he-and-biden-havent-talked-in-a-long-time-after-ex-president-suggested-theyd-spoken-in-past-year/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Senate Democrats' Report Alleges DOJ Meddling in Immigration Courts",
+   "body": "A report by Democrats on the Senate Judiciary Committee alleges improper Justice Department pressure on immigration courts to deport more people, The Washington Post reported.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2026/12/15/democratic-senate-report-alleges-improper-meddling-by-doj-immigration-courts/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "24 States Sue to Block Prediction-Market Sports Rule",
+   "body": "Attorneys general from 24 states sued to block a Commodity Futures Trading Commission rule that would let prediction markets such as Kalshi and Polymarket offer sports contracts, arguing it overrides state gambling laws, The Verge reported.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Next Congress Inherits Social Security Shortfall",
+   "body": "The AP reports the trust fund's looming shortfall would mean reduced benefits, not a collapse, if Congress does not act, and that fixing it is not an immediate priority for the incoming Congress.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/social-security-retirement-trust-fund-congress-60863956664248c2ff907ab04b5c8395"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump's Cyber Pick Disclosed Anthropic Stock After Pentagon Blacklisting",
+   "body": "Pentagon CIO Kirsten Davies, Trump's pick to lead the nation's cybersecurity efforts, reported owning $1,001 to $15,000 in Anthropic stock months after helping blacklist the company at the Pentagon, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "North Korea Says It Will Overhaul Its Nuclear Strategy",
+   "body": "North Korea said an upcoming party meeting will adopt steps to strengthen its nuclear forces, citing growing U.S.-South Korea-Japan military cooperation, the AP and France 24 reported.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/north-korea-nuclear-forces-us-south-ee4e1f570dafdd946c17921ca610a438"
+    },
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Qatari Gas Carrier Hit in Strait of Hormuz",
+   "body": "Nakilat said its Al Kharsaah LNG carrier was struck by an \"unidentified object\" while transiting the strait; no crew were hurt. It is the third incident involving a Qatari gas carrier in recent weeks, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+    },
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Sudan's Army Strikes RSF Headquarters in Nyala",
+   "body": "A senior army source told Al Jazeera that at least 150 Rapid Support Forces fighters were killed in the strike on the paramilitary group's base in the Darfur city.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Guterres Bids Farewell to U.N. With 'Heavy Heart'",
+   "body": "Outgoing U.N. Secretary-General António Guterres addressed the General Assembly for the last time, citing multiplying conflicts, climate change and uncontrolled AI; no successor has yet been chosen, the BBC reported.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Germany's First Far-Right State Premier Plans 'Remigration' Office",
+   "body": "Saxony-Anhalt's new AfD premier, Ulrich Siegmund, pledged a hardline immigration agenda in his first address to the state parliament, France 24 reported.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Syrian Forces Capture ISIS Operative Tied to Bombing That Killed 4 Americans",
+   "body": "U.S. Central Command confirmed Syrian security forces captured Suleiman al-Agal on Dec. 12 in Raqqa province; CENTCOM links him to the 2019 Manbij bombing, the New York Post reported.",
+   "sources": [
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/15/world-news/isis-terrorist-linked-to-2019-manbij-bombing-captured-in-syria/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Colombia Cuts Ties With Cuba and Nicaragua",
+   "body": "Colombia severed diplomatic relations with Cuba and Nicaragua and announced further spending cuts to tackle a widening deficit, Reuters reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/americas/colombia-announces-further-spending-cuts-tackle-widening-fiscal-deficit-2026-12-15/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Thousands Displaced by China Quake Face Freezing Cold",
+   "body": "More than 7,000 people were relocated after the earthquake in Gansu province that killed at least 62, as temperatures fell to about minus 4 C (24 F), Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold"
+    },
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Oracle Beats Estimates and Says AI Build-Out Is 'Fully Funded'",
+   "body": "Oracle reported better-than-expected quarterly results and strong guidance, and said it is fully funded for its fiscal 2027-2030 investment cycle, CNBC and TechCrunch reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "China's Economy Weakens Further in November",
+   "body": "Fixed-asset investment fell 8.9% in the first 11 months, the sharpest drop since April 2020, and retail sales and industrial output missed forecasts, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+    },
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Pfizer Forecasts Lower 2027 Sales",
+   "body": "Pfizer expects a $5 billion revenue hit from patent expirations next year and guided adjusted earnings of $2.70 to $2.90 a share, below analysts' estimates, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "AstraZeneca to Buy Rhythm Pharmaceuticals for Up to $11.2 Billion",
+   "body": "The deal expands AstraZeneca into treatments for rare forms of obesity, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Meta Fined in France, Told to Open WhatsApp to Rival AI Agents in Britain",
+   "body": "France's competition watchdog fined Meta 275 million euros over online advertising practices, and Britain's regulator ordered it to allow third-party AI agents on WhatsApp, France 24 and TechCrunch reported.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Apple Ships First Mac Minis Assembled in Houston",
+   "body": "Apple began shipping Mac minis from its Houston facility, 10 months after announcing the plan; they reach U.S. customers next week, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Trump Media Shareholders Approve Merger With Fusion Firm",
+   "body": "Shareholders of the company behind Truth Social approved its merger with TAE Technologies, expected to close by Dec. 18, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "ACA Marketplace Enrollment Falls by More Than 5 Million",
+   "body": "It is the largest drop since the exchanges opened, partly because enhanced federal subsidies expired, according to an analysis reported by Axios.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/15/affordable-care-act-exchanges-shrinking"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Indiana Ties Hospitals' Tax Breaks to Price Limits",
+   "body": "Pushed by business leaders, Indiana enacted a law threatening the tax-exempt status of large hospital systems that do not meet state price limits, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Blood Test Detects Most Colorectal Cancers in Study",
+   "body": "A blood test from University of Copenhagen researchers detected 89% of colorectal cancer cases in a study, Fox News reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/health/new-blood-test-catch-deadly-cancer-before-too-late-researchers-say"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 198,
+   "supports": "Trump called the India pact a $500 billion deal \"signed today\"; Trade Representative Jamieson Greer then issued a statement saying the ceremony marked a milestone toward an interim agreement, with $500 billion in Indian purchases projected over five years. That is a clarification, not a \"brutal\" fact-check, and \"goon\" is name-calling."
+  },
+  {
+   "id": 353,
+   "supports": "European leaders criticized Putin, Trump told speakers to keep their remarks short, and he warmly greeted Xi at dinner. The sessions went ahead as scheduled; nothing in the story shows the summit \"derailed\" or that leaders were \"ganging up on\" Trump."
+  },
+  {
+   "id": 311,
+   "supports": "In a letter, the chief justice said three justices support Newsom's proposal and two oppose it, with four votes needed, and the court gave the parties until Friday to submit more information. The plan has hit a setback, but \"derailed\" presents a preliminary signal as a final outcome."
+  },
+  {
+   "id": 322,
+   "supports": "A judge dismissed the case because prosecutors missed the 10-year statute of limitations, and Trump said he would refile it. \"Humiliating blow\" and \"vengeance crusade\" are the outlet's characterizations, not facts reported in the story."
+  },
+  {
+   "id": 272,
+   "supports": "Putin went ahead with his address after Burnham condemned the invasion, and Burnham stood in the back row of the leaders' photo. The story does not show that Trump chose where Burnham stood; \"Trump sends PM to back of class\" turns photo placement into a deliberate snub."
+  },
+  {
+   "id": 204,
+   "supports": "Biden told a reporter he had spoken with Trump sometime in the past year; Trump said they had not spoken \"in a long time.\" The story establishes no \"secret calls,\" and Trump was answering a reporter's question, not \"cornered.\""
+  },
+  {
+   "id": 212,
+   "supports": "Trump said he does not like a few leaders and does not respect a few \"even in the slightest,\" while calling most of them \"unbelievable people\" and toasting them. \"Torches\" overstates a mixed toast."
+  },
+  {
+   "id": 225,
+   "supports": "Judge Trevor McFadden, a Trump nominee, dismissed the case because the deadline for charges had passed, and Trump complained that the Washington venue was unfair. \"Crackpot rant\" is a label, and \"his own judge\" casts a judge with a lifetime appointment as Trump's."
+  },
+  {
+   "id": 208,
+   "supports": "ICE officers testified, under a judge's order, that a supervisor's heart emoji in a Teams chat was enough for them to make an arrest. The facts are accurate, but \"jaw-dropping secret\" holds back the actual finding to draw clicks."
+  },
+  {
+   "id": 152,
+   "supports": "Hezbollah supporters massed around the central bank and the Interior Ministry, blocked roads and threw barricades and bins into the street, and a placard declared the bank closed. That is a blockade-style street protest; \"lay siege\" suggests a sustained encirclement that the story does not describe."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 223,
+   "actual": "Nearly three hours into the opening session, Trump urged leaders to keep their speeches short and cut the lunch break. \"Sleepy\" and \"unravels\" are the outlet's labels; the story describes no breakdown."
+  },
+  {
+   "id": 217,
+   "actual": "Kaitlan Collins said on CNN that Trump seems \"emboldened\" compared with his first term, pointing to his hosting the G20 at his own golf club. Nothing in the story describes an \"unhinged\" change; the headline dresses up routine TV analysis as a revelation."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "G20 Summit",
+   "headline": "Trump Tells G20 Leaders He Doesn't Respect Some of Them as Summit Turns to His Dinner With Xi",
+   "dek": "Putin defended the war by video and Europeans pushed back; Trump said 'it takes two to tango.' The summit closes Tuesday with a Trump news conference before a private dinner with Xi, as a Jan. 10 trade-truce deadline looms",
+   "body": [
+    "President Trump hosted G20 leaders at his Mar-a-Lago estate Monday night after the opening day of the summit at his Doral golf resort near Miami, and told them that while most were \"unbelievable people,\" \"a few of them I do not like. I must be honest with you. There are a few I don't respect even in the slightest,\" NBC News reported. He did not say whom he meant, then raised a glass to \"salute all of the great leaders of the world.\" The drive to Palm Beach led authorities to close a 70-mile stretch of highway, and the evening included a performance by Andrea Bocelli, NBC said. At the dinner Trump also singled out German Chancellor Friedrich Merz, who had sharply criticized Putin that day: \"You really went after somebody today, didn't you?\" the New York Post reported.",
+    "The day session was dominated by Ukraine. Russian President Vladimir Putin, speaking by video, said Moscow is open to a peaceful settlement but that the Ukrainian authorities \"have to confirm their legitimacy,\" and repeated his claim that Russia did not invade, NPR and the BBC reported. British Prime Minister Andy Burnham called Putin the \"one person who could end the killing now,\" and European Commission President Ursula von der Leyen asked, \"So you can end it any day. Why not today?\" Trump pushed back on the criticism, telling reporters \"it takes two to tango\" and \"you have to get President Zelensky also,\" the BBC reported. Ukrainian President Volodymyr Zelenskyy, who was not invited, thanked leaders who \"pushed back on Putin.\"",
+    "On Tuesday the summit holds further sessions before Trump wraps up with a news conference and hosts Chinese President Xi Jinping for a private dinner, their fourth meeting this year, Al Jazeera reported. Their trade truce expires Jan. 10; Trump said last week it would be extended, and China's foreign ministry referred questions to the \"competent authorities.\" The White House has said no major announcements are expected, and the talks come amid new tensions over alleged Chinese spying on Nvidia and tighter U.S. controls on advanced chips, the AP reported."
+   ],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/15/us-news/trump-singles-out-friedrich-merz-during-g20-banquet-speech-after-german-chancellor-blasted-putin-over-ukraine-war/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/"
+    ],
+    [
+     "Yahoo News (Reuters)",
+     "https://www.yahoo.com/news/politics/articles/trump-gathers-world-leaders-south-063403553.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Technology",
+   "headline": "Nvidia Halts China Shipments of AI Chips It Is Allowed to Sell, Sources Say",
+   "dek": "The suspension reverses a strategy of maximizing sales in China as the company faces bipartisan scrutiny; its stock has given back all of its gains since Jensen Huang's return as CEO",
+   "body": [
+    "Nvidia has told Chinese customers it is suspending shipments of four AI chips it is permitted to sell in China under U.S. export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, two people familiar with the matter told Reuters. Nvidia also told customers it had canceled planned small-scale December shipments of its new RTX Pro 5500, the people said. They did not say why Nvidia paused shipments or how long the halt would last, and Nvidia did not immediately comment. Revenue from customers based in China and Hong Kong rose to $11.05 billion in the quarter ended Oct. 25, from $2.97 billion a year earlier, according to Reuters.",
+    "The move comes amid fallout from disclosures about Huang's affair with a former executive of Singapore-based Megaspeed, a company U.S. authorities have investigated over possible export-control violations. Huang resigned last month and the board reinstated him 11 days later. Nvidia shares fell 3.1% Monday to $123.62, their lowest close since May 2025, erasing all gains since his return was announced, CNBC reported. Commerce Secretary Howard Lutnick is due to testify before the Senate Banking Committee on Thursday about Nvidia and chip exports, and The Hill, citing a report, said he will not discuss his private conversations with Trump.",
+    "Separately, CBS News reported that Chinese government procurement records analyzed by Strider Technologies show China's military has sought Nvidia chips, including restricted types, for more than 300 projects since 2023, among them work at an institution that designs nuclear weapons. The New York Times reported that two White House officials, Director of National Intelligence Jay Clayton and Vance national security adviser Cliff Sims, spoke with a lawyer advising Nvidia's board, according to people with knowledge of the conversations. MarketWatch, citing a published report, said Nvidia gave Amazon 364 days to pay for chip deliveries."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/"
+    ],
+    [
+     "MarketWatch",
+     "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cr8682j969d2o"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Venezuela",
+   "headline": "Venezuela Pardons More Than 1,000 People in Political Cases as Prisoners Begin Walking Free",
+   "dek": "Acting President Delcy Rodríguez called it the largest pardon in the country's history; Rubio welcomed it as the U.S. presses for the release of remaining political prisoners",
+   "body": [
+    "Venezuela's acting president, Delcy Rodríguez, on Monday pardoned more than 1,000 people charged over \"acts of violence and political destabilisation,\" the BBC reported. More than 300 were in prison and the rest under other forms of detention, including house arrest. Many had taken part in opposition-led protests, although the government has consistently denied holding people for political reasons. \"We are witnessing the largest pardon in history,\" Rodríguez said. France 24 put the number pardoned at about 1,200.",
+    "The prisoners' rights group Foro Penal had said 322 people remained in detention before the decree, and some 141 were released within hours, the BBC reported. Among those freed from house arrest was Perkins Rocha, an aide to opposition leader María Corina Machado, who wrote that he was regaining his freedom after 535 days. The AP reported that Rodríguez's government had also backed an amnesty law that led to the release of about 1,500 people.",
+    "Secretary of State Marco Rubio, who had urged Venezuela to free the remaining political prisoners and lay the groundwork for free elections, called the pardons \"an important step toward durable peace and reconciliation for all Venezuelans.\" Hundreds of political prisoners have been released since U.S. forces seized Nicolás Maduro in a raid on Caracas on Jan. 3; he faces trial in New York on drug-trafficking and torture charges, which he denies, the BBC reported."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/venezuela-delcy-rodriguez-pardon-prisoners-6a31c9dd274ade7b7fa1b005322f10f4"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/americas/venezuela-grants-amnesty-more-than-1000-detainees-2026-12-14/"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Aviation",
+   "headline": "Two Jets Collide on the Ground at JFK, Leaving Three Passengers With Minor Injuries",
+   "dek": "An El Al Dreamliner being towed for takeoff made contact with a Delta Connection regional jet shortly after midnight; 310 passengers were aboard the two planes",
+   "body": [
+    "The tails of two passenger planes made contact on the terminal ramp at New York's John F. Kennedy International Airport at about 12:11 a.m. Tuesday, the Port Authority said, and three people suffered non-life-threatening injuries. The planes were an El Al Boeing 787-9 bound for Tel Aviv and an Endeavor Air CRJ-900 bound for Buffalo; Endeavor is a Delta subsidiary, according to flight-tracking websites cited by NBC News.",
+    "El Al said Flight LY008 was canceled after its aircraft made contact with another airline's plane \"while being towed in preparation for takeoff,\" and that \"at no point was the safety of the passengers or crew at risk.\" In air traffic control audio, the Endeavor crew said, \"We believe that the aircraft behind us collided with us, so we're not going to be moving anywhere anytime soon,\" CBS News and NBC News reported.",
+    "The New York City Fire Department sent 46 units and said the scene was under control by about 1:38 a.m. It said 310 passengers were aboard the two planes and that the three people with minor injuries declined medical attention, NBC reported. Passengers were bused back to the terminal. CBS said it had asked Endeavor and the Federal Aviation Administration for comment."
+   ],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/jfk-airport-planes-collide-new-york-d8b5a120990f054a3068c2cf3c04264b"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/two-aircraft-collide-taxiway-new-yorks-jfk-airport-cnn-reports-2026-12-15/"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16370253/planes-collide-tarmac-JFK-airport-Delta-El-Al.html"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "India",
+   "headline": "Rescuers Race to Reach About 50 Miners Trapped After Coal Mine Blast in India",
+   "dek": "No contact has been made more than 40 hours after the explosion in West Bengal, which officials suspect was caused by methane; officials give conflicting counts of the dead and trapped",
+   "body": [
+    "Rescue teams were trying to reach dozens of workers trapped in the Chinakuri No. 3 coal mine in West Bengal's Raniganj coalfield after an explosion Sunday evening, with no contact made more than 40 hours later, Reuters reported. Rescuers restored ventilation down to the 27th of the mine's 32 levels; the blast area lies more than 2 kilometers (1.2 miles) from the entrance and about 340 meters (1,115 feet) underground, the AP reported, citing the state-owned operator Eastern Coalfields Ltd.",
+    "Official figures conflict. West Bengal Chief Minister Suvendu Adhikari told the state assembly one worker had died and 57 were trapped, while the company's chairman and a state minister said two had died and 51 remained underground, the AP reported. A preliminary company investigation pointed to a buildup of methane during coal extraction. Rescuers have struggled with debris, toxic gases and heat, and a rescue team captain told AFP conditions were \"unbearable,\" Al Jazeera reported.",
+    "Police have registered a negligence case against the mine operator, and two company officials have been arrested, the BBC reported. Families waited outside the mine for news, and some struck the vehicles of visiting officials in anguish, the AP said. Mining deaths in India have almost doubled since 2022, Al Jazeera reported."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/india/least-50-remain-trapped-indian-coal-mine-after-sunday-explosion-2026-12-15/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-663ea8e596690cf77f04656b5598c39f"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm2klej1zw49o"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Death Penalty",
+   "headline": "California Supreme Court Signals Newsom Is One Vote Short of Commuting Death Row",
+   "dek": "Three justices back the governor's bid to spare 548 people and two oppose it; four votes are needed, and the parties have until Friday to submit more information",
+   "body": [
+    "California's Supreme Court indicated Monday evening that Gov. Gavin Newsom is one vote short of the authority to commute, all at once, hundreds of death sentences to life without parole. In a letter to Newsom, Chief Justice Patricia Guerrero said three justices support his proposal for universal commutation and two oppose it; four must agree, ABC News reported. The court normally has seven justices, but one seat is vacant and one justice recused herself, the Daily Mail reported.",
+    "The court's role covers people on death row who also have other felony convictions, and The New York Times reported the court indicated it was prepared to reject the request for more than half of the 548 prisoners. Guerrero gave the governor and others who testified until noon Friday to submit more information. \"A majority of the justices who heard the case sided with the Governor,\" a Newsom spokesperson said, adding that the office was evaluating next steps.",
+    "The letter followed a hearing in San Francisco on whether a governor can grant clemency to everyone on death row based on his moral opposition to capital punishment rather than individual cases. Newsom, who leaves office after eight years and is considering a run for president, wants to commute the sentences of 548 people. Oregon's then-governor Kate Brown and Colorado Gov. Jared Polis granted similar blanket clemency in 2022 and 2020, ABC reported."
+   ],
+   "sources": [
+    [
+     "ABC News",
+     "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/california-newsom-death-penalty-commutations-55872e87eb8d265cf111a37351d066e9"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16370021/Newsom-death-penalty-California-Supreme-Court.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Russia-Ukraine",
+   "headline": "Russia and Ukraine Begin Largest Prisoner Swap of the War as Moscow Commits to a Christmas Truce",
+   "dek": "About 1,702 prisoners per side are to be exchanged over two days in Belarus; Russia says it will halt fire from Dec. 24 to Dec. 26",
+   "body": [
+    "Russia and Ukraine will carry out their largest prisoner exchange of the war on Tuesday and Wednesday in Belarus, the Belarusian state news agency said, Reuters reported. Trump has said about 1,702 prisoners will be swapped by each side. The exchange is the only apparent concrete outcome of U.S.-mediated talks in November, and the two sides remain far apart on key issues, including territory.",
+    "Russia's Defense Ministry said Monday it would observe a ceasefire from 00:01 Moscow time on Dec. 24 to 00:01 on Dec. 26, to coincide with Western Christmas, in addition to truces planned for New Year's and Orthodox Christmas, Reuters reported. Trump announced at the G20 that the two countries had agreed to what he called a \"complete ceasefire\" for Christmas after speaking with Putin, Breitbart reported.",
+    "Both sides have been escalating strikes on each other's infrastructure, and earlier temporary ceasefires have had mixed success, with each side accusing the other of violations, Reuters reported."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/14/trump-russia-ukraine-complete-ceasefire-christmas-g20-summit/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Disaster Aid",
+   "headline": "Trump Administration Freezes All FEMA Disaster Aid to Minnesota",
+   "dek": "An internal email told FEMA staff to stop obligating funds to the state while the administration investigates alleged fraud; Gov. Tim Walz called it 'the most brazen escalation' of a retribution campaign",
+   "body": [
+    "The Trump administration has frozen all federal disaster funding for Minnesota, CNN reported. In an email Monday morning, a Midwest FEMA leader told staff to \"cease any obligation action to MN, effective immediately, until we get further instruction or clarification.\" The order puts millions of dollars on hold, including grants to help communities recover from disasters and prepare for future ones, and other internal messages said the pause would last while the administration investigates alleged fraud and misuse of federal funds.",
+    "Two days earlier, White House budget director Russ Vought wrote that \"major actions\" against Minnesota were coming, calling it \"a grossly mismanaged state where fraud runs rampant.\" Gov. Tim Walz said the state had received no explanation and called it \"the most brazen escalation of Trump's campaign of retribution to date.\" State officials told The Washington Post the halt came without official notice or consultation. House Homeland Security Committee Democrats called the move a \"cruel abuse of power\" and said they would investigate."
+   ],
+   "sources": [
+    [
+     "Yahoo News (CNN)",
+     "https://www.cnn.com/2026/12/14/politics/trump-administration-halts-disaster-aid-minnesota"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/nation/2026/12/15/minnesota-blasts-trump-administration-pausing-disaster-aid/"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Warren Buffett, who died Dec. 1 at 96, left nearly all of his wealth to charity, but his will, filed in court Friday, also left about $28 million to extended family, longtime Berkshire Hathaway employees, two journalists and his favorite bridge partner.",
+   "label": "AP",
+   "url": "https://apnews.com/article/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-5d71aa2f48b47100e920600e673c1eae"
+  },
+  {
+   "text": "Pope Leo XIV called for an outright ban on lethal autonomous weapons and for binding, verifiable international rules on artificial intelligence, in his message for the Catholic Church's Jan. 1 World Day of Peace.",
+   "label": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914"
+  },
+  {
+   "text": "A Reuters/Ipsos poll found 32% of Americans approve of President Trump's performance, unchanged for six straight polls and near his career low of 31%; 52% said more divides Americans than unites them.",
+   "label": "Reuters",
+   "url": "https://www.reuters.com/world/us/trump-approval-holds-near-career-low-americans-see-divided-nation-reutersipsos-2026-12-14/"
+  },
+  {
+   "text": "ICE officers testified in federal court in San Francisco that a supervisor's heart emoji on a photo in a Microsoft Teams chat, rather than a signed arrest order, was enough to detain people during Bay Area vehicle stops.",
+   "label": "AP",
+   "url": "https://apnews.com/article/ice-agents-san-francisco-testimony-a9529e03f6123494ca37f0695b4ef9cf"
+  },
+  {
+   "text": "A 17-year-old pleaded not guilty to murder and manslaughter in the beating death of chef Jacky Liang on a New York subway platform; a judge ruled he will be prosecuted as an adult, and prosecutors played newly released surveillance video.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
+  },
+  {
+   "text": "The Choctaw Nation dismissed the traffic citation against a 70-year-old woman who was pepper-sprayed and repeatedly tased in a viral stop in Howe, Okla., saying the officer had no authority on the reservation; the town's entire police force has resigned.",
+   "label": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/entire-police-department-in-small-oklahoma-town-resigns-after-officer-pepper-sprayed-and-tasered-70-year-old-woman-120954308.html"
+  },
+  {
+   "text": "The Democratic National Committee picked Philadelphia to host its 2028 convention, Aug. 7-10, at Xfinity Mobile Arena.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/dnc-2028-philadelphia/"
+  },
+  {
+   "text": "A large storm brought flooding to Florida, snow to the Plains and Midwest and hundreds of flight cancellations across the eastern half of the country on Monday.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/video/massive-storm-causes-florida-flooding-midwestern-snow-hundreds-canceled-flights/"
+  }
+ ]
+}
