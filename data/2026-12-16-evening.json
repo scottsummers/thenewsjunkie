@@ -1,0 +1,984 @@
+{
+ "date": "2026-12-16",
+ "slug": "2026-12-16-evening",
+ "seq": 2,
+ "label": "Wednesday, December 16, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:47 PM ET",
+ "pull": {
+  "headlines_pulled": 932,
+  "feeds_ok": 41,
+  "outlets": 30,
+  "window": "published since 6 a.m. ET on Wednesday, Dec. 16",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, and local news",
+  "sampling": "This edition uses a smaller sample of 55 headlines, balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above about 8% of the sample.",
+  "sampling_long": "Headlines published since 6 a.m. Eastern on Wednesday were collected from 42 RSS feeds (the Guardian's feed returned an error, and the Deutsche Welle feed had nothing datable in the window), leaving 932 headlines from 30 outlets, many of them sports results, shopping posts and British local stories, which are excluded. The sample was cut to 55 rated headlines, chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Daily Wire, Breitbart, New York Post), tabloid-style outlets (Daily Mail, The Daily Beast), an aggregator (Yahoo News), The Hill, Axios and business, tech and health outlets (CNBC, MarketWatch, TechCrunch, The Verge, STAT). Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's own published summary and on other outlets' reporting of the same story. No single outlet makes up more than about 8% of the sample (the largest share is 7.3%, held by AP and Reuters). With a sample this small, the rating counts swing more from edition to edition. Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above about 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 22,
+   "headline": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/supreme-court-trump-e-jean-carroll-85555853c50ef52603ab13d1da4f9331",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The court agreed Wednesday to hear the Justice Department's appeal arguing Trump cannot be sued for remarks he made as president, while declining a separate immunity appeal from his personal lawyers.",
+   "placement": "front"
+  },
+  {
+   "id": 36,
+   "headline": "The New York attorney general is investigating Nvidia, a source tells AP",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/nvidia-letitia-james-new-york-0720a353a39226fcd6b64a12102681c8",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A person familiar with the matter told the AP that Attorney General Letitia James' office subpoenaed Nvidia in mid-November in what the person called an early-stage civil inquiry.",
+   "placement": "front"
+  },
+  {
+   "id": 34,
+   "headline": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Russia and Ukraine exchanged 502 prisoners each on Wednesday, bringing the two-day total to just over 2,000, with U.S. envoys Witkoff and Kushner at the Belarus border. The AP page blocked automated access; the rating uses the same AP story as republished by PBS.",
+   "placement": "front"
+  },
+  {
+   "id": 28,
+   "headline": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The S&P 500 rose 1.2%, its biggest gain since the day after Thanksgiving, as Micron, AMD and Nvidia led after China said Trump offered to export more chips.",
+   "placement": "front"
+  },
+  {
+   "id": 719,
+   "headline": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Each side freed about 500 more prisoners on Wednesday with Witkoff and Kushner present, as the AP and The Wall Street Journal also reported. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "front"
+  },
+  {
+   "id": 669,
+   "headline": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/new-epstein-files-law-set-take-effect-midnight-without-trump-action-2026-12-16/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Under congressional rules, the Epstein Files Transparency Act II becomes law at midnight without Trump's signature, as NBC News also reported. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "front"
+  },
+  {
+   "id": 676,
+   "headline": "Exclusive: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Court filings show Google agreed to pay $1 billion, the largest settlement under the children's privacy law, and to let K-12 schools and parents use search without AI Overviews or AI Mode.",
+   "placement": "front"
+  },
+  {
+   "id": 706,
+   "headline": "Macron backs Zelenskiy in rebuke to Trump, touts anti-ballistic missile progress",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/frances-macron-says-first-freyja-missile-test-take-place-early-2027-2026-12-16/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Macron called Trump's suggestion that Ukraine is unwilling to make peace 'incorrect and inappropriate' while hosting Zelenskyy for talks on a European missile-defense effort, as the AP also reported. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "front"
+  },
+  {
+   "id": 608,
+   "headline": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The justices agreed to hear the appeal of the $83 million defamation verdict; the Times' summary says the case could test whether a president can be shielded from liability for acts in office. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "front"
+  },
+  {
+   "id": 606,
+   "headline": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: James' office subpoenaed Nvidia in November about what its board and leaders knew of Huang's dealings with Megaspeed, as the AP, CBS News and NBC News also reported. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "front"
+  },
+  {
+   "id": 617,
+   "headline": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Times' summary says newly empowered Democrats in states and Washington are vowing to hold the administration accountable for alleged abuses by federal agents, with the Pretti murder charges as the example. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "more:5"
+  },
+  {
+   "id": 909,
+   "headline": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Post's summary says documents show China's military pursued restricted Nvidia chips, including for an air base home to experimental drones, as Huang sought to downplay that interest. The page did not load for automated access; the rating is based on the outlet's own summary.",
+   "placement": "front"
+  },
+  {
+   "id": 916,
+   "headline": "National parks to allow guns in visitor centers, other public facilities",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/16/national-parks-now-allow-guns-visitor-centers-other-public-facilities/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The National Park Service said visitors may carry guns in public areas of park facilities such as visitor center lobbies, as NBC News also reported. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "more:3"
+  },
+  {
+   "id": 893,
+   "headline": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Kushner and Witkoff traveled to oversee the largest exchange of the war and described it as a sign of progress, as the AP also reported. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "front"
+  },
+  {
+   "id": 886,
+   "headline": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Reuters and other outlets confirm Google agreed to a record $1 billion settlement with the FTC under the children's privacy law over AI products used by kids. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "front"
+  },
+  {
+   "id": 138,
+   "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The BBC says a source confirmed that Huang acknowledged sexual relations with more foreign nationals than previously disclosed during last week's classified House Intelligence hearing.",
+   "placement": "front"
+  },
+  {
+   "id": 159,
+   "headline": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Transportation Department fired two controllers who left the LaGuardia tower early on the night of the March 22 crash, along with four others in a timecard-fraud inquiry.",
+   "placement": "brief"
+  },
+  {
+   "id": 161,
+   "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A U.N. official confirmed four Nepalese peacekeepers were killed when Israeli artillery struck their position near Mount Hermon; Israel called the strike inadvertent.",
+   "placement": "front"
+  },
+  {
+   "id": 576,
+   "headline": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Ethics Committee recommended censure and a fine but said further action falls to the next Congress, so 'may now be facing' is accurate.",
+   "placement": "more:0"
+  },
+  {
+   "id": 230,
+   "headline": "Letitia James probing Nvidia over Jensen Huang, Megaspeed",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A source told CBS News that James' office subpoenaed Nvidia in November over Huang's dealings with Megaspeed and his affairs; California is also investigating.",
+   "placement": "front"
+  },
+  {
+   "id": 220,
+   "headline": "Adults make up 4 in 10 measles cases in U.S. this year, CDC reports",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/adults-make-up-4-in-10-measles-cases-in-us-this-year-cdc-reports/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The CDC says adults make up about four in 10 confirmed U.S. measles cases this year, up from three in 10 last year. The rating is based on the segment's published summary.",
+   "placement": "more:13"
+  },
+  {
+   "id": 13,
+   "headline": "Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/wireStory/ethics-panel-recommends-censure-600k-fine-democratic-rep-138987242",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A House investigative subcommittee found substantial reason to believe Cuellar accepted more than $600,000 in impermissible gifts and recommended censure and a fine.",
+   "placement": "more:0"
+  },
+  {
+   "id": 15,
+   "headline": "US plans to send additional troops to Guantanamo Bay for exercises: Sources",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Sources told ABC News the military is planning to send more troops to Guantanamo for exercises, possibly hundreds, while cautioning the plans could change.",
+   "placement": "more:4"
+  },
+  {
+   "id": 569,
+   "headline": "New Epstein files bill set to become law, despite Trump inaction",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC reports the Epstein Files Transparency Act II becomes law at midnight even without Trump's signature, and the White House did not comment.",
+   "placement": "front"
+  },
+  {
+   "id": 557,
+   "headline": "Visitors can legally carry firearms into public facilities of national parks, National Park Service announces",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Park Service said visitors may carry firearms in public areas of park facilities, subject to federal, state and local laws, effective immediately.",
+   "placement": "more:3"
+  },
+  {
+   "id": 113,
+   "headline": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Pentagon official declined to confirm or deny plans to add troops at Guantanamo, calling such movements routine.",
+   "placement": "more:4"
+  },
+  {
+   "id": 102,
+   "headline": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Center on Conscience and War said Air Force Lt. Alejandro Muniz received an honorable discharge as a conscientious objector over the Iran war, effective Tuesday.",
+   "placement": "brief"
+  },
+  {
+   "id": 520,
+   "headline": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The outlet's summary says intelligence chief Dan Rogers accused Iran of involvement in attacks on the U.S. consulate in Toronto, Jewish businesses and synagogues; Reuters described his words as citing Iranian 'hallmarks.' The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "brief"
+  },
+  {
+   "id": 523,
+   "headline": "EU, India sign 'mother of all trade deals'",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The EU and India signed a trade pact two decades in the making that they call 'the mother of all trade deals'; it still needs European Parliament consent. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "more:6"
+  },
+  {
+   "id": 490,
+   "headline": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The IDF said a round 'inadvertently' struck the U.N. position, killing four Nepalese peacekeepers and wounding about a dozen others.",
+   "placement": "front"
+  },
+  {
+   "id": 513,
+   "headline": "Alito, Thomas rip Supreme Court over ‘refusal to protect’ girl who alleges assault by trans wrestler",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/alito-thomas-rip-supreme-court-over-refusal-protect-girl-who-alleges-assault-trans-wrestler",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Alito, joined by Thomas, dissented from the court's denial of the wrestler's emergency request, saying the court refused to protect her.",
+   "placement": "front"
+  },
+  {
+   "id": 515,
+   "headline": "China says Trump told Xi US is 'willing to export more chips'",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The headline attributes the claim to China; the Chinese readout says Trump said the U.S. is willing to export more chips, and the White House had not confirmed it.",
+   "placement": "front"
+  },
+  {
+   "id": 197,
+   "headline": "Supreme Court Agrees to Hear Trump's Request to Appeal E. Jean Carroll Lawsuit Verdict",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/16/supreme-court-agrees-hear-trump-s-request-appeal-e-jean-carroll-lawsuit-verdict/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The court agreed to review the $83 million verdict. Strictly, it took up the Justice Department's petition on Trump's behalf, not the separate one from his personal lawyers.",
+   "placement": "front"
+  },
+  {
+   "id": 174,
+   "headline": "Iran Claims to Seize Unmanned U.S. Vessel, Threatens to Steal Aircraft",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/middle-east/2026/12/16/iran-claims-to-seize-unmanned-u-s-vessel-threatens-to-steal-aircraft/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Iran's Revolutionary Guard claimed it seized a U.S. Corsair sea drone in the Strait of Hormuz and said it could capture American aircraft; the headline presents both as Iranian claims.",
+   "placement": "more:7"
+  },
+  {
+   "id": 645,
+   "headline": "GOP sharpens knives ahead of Howard Lutnick Senate hearing over AI chip ‘loopholes’ that enriched China",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/16/us-news/gop-sharpens-knives-ahead-of-howard-lutnick-senate-hearing-over-ai-chip-loopholes-that-enriched-china/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Republican senators, including Jim Banks, told the Post they will press Lutnick at Thursday's Banking Committee hearing on export-control loopholes that let advanced chips reach China.",
+   "placement": "front"
+  },
+  {
+   "id": 654,
+   "headline": "China claims Trump will give Beijing more computer chips as Congress weighs export crackdown",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/16/us-news/china-claims-trump-will-give-beijing-more-computer-chips-amid-export-crackdown/",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: China's readout says Trump told Xi the U.S. is \"willing to export more chips\" and that the two sides agreed to cooperate on chips; the White House had not confirmed it or released its own account. \"Will give Beijing more computer chips\" turns a reported statement of willingness into a firm commitment.",
+   "placement": "stretched"
+  },
+  {
+   "id": 396,
+   "headline": "Trump-pardoned Democrat Henry Cuellar to be censured over $600K in foreign payments to his wife",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/us-politics/article-16375475/Trump-pardoned-Democrat-Henry-Cuellar-censured-600K-foreign-payments-wife.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: A House Ethics subcommittee recommended that Cuellar be censured and fined more than $600,000, but the story itself says there is not enough time to finish the process before this Congress ends, leaving any sanction to the next one. \"To be censured\" presents a recommendation as a settled outcome.",
+   "placement": "stretched"
+  },
+  {
+   "id": 419,
+   "headline": "Illegal migrants from India accused of stealing truck packed with $200m of Nvidia chips, as America's enemies clamber to get their hands on the technology",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16374785/Illegal-migrants-India-truck-200m-Nvidia-chips.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Two Indian nationals have pleaded not guilty to grand theft after $200 million in Nvidia chips were recovered from stolen trailers, and federal sources told Fox News the FBI is treating it as a national security case. Nothing in the story links the suspects or the theft to a foreign government; the \"America's enemies\" clause borrows from the separate chip-smuggling scandal.",
+   "placement": "stretched"
+  },
+  {
+   "id": 421,
+   "headline": "Trump's Cabinet civil war takes sinister new twist as mysterious dirty dossier leaks on embattled secretary",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16374035/trump-cabinet-howard-lutnick-nvidia-scandal.html",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The \"embattled secretary\" is Commerce Secretary Howard Lutnick. An anonymous dossier making allegations about his official work was sent to a Republican senator's phone days before his Thursday testimony on Nvidia chip exports, The Wall Street Journal reported. The headline hides who is involved, \"civil war\" and \"sinister\" are the outlet's framing, and the story does not say who sent the dossier.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 301,
+   "headline": "SCOTUS Gifts Desperate Trump a Lifeline in $83M Sex Abuse Case",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/scotus-gifts-desperate-trump-a-lifeline-in-83m-sex-abuse-case",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The court agreed to review the Justice Department's appeal of the $83 million verdict, which is a defamation judgment; the sexual-abuse finding came in the separate $5 million case the court already declined to hear, and it turned away the immunity appeal from Trump's personal lawyers. Calling it a \"sex abuse case\" and Trump \"desperate\" goes beyond what the order covers.",
+   "placement": "stretched"
+  },
+  {
+   "id": 277,
+   "headline": "Trump Nemesis Launches Spy Probe Into Sex-Mad CEO",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-nemesis-launches-spy-probe-into-sex-mad-ceo",
+   "category": "Business & Tech",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The \"Trump nemesis\" is New York Attorney General Letitia James and the CEO is Nvidia's Jensen Huang. Her office subpoenaed Nvidia in a civil inquiry into what the board knew about Huang's relationships and his dealings with Megaspeed; the AP's source called it early-stage and not criminal. The headline withholds both names, and \"spy probe\" misdescribes a civil investigation of a company's board.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 293,
+   "headline": "Trump Family Empire Hit by Staggering $4B Wipeout",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-family-empire-hit-by-staggering-4b-wipeout",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Citing a CNBC analysis, the story says three core Trump family crypto-linked holdings fell from about $4.5 billion to $540 million this year, a paper loss of nearly $4 billion.",
+   "placement": "more:9"
+  },
+  {
+   "id": 794,
+   "headline": "Trump approval drops to all-time low in new poll",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Marquette University's Dec. 2-9 poll put Trump's approval at 32%, a record low in its polling, with disapproval at 68%.",
+   "placement": "more:1"
+  },
+  {
+   "id": 836,
+   "headline": "Lutnick threatens lawyer with ‘cease & desist’ for comments on Nvidia scandal",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6284850-lutnick-demands-retractions-lawyer-comments/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The outlet's summary says Lutnick's lawyers demanded that attorney Y. David Scharf retract statements he made to the media ahead of the secretary's Senate testimony. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "front"
+  },
+  {
+   "id": 459,
+   "headline": "Supreme Court Takes Up Gun Rights Challenge That Could Affect A Dozen States",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/supreme-court-takes-up-gun-rights-challenge-that-could-affect-a-dozen-states",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The court agreed to hear the case over New Jersey's 10-round magazine limit; about a dozen states and D.C. have similar laws.",
+   "placement": "front"
+  },
+  {
+   "id": 468,
+   "headline": "Illegal Immigrants Charged In $200 Million Nvidia Chip Heist",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/illegal-immigrants-charged-in-200-million-nvidia-chip-heist",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Two Indian nationals were charged with felony grand theft; federal sources told Fox News both entered the U.S. illegally, and ICE has lodged detainers.",
+   "placement": "brief"
+  },
+  {
+   "id": 130,
+   "headline": "Accused fraudster used as conduit to Iran met with Vance and Bessent",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The outlet's summary says three U.S. officials and a regional source told Axios the administration used businessman Gaurav Srivastava, accused of being a conman, as an unofficial conduit to Iranian officials. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "more:8"
+  },
+  {
+   "id": 133,
+   "headline": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Four attorneys general, two Republicans and two Democrats, sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs, seeking an injunction halting training of new models until they are shown to be safe.",
+   "placement": "more:12"
+  },
+  {
+   "id": 247,
+   "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A CNBC analysis estimates nearly $4 billion in paper wealth disappeared from three Trump family crypto-linked holdings this year through Dec. 8, an 88% drop.",
+   "placement": "more:9"
+  },
+  {
+   "id": 235,
+   "headline": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The SPDR S&P Bank ETF fell for a record 12th straight session on Tuesday, down 13% over that stretch, as bank stocks entered a bear market.",
+   "placement": "more:10"
+  },
+  {
+   "id": 548,
+   "headline": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The outlet's summary says the S&P 500 was down about 5% for December, putting it on pace for losses in each of the year's last four months. The page blocked automated access; the rating is based on the outlet's own summary and other outlets' reporting of the same story.",
+   "placement": "more:11"
+  },
+  {
+   "id": 783,
+   "headline": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: TRM Labs data attribute a record $7.4 billion in crypto thefts this year to North Korea, driven by the $6.36 billion Binance hack.",
+   "placement": "brief"
+  },
+  {
+   "id": 871,
+   "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Citing Bloomberg, The Verge reports that only three of Apple's 269 U.S. stores still offer Vision Pro pickup.",
+   "placement": "brief"
+  },
+  {
+   "id": 752,
+   "headline": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The Ehlers-Danlos Society said the American Journal of Medical Genetics will pull two papers proposing to rename hypermobile EDS after weeks of protest.",
+   "placement": "more:14"
+  },
+  {
+   "id": 925,
+   "headline": "Democrats are weighing an end to the filibuster with Trump still in office",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/article/will-senate-democrats-nuke-the-filibuster-in-2027-172620939.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The story says Democrats preparing to take control of Congress are debating ending the filibuster, after Barack Obama told The New York Times he favors eliminating it.",
+   "placement": "more:2"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Ethics Panel Recommends Censure and Fine for Rep. Cuellar",
+   "body": "A House Ethics subcommittee found substantial reason to believe Rep. Henry Cuellar, D-Texas, accepted more than $600,000 in impermissible gifts in the form of payments to his wife from foreign entities, and recommended censure and a fine, ABC News reported. Trump pardoned Cuellar in a federal bribery case; the panel said any sanction will be up to the next Congress, NPR reported.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/wireStory/ethics-panel-recommends-censure-600k-fine-democratic-rep-138987242"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump's Approval Hits a Record Low in Marquette Poll",
+   "body": "A Marquette University poll taken Dec. 2-9 put the president's approval at 32%, down five points and a record low in its polling, with disapproval at 68%, The Hill reported. Majorities called pardons for Trump supporters and his family's business income corrupt.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Democrats Weigh Ending the Filibuster",
+   "body": "Democrats preparing to take control of Congress in January are debating whether to scrap the Senate's 60-vote threshold after Barack Obama told The New York Times there is \"no reason for us to be wedded to this thing,\" Yahoo News reported. Trump has long urged Republicans to end it.",
+   "sources": [
+    {
+     "label": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/article/will-senate-democrats-nuke-the-filibuster-in-2027-172620939.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Guns Now Allowed in National Park Visitor Centers",
+   "body": "The National Park Service said visitors may legally carry firearms in public areas of park facilities, such as visitor center lobbies, effective immediately, following an August Justice Department legal opinion; state and local gun laws still apply.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036"
+    },
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2026/12/16/national-parks-now-allow-guns-visitor-centers-other-public-facilities/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Pentagon Won't Deny Guantanamo Buildup",
+   "body": "Sources told ABC News the military is planning to send more troops, possibly hundreds, to Guantanamo Bay for exercises as part of the pressure campaign on Cuba's government. Asked by Al Jazeera, a Pentagon official would neither confirm nor deny it, calling such movements routine.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Democrats Signal a New Fight Over Immigration Agents",
+   "body": "Newly empowered Democrats in states and in Washington are vowing to hold the Trump administration accountable for what they call abuses by federal agents, The New York Times reported, pointing to Minnesota's murder charges against the Border Patrol agent who shot Alex Pretti.",
+   "sources": [
+    {
+     "label": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "EU and India Sign Long-Awaited Trade Deal",
+   "body": "The European Union and India signed a free trade agreement two decades in the making, which they call \"the mother of all trade deals,\" as both try to reduce their reliance on the U.S. and China, France 24 reported. It still needs the European Parliament's consent.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Iran Claims It Seized a U.S. Sea Drone",
+   "body": "Iran's Revolutionary Guard claimed it captured an American Corsair unmanned surface vessel in the Strait of Hormuz, which it said would be the third such seizure, and said it could capture U.S. aircraft, Breitbart reported.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/middle-east/2026/12/16/iran-claims-to-seize-unmanned-u-s-vessel-threatens-to-steal-aircraft/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Accused Conman Served as Unofficial Conduit to Iran, Axios Reports",
+   "body": "The administration used Gaurav Srivastava, a U.S.-based businessman accused of being a conman, as an unofficial channel to Iranian officials, three U.S. officials and a regional source told Axios, which reported that he met with Vice President JD Vance and Treasury Secretary Scott Bessent.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Trump Family's Crypto Holdings Lose Nearly $4 Billion",
+   "body": "Three core Trump family crypto-linked holdings, the WLFI token, Trump Media and American Bitcoin, fell from about $4.5 billion to $540 million this year through Dec. 8, an 88% drop, according to a CNBC analysis.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html"
+    },
+    {
+     "label": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/trump-family-empire-hit-by-staggering-4b-wipeout"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Bank Stocks Slide Into a Bear Market",
+   "body": "The SPDR S&P Bank ETF fell for a record 12th straight session on Tuesday, down 13% over that stretch, as a flattening yield curve and cybersecurity worries weigh on banks, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "S&P 500 on Track for a Rare Losing Streak",
+   "body": "Before Wednesday's rally, the S&P 500 was down about 5% for December, on pace to post losses in each of the year's last four months for the first time since 1941, MarketWatch reported.",
+   "sources": [
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "States' AI Lawsuit Seeks Court-Appointed Safety Monitors",
+   "body": "The four attorneys general suing OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs cite 16 whistleblowers and experts and want an injunction halting training of new models, plus court-appointed monitors and mandatory incident reports, Axios reported.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Adults Make Up 4 in 10 U.S. Measles Cases",
+   "body": "Adults account for about four in 10 confirmed measles cases in the U.S. this year, up from three in 10 last year, the CDC said, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/video/adults-make-up-4-in-10-measles-cases-in-us-this-year-cdc-reports/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Journal Pulls Papers Proposing to Rename Hypermobile EDS",
+   "body": "The American Journal of Medical Genetics will take down two papers that proposed renaming hypermobile Ehlers-Danlos syndrome, after weeks of protest from patient groups, the Ehlers-Danlos Society said, STAT reported.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 301,
+   "supports": "The court agreed to review the Justice Department's appeal of the $83 million verdict, which is a defamation judgment; the sexual-abuse finding came in the separate $5 million case the court already declined to hear, and it turned away the immunity appeal from Trump's personal lawyers. Calling it a \"sex abuse case\" and Trump \"desperate\" goes beyond what the order covers."
+  },
+  {
+   "id": 654,
+   "supports": "China's readout says Trump told Xi the U.S. is \"willing to export more chips\" and that the two sides agreed to cooperate on chips; the White House had not confirmed it or released its own account. \"Will give Beijing more computer chips\" turns a reported statement of willingness into a firm commitment."
+  },
+  {
+   "id": 419,
+   "supports": "Two Indian nationals have pleaded not guilty to grand theft after $200 million in Nvidia chips were recovered from stolen trailers, and federal sources told Fox News the FBI is treating it as a national security case. Nothing in the story links the suspects or the theft to a foreign government; the \"America's enemies\" clause borrows from the separate chip-smuggling scandal."
+  },
+  {
+   "id": 396,
+   "supports": "A House Ethics subcommittee recommended that Cuellar be censured and fined more than $600,000, but the story itself says there is not enough time to finish the process before this Congress ends, leaving any sanction to the next one. \"To be censured\" presents a recommendation as a settled outcome."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 277,
+   "actual": "The \"Trump nemesis\" is New York Attorney General Letitia James and the CEO is Nvidia's Jensen Huang. Her office subpoenaed Nvidia in a civil inquiry into what the board knew about Huang's relationships and his dealings with Megaspeed; the AP's source called it early-stage and not criminal. The headline withholds both names, and \"spy probe\" misdescribes a civil investigation of a company's board."
+  },
+  {
+   "id": 421,
+   "actual": "The \"embattled secretary\" is Commerce Secretary Howard Lutnick. An anonymous dossier making allegations about his official work was sent to a Republican senator's phone days before his Thursday testimony on Nvidia chip exports, The Wall Street Journal reported. The headline hides who is involved, \"civil war\" and \"sinister\" are the outlet's framing, and the story does not say who sent the dossier."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Supreme Court",
+   "headline": "Supreme Court Agrees to Hear Appeal of Trump's $83 Million E. Jean Carroll Verdict, and Takes Up Gun-Magazine Limits",
+   "dek": "The justices took the Justice Department's argument that a president can't be sued over remarks made in office, but not Trump's own immunity claim; they will also weigh New Jersey's 10-round magazine limit",
+   "body": [
+    "The Supreme Court said Wednesday that it will hear an appeal of the $83 million defamation verdict that writer E. Jean Carroll won against President Trump, the AP reported. The Justice Department, which asked the court to step in, argues that Trump cannot be sued over comments he made while carrying out his official duties as president, and that the Westfall Act, which shields federal employees acting in their official roles, should apply. The court did not take up a separate appeal from Trump's personal lawyers, who argued he was protected by the court's 2024 presidential immunity ruling. The New York Times said the case could be a major test of whether a president can be shielded from liability for actions taken in office.",
+    "A Manhattan jury awarded Carroll $83 million in January 2024 over remarks Trump made during his first term, after she accused him of sexually assaulting her in a Bergdorf Goodman dressing room in the 1990s. Trump denies wrongdoing and has said he never met her. Lower courts have rejected his appeals, but the New York-based appeals court agreed to delay the payout until the Supreme Court weighs in. The justices earlier declined to hear his appeal of a separate $5 million verdict that found him liable for sexual abuse and defamation. Breitbart noted that no date has been set for arguments.",
+    "The court also agreed to hear a challenge to New Jersey's law limiting ammunition magazines to 10 rounds, the Daily Wire reported, setting up another major Second Amendment case. About a dozen states and the District of Columbia have similar limits, and arguments are expected next spring. Separately, Justice Samuel Alito, joined by Justice Clarence Thomas, dissented from the court's refusal to grant emergency relief to a high school wrestler and her mother challenging Washington state's transgender athlete policies, Fox News reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/supreme-court-trump-e-jean-carroll-85555853c50ef52603ab13d1da4f9331"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/16/supreme-court-agrees-hear-trump-s-request-appeal-e-jean-carroll-lawsuit-verdict/"
+    ],
+    [
+     "Daily Wire",
+     "https://www.dailywire.com/news/supreme-court-takes-up-gun-rights-challenge-that-could-affect-a-dozen-states"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/alito-thomas-rip-supreme-court-over-refusal-protect-girl-who-alleges-assault-trans-wrestler"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Nvidia and China",
+   "headline": "China Says Trump Offered to Export More Chips as Nvidia Scrutiny Widens Ahead of Lutnick's Senate Testimony",
+   "dek": "Chip stocks led Wall Street's best day in weeks; the White House had not confirmed Beijing's account, and senators from both parties plan to question the commerce secretary Thursday on how advanced chips reached China",
+   "body": [
+    "China's government said President Trump told Xi Jinping at their dinner at the close of the G20 summit Tuesday night that the United States is willing to export more chips to China, and that the two leaders \"agreed to work together on chips to the benefit of both sides,\" Fox News reported. The White House had not confirmed the claim. China's readout also said Trump told Xi that U.S. policy on Taiwan has not changed. Chip stocks surged: the S&P 500 rose 1.2% Wednesday for its biggest gain since the day after Thanksgiving, with Advanced Micro Devices up 9.2%, Micron up 7.9% and Nvidia up 3.4%, the AP reported. A day earlier, Nvidia's share price had fallen to half of its October record.",
+    "The claim comes as Congress weighs tighter chip export controls and as scrutiny of Nvidia keeps growing. New York Attorney General Letitia James' office subpoenaed the company in November, seeking information on what it knew about chief executive Jensen Huang's activities and any communications with the Trump administration, a person familiar with the matter told the AP, describing an early-stage civil inquiry. California is also investigating, CBS News reported. The BBC said a source confirmed that Huang acknowledged sexual relations with more foreign nationals than previously disclosed during a classified House Intelligence Committee hearing last week. The Washington Post reported that records show China's military sought banned Nvidia chips, including for an air base home to experimental drones.",
+    "Commerce Secretary Howard Lutnick goes before the Senate Banking Committee on Thursday. \"He didn't close the loopholes that allowed these good chips to go to China,\" Sen. Jim Banks, R-Ind., told the New York Post, which reported that opposition research on Lutnick was circulating on Capitol Hill. Lutnick's lawyers have demanded that an attorney who claimed to be his personal counsel retract statements he made to the media, The Hill reported."
+   ],
+   "sources": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/nvidia-letitia-james-new-york-0720a353a39226fcd6b64a12102681c8"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/16/us-news/gop-sharpens-knives-ahead-of-howard-lutnick-senate-hearing-over-ai-chip-loopholes-that-enriched-china/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6284850-lutnick-demands-retractions-lawyer-comments/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Russia-Ukraine War",
+   "headline": "Prisoner Swap Tops 2,000 as U.S. Envoys Watch in Belarus; Macron Calls Trump's Ukraine Remarks 'Incorrect'",
+   "dek": "Steve Witkoff and Jared Kushner called the exchange a sign of progress, but Russian drones and missiles killed 14 people in Ukraine overnight and the two sides remain far apart",
+   "body": [
+    "Russia and Ukraine exchanged 502 prisoners each on Wednesday at the Belarus border, bringing the number freed over two days to just over 2,000 in the largest swap of the nearly five-year war, the AP reported. Russia's ambassador to Belarus said another 700 soldiers would be exchanged before the end of the year. Trump envoys Steve Witkoff and Jared Kushner watched at a snowy border crossing on their first publicly reported trip to Belarus; Witkoff said he hoped such swaps would \"build trust,\" and The Wall Street Journal reported that the envoys called the swap a sign of progress in talks to end the war. Trump has said the leaders arranged a total exchange of 3,404 prisoners.",
+    "Some of the freed Ukrainians had been held since 2022, President Volodymyr Zelenskyy said. The AP noted, though, that the deal did little to remove the major obstacles to a peace settlement, and Russian drones and missiles killed 14 people in Ukraine from late Tuesday into Wednesday. In Paris, French President Emmanuel Macron hosted Zelenskyy and called Trump's suggestion that Ukraine is less willing than Russia to make a deal \"incorrect and inappropriate.\" \"If there is one country that wants peace, it is Ukraine,\" Macron said. Macron also touted progress on a European anti-ballistic missile effort meant to reduce Ukraine's reliance on U.S. Patriot interceptors, with a first test expected in early 2027, Reuters reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+    ],
+    [
+     "Wall Street Journal",
+     "https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226"
+    ],
+    [
+     "Reuters (Macron)",
+     "https://www.reuters.com/world/europe/frances-macron-says-first-freyja-missile-test-take-place-early-2027-2026-12-16/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Middle East",
+   "headline": "Israeli Artillery Kills Four U.N. Peacekeepers From Nepal in Southern Syria",
+   "dek": "Israel's military called the strike inadvertent and opened an investigation; Nepal condemned a 'heinous attack' in an early test for new Prime Minister Gadi Eisenkot",
+   "body": [
+    "Four U.N. peacekeepers from Nepal were killed Wednesday when Israeli artillery struck their position in the Mount Hermon area of southern Syria, a U.N. official said, the BBC reported. U.N. Secretary-General António Guterres had earlier said 12 Nepalese peacekeepers serving with the U.N. Disengagement Observer Force were wounded. The Israel Defense Forces said it had \"inadvertently struck a UN facility,\" expressed regret and promised a thorough investigation, and Israeli soldiers evacuated several wounded peacekeepers to hospitals in Israel, Fox News reported. Israeli public broadcaster Kan reported that an artillery battery was supposed to fire a single shell over the post into open ground as part of an exercise, but the shell fell short.",
+    "Nepal's foreign ministry called it a \"heinous attack\" and \"a grave violation\" of international law, and Syria's government condemned what it called Israel's \"targeting\" of the position. Prime Minister Gadi Eisenkot's office expressed \"deep regret.\" Israel moved troops into the former demilitarized buffer zone and other parts of southern Syria after the fall of Bashar al-Assad's government two years ago and has said it will keep a \"security zone\" there indefinitely."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Technology",
+   "headline": "Google Agrees to Pay $1 Billion and Let Schools Turn Off AI in Search to Settle FTC Claims",
+   "dek": "The record children's privacy settlement resolves claims that Google rolled out its Gemini chatbot to children under 13 without parental consent",
+   "body": [
+    "Alphabet's Google agreed to pay $1 billion and let schools and parents use its search engine without AI features to settle claims by the Federal Trade Commission, according to court documents filed Wednesday, Reuters reported. It is the largest settlement to date under the Children's Online Privacy Protection Act, topping the $400 million TikTok settlement in August. The deal resolves the FTC's claims that Google deceptively rolled out Gemini to users under 13 without seeking parental consent and broke the law's limits on collecting children's data. Google said K-12 administrators worldwide will be able to choose a version of search without AI Overviews, AI Mode or Lens, and parents will get the same controls through its Family Link app.",
+    "\"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Google executive Chris Phillips wrote. Christopher Mufarrige, who leads the FTC's consumer protection enforcement, said the case shows \"the high price companies will pay when they try to take control away from parents.\" Google drew criticism this year for turning off AI tools by default on school accounts while giving schools no way to turn off the AI chatbot interface built into search, Reuters reported; The Wall Street Journal called it a record settlement over AI for kids."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+    ],
+    [
+     "Wall Street Journal",
+     "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Congress",
+   "headline": "Second Epstein Files Law Takes Effect at Midnight Without Trump's Signature",
+   "dek": "Trump called the bill a waste of Congress's time but did not veto it; sponsor Thomas Massie said a pocket veto was not possible because Congress remains in session",
+   "body": [
+    "The Epstein Files Transparency Act II, which authorizes further disclosures from the Justice Department's investigation of the late sex offender Jeffrey Epstein, becomes law at midnight Wednesday night even though President Trump has not signed it, NBC News and Reuters reported. Trump had been noncommittal, telling reporters earlier this month that \"Congress has better things to do.\" The bill's sponsor, Rep. Thomas Massie, R-Ky., said a pocket veto would not work because Congress cannot adjourn with so much still on its agenda, and that there was time for a veto override vote. \"Over 99% of the House & 100% of the Senate vote for legislation to keep one of Trump's signature campaign promises, and he won't sign it,\" Massie wrote Wednesday. Senate Minority Leader Chuck Schumer urged Trump to sign it before the deadline, and the White House did not immediately respond to NBC's request for comment."
+   ],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/government/new-epstein-files-law-set-take-effect-midnight-without-trump-action-2026-12-16/"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "The Transportation Department fired two air traffic controllers who left the LaGuardia Airport tower early on the night in March when a landing Air Canada jet collided with a fire truck, killing two pilots; four other employees were fired in a wider timecard-fraud inquiry.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o"
+  },
+  {
+   "text": "An Air Force trainee pilot, Lt. Alejandro Muniz, became the first known service member granted an honorable discharge as a conscientious objector over the Iran war, an advocacy group said; he cited the U.S. strike on a school in Minab on the war's first day.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war"
+  },
+  {
+   "text": "Two Indian nationals pleaded not guilty to felony grand theft after police in Southern California recovered more than $200 million in Nvidia chips from two stolen tractor-trailers; federal sources told Fox News the FBI is investigating it as a national security case.",
+   "label": "Daily Wire",
+   "url": "https://www.dailywire.com/news/illegal-immigrants-charged-in-200-million-nvidia-chip-heist"
+  },
+  {
+   "text": "Canada's intelligence chief, Dan Rogers, said Iran was involved in attacks on the U.S. consulate in Toronto, Jewish businesses and synagogues, and that authorities had thwarted suspected plans for lethal attacks.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites"
+  },
+  {
+   "text": "North Korean hackers stole a record $7.4 billion in cryptocurrency this year, more than 83% of all crypto thefts, driven by the $6.36 billion Binance hack, according to TRM Labs.",
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
+  },
+  {
+   "text": "Apple's Vision Pro headset is no longer available for pickup at all but three of Apple's 269 U.S. stores, Bloomberg reported, a sign Apple may be shifting its focus to smart glasses.",
+   "label": "The Verge",
+   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+  }
+ ]
+}
