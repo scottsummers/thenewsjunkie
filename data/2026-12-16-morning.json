@@ -1,0 +1,2122 @@
+{
+ "date": "2026-12-16",
+ "slug": "2026-12-16-morning",
+ "seq": 0,
+ "label": "Wednesday, December 16, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 7:59 AM ET",
+ "pull": {
+  "headlines_pulled": 689,
+  "feeds_ok": 42,
+  "outlets": 30,
+  "window": "published since 6:30 p.m. ET on Tuesday, Dec. 15",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition rates a sample of 146 headlines, balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above about 8% of the sample.",
+  "sampling_long": "Headlines published since 6:30 p.m. Eastern on Tuesday, around the time of the previous edition, were collected from 43 RSS feeds, including a Google News search feed for The Daily Beast because its own feed had not updated. The Guardian's feeds returned errors and Deutsche Welle's items could not be dated. That left 689 headlines from 30 outlets, many of them sports results, topic pages, lifestyle items and British and Australian local stories, which are excluded. The sample was cut to 146 rated headlines, chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR, Sky News), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Breitbart, New York Post, Daily Wire), tabloid-style outlets (Daily Mail, The Daily Beast), aggregators (Yahoo News), The Hill, Politico, Axios, and business, tech, science and health outlets (CNBC, MarketWatch, TechCrunch, The Verge, Ars Technica, Science Daily, STAT). Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's own published summary, syndicated copies of wire stories and other outlets' reporting of the same story; two wire headlines that could not be checked this way were left out of the sample. No single outlet makes up more than about 8% of the sample (the largest share is 6.8%, held by AP). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above about 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 15,
+   "headline": "Takeaways from the G20 summit: Putin by video, the AI divide and Trump’s bromance with Xi",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: An AP takeaways piece on the G20's close, covering Putin's video address, the split over AI rules and Trump's warm treatment of Xi.",
+   "placement": ""
+  },
+  {
+   "id": 19,
+   "headline": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The AP says Xi got front-and-center treatment and a 2½-hour private dinner, but four meetings this year have produced no formal agreements on major issues.",
+   "placement": "front"
+  },
+  {
+   "id": 20,
+   "headline": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-russia-ukraine-putin-zelenskyy-47312caf28beea6dd15b103b8c792d95",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: At his closing news conference Trump said he believes Putin wants a deal and Zelensky does not, calling it a gut feeling, as CNBC and the BBC also reported.",
+   "placement": ""
+  },
+  {
+   "id": 22,
+   "headline": "False testimony, fabricated records: US judges call out ICE for pattern of deception",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/ice-officers-false-testimony-statements-records-judges-291a940a88ff5185c7f3539dcc918bb7",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The AP found more than 40 instances since early 2025 in which judges determined ICE officers gave false information in testimony or records.",
+   "placement": "front"
+  },
+  {
+   "id": 25,
+   "headline": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he could discuss AI guardrails with China but 'totally rejects' a 'globalist regime' to regulate the technology.",
+   "placement": "front"
+  },
+  {
+   "id": 32,
+   "headline": "Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/transgender-sports-supreme-court-2a95e9d9c6237d94d32f08de68b00ae8",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The justices denied a high school wrestler's emergency request over Washington state's rules on transgender athletes, over dissents from Alito and Thomas.",
+   "placement": "front"
+  },
+  {
+   "id": 13,
+   "headline": "Manslaughter charges filed over 2010 New Zealand mine explosion that killed 29",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/new-zealand-mine-explosion-manslaughter-changes-2dec01dbc331cfad3486aae46548a8ce",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Police filed 29 manslaughter charges against a person arrested overseas over the 2010 Pike River mine explosion and are seeking extradition.",
+   "placement": "brief"
+  },
+  {
+   "id": 63,
+   "headline": "Cuba to pardon more than 700 people, unclear if people imprisoned for political reasons included",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/cuba-pardons-prisoners-political-christmas-holy-see-dbfeb219aa7e10fbcf750bce85f8728b",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Cuba said it would pardon 709 people before Christmas and did not say whether anyone held for political reasons would be included.",
+   "placement": "front"
+  },
+  {
+   "id": 38,
+   "headline": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/kenya-hippo-anthrax-meat-contamination-kilifi-80f24fb9fd6dc58757b5387993d0d1f9",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: A Kenyan official said five people died and 23 were hospitalized after eating anthrax-contaminated hippo meat in Kilifi County.",
+   "placement": ""
+  },
+  {
+   "id": 43,
+   "headline": "North Korea again launches ballistic missile toward the sea",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/north-south-korea-tensions-launch-df5b4b727c6615b3747783e354d2763b",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: South Korea's military said the North fired a ballistic missile toward the sea, its third day of launches in a week.",
+   "placement": "brief"
+  },
+  {
+   "id": 553,
+   "headline": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Sources told Reuters that Huang acknowledged multiple affairs with foreign nationals in classified testimony; his spokesperson says his earlier testimony was accurate.",
+   "placement": "front"
+  },
+  {
+   "id": 571,
+   "headline": "Exclusive: Zelenskiy says he would step down if it meant Russia would end the war",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: In a Reuters interview Zelensky said he would step down and not run again if that would end the war, as the New York Post and CNBC also reported.",
+   "placement": "front"
+  },
+  {
+   "id": 588,
+   "headline": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Kyiv's mayor put the toll at seven, with 10 injured, and Zelensky said Moscow was doing everything to keep peace from coming closer.",
+   "placement": "front"
+  },
+  {
+   "id": 518,
+   "headline": "Ukraine and Russia begin second day of biggest prisoner swap",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The exchange, the largest of the war, continued for a second day in Belarus with U.S. envoys present.",
+   "placement": ""
+  },
+  {
+   "id": 567,
+   "headline": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Reuters' takeaways say Russia got a platform the Kremlin could count as a propaganda win, Xi got a warm welcome and AI talks made little progress.",
+   "placement": ""
+  },
+  {
+   "id": 535,
+   "headline": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-november-2026-12-16/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: UK consumer price inflation held at 3.6% in November, ahead of Thursday's Bank of England rate decision, as the BBC also reported.",
+   "placement": ""
+  },
+  {
+   "id": 599,
+   "headline": "Cuba to pardon 709 prisoners before Christmas",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/americas/cuba-pardon-709-prisoners-before-christmas-2026-12-16/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: State newspaper Granma said 709 prisoners would be pardoned ahead of Christmas.",
+   "placement": "front"
+  },
+  {
+   "id": 596,
+   "headline": "New York AG probes Nvidia board's knowledge of Huang affairs, WSJ reports",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Reuters attributes the report to The Wall Street Journal; the New York inquiry concerns what Nvidia's board knew about Huang's relationship with a former Megaspeed executive.",
+   "placement": ""
+  },
+  {
+   "id": 448,
+   "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Times reported that Huang told the House Intelligence Committee about relationships with a woman in Taiwan and at least one other foreign woman; Reuters and CNBC confirmed the account with their own sources.",
+   "placement": "front"
+  },
+  {
+   "id": 453,
+   "headline": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: An analysis of how the Nvidia scandal and AI competition complicate Trump's relations with Xi; Trump said Tuesday he had discussed Huang with Xi.",
+   "placement": ""
+  },
+  {
+   "id": 456,
+   "headline": "5 Takeaways From the G20 Summit",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A takeaways piece on the G20 at Trump's Doral club, where he declared America the 'undisputed leader of the world.'",
+   "placement": ""
+  },
+  {
+   "id": 459,
+   "headline": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Four states led by New Mexico asked a federal court to force AI developers to build frontier models more safely, as CNBC and Axios also reported.",
+   "placement": "front"
+  },
+  {
+   "id": 466,
+   "headline": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: An analysis of the legal fight ahead over whether a state can prosecute a federal agent for the killing of Alex Pretti.",
+   "placement": "more:2"
+  },
+  {
+   "id": 483,
+   "headline": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Times describes Kushner and Witkoff insisting Russia wants peace, which sets them apart from others in the administration, including Rubio.",
+   "placement": ""
+  },
+  {
+   "id": 487,
+   "headline": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Charges were filed 16 years after the Pike River disaster against a person arrested overseas, who is expected to be extradited.",
+   "placement": ""
+  },
+  {
+   "id": 491,
+   "headline": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Times reports an ICE deportation flight carrying Iranians was headed to Oman, the first known attempt to use Oman as a transit point.",
+   "placement": "more:13"
+  },
+  {
+   "id": 468,
+   "headline": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Times reports severe energy shortfalls in Iran despite its gas reserves, worsened by war and underinvestment.",
+   "placement": "more:11"
+  },
+  {
+   "id": 667,
+   "headline": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Post cites procurement documents showing China's military sought restricted Nvidia chips, including for a remote air base; CBS and the WSJ reported similar records.",
+   "placement": ""
+  },
+  {
+   "id": 668,
+   "headline": "Brazil rejects G-20 declaration, as Lula confronts Trump on climate policy",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Brazil did not endorse the G20's Doral Declaration, objecting to its trade and energy language and its omission of climate change, CNBC also reported.",
+   "placement": "front"
+  },
+  {
+   "id": 671,
+   "headline": "Trump and Xi met four times this year, with few concrete achievements",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/15/trump-xi-have-spent-year-meetings-settled-little/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Post says four Trump-Xi meetings this year have produced little concrete progress, including on a trade deal; the AP reached the same conclusion.",
+   "placement": ""
+  },
+  {
+   "id": 676,
+   "headline": "Supreme Court declines teen’s request to upend Wash. rules for trans athletes",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The court turned away the emergency request; it has said states may ban transgender athletes but has not decided whether they may allow them.",
+   "placement": "front"
+  },
+  {
+   "id": 669,
+   "headline": "Under Trump, child migrants are ordered deported at record speed and scale",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/immigration/2026/12/16/under-trump-child-migrants-ordered-deported-record-speed-scale/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Post analysis found nearly 90% of children whose immigration cases were decided this year were ordered deported.",
+   "placement": "more:5"
+  },
+  {
+   "id": 649,
+   "headline": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Journal reports New York Attorney General Letitia James's office opened an inquiry into what Nvidia's board and leaders knew about Huang's relationship with a Megaspeed executive.",
+   "placement": "front"
+  },
+  {
+   "id": 650,
+   "headline": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Journal reports research showing Chinese military orders for U.S.-made Nvidia hardware despite export controls.",
+   "placement": ""
+  },
+  {
+   "id": 666,
+   "headline": "Trump Defends Putin Relationship as G-20 Summit Ends",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump defended his relationship with Putin as the summit ended amid tension over Ukraine, as the BBC also reported.",
+   "placement": ""
+  },
+  {
+   "id": 658,
+   "headline": "Miami’s G-20 Was Big on Glamour, Low on Cooperation",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: An analysis piece arguing the G20's original spirit of cooperation has faded.",
+   "placement": ""
+  },
+  {
+   "id": 663,
+   "headline": "U.K. Inflation Holds Steady as BOE Officials Decide on Key Rate",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/uk/u-k-inflation-holds-steady-raising-chances-of-boe-rate-hold-c09e11b3",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: UK inflation held steady ahead of the Bank of England's rate decision.",
+   "placement": ""
+  },
+  {
+   "id": 655,
+   "headline": "U.S. Envoys Decline to Call War in Ukraine an Invasion",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Journal reports that Kushner and Witkoff declined to describe the war as an invasion as they arrived in Belarus.",
+   "placement": "front"
+  },
+  {
+   "id": 140,
+   "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump told reporters at the end of the summit that he believed Putin wanted a deal and Zelensky did not.",
+   "placement": "front"
+  },
+  {
+   "id": 141,
+   "headline": "Divisions over Ukraine overshadow Trump's G20 summit",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC analysis says divisions over Ukraine overshadowed a summit at which Trump favored Xi and Erdogan.",
+   "placement": ""
+  },
+  {
+   "id": 142,
+   "headline": "Why Trump's G20 press conference remarks matter for Ukraine",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A BBC correspondent's analysis of what Trump's closing remarks mean for Ukraine.",
+   "placement": ""
+  },
+  {
+   "id": 132,
+   "headline": "Government to propose £150 fee on all households to fund BBC",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Prime Minister Andy Burnham said he plans a £150-a-year universal household fee to replace the TV licence, which would start in 2028 if Parliament approves it.",
+   "placement": "brief"
+  },
+  {
+   "id": 129,
+   "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: UK inflation stayed at 3.6% in the year to November as cheaper fuel offset higher food and clothing prices.",
+   "placement": "brief"
+  },
+  {
+   "id": 147,
+   "headline": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Witkoff and Kushner attended the second day of the swap in Belarus; Kushner said 3,404 people would be exchanged in all.",
+   "placement": "front"
+  },
+  {
+   "id": 148,
+   "headline": "'Agonising wait' for families of miners trapped in India's West Bengal",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC reporting from the West Bengal mine where families wait as rescuers try to reach trapped miners.",
+   "placement": ""
+  },
+  {
+   "id": 133,
+   "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: An explainer on questions senators may put to Lutnick at Thursday's Senate Banking Committee hearing on Nvidia and chip exports.",
+   "placement": "front"
+  },
+  {
+   "id": 437,
+   "headline": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: NPR reports on congressional scrutiny of USA Rare Earth, which raised money with help from Lutnick's former firm, Cantor Fitzgerald, and of a new Pentagon-backed company that promises to buy its output.",
+   "placement": "more:4"
+  },
+  {
+   "id": 438,
+   "headline": "Border Patrol agent charged with murder in killing of Alex Pretti",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Border Patrol agent was charged in the January killing of Alex Pretti in Minneapolis.",
+   "placement": "more:2"
+  },
+  {
+   "id": 441,
+   "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Moscow and Kyiv said each side handed over 500 prisoners Tuesday, the first stage of the war's largest swap.",
+   "placement": ""
+  },
+  {
+   "id": 442,
+   "headline": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The court ruled against a Washington wrestler seeking to bar transgender athletes from girls' sports, without explanation and over dissents from Alito and Thomas.",
+   "placement": "front"
+  },
+  {
+   "id": 172,
+   "headline": "Senate panel seeks years' worth of intel on tech diversion to China",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A Dec. 15 letter from Sens. Tom Cotton and Mark Warner asks DNI Jay Clayton for intelligence going back to January 2020 on diversion of U.S. technology to China.",
+   "placement": "front"
+  },
+  {
+   "id": 178,
+   "headline": "China's military sought Nvidia AI chips for over 300 projects, records show",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/chinas-military-sought-nvidia-ai-chips-for-over-300-projects-records-show/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Records reviewed by CBS News show China's military has sought Nvidia AI chips for more than 300 projects since 2023.",
+   "placement": ""
+  },
+  {
+   "id": 183,
+   "headline": "U.S. planning to send troops to Guantanamo Bay for training",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Two U.S. officials told CBS the Pentagon plans to send potentially hundreds of troops to Guantanamo Bay for training in the coming weeks.",
+   "placement": "front"
+  },
+  {
+   "id": 189,
+   "headline": "Supreme Court won't intervene in fight over transgender athlete policy",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: In an unsigned order without explanation, the court denied emergency relief to a wrestler challenging Washington's policy.",
+   "placement": "front"
+  },
+  {
+   "id": 180,
+   "headline": "House passes sweeping college sports overhaul on 2nd try",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House passed the revised Protect College Sports Act 218-205, sending it back to the Senate.",
+   "placement": "more:3"
+  },
+  {
+   "id": 171,
+   "headline": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Five people died and 23 were hospitalized after eating hippo meat contaminated with anthrax.",
+   "placement": "brief"
+  },
+  {
+   "id": 173,
+   "headline": "Will inflation ever drop, and other key economic questions for 2027",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: An explainer on the inflation, hiring and market questions facing Americans in 2027.",
+   "placement": ""
+  },
+  {
+   "id": 0,
+   "headline": "US plans to send additional troops to Guantanamo Bay for exercises: Sources",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Sources said the military is planning to send additional troops to Guantanamo Bay for training exercises, though the plans could change.",
+   "placement": "front"
+  },
+  {
+   "id": 1,
+   "headline": "Witkoff and Kushner land in Belarus ahead of Russia-Ukraine prisoner exchange",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Witkoff and Kushner arrived in Belarus on Wednesday to oversee the second day of the exchange.",
+   "placement": "front"
+  },
+  {
+   "id": 2,
+   "headline": "House again fails to advance crucial defense spending bill",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Four Republicans joined Democrats to defeat the procedural vote 212-216, the second failure in a week.",
+   "placement": "more:0"
+  },
+  {
+   "id": 6,
+   "headline": "Prosecutors failed to secure indictment of Comey before judge tossed charges",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/prosecutors-failed-secure-grand-jury-indictment-comey-judge/story?id=138954995",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Prosecutors said Tuesday a grand jury declined to indict Comey days before a judge threw out the case.",
+   "placement": "more:1"
+  },
+  {
+   "id": 424,
+   "headline": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: NBC reports the envoys oversaw the swap while U.S. friendliness toward Moscow angered Kyiv and Russia stepped up its bombardment.",
+   "placement": "front"
+  },
+  {
+   "id": 425,
+   "headline": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Hennepin County prosecutors charged a Border Patrol agent with murder in the shooting of Alex Pretti.",
+   "placement": ""
+  },
+  {
+   "id": 427,
+   "headline": "NBC News exclusive: U.S. military plans to send troops to Guantanamo Bay in Cuba",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Three U.S. officials told NBC the Pentagon is planning to move potentially hundreds of troops to Guantanamo Bay for exercises.",
+   "placement": "front"
+  },
+  {
+   "id": 428,
+   "headline": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Police in Southern California said more than $200 million in stolen Nvidia chips were recovered from two tractor-trailers and two men were arrested.",
+   "placement": "front"
+  },
+  {
+   "id": 435,
+   "headline": "Supreme Court rejects challenge to Washington state’s trans-inclusive sports policy",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The justices turned away an emergency application challenging Washington state's policy permitting transgender athletes.",
+   "placement": "front"
+  },
+  {
+   "id": 430,
+   "headline": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC reports the charged agent, Jesus Ochoa, had described protests as 'a well-funded criminal conspiracy.'",
+   "placement": "more:2"
+  },
+  {
+   "id": 94,
+   "headline": "Iran says it has begun to break the US naval blockade: What are its options?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Iran says its forces are taking steps to break the U.S. naval blockade of its southern ports; the piece examines its options.",
+   "placement": "more:11"
+  },
+  {
+   "id": 98,
+   "headline": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Huang admitted to further affairs with foreign nationals in a classified hearing, according to media reports cited by Al Jazeera.",
+   "placement": "front"
+  },
+  {
+   "id": 105,
+   "headline": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: At least seven people were killed in Kyiv and more elsewhere in Ukraine as the swap got under way.",
+   "placement": "front"
+  },
+  {
+   "id": 107,
+   "headline": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Milei said Argentina will not pre-emptively regulate AI and invited tech entrepreneurs to move there.",
+   "placement": ""
+  },
+  {
+   "id": 113,
+   "headline": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The family photo placed Trump between Xi and Erdogan, with Burnham and other democratic allies at the back.",
+   "placement": ""
+  },
+  {
+   "id": 115,
+   "headline": "India coal mine blast death toll rises to 18",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: At least 18 people have been confirmed dead after the explosion at the Chinakuri mine in West Bengal.",
+   "placement": "brief"
+  },
+  {
+   "id": 397,
+   "headline": "Russian strikes Kyiv as Zelensky seeks air defence deal in Paris",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Russian missiles struck Kyiv on Tuesday evening, killing at least seven, as Zelensky prepared to discuss an air-defence project in Paris.",
+   "placement": "front"
+  },
+  {
+   "id": 404,
+   "headline": "Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Russian strikes killed at least seven in Kyiv and knocked out some heating as the prisoner swap began.",
+   "placement": "front"
+  },
+  {
+   "id": 403,
+   "headline": "Ukraine war absent from declaration as G20 talks wrap up",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261216-ukraine-war-absent-from-declaration-as-g20-talks-wrap-up",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The G20 declaration contained no mention of the war in Ukraine, as CNBC also reported.",
+   "placement": ""
+  },
+  {
+   "id": 408,
+   "headline": "Nvidia boss Huang admits to more affairs at closed-door hearing",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Huang acknowledged relationships with more foreign nationals at a closed-door hearing last week, U.S. media reported.",
+   "placement": ""
+  },
+  {
+   "id": 411,
+   "headline": "Cuba pardons more than 700 prisoners in agreement with Vatican",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Cuba announced 709 pardons, which it communicated to the Vatican, its third round of releases this year.",
+   "placement": "front"
+  },
+  {
+   "id": 413,
+   "headline": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump rejected international AI regulation and said Washington and Beijing should take the lead on any safeguards.",
+   "placement": ""
+  },
+  {
+   "id": 392,
+   "headline": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Fox reports Trump touted $625 billion in G20 trade deals and tied U.S. market access to tariffs, AI and Ukraine.",
+   "placement": ""
+  },
+  {
+   "id": 394,
+   "headline": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump declared America the 'undisputed leader of the world' as the summit closed, as Breitbart and The New York Times also reported.",
+   "placement": "front"
+  },
+  {
+   "id": 370,
+   "headline": "Girls’ sports movement hits breaking point after SCOTUS setback and more top headlines",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/girls-sports-movement-hits-breaking-point-after-scotus-setback-more-top-headlines",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The newsletter item points to the Supreme Court's refusal to grant emergency relief to a Washington wrestler. The court gave no reasons and did not rule on the merits, and Washington voters approved a ban on transgender athletes in girls' sports in November, though a state judge has blocked it. \"Breaking point\" is the outlet's framing, not something the order establishes.",
+   "placement": "stretched"
+  },
+  {
+   "id": 383,
+   "headline": "Trans athlete empowerment resurgence brews as SCOTUS denies alleged wrestling assault victim emergency relief",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/outkick-sports/trans-athlete-empowerment-resurgence-brews-scotus-denies-alleged-wrestling-assault-victim-emergency-relief",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The court denied a wrestler's emergency request without explanation; the dispute continues, and the voter-approved ban is on hold under a state judge's order. Nothing in the order signals a \"resurgence\"; that is the outlet's speculation.",
+   "placement": "stretched"
+  },
+  {
+   "id": 373,
+   "headline": "GOP targets DC's soft-on-crime laws after 19-year-old gunman walks away with probation",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/gop-targets-dcs-soft-crime-laws-after-19-year-old-gunman-walks-away-probation",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Sen. Ashley Moody and Rep. Brandon Gill are seeking to remove sentencing breaks under D.C.'s Youth Rehabilitation Act after a 19-year-old gunman got probation.",
+   "placement": ""
+  },
+  {
+   "id": 377,
+   "headline": "Simple breath test could catch America’s deadliest cancer without a painful biopsy",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/health/simple-breath-test-catch-americas-deadliest-cancer-without-painful-biopsy",
+   "category": "Science & Health",
+   "rating": "Stretched",
+   "reason": "Stretched: According to the story's summary, a Binghamton University breath test detected an EGFR mutation in early-stage lung cancer patients and could shorten the wait before a biopsy. It is an early study, and nothing reported shows the test replacing a biopsy, as \"without a painful biopsy\" implies.",
+   "placement": "stretched"
+  },
+  {
+   "id": 389,
+   "headline": "Warren Buffett’s death may have just handed the left a massive secret weapon ahead of election season",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/warren-buffett-death-handed-left-massive-secret-weapons-ahead-election-season",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The piece says Buffett's fortune is going to a foundation run by his three children, whose charity has given millions to left-leaning groups. \"Massive secret weapon\" teases that point without stating it.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 152,
+   "headline": "President Trump Closes G20 at Press Conference in Doral: ‘America Once Again Stands as the Undisputed Leader of the World’",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/15/president-trump-closes-g20-at-press-conference-in-doral-america-once-again-stands-as-the-undisputed-leader-of-the-world/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The headline quotes Trump's line at his closing news conference.",
+   "placement": ""
+  },
+  {
+   "id": 153,
+   "headline": "Trump: G20 Leaders' Doral Declaration Moves Away from 'Anti-Growth Agendas'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/15/trump-g20-leaders-doral-declaration-moves-away-anti-growth-agendas/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said the Doral Declaration moved away from 'climate extremism and anti-growth agendas.'",
+   "placement": ""
+  },
+  {
+   "id": 154,
+   "headline": "Trump Hosts Xi for Private Dinner, Ties AI Limits to Chinese Action",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/15/trump-hosts-xi-private-dinner-ties-ai-limits-chinese-action/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump said the U.S. would set AI guardrails only if China accepts the same limits, then hosted Xi for dinner.",
+   "placement": "front"
+  },
+  {
+   "id": 156,
+   "headline": "Trump Renews Pickaxe Mountain Strike Threat — Says Iran Wants a Deal but ‘I Don’t Believe They Mean It’",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/15/trump-renews-pickaxe-mountain-strike-threat-iran-wants-deal/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump renewed his threat to strike Iran's Pickaxe Mountain site and said he did not believe Iran meant it about wanting a deal.",
+   "placement": "more:12"
+  },
+  {
+   "id": 164,
+   "headline": "Lutnick Disavows Statement Made in His Name, Threatens Cease-and-Desist",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/15/howard-lutnick-disowns-statement-his-name-threatens-cease-and-desist/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Lutnick said a lawyer who issued a statement in his name was 'NOT my lawyer' and would get a cease-and-desist letter.",
+   "placement": "more:4"
+  },
+  {
+   "id": 167,
+   "headline": "'Lock the Clock' Derailed as Republicans Clash over Sunshine Protection Act",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/15/lock-the-clock-derailed-as-republicans-clash-over-sunshine-protection-act/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Sen. Tom Cotton, a Republican, objected again to Sen. Rick Scott's bid to fast-track the Sunshine Protection Act in the Senate.",
+   "placement": "more:9"
+  },
+  {
+   "id": 500,
+   "headline": "NY AG Tish James launches Nvidia investigation over Jensen Huang affairs",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/16/us-news/ny-ag-tish-james-launches-investigation-in-nvidia-over-jensen-huang-affairs/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Citing the WSJ, the Post reports Letitia James's office subpoenaed Nvidia last month over what its board knew about Huang's affair.",
+   "placement": "front"
+  },
+  {
+   "id": 502,
+   "headline": "Zelensky says he would be willing to step down if Russia ends war",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/16/world-news/zelensky-says-he-would-be-willing-to-step-down-as-ukraine-president-if-russia-ends-war/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Zelensky told Reuters he would step down and not seek re-election if it would end the war.",
+   "placement": "front"
+  },
+  {
+   "id": 505,
+   "headline": "Steve Witkoff, Jared Kushner arrive in Belarus for major Russia-Ukraine prisoner exchange",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/16/world-news/steve-witkoff-jared-kushner-arrive-in-belarus-for-major-russia-ukraine-prisoner-exchange/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Witkoff and Kushner arrived in Belarus to witness the swap, their first publicly reported trip there.",
+   "placement": ""
+  },
+  {
+   "id": 511,
+   "headline": "Prosecutors move to drop charges against Utah Tech wrestler accused of attacking TPUSA chapter leader",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/16/us-news/utah-tech-wrestler-leila-esera-has-charges-dropped-after-attacking-tpusa-president-galilea-contreras/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Prosecutors moved to dismiss the assault charges, citing inadequate evidence, and said the case would be referred to the city for possible lesser charges.",
+   "placement": ""
+  },
+  {
+   "id": 513,
+   "headline": "Ex-college basketball star Jarred Shaw embraces mom as he returns to US after year in Indonesian jail",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/16/sports/basketball-player-jarred-shaw-embraces-his-mom-as-he-returns-to-us-after-year-in-indonesian-jail/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Jarred Shaw, freed early from an Indonesian jail after a U.S. Embassy appeal, returned to the U.S.",
+   "placement": "more:14"
+  },
+  {
+   "id": 512,
+   "headline": "Mamdani doubles down on letting  NYC encampments fester because … why?",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/16/opinion/mamdani-doubles-down-on-letting-nyc-encampments-fester-because-why/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Post editorial criticizing Mayor Mamdani for giving encampments an extra week before removal; the headline is clearly opinion.",
+   "placement": ""
+  },
+  {
+   "id": 294,
+   "headline": "Embarrassing leaked memo by PM's US ambassador condemns 'Angry Bird' Trump's 'friendship' with Putin",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16371319/Trumps-friendship-Putin-scuppering-efforts-end-Ukraine-war-Britains-US-ambassador-warns-Burnham-leaked-memo.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A memo from Britain's ambassador to the U.S., seen by The Times, said Trump's friendship with Putin was hindering efforts to end the war and called him 'more angry bird than lame duck.'",
+   "placement": ""
+  },
+  {
+   "id": 316,
+   "headline": "Burnham admits he has apologised to Trump for leaked 'angry bird' Ukraine memo written by UK ambassador",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16373343/Burnham-apologised-Trump-leaked-angry-bird-Ukraine-memo.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Burnham said Britain apologized to Trump for the leak of the ambassador's memo.",
+   "placement": "brief"
+  },
+  {
+   "id": 318,
+   "headline": "Putin aims to take Donbas by June and will then consider ending the war, it is claimed - after Trump accuses Zelensky of 'not wanting a deal' and 'offending' Russian president",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16373237/Putin-aims-Donbas-June-consider-ending-war-claimed-Trump-accuses-Zelensky-not-wanting-deal-offending-Russian-president.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The headline attributes the claim to a report; Bloomberg cited people familiar with Putin's thinking.",
+   "placement": "more:10"
+  },
+  {
+   "id": 320,
+   "headline": "Turkish strongman Erdogan grabs Melania by the wrist in unscripted G20 moment... and her reaction says it all",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16371567/turkish-president-erdogan-melania-trump-g20-miami.html",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Clickbait: At the G20 family photo, Erdogan took Melania Trump's wrist to guide her into position; she glanced at his grip, smiled and laughed. \"Her reaction says it all\" teases a reaction the story describes as friendly.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 322,
+   "headline": "Nvidia's scandal-ridden CEO admitted to more affairs with foreign women during congressional hearings, report says",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16372817/Nvidia-Jensen-Huang-affairs-foreign-women.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Huang reportedly admitted to more affairs with foreign women during closed-door testimony, according to The New York Times.",
+   "placement": ""
+  },
+  {
+   "id": 346,
+   "headline": "Every household to pay £150 tax in PM's plan to fund the BBC",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16372531/Ministers-favour-household-levy-fund-BBC-boss-says.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: Prime Minister Andy Burnham proposed a £150-a-year \"universal fee\" to replace the £180 TV licence from 2028, if Parliament approves it. Conservative leader Kemi Badenoch calls it a \"TV poll tax.\" The story describes a proposal; the headline states as settled that every household will pay a \"tax.\"",
+   "placement": "stretched"
+  },
+  {
+   "id": 314,
+   "headline": "Christmas hope for mortgage-payers as inflation holds at 3.6%... leaving BoE interest rate decision tomorrow 'on a knife-edge'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16368585/Inflation-rate-Brits-household-finances-tighten-Christmas.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: UK inflation held at 3.6%, and analysts said Thursday's Bank of England decision was finely balanced.",
+   "placement": ""
+  },
+  {
+   "id": 208,
+   "headline": "Sleepy Trump, 80, Snoozes Through Second Day of World Summit - The Daily Beast",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/sleepy-trump-80-snoozes-through-second-day-of-miami-g20-summit",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The story describes Trump's eyes closing and long blinks during Tuesday's sessions. It does not establish that he slept; \"Sleepy\" and \"snoozes\" state as fact what the footage only suggests.",
+   "placement": "stretched"
+  },
+  {
+   "id": 212,
+   "headline": "White House Roasted With Sleepy Trump, 80, After G20 Brag - The Daily Beast",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/white-house-roasted-with-sleepy-trump-80-after-g20-brag",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Critics online mocked a White House post captioned \"America is respected again on the world stage.\" Replies from commentators are not a \"roasting\" of the White House, and \"Sleepy Trump\" repeats an unproven claim that he slept.",
+   "placement": "stretched"
+  },
+  {
+   "id": 217,
+   "headline": "Trump Melts Down at Kaitlan Collins in Wild Corruption Rant - The Daily Beast",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-melts-down-at-kaitlan-collins-in-wild-corruption-rant",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Trump cut off CNN's Kaitlan Collins when she asked about corruption, called her crooked and pointed to fraud cases in Minnesota and California. That was a heated exchange; \"melts down\" and \"wild rant\" are the outlet's characterizations.",
+   "placement": "stretched"
+  },
+  {
+   "id": 227,
+   "headline": "Trump Throws World Leader Under the Bus in Support of Putin - The Daily Beast",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-throws-world-leader-under-the-bus-in-support-of-putin",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The \"world leader\" is Ukraine's Volodymyr Zelensky. The story recaps Trump's remarks that Zelensky is not a G20 member and that \"you have to get President Zelensky also\" when Putin was criticized. The headline withholds the name to draw clicks.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 234,
+   "headline": "Trump’s Humiliated Border Goon Unravels Over Alex Pretti Murder Charge - The Daily Beast",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trumps-humiliated-border-goon-gregory-bovino-unravels-over-alex-pretti-murder-charge",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Former Border Patrol official Gregory Bovino posted about the charge for roughly nine hours, including calls for arrests. \"Humiliated,\" \"goon\" and \"unravels\" are name-calling, not facts reported in the story.",
+   "placement": "stretched"
+  },
+  {
+   "id": 235,
+   "headline": "Blistering Rulings Reveal Shocking Scale of ICE Deception - The Daily Beast",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/blistering-rulings-reveal-shocking-scale-of-ice-deception",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The story summarizes the AP review of more than 40 court findings that ICE officers gave false information; 'blistering' and 'shocking' are strong, but the rulings the AP describes support them.",
+   "placement": "front"
+  },
+  {
+   "id": 240,
+   "headline": "Judge Humiliates DOJ Goons in Case Against Trump Nemeses Comey - The Daily Beast",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/judge-humiliates-doj-goons-in-case-against-trump-nemeses-comey",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Magistrate Judge Zia Faruqui rebuked a Justice Department lawyer for waiting until Tuesday to tell the court that a grand jury had declined to indict Comey, calling it an \"extremely troubling\" breach of local rules. That is a sharp rebuke; \"humiliates\" and \"goons\" are the outlet's labels.",
+   "placement": "stretched"
+  },
+  {
+   "id": 363,
+   "headline": "Prosecutor In Alex Pretti Case Is Too Liberal Even For Tim Walz",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/prosecutor-in-alex-pretti-case-is-too-liberal-even-for-tim-walz",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: In 2023 Gov. Tim Walz removed Hennepin County Attorney Mary Moriarty from one murder case because he believed she was too lenient on a teenage defendant. A single past dispute does not establish that she is \"too liberal even for Tim Walz\"; that is the outlet's characterization.",
+   "placement": "stretched"
+  },
+  {
+   "id": 367,
+   "headline": "Capitol Hill’s Year-End Mess Can’t Be China’s Christmas Present",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/capitol-hills-year-end-mess-cant-be-chinas-christmas-present",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: An opinion piece urging Congress to act on AI chip exports to China before leaving for the holidays.",
+   "placement": ""
+  },
+  {
+   "id": 630,
+   "headline": "Trump faces down veto deadline on Epstein files bill",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump faces a deadline to act on the Epstein Files Transparency Act II, which passed both chambers earlier this month.",
+   "placement": "more:6"
+  },
+  {
+   "id": 632,
+   "headline": "House to bring NDAA, FISA for fast-track votes after GOP rebellions",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: House GOP leaders planned fast-track votes on the defense policy bill and a FISA reauthorization after rebellions sank both on Tuesday.",
+   "placement": "more:0"
+  },
+  {
+   "id": 634,
+   "headline": "Grand jury rejected Comey indictment in classified leak case",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A federal prosecutor said in court that a grand jury declined to indict Comey last week.",
+   "placement": "more:1"
+  },
+  {
+   "id": 638,
+   "headline": "6-in-10 want Congress to investigate decision to launch Iran war: Poll",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: In the poll, 62% of voters said Congress should investigate the decision to launch the war against Iran.",
+   "placement": "more:8"
+  },
+  {
+   "id": 639,
+   "headline": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump took several shots at Zelensky during his closing news conference.",
+   "placement": ""
+  },
+  {
+   "id": 642,
+   "headline": "These 4 Republicans tanked defense policy bill on House floor",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Reps. Burchett, Spartz, Massie and Davidson voted to block the defense policy bill.",
+   "placement": "more:0"
+  },
+  {
+   "id": 514,
+   "headline": "Republicans’ newest 2028 problem: Texas",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Politico reports that Democrats see an opening in Texas and a new poll suggests voters do too.",
+   "placement": ""
+  },
+  {
+   "id": 516,
+   "headline": "Americans say the country is ready for a female president. Few appear to be running in 2028.",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/16/poll-woman-president-2028-democrats-01213480",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Politico poll found 51% believe the U.S. is ready to elect a woman president, while few women appear to be running in 2028.",
+   "placement": ""
+  },
+  {
+   "id": 120,
+   "headline": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Four state attorneys general sued frontier AI developers and sought an injunction to halt training of new models until they are shown to be safe.",
+   "placement": "front"
+  },
+  {
+   "id": 121,
+   "headline": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/16/trump-pollster-obamacare-subsidies-republicans",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A survey by Trump's longtime pollster found Republican candidates would benefit from making ACA coverage more affordable.",
+   "placement": ""
+  },
+  {
+   "id": 124,
+   "headline": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Sen. Mark Warner plans to make AI a central focus of the Intelligence Committee when he becomes chair.",
+   "placement": ""
+  },
+  {
+   "id": 126,
+   "headline": "Historic majority of Americans back government-run health care",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: For the first time in Gallup polling dating to 2001, a majority prefer a government-run health system.",
+   "placement": "more:7"
+  },
+  {
+   "id": 193,
+   "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued leading U.S. and Chinese AI companies in federal court.",
+   "placement": "front"
+  },
+  {
+   "id": 195,
+   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: People familiar with the testimony said Huang disclosed relationships with women from Taiwan and Slovenia.",
+   "placement": "front"
+  },
+  {
+   "id": 201,
+   "headline": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Doral Declaration used the term 'Super Intelligence' and did not mention the Ukraine war or climate change.",
+   "placement": "front"
+  },
+  {
+   "id": 202,
+   "headline": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he believes Putin wants a deal and doubts Zelensky does, while Zelensky told Reuters he is open to talks.",
+   "placement": "front"
+  },
+  {
+   "id": 207,
+   "headline": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump said he spoke to Xi about the allegations against Huang and defended his reinstatement.",
+   "placement": "front"
+  },
+  {
+   "id": 199,
+   "headline": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A House Democratic bill would freeze new federal funding and launch licenses for SpaceX until an inquiry into Starlink restrictions in Ukraine is complete.",
+   "placement": "more:17"
+  },
+  {
+   "id": 416,
+   "headline": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: An analyst's calculation that most chipmaker revenue is tied to circular deals.",
+   "placement": ""
+  },
+  {
+   "id": 421,
+   "headline": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Yardeni Research argues worries about AI and the Fed are overstated and a year-end rally is still possible.",
+   "placement": ""
+  },
+  {
+   "id": 423,
+   "headline": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Goldman Sachs economists read New York Fed President John Williams' remarks as a signal on rate hikes.",
+   "placement": "more:18"
+  },
+  {
+   "id": 623,
+   "headline": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Meta launched its Muse AI agent in India after cutting off rival agents from WhatsApp.",
+   "placement": "more:16"
+  },
+  {
+   "id": 626,
+   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: An SEC filing said Allstate believes AI-driven cyberattacks caused the outage after it had earlier called the outage 'necessary.'",
+   "placement": "more:15"
+  },
+  {
+   "id": 646,
+   "headline": "Detroit can’t hide from Chinese cars forever",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: An opinion piece arguing a ban on Chinese cars through 2042 won't make Detroit more competitive.",
+   "placement": ""
+  },
+  {
+   "id": 119,
+   "headline": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The FDA approved Grail's multi-cancer blood test though it missed many cancers in trials, and experts are wary.",
+   "placement": "more:19"
+  },
+  {
+   "id": 618,
+   "headline": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Roman's coronagraph blocked more than 99.9999% of a star's light; the headline puts 'turns off' in quotation marks.",
+   "placement": "more:20"
+  },
+  {
+   "id": 612,
+   "headline": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: An opinion piece by a Pennsylvania public health official describing Pennsylvania's measles response; the state has had more than 1,800 cases this year.",
+   "placement": "more:21"
+  },
+  {
+   "id": 621,
+   "headline": "Nvidia boss admits having more affairs - as shares fall further",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Huang reportedly admitted more affairs with foreign nationals.",
+   "placement": ""
+  },
+  {
+   "id": 677,
+   "headline": "Lavish dinners and competing agendas: 5 takeaways from Trump's G20 summit",
+   "outlet": "Yahoo News",
+   "url": "https://uk.news.yahoo.com/g20-takeaways-boost-russia-warm-214802946.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A Reuters takeaways piece on the dinners and competing agendas at the G20.",
+   "placement": "front"
+  },
+  {
+   "id": 681,
+   "headline": "Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’",
+   "outlet": "Yahoo News",
+   "url": "https://finance.yahoo.com/markets/article/trump-on-nvidia-and-jensen-huang-i-dont-want-to-preside-over-a-depression-115024938.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Trump defended Huang and warned he could go to work for China if treated badly enough.",
+   "placement": "front"
+  },
+  {
+   "id": 685,
+   "headline": "U.S. planning to send potentially hundreds of troops to Guantánamo Bay for training",
+   "outlet": "Yahoo News",
+   "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS reporting, carried by Yahoo, that the Pentagon plans to send potentially hundreds of troops to Guantanamo for training.",
+   "placement": "front"
+  },
+  {
+   "id": 688,
+   "headline": "4 Republican holdouts sink critical defense bill vote as holiday recess nears",
+   "outlet": "Yahoo News",
+   "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Four Republicans sank a procedural vote on the defense bill as the holiday recess approached.",
+   "placement": "more:0"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Defense Bill Fails Again; House GOP Turns to Fast-Track Votes",
+   "body": "Four Republicans — Reps. Thomas Massie, Warren Davidson, Tim Burchett and Victoria Spartz — joined Democrats to defeat a procedural vote on the defense policy bill 212-216, its second failure in a week, ABC News reported. House GOP leaders planned long-shot fast-track votes Wednesday on the $1.15 trillion bill and a reauthorization of foreign surveillance powers, The Hill reported.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Grand Jury Declined to Indict Comey Before Case Was Tossed",
+   "body": "Prosecutors disclosed Tuesday that a grand jury had declined to indict former FBI Director James Comey days before a judge dismissed his leak case, ABC News reported. The Hill noted CBS News' report that the prosecutor made the disclosure in court.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/US/prosecutors-failed-secure-grand-jury-indictment-comey-judge/story?id=138954995"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Charged Agent Called Minneapolis Protests a 'Criminal Conspiracy'",
+   "body": "Border Patrol agent Jesus Ochoa, charged with second-degree murder in the January killing of Alex Pretti, was not in custody Tuesday night, and a nationwide warrant had been issued, NBC News reported. The Times examined the coming fight over whether a state can prosecute a federal agent.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "House Passes Revised College Sports Bill",
+   "body": "The Protect College Sports Act passed 218-205 on a second try and returns to the Senate, which passed a different version in September; President Trump supports it, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Lutnick Disavows Statement Issued in His Name Before Nvidia Hearing",
+   "body": "Commerce Secretary Howard Lutnick said a New York attorney who circulated a statement as his personal counsel was \"NOT my lawyer\" and would receive a cease-and-desist letter, Breitbart reported. NPR reported on congressional scrutiny of a rare-earths company that raised money with help from his former firm.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/15/howard-lutnick-disowns-statement-his-name-threatens-cease-and-desist/"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Record Share of Child Migrants Ordered Deported",
+   "body": "Nearly 90% of children whose immigration cases were decided this year were ordered to leave the country, a Washington Post analysis found.",
+   "sources": [
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/immigration/2026/12/16/under-trump-child-migrants-ordered-deported-record-speed-scale/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump Faces Deadline on Epstein Files Bill",
+   "body": "The Epstein Files Transparency Act II passed both chambers earlier this month and awaits the president's signature, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Majority Back Government-Run Health Care for First Time in Gallup Polling",
+   "body": "For the first time in Gallup polling dating to 2001, a majority of Americans prefer a government-run health system to one based on private insurance, Axios reported.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Poll: 62% Want Congress to Investigate Iran War Decision",
+   "body": "More than six in 10 voters want Congress to investigate the administration's late-February decision to go to war against Iran, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Senate Objection Again Stalls Permanent Daylight Saving Time",
+   "body": "Sen. Tom Cotton objected to Sen. Rick Scott's request to fast-track the Sunshine Protection Act, which the House passed in July, Breitbart reported.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/15/lock-the-clock-derailed-as-republicans-clash-over-sunshine-protection-act/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Putin Aims to Take Donbas by June, Report Says",
+   "body": "Putin has told advisers Russian forces will seize the rest of the Donbas region by June and that he will then be ready to negotiate, Bloomberg reported, citing people familiar with his thinking, according to the Daily Mail.",
+   "sources": [
+    {
+     "label": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16373237/Putin-aims-Donbas-June-consider-ending-war-claimed-Trump-accuses-Zelensky-not-wanting-deal-offending-Russian-president.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Iran Says It Is Moving to Break U.S. Naval Blockade",
+   "body": "Iran's armed forces say they are taking steps to break the U.S. blockade of its southern ports, reimposed July 14, raising fears of renewed confrontation, Al Jazeera reported. The Times reported severe power shortages in Iran this winter.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Trump Renews Threat to Strike Iran's Pickaxe Mountain Site",
+   "body": "Trump said Iran wants a deal but \"I don't believe they mean it,\" and that the U.S. is closely monitoring the fortified nuclear site, Breitbart reported.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/15/trump-renews-pickaxe-mountain-strike-threat-iran-wants-deal/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "ICE Flight Carrying Iranians Heads to Oman",
+   "body": "It is the first known attempt to use Oman as a transit point for deportations to Iran, rights groups told The New York Times.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Freed American Basketball Player Returns From Indonesia",
+   "body": "Jarred Shaw, jailed in Indonesia over medicinal cannabis, returned to the U.S. after being freed early following a U.S. Embassy appeal, the New York Post reported.",
+   "sources": [
+    {
+     "label": "NY Post",
+     "url": "https://nypost.com/2026/12/16/sports/basketball-player-jarred-shaw-embraces-his-mom-as-he-returns-to-us-after-year-in-indonesian-jail/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Allstate Says AI-Driven Cyberattacks Caused Outage",
+   "body": "An SEC filing said Allstate identified suspicious activity beginning Nov. 18 that it now believes were AI-driven cyberattacks, TechCrunch reported.",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Meta Launches Muse AI Agent in India",
+   "body": "Meta brought its Muse agent to WhatsApp's largest market shortly after cutting rival agents off the platform, TechCrunch reported.",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Democrats Seek SpaceX Funding Freeze Over Starlink in Ukraine",
+   "body": "A House bill led by Rep. Sam Liccardo would pause new federal funding and launch licenses for SpaceX until an inquiry into Starlink restrictions in Ukraine is complete, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Goldman Reads Williams' Remarks as Rate-Hike Signal",
+   "body": "Goldman Sachs economists see New York Fed President John Williams' comments as a signal about the Federal Reserve's next moves, MarketWatch reported.",
+   "sources": [
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Experts Wary as FDA Approves Multi-Cancer Blood Test",
+   "body": "The test is approved for people 50 and older, though it failed to find cancers early in one large trial and missed 65% of cancers in a smaller one, Ars Technica reported.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Roman Telescope Blocks 99.9999% of a Star's Light",
+   "body": "NASA's Roman Space Telescope coronagraph suppressed the light of the star Beta Carinae in a demonstration, Science Daily reported.",
+   "sources": [
+    {
+     "label": "Science Daily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Pennsylvania at Center of Measles Outbreak",
+   "body": "Nearly 8,000 measles cases have been confirmed nationally this year as of Dec. 10, including more than 1,800 in Pennsylvania, a state health official wrote in STAT.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 346,
+   "supports": "Prime Minister Andy Burnham proposed a £150-a-year \"universal fee\" to replace the £180 TV licence from 2028, if Parliament approves it. Conservative leader Kemi Badenoch calls it a \"TV poll tax.\" The story describes a proposal; the headline states as settled that every household will pay a \"tax.\""
+  },
+  {
+   "id": 208,
+   "supports": "The story describes Trump's eyes closing and long blinks during Tuesday's sessions. It does not establish that he slept; \"Sleepy\" and \"snoozes\" state as fact what the footage only suggests."
+  },
+  {
+   "id": 217,
+   "supports": "Trump cut off CNN's Kaitlan Collins when she asked about corruption, called her crooked and pointed to fraud cases in Minnesota and California. That was a heated exchange; \"melts down\" and \"wild rant\" are the outlet's characterizations."
+  },
+  {
+   "id": 240,
+   "supports": "Magistrate Judge Zia Faruqui rebuked a Justice Department lawyer for waiting until Tuesday to tell the court that a grand jury had declined to indict Comey, calling it an \"extremely troubling\" breach of local rules. That is a sharp rebuke; \"humiliates\" and \"goons\" are the outlet's labels."
+  },
+  {
+   "id": 234,
+   "supports": "Former Border Patrol official Gregory Bovino posted about the charge for roughly nine hours, including calls for arrests. \"Humiliated,\" \"goon\" and \"unravels\" are name-calling, not facts reported in the story."
+  },
+  {
+   "id": 212,
+   "supports": "Critics online mocked a White House post captioned \"America is respected again on the world stage.\" Replies from commentators are not a \"roasting\" of the White House, and \"Sleepy Trump\" repeats an unproven claim that he slept."
+  },
+  {
+   "id": 363,
+   "supports": "In 2023 Gov. Tim Walz removed Hennepin County Attorney Mary Moriarty from one murder case because he believed she was too lenient on a teenage defendant. A single past dispute does not establish that she is \"too liberal even for Tim Walz\"; that is the outlet's characterization."
+  },
+  {
+   "id": 383,
+   "supports": "The court denied a wrestler's emergency request without explanation; the dispute continues, and the voter-approved ban is on hold under a state judge's order. Nothing in the order signals a \"resurgence\"; that is the outlet's speculation."
+  },
+  {
+   "id": 370,
+   "supports": "The newsletter item points to the Supreme Court's refusal to grant emergency relief to a Washington wrestler. The court gave no reasons and did not rule on the merits, and Washington voters approved a ban on transgender athletes in girls' sports in November, though a state judge has blocked it. \"Breaking point\" is the outlet's framing, not something the order establishes."
+  },
+  {
+   "id": 377,
+   "supports": "According to the story's summary, a Binghamton University breath test detected an EGFR mutation in early-stage lung cancer patients and could shorten the wait before a biopsy. It is an early study, and nothing reported shows the test replacing a biopsy, as \"without a painful biopsy\" implies."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 227,
+   "actual": "The \"world leader\" is Ukraine's Volodymyr Zelensky. The story recaps Trump's remarks that Zelensky is not a G20 member and that \"you have to get President Zelensky also\" when Putin was criticized. The headline withholds the name to draw clicks."
+  },
+  {
+   "id": 320,
+   "actual": "At the G20 family photo, Erdogan took Melania Trump's wrist to guide her into position; she glanced at his grip, smiled and laughed. \"Her reaction says it all\" teases a reaction the story describes as friendly."
+  },
+  {
+   "id": 389,
+   "actual": "The piece says Buffett's fortune is going to a foundation run by his three children, whose charity has given millions to left-leaning groups. \"Massive secret weapon\" teases that point without stating it."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Nvidia",
+   "headline": "Huang Told House Intelligence Panel of More Affairs With Foreign Women, Sources Say, as New York Opens Inquiry",
+   "dek": "Lawmakers are weighing whether his accounts to different committees conflict; Trump said he raised the allegations with Xi and defended the CEO's return",
+   "body": [
+    "Nvidia CEO Jensen Huang told the House Intelligence Committee in a closed-door session last week that he had sexual relationships with additional foreign nationals, including a woman in Taiwan and at least one other foreign woman, The New York Times reported Tuesday, citing people familiar with the testimony. Reuters and CNBC confirmed the account with their own sources, and three people told CNBC that one of the women was from Slovenia, a detail not previously reported. People briefed on the session said Huang gave no time frame and left the impression the relationships were not long-term, Reuters reported. A spokesman for Huang said his testimony to the House Foreign Affairs Committee that he had no other affairs with foreign nationals after 2023 \"is accurate,\" and that none of his congressional testimony contradicts it.",
+    "The disclosures add to questions about whether Huang's accounts to different committees were consistent. In a Dec. 1 interview with leaders of the House Foreign Affairs Committee and the House China select committee, Huang repeatedly answered \"I don't believe so\" when asked about other affairs, according to a released transcript, CNBC reported. Huang resigned on Nov. 12 after disclosure of his affair with Alice Huang, a former executive at Singapore-based Nvidia customer Megaspeed whom some U.S. officials accuse of links to Chinese intelligence, which Beijing denies; he was reinstated 11 days later, Al Jazeera reported. New York Attorney General Letitia James's office opened an inquiry last month into what Nvidia's board and leaders knew about that relationship and the company's dealings with Megaspeed, The Wall Street Journal reported, and California's attorney general has also subpoenaed the company, the New York Post said.",
+    "Speaking after the G20 summit, President Trump said he had discussed the allegations with Chinese President Xi Jinping, defended Huang's reinstatement and warned that if Huang were treated \"badly enough\" he could go to work for China, CNBC reported. \"I don't want to preside over a depression,\" Trump said. Senators Tom Cotton and Mark Warner have asked the director of national intelligence for intelligence dating to January 2020 on the diversion of U.S. technology to China, including material on Megaspeed and Alice Huang, CBS News reported, and Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on Thursday. Separately, police in Southern California said they had recovered more than $200 million worth of stolen Nvidia chips from two tractor-trailers and arrested two men, who have pleaded not guilty, NBC News reported."
+   ],
+   "sources": [
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/16/us-news/ny-ag-tish-james-launches-investigation-in-nvidia-over-jensen-huang-affairs/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+    ],
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/article/trump-on-nvidia-and-jensen-huang-i-dont-want-to-preside-over-a-depression-115024938.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "G20 Summit",
+   "headline": "G20 Ends With a Declaration That Omits Ukraine and Climate, and a Long Trump-Xi Dinner With Few Specifics",
+   "dek": "Brazil refused to sign; Trump rejected global AI rules but said the U.S. would accept guardrails if China does. The G20 presidency passes to Britain",
+   "body": [
+    "The G20 summit at President Trump's Doral golf resort ended Tuesday with a \"Doral Declaration\" that does not mention the war in Ukraine or climate change, CNBC reported. It is the first post-summit G20 communiqué since Russia's full-scale invasion in 2022 not to mention the conflict explicitly, and the White House said it is the first in the group's history not to mention climate change. The statement prioritizes economic growth, energy security and innovation, affirms each country's \"sovereign right\" to choose its energy mix and calls safe passage through shipping lanes such as the Strait of Hormuz essential. It was endorsed by 19 members, including the European Union and African Union, but Brazil refused to back it over its trade and energy language and the omission of climate, CNBC and The Washington Post reported. A footnote said members had agreed, \"out of respect for the Presidency,\" to use Trump's preferred term \"Super Intelligence\" for AI.",
+    "At his closing news conference, Trump said the United States \"totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence,\" though he said he was open to discussing guardrails with China, the AP reported. \"If they're going to do guardrails, we're going to do guardrails. But if they're not going to do guardrails, we can't,\" he said. He also said his \"gut\" told him Putin wants a deal to end the war and Zelensky does not, adding, \"I may be wrong,\" CNBC reported. Fox News reported that Trump touted $625 billion in new trade deals at the summit. Britain takes over the G20 presidency and will host next year's summit in Manchester, the BBC reported.",
+    "Trump then hosted Xi for a private dinner, the only one-on-one meal he held with a visiting leader, which lasted about two and a half hours, according to the White House, the AP reported. China's state broadcaster CCTV said the leaders discussed Japan, North Korea and Taiwan and agreed to cooperate on chips, and reported that Trump said he was willing to export more chips to China; there was no immediate confirmation from the White House. The White House had said no announcements were expected, and the two sides' trade truce expires Jan. 10, Breitbart reported. The AP noted that four meetings this year have produced no formal agreements on major disputes."
+   ],
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/15/trump-hosts-xi-private-dinner-ties-ai-limits-chinese-action/"
+    ],
+    [
+     "Yahoo News (Reuters)",
+     "https://uk.news.yahoo.com/g20-takeaways-boost-russia-warm-214802946.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Ukraine",
+   "headline": "Russian Missiles Kill Seven in Kyiv as Biggest Prisoner Swap Enters Second Day; Zelensky Says He Would Step Down to End the War",
+   "dek": "Witkoff and Kushner traveled to Belarus to observe the exchange, which Kushner said would total 3,404 people",
+   "body": [
+    "Russian missile strikes on Kyiv killed at least seven people Tuesday night, including one who died in a hospital, and injured 10, four of them children, Kyiv's mayor said, according to Reuters. Al Jazeera reported further deaths in the Dnipropetrovsk, Zaporizhia and Kirovohrad regions and at least 20 people injured overall. Ukrainian President Volodymyr Zelensky said the missiles hit energy infrastructure, a shopping mall and cars on the roads in Kyiv and Dnipro, and that Russia was doing \"everything to make sure that peace DOES NOT come any closer.\" Russia's Defense Ministry said its targets included a power substation in Kyiv and an oil refinery in the Sumy region. Part of the capital's heating network was damaged as temperatures fell below freezing, France 24 reported.",
+    "The strikes came during the largest prisoner exchange of the nearly five-year war. Each side handed over 500 prisoners Tuesday, and U.S. envoys Steve Witkoff and Jared Kushner flew to Homel in southern Belarus on Wednesday to observe the second day, the BBC and ABC News reported. Kushner said 3,404 people would be exchanged in all, though it was unclear whether that total would be reached Wednesday, and Russia's Tass news agency said another 700 would be swapped by year's end, the BBC said. Witkoff thanked Trump, Putin and Zelensky. The Wall Street Journal reported that the envoys declined to call the war an invasion as they arrived, and NBC News reported that U.S. warmth toward Moscow during the G20 has angered Kyiv.",
+    "In an interview with Reuters, Zelensky said he would step down and not seek re-election if that would end the war. \"If the price is me, I'm ready yesterday,\" he said, CNBC reported. He accused Putin of raising \"crazy\" questions about his legitimacy to avoid talks and said any election would require a ceasefire of at least 60 to 90 days, the New York Post reported. Zelensky said Trump had urged him in a call Friday to travel to Moscow; he declined but said he was willing to meet Putin in a neutral country. He was due in Paris on Wednesday to discuss a European-backed air-defense project, France 24 reported."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/16/world-news/zelensky-says-he-would-be-willing-to-step-down-as-ukraine-president-if-russia-ends-war/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Artificial Intelligence",
+   "headline": "Four States Sue OpenAI, Anthropic, Google and Others to Pause Frontier AI Until It Is Shown to Be Safe",
+   "dek": "The suit, which also names Chinese labs including DeepSeek, compares advanced AI development to an 'ultrahazardous activity'",
+   "body": [
+    "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed a lawsuit Wednesday in federal court in Rhode Island against leading U.S. and Chinese artificial intelligence companies, alleging they are racing to build more powerful models without addressing safety problems, CNBC reported. The defendants include Anthropic, OpenAI, Meta, SpaceX, Google and its parent Alphabet, as well as China's Alibaba, DeepSeek, Moonshot AI and Z.ai. The states are asking the court to require independent safety oversight, declare the companies liable for harms their models cause and protect whistleblowers. \"AI companies should not be their own safety inspectors,\" the attorneys general said in a joint statement.",
+    "Alongside the complaint, the states sought a preliminary injunction that would bar the American companies from training or releasing cutting-edge models until they can \"establish that their systems are appropriately safe,\" CNBC reported. The suit targets \"high-risk AI models\" capable of \"large-scale harm\" and does not seek financial penalties or restrictions on commonly used commercial models. The New York Times reported that the New Mexico-led group compared the technology to nuclear weapons and described its development as an \"ultrahazardous activity.\" Axios called the suit one of the most serious challenges yet to companies racing to build frontier systems. The companies did not immediately respond to CNBC's requests for comment."
+   ],
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Cuba",
+   "headline": "Pentagon Plans to Send Hundreds of Troops to Guantanamo for Exercises as Cuba Announces 709 Pardons",
+   "dek": "Officials describe the training as part of a pressure campaign on Havana; Cuba said it told the Vatican of the pardons, its third round this year",
+   "body": [
+    "The U.S. military is planning to send potentially hundreds of troops to the naval base at Guantanamo Bay for training exercises in the coming weeks, U.S. officials told NBC News, which first reported the plans, and CBS News. One source told ABC News the move is part of the pressure campaign aimed at ousting Cuba's leaders, and another stressed the plans could change. A defense official said in a statement that moving forces for training is \"a routine part of maintaining military readiness\" and that the department does not speculate on future operations. CBS reported that U.S. sanctions and fuel restrictions have deepened an energy crisis in Cuba marked by blackouts and shortages, and that Trump has repeatedly raised the possibility of military action.",
+    "Separately, Cuba's government announced Tuesday night that it would pardon 709 people before Christmas, a decision it said it had conveyed to the Holy See, the AP reported. The statement did not say when the releases would occur, what offenses would qualify or whether anyone imprisoned for political reasons would be included. The government said prisoners were chosen based on their offenses, conduct, time served and health, and that about 11,000 people have been pardoned since 2011, Reuters reported. France 24 described it as the island's third round of releases this year."
+   ],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/cuba-pardons-prisoners-political-christmas-holy-see-dbfeb219aa7e10fbcf750bce85f8728b"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/americas/cuba-pardon-709-prisoners-before-christmas-2026-12-16/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Supreme Court",
+   "headline": "Supreme Court Turns Away Wrestler's Bid to Block Washington's Transgender Athlete Policy",
+   "dek": "The unsigned order gave no reasons; Alito and Thomas dissented. Washington voters approved a ban in November, but a state judge has blocked it",
+   "body": [
+    "The Supreme Court on Tuesday denied an emergency request from a Washington state high school wrestler and her mother who argued that the state's policy allowing transgender athletes to compete on girls' teams violates Title IX, CBS News reported. The unsigned order gave no reasoning. Justice Samuel Alito, joined by Justice Clarence Thomas, dissented, writing that the court's refusal to act and \"its failure to provide any explanation for its ruling — despite having had many weeks to consider the matter — is hard to defend.\"",
+    "The court ruled in June that states may bar transgender girls from girls' teams without violating Title IX or the Constitution, but it has not decided whether states must do so, CBS reported. NPR said the likely reason the court held back is that Washington voters in November overturned a 20-year-old state law allowing transgender athletes to compete based on gender identity; a state court has paused the new measure from taking effect. More than a dozen states allow transgender girls and women to compete in female sports, and the Trump administration has sued Maine, California and Minnesota over their policies, CBS reported."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/transgender-sports-supreme-court-2a95e9d9c6237d94d32f08de68b00ae8"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Immigration",
+   "headline": "Judges Found ICE Officers Gave False Testimony or Records in More Than 40 Cases, AP Review Finds",
+   "dek": "One federal judge cited a 'culture of outright lying'; DHS says it disagrees with many of the rulings and that misconduct is investigated",
+   "body": [
+    "An Associated Press review of hundreds of court opinions found more than 40 instances since early 2025 in which federal judges determined that Immigration and Customs Enforcement officers provided false information in testimony or official records. Officers claimed warrants that did not exist, falsely asserted that noncitizens had criminal convictions and made inaccurate statements to keep people detained, the AP reported, and some created documents to make sweeping operations appear targeted. The false statements came from newly hired officers, veterans and supervisors alike, highlighting what U.S. District Judge Brian Murphy of Massachusetts called an apparent \"culture of outright lying.\"",
+    "Murphy and a handful of other judges have said they can no longer accept ICE's routine assertions, such as claims that a person is a flight risk, without additional evidence, the AP reported. The tally is likely incomplete because it counts only rulings in which judges concluded officers gave false information. The Department of Homeland Security declined to discuss individual cases but said it disagreed with many of the judges' conclusions, had appealed when appropriate and that employees found to have provided false information could face discipline. \"Incidents of misconduct are treated with the utmost seriousness and investigated thoroughly,\" DHS said."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/ice-officers-false-testimony-statements-records-judges-291a940a88ff5185c7f3539dcc918bb7"
+    ],
+    [
+     "The Daily Beast",
+     "https://www.thedailybeast.com/blistering-rulings-reveal-shocking-scale-of-ice-deception"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "UK inflation held at 3.6% in the year to November, ending four months of increases, as cheaper fuel offset higher food and clothing prices; the Bank of England announces its rate decision Thursday.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo"
+  },
+  {
+   "text": "British Prime Minister Andy Burnham proposed a £150-a-year \"universal fee\" on all households to fund the BBC, replacing the £180 TV licence from 2028 if Parliament approves; Conservative leader Kemi Badenoch called it a \"TV poll tax.\"",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o"
+  },
+  {
+   "text": "Burnham said Britain has apologized to Trump after a leaked memo from the UK ambassador in Washington said Trump's friendship with Putin was hindering efforts to end the war and called him \"more angry bird than lame duck.\"",
+   "label": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16373343/Burnham-apologised-Trump-leaked-angry-bird-Ukraine-memo.html"
+  },
+  {
+   "text": "New Zealand police filed 29 manslaughter charges against a person arrested overseas over the 2010 Pike River coal mine explosion that killed 29 miners, and are seeking extradition.",
+   "label": "AP",
+   "url": "https://apnews.com/article/new-zealand-mine-explosion-manslaughter-changes-2dec01dbc331cfad3486aae46548a8ce"
+  },
+  {
+   "text": "Five people died and 23 were hospitalized in Kenya's Kilifi County after eating hippo meat contaminated with anthrax; 156 others with symptoms are being monitored.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/"
+  },
+  {
+   "text": "North Korea fired a ballistic missile toward the sea Wednesday, South Korea's military said, its third day of launches in a week and a day after it vowed to strengthen its nuclear forces.",
+   "label": "AP",
+   "url": "https://apnews.com/article/north-south-korea-tensions-launch-df5b4b727c6615b3747783e354d2763b"
+  },
+  {
+   "text": "The death toll from Sunday's coal mine explosion in West Bengal, India, rose to at least 18, with about 50 workers trapped; India's army and Australian experts were to join the rescue Wednesday.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+  }
+ ]
+}
