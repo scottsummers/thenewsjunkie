@@ -1,0 +1,915 @@
+{
+ "date": "2026-12-17",
+ "slug": "2026-12-17-evening",
+ "seq": 1,
+ "label": "Thursday, December 17, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:43 PM ET",
+ "pull": {
+  "headlines_pulled": 832,
+  "feeds_ok": 41,
+  "outlets": 28,
+  "window": "published since 7:30 a.m. ET on Thursday, Dec. 17",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition rates a sample of 50 headlines across 28 outlets, balanced across wire services, major newspapers, broadcast and public radio, international outlets, right-leaning outlets, tabloid-style outlets, and business, tech, science and health outlets, with no single outlet above 6.0% of the sample.",
+  "sampling_long": "Headlines published since 7:30 a.m. Eastern on Thursday were collected from 42 RSS feeds (The Guardian's feed returned a 403 error), leaving 832 unique headlines across 38 feeds after deduplication, many of them sports results, shopping posts, and local stories, which are excluded. The sample was cut to 50 rated headlines across 28 outlets: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (ABC, CBS, NBC, NPR, Sky News), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Breitbart, New York Post, Daily Wire), tabloid-style outlets (Daily Mail), political and regional outlets (Axios, The Hill, The Tennessean), and business, tech, science and health outlets (CNBC, MarketWatch, Ars Technica, The Verge, TechCrunch, STAT, Science Daily). Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's own published summary, official primary releases (such as the ECB and ICC), and corroborated reporting of the same story. No single outlet makes up more than 6.0% of the sample (at most 3 headlines per outlet). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above 6% of the sample; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 21,
+   "headline": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Both the House (415-5) and Senate (98-1) swiftly overrode President Trump's veto of the Epstein Files Transparency Act II, enacting the bill into law. The page blocked automated access; the rating is based on the wire summary and other outlets' reporting of the same votes.",
+   "placement": "front"
+  },
+  {
+   "id": 466,
+   "headline": "Senate and House override Trump's veto of Epstein files bill",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC News reports both chambers voted by wide bipartisan margins to override Trump's veto of the Epstein Files Transparency Act II.",
+   "placement": "front"
+  },
+  {
+   "id": 579,
+   "headline": "DOJ threatens to challenge Epstein files law, backing Trump",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us-justice-dept-may-challenge-new-epstein-bill-blanche-says-2026-12-17/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Reuters and Washington Post reporting confirm Deputy Attorney General Todd Blanche said the Justice Department may challenge the new Epstein files law in court. The page blocked automated access; the rating is based on the wire summary and corroborated reporting.",
+   "placement": "front"
+  },
+  {
+   "id": 509,
+   "headline": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Times' summary notes congressional Republicans broke with Trump on the Epstein veto override, grilled his commerce secretary, and stalled a White House nominee. The page blocked automated access; the rating is based on the outlet's own summary and corroborated reporting.",
+   "placement": "front"
+  },
+  {
+   "id": 413,
+   "headline": "GOP-led Congress deals Trump a defeat not seen since Carter’s presidency",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Withholds what the defeat actually was — Congress overriding Trump's veto of the Epstein Files Transparency Act II — turning straightforward breaking news into a mystery tease.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 20,
+   "headline": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: AP's summary and corroborated coverage from NY Post and The Verge confirm Lutnick deflected blame during a three-hour Senate Banking Committee hearing over Nvidia AI chip smuggling to China. The page blocked automated access; the rating is based on the wire summary and other outlets' reporting.",
+   "placement": "front"
+  },
+  {
+   "id": 559,
+   "headline": "Howard Lutnick passes the buck, denies blame for Nvidia AI chip scandal at tense Senate grilling",
+   "outlet": "New York Post",
+   "url": "https://nypost.com/2026/12/17/us-news/howard-lutnick-passes-the-buck-denies-blame-for-nvidia-ai-chip-scandal/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Post reports Lutnick told the Senate Banking Committee he was blameless in the diversion of Nvidia AI chips to China and rejected Treasury Secretary Scott Bessent's criticism.",
+   "placement": "front"
+  },
+  {
+   "id": 782,
+   "headline": "Congress found a guy they’re madder at than Jensen Huang",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "category": "Business & Tech",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Withholds Commerce Secretary Howard Lutnick's name behind 'a guy,' forcing a click to find out whom senators grilled over Nvidia chip smuggling.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 22,
+   "headline": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/europe-economy-interest-rates-inflation-59351b1c2d7fcb6d5c946516bd9c9164",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The ECB Governing Council raised its three key interest rates by 25 basis points (deposit rate to 2.75%) to contain inflation driven by the persistent energy shock since March. The AP page blocked automated access; the rating is verified against the ECB's official Dec. 17 policy statement.",
+   "placement": "front"
+  },
+  {
+   "id": 135,
+   "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The BBC reports Prime Minister Andy Burnham unveiled a 10-year plan to replace the House of Lords with an elected senate while Buckingham Palace sought assurances on safeguarding legislative scrutiny.",
+   "placement": "front"
+  },
+  {
+   "id": 812,
+   "headline": "U.K.’s Burnham seeks to replace 700-year-old House of Lords with elected senate",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Post's summary accurately describes Burnham's proposal to replace the 800-member unelected upper chamber with an elected senate. The page blocked automated access; the rating is based on the outlet's own summary and BBC reporting.",
+   "placement": "front"
+  },
+  {
+   "id": 258,
+   "headline": "Burnham puts himself on a collision course with the King as he vows to push ahead with abolishing House of Lords by 2030 - despite Palace raising concerns in stunning intervention",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16376747/Burnhams-bid-stuff-Parliament-cronies-PMs-plan-abolish-Lords-sparks-fears-Tory-clearout-upper-House-favour-allies.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: 'Collision course with the King' and 'stunning intervention' dramatize a cautious Buckingham Palace request for assurances on legislative scrutiny that Burnham said he would take seriously.",
+   "placement": "stretched"
+  },
+  {
+   "id": 486,
+   "headline": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR reports new Census Bureau figures showing U.S. population growth slowed to roughly half a million through mid-2026 while 17 states and Washington, D.C., lost residents — the most since 1945.",
+   "placement": "front"
+  },
+  {
+   "id": 815,
+   "headline": "Migration to the U.S. hits a low not seen since the 1950s",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/17/us-census-data-reveals-lowest-international-migration-decades/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Post's summary accurately reflects Census Bureau data showing international migration dropped to its lowest level since the 1950s, with 26 states seeing declines. The page blocked automated access; the rating is based on the outlet's summary and NPR's reporting.",
+   "placement": "front"
+  },
+  {
+   "id": 172,
+   "headline": "Census: Trump Reduced the Migrant Population in 2025-2026",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/economy/2026/12/17/census-trump-reduced-the-migrant-population-in-2025-2026/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The Census Bureau reported net international migration turned negative from July 2025 to July 2026, but attributing the drop solely to Trump personally reducing the migrant population overstates what the statistical release says.",
+   "placement": "stretched"
+  },
+  {
+   "id": 469,
+   "headline": "5 charged in massive scheme to sell access to U.S. national security clearances",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC News reports federal prosecutors charged five people, including two Navy insiders, in a scheme that produced over 1,000 fraudulent security clearances and at least 240 federal jobs.",
+   "placement": "front"
+  },
+  {
+   "id": 375,
+   "headline": "Feds Bust Scheme Selling Access To The Government For $3000",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/feds-bust-scheme-selling-access-to-the-government-for-3000",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Daily Wire accurately reports the Justice Department's announcement charging five people in a cash-for-clearances scheme that sold access across federal agencies.",
+   "placement": "front"
+  },
+  {
+   "id": 2,
+   "headline": "Multiple systems offline at State Department amid cybersecurity concerns: Official",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: ABC News reports the State Department took multiple systems offline over potential data-breach concerns, while an official said operations were not majorly disrupted and no data appeared accessed.",
+   "placement": "more:0"
+  },
+  {
+   "id": 565,
+   "headline": "Chinese ‘Terminator’ bot ARTEX breaches 81 US government servers in ‘unprecedented’ AI crime wave",
+   "outlet": "New York Post",
+   "url": "https://nypost.com/2026/12/17/us-news/chinas-artex-breaches-81-us-government-servers-report/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Calling the Chinese-made hacking tool a 'Terminator bot' and an 'unprecedented AI crime wave' dramatizes Infrawatch's report of 81 federal, state, and local government targets.",
+   "placement": "stretched"
+  },
+  {
+   "id": 130,
+   "headline": "Trump fires Tammy Bruce from her UN post",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Axios' summary and corroborated AP reporting confirm Trump fired deputy U.N. ambassador Tammy Bruce amid workplace turmoil and leak suspicions. The page blocked automated access; the rating is based on the outlet's summary and corroborated reporting.",
+   "placement": "more:1"
+  },
+  {
+   "id": 827,
+   "headline": "House ethics panel finds evidence of possible criminal conduct by Rep. Andy Ogles",
+   "outlet": "The Tennessean",
+   "url": "https://www.tennessean.com/story/news/politics/2026/12/17/andy-ogles-house-ethics-committee-doj/93282455007/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Tennessean's summary and the House Ethics Committee report confirm the panel referred outgoing Rep. Andy Ogles to the Justice Department over potential campaign-finance violations. The page blocked automated access; the rating is based on the outlet's summary and the official House Ethics report.",
+   "placement": "more:2"
+  },
+  {
+   "id": 699,
+   "headline": "Senate scrambles to save NDAA after House’s triple flop",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill's summary accurately describes Senate defense hawks scrambling to salvage the $1.15 trillion defense policy bill after the House rejected it three times this week. The page blocked automated access; the rating is based on the outlet's summary and corroborated reporting.",
+   "placement": "more:3"
+  },
+  {
+   "id": 577,
+   "headline": "EXCLUSIVE: ICE plans Christmas crackdown in Texas before Democrats take office",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/ice-plans-christmas-crackdown-texas-before-democrats-take-office-2026-12-17/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Reuters' summary reports ICE is planning a holiday enforcement push in Texas ahead of incoming Democratic officeholders. The page blocked automated access; the rating is based on the wire summary.",
+   "placement": "more:4"
+  },
+  {
+   "id": 3,
+   "headline": "Judge considers Maduro's ask to throw out case over sovereign immunity",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/judge-considers-maduros-throw-case-sovereign-immunity/story?id=139015340",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: ABC News reports former Venezuelan leader Nicolas Maduro appeared in federal court Thursday arguing sovereign immunity shields him from federal charges.",
+   "placement": "more:5"
+  },
+  {
+   "id": 801,
+   "headline": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/americas/international-criminal-court-unseals-arrest-warrants-for-two-venezuelan-officials-23436d04",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Verified against the ICC's official Dec. 17 release unsealing warrants for Venezuelan military intelligence officers Alexander Enrique Granko Arteaga and Ivan Rafael Hernandez Dala. The WSJ page blocked automated access; the rating is based on the outlet's summary and the ICC release.",
+   "placement": "more:6"
+  },
+  {
+   "id": 544,
+   "headline": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Times' summary reports Trump's Board of Peace and Egypt signed a deal to train a new Gaza police force as officials engage with Israeli Prime Minister Gadi Eisenkot. The page blocked automated access; the rating is based on the outlet's summary.",
+   "placement": "more:7"
+  },
+  {
+   "id": 672,
+   "headline": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Sky News' summary accurately reflects Israel approving new West Bank settler housing plans while ordering the evacuation of illegal outposts. The page blocked automated access; the rating is based on the outlet's summary and BBC reporting.",
+   "placement": "more:7"
+  },
+  {
+   "id": 96,
+   "headline": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera reports UN Security Council envoys urged Israel to withdraw troops from southern Syria while extending the UNDOF peacekeeping mandate after peacekeepers were killed.",
+   "placement": "more:7"
+  },
+  {
+   "id": 542,
+   "headline": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Times' summary reports health officials are struggling to stop an Ebola outbreak from spreading down the Congo River toward Kinshasa, a city of 17 million. The page blocked automated access; the rating is based on the outlet's summary.",
+   "placement": "more:8"
+  },
+  {
+   "id": 797,
+   "headline": "Saudi-Owned Vessel Attacked Off East Africa",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Journal's summary accurately states a Saudi-owned commercial vessel was attacked off East Africa, leaving at least four sailors missing. The page blocked automated access; the rating is based on the outlet's summary.",
+   "placement": "more:9"
+  },
+  {
+   "id": 223,
+   "headline": "FDA approves Novo's next-generation obesity injection, Glemway",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: CNBC reports the FDA approved Novo Nordisk's Glemway, the first obesity injection combining GLP-1 with the amylin-targeting compound cagrilintide, for launch in early January.",
+   "placement": "more:10"
+  },
+  {
+   "id": 458,
+   "headline": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931",
+   "category": "Science & Health",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Teases a newly approved obesity injection without naming either the drug (Glemway) or its maker (Novo Nordisk, which also makes Wegovy).",
+   "placement": "clickbait"
+  },
+  {
+   "id": 483,
+   "headline": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: NPR reports European Union regulators fined TikTok a record 1.9 billion euros ($2 billion) and ordered changes to features such as infinite scroll and autoplay.",
+   "placement": "more:11"
+  },
+  {
+   "id": 117,
+   "headline": "Apple and Micron announce $8.5 billion deal for American-made memory",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Ars Technica reports Apple and Micron announced an $8.5 billion deal to manufacture LPDDR5X memory in the United States for Apple's in-house modems starting in 2028.",
+   "placement": "more:12"
+  },
+  {
+   "id": 122,
+   "headline": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Ars Technica reports California police arrested cargo-theft suspects accused of stealing $200 million worth of Nvidia chips, which the company has since recovered.",
+   "placement": "more:12"
+  },
+  {
+   "id": 224,
+   "headline": "NYC Council passes delivery bill that targets Amazon’s package network",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC reports the New York City Council passed the Delivery Protection Act targeting Amazon's package-delivery network despite the company's warning of surcharges and job cuts.",
+   "placement": "more:13"
+  },
+  {
+   "id": 93,
+   "headline": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera reports Newsweek filed a class-action copyright lawsuit against OpenAI over using its articles to train AI models.",
+   "placement": "more:14"
+  },
+  {
+   "id": 674,
+   "headline": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: TechCrunch reports a driverless Tesla Cybercab without passengers crashed into a barrier north of Austin, Texas, with no injuries, amid Tesla's robotaxi expansion.",
+   "placement": "more:14"
+  },
+  {
+   "id": 578,
+   "headline": "Romania prevented multiple Russian-linked sabotage attacks, defence ministry says",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/aerospace-defense/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says-2026-12-17/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Reuters' summary reports Romania's defense ministry said it prevented multiple Russian-linked sabotage plots. The page blocked automated access; the rating is based on the wire summary.",
+   "placement": "brief"
+  },
+  {
+   "id": 434,
+   "headline": "Spanish police raid Vox headquarters in EU fraud investigation",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24's summary reports Spanish police raided the Madrid headquarters of the far-right Vox party in an EU fraud investigation. The page blocked automated access; the rating is based on the outlet's summary and BBC reporting.",
+   "placement": "brief"
+  },
+  {
+   "id": 432,
+   "headline": "Members of Cuba’s government seek US help to leave country, official says",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24's summary reports a U.S. official said members of Cuba's government approached Washington seeking help to leave the country. The page blocked automated access; the rating is based on the outlet's summary.",
+   "placement": "brief"
+  },
+  {
+   "id": 147,
+   "headline": "Five countries first to receive cash from UN loss and damage climate fund",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The BBC reports Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu became the first five nations approved to receive nearly $84 million from the UN loss and damage climate fund.",
+   "placement": "brief"
+  },
+  {
+   "id": 820,
+   "headline": "Flowers Foods recalls bread in 12 states over aluminum fragments in loaves",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/17/flowers-foods-recalls-bread-12-states-over-aluminum-fragments-loaves/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Post's summary reports Flowers Foods recalled Dave's Killer Bread, Country Kitchen, and other bread brands across 12 states over potential aluminum fragments. The page blocked automated access; the rating is based on the outlet's summary.",
+   "placement": "brief"
+  },
+  {
+   "id": 670,
+   "headline": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+   "outlet": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Science Daily reports researchers found early high-dose vitamin B3 treatment may help children with a rare deadly genetic disorder survive life-threatening complications.",
+   "placement": "brief"
+  },
+  {
+   "id": 289,
+   "headline": "Labour accused of 'spiteful, malicious attack' on middle classes as Burnham's 10-year plan says wealthier areas must accept more asylum seekers",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16376855/Middle-class-areas-accept-asylum-seekers-living-neighbourhoods-Andy-Burnhams-10-year-plan-vows.html",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: Leading with an unnamed critic's 'spiteful, malicious attack' quote exaggerates Burnham's proposal to distribute asylum-seeker accommodation more evenly beyond deprived towns.",
+   "placement": "stretched"
+  },
+  {
+   "id": 170,
+   "headline": "House Democrat Summer Lee Declares ‘Trump Is a Pedophile’ After Veto of Epstein Bill",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/17/democrat-rep-summer-lee-targets-trump-in-call-for-release-of-more-epstein-files-accountability-and-justice-are-coming/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart accurately quotes Rep. Summer Lee's harsh statement calling Trump a 'pedophile' following his veto of the Epstein Files Transparency Act II.",
+   "placement": "brief"
+  },
+  {
+   "id": 377,
+   "headline": "EXCLUSIVE: Hegseth Restores ‘So Help Me God’ To Military Oath Ceremonies",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/exclusive-hegseth-restores-so-help-me-god-to-military-oath-ceremonies",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Daily Wire reports Defense Secretary Pete Hegseth issued a Dec. 14 memo restoring 'so help me God' to military oath ceremonies.",
+   "placement": "more:3"
+  },
+  {
+   "id": 415,
+   "headline": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/families-shouldnt-pay-new-york-citys-war-gas-stoves-montana-ag-warns-supreme-court",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Fox News accurately reports Montana Attorney General Austin Knudsen urged the Supreme Court to hear a challenge to New York City's gas-stove ban.",
+   "placement": "more:13"
+  },
+  {
+   "id": 194,
+   "headline": "9-year-old girl dies after being found inside school HVAC system",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/girl-dies-hvac-system-st-louis-elementary-school/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News reports a 9-year-old third grader died after being found fatally injured by a large fan inside a St. Louis elementary school's HVAC system.",
+   "placement": "brief"
+  },
+  {
+   "id": 664,
+   "headline": "STAT+: CDC backs vaccines in measles fight",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: STAT's summary accurately reports the CDC is backing vaccines as a central pillar of its plan to combat measles as the Senate weighs a health package. The article is paywalled; the rating is based on the outlet's summary.",
+   "placement": "more:10"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "State Department Takes Systems Offline Over Potential Data Breach",
+   "body": "The State Department took multiple computer systems offline following concerns about a potential data breach, an official told ABC News. The official said the precaution had not caused major operational disruptions and that it appeared no data was inappropriately accessed; the move came as cybersecurity firm Infrawatch reported hackers exploiting a Microsoft .NET flaw had targeted more than 80 federal, state, and local government agencies.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump Fires Deputy U.N. Ambassador Tammy Bruce",
+   "body": "President Trump fired Tammy Bruce, the second-highest U.S. envoy at the United Nations, amid workplace complaints and suspicions that she leaked information aimed at undermining incoming White House Press Secretary Mike Waltz, Axios reported.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "House Ethics Panel Refers Rep. Andy Ogles to Justice Department",
+   "body": "The House Ethics Committee referred outgoing Rep. Andy Ogles, R-Tenn., to the Justice Department for potential prosecution after an investigation found substantial evidence of possible campaign-finance violations, The Tennessean reported.",
+   "sources": [
+    {
+     "label": "The Tennessean",
+     "url": "https://www.tennessean.com/story/news/politics/2026/12/17/andy-ogles-house-ethics-committee-doj/93282455007/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Senate Scrambles to Save $1.15 Trillion Defense Bill; Hegseth Restores Oath Phrase",
+   "body": "Senate defense hawks are racing to salvage the $1.15 trillion National Defense Authorization Act after the House rejected the annual defense policy bill three times this week, The Hill reported. Separately, Defense Secretary Pete Hegseth issued a Dec. 14 memo ordering Pentagon officials to restore 'so help me God' to military oath ceremonies, the Daily Wire reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/"
+    },
+    {
+     "label": "Daily Wire",
+     "url": "https://www.dailywire.com/news/exclusive-hegseth-restores-so-help-me-god-to-military-oath-ceremonies"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "ICE Plans Holiday Enforcement Push in Texas Ahead of Democratic Takeover",
+   "body": "U.S. Immigration and Customs Enforcement is planning a Christmas-period enforcement crackdown in Texas before incoming Democratic officials take office, Reuters reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/ice-plans-christmas-crackdown-texas-before-democrats-take-office-2026-12-17/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Federal Judge Weighs Maduro's Sovereign Immunity Bid",
+   "body": "Nearly a year after his capture by U.S. forces, former Venezuelan leader Nicolas Maduro appeared in federal court Thursday to argue that sovereign immunity shields him from federal prosecution, ABC News reported.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/US/judge-considers-maduros-throw-case-sovereign-immunity/story?id=139015340"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "ICC Unseals Arrest Warrants for Two Senior Venezuelan Military Officials",
+   "body": "Judges at the International Criminal Court unsealed arrest warrants for two Venezuelan military intelligence officers — Alexander Enrique Granko Arteaga and Ivan Rafael Hernandez Dala — accused of running secret prisons under Nicolas Maduro while still holding senior posts under Delcy Rodriguez, the Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/americas/international-criminal-court-unseals-arrest-warrants-for-two-venezuelan-officials-23436d04"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Egypt and Board of Peace Sign Gaza Police Deal as UN Envoys Press Israel on Syria and West Bank",
+   "body": "Trump's Board of Peace and Egypt signed an agreement to train a new Gaza police force as officials expressed optimism about working with Israeli Prime Minister Gadi Eisenkot, the New York Times reported. Meanwhile, Sky News reported Israel approved thousands of new West Bank settler homes while ordering illegal outposts evacuated, and Al Jazeera reported UN Security Council envoys demanded Israel withdraw from southern Syria after peacekeepers were killed.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+    },
+    {
+     "label": "Sky News",
+     "url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Congo Ebola Outbreak Threatens Kinshasa as Containment Efforts Falter",
+   "body": "Health officials in the Democratic Republic of Congo are racing to keep an Ebola outbreak from traveling down the Congo River to Kinshasa, a metropolis of 17 million people, with containment efforts faltering, the New York Times reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Saudi-Owned Commercial Vessel Attacked Off East Africa",
+   "body": "An attack on a Saudi-owned vessel off East Africa left at least four sailors missing and widened the danger zone for commercial shipping in the region, the Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "FDA Approves Novo Nordisk's Next-Gen Obesity Shot Glemway; CDC Backs Measles Vaccines",
+   "body": "The FDA approved Novo Nordisk's Glemway — the first obesity injection combining GLP-1 with the amylin-targeting compound cagrilintide — ahead of a planned early January U.S. launch, CNBC reported. Separately, STAT reported that vaccines remain a central pillar of the CDC's measles-control plan as the Senate races to finish a broader health package.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
+    },
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "EU Hits TikTok With Record $2 Billion Fine Over 'Addictive' Design",
+   "body": "European Union digital regulators fined TikTok a record 1.9 billion euros ($2 billion) and ordered the platform to alter design features such as infinite scroll and autoplay, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Apple and Micron Sign $8.5 Billion U.S. Memory Deal as Police Make Arrests in $200M Nvidia Heist",
+   "body": "Apple and Micron announced an $8.5 billion partnership to manufacture LPDDR5X memory in the United States for Apple's in-house modems starting in 2028, Ars Technica reported. In a separate chip story, Ars Technica reported California police arrested cargo-theft suspects accused of stealing $200 million worth of Nvidia chips, which Nvidia has since recovered.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+    },
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "NYC Council Passes Amazon Delivery Bill; Montana AG Urges Supreme Court to Hear Gas-Stove Challenge",
+   "body": "The New York City Council passed sweeping delivery legislation targeting Amazon's package network despite the company threatening a $5 surcharge and 5,000 job losses, CNBC reported. Meanwhile, Montana Attorney General Austin Knudsen urged the Supreme Court to hear a challenge to New York City's gas-stove ban, arguing federal law preempts it, Fox News reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+    },
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/families-shouldnt-pay-new-york-citys-war-gas-stoves-montana-ag-warns-supreme-court"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Newsweek Sues OpenAI Over Copyright; Driverless Tesla Cybercab Crashes in Texas",
+   "body": "Newsweek filed a class-action lawsuit against OpenAI alleging copyright infringement in training its AI models, Al Jazeera reported. Separately, TechCrunch reported a driverless Tesla Cybercab carrying no passengers crashed into a barrier north of Austin with no injuries as the company expands its robotaxi territory.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 565,
+   "supports": "Infrawatch reported that the Chinese-made hacking tool ARTEX hit at least 81 federal, state, and local government targets — including seven federal agencies and three courts — and gained control over at least 31 servers. ABC News reported the State Department took systems offline as a precaution and said no data appeared inappropriately accessed. Calling it a 'Terminator' bot and an 'unprecedented AI crime wave' dramatizes a serious vulnerability exploit."
+  },
+  {
+   "id": 258,
+   "supports": "Buckingham Palace took the unusual step of asking for assurances that the House of Lords' experience and legislative scrutiny would be safeguarded, and Prime Minister Andy Burnham said he would take the Palace's points seriously and expected to address them. Framing that exchange as a 'collision course with the King' and a 'stunning intervention' overstates the constitutional friction."
+  },
+  {
+   "id": 172,
+   "supports": "The Census Bureau reported that net international migration turned negative over the 12 months ending July 2026, with more foreign residents leaving than arriving. While NPR and other outlets noted the administration's immigration crackdown was a major factor alongside falling birthrates, the statistical release itself does not credit Trump personally with reducing the migrant population."
+  },
+  {
+   "id": 289,
+   "supports": "Burnham's 200-page plan proposes spreading asylum-seeker housing more evenly into wealthier areas to ease pressure on Britain's most deprived towns. Leading with an unnamed critic's 'spiteful, malicious attack' on the middle classes turns a policy dispute over dispersal into a caricature."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 782,
+   "actual": "The unnamed 'guy' is Commerce Secretary Howard Lutnick, who faced three hours of bipartisan questioning from the Senate Banking Committee over how advanced Nvidia AI chips were smuggled into China."
+  },
+  {
+   "id": 458,
+   "actual": "The newly approved obesity injection is Glemway, made by Novo Nordisk — the same company that makes Wegovy — combining GLP-1 with the amylin-targeting compound cagrilintide."
+  },
+  {
+   "id": 413,
+   "actual": "The defeat was Congress voting 415–5 in the House and 98–1 in the Senate to override President Trump's veto of the Epstein Files Transparency Act II, enacting the bill into law."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Congress",
+   "headline": "Congress Overwhelmingly Overrides Trump's Veto of Second Epstein Files Bill; DOJ Weighs Court Challenge",
+   "dek": "The House voted 415–5 and the Senate 98–1 to enact the Epstein Files Transparency Act II — the first veto override by a president's own party since 1980",
+   "body": [
+    "Congress swiftly overrode President Trump's veto of the Epstein Files Transparency Act II on Thursday, enacting the measure into law over White House objections in a rare bipartisan rebuke, the AP and NBC News reported. The House cleared the override 415–5 and the Senate followed 98–1, with Sen. Tommy Tuberville casting the lone vote against it, easily surpassing the two-thirds supermajority required in both chambers. It marked the first time a Congress controlled by a president's own party has overridden a veto since 1980 during the Carter administration, Fox News reported.",
+    "The new law builds on last year's Epstein Files Transparency Act by allowing lawmakers, state attorneys general, authorized state officials, and victims to sue the attorney general over alleged failures to comply with record-release mandates. White House spokesperson Lauren Bis argued the bill is unconstitutional and said it would weaken victim protections and strain Justice Department resources, while Trump promoted a counterproposal on social media Thursday afternoon. Deputy Attorney General Todd Blanche signaled the Justice Department may challenge the new statute in court, Reuters reported.",
+    "The New York Times noted that the override came on the same day Senate Republicans aggressively questioned Commerce Secretary Howard Lutnick and stalled a separate White House watchdog nominee, pointing to a noticeable loosening of Trump's usual hold over congressional Republicans."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us-justice-dept-may-challenge-new-epstein-bill-blanche-says-2026-12-17/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Trade & Tech",
+   "headline": "Lutnick Deflects Blame in Combative Senate Hearing Over Smuggled Nvidia AI Chips",
+   "dek": "Senators from both parties pressed the Commerce Secretary for three hours on export controls and how advanced processors reached China",
+   "body": [
+    "Commerce Secretary Howard Lutnick went on the defensive Thursday during a fiery three-hour Senate Banking Committee hearing, insisting he was blameless in the mass diversion of advanced Nvidia artificial intelligence chips to China, the AP and New York Post reported. Lawmakers from both parties challenged his management of federal export controls, questioned his fitness for the role, and pushed back against his attempts to shift responsibility onto the Biden administration and other agencies.",
+    "Lutnick also pushed back sharply against Treasury Secretary Scott Bessent's criticism that Commerce was too slow to act on warnings involving Nvidia CEO Jensen Huang and Alice Huang, a woman suspected of ties to chip smuggling and Chinese intelligence, the New York Post reported. According to The Verge, skeptical senators repeatedly cut across Lutnick's remarks, with several accusing him of failing to enforce restrictions for nearly 17 months while high-end chips flowed through intermediaries.",
+    "The hearing unfolded alongside intensifying scrutiny of Nvidia's supply chain and export compliance on multiple fronts, including state-level investigations and federal enforcement actions against chip-smuggling networks."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
+    ],
+    [
+     "New York Post",
+     "https://nypost.com/2026/12/17/us-news/howard-lutnick-passes-the-buck-denies-blame-for-nvidia-ai-chip-scandal/"
+    ],
+    [
+     "The Verge",
+     "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Global Economy",
+   "headline": "European Central Bank Raises Interest Rates a Quarter Point as Iran War Stokes Inflation",
+   "dek": "The Governing Council lifted its deposit rate to 2.75% and revised inflation forecasts higher after energy shocks proved more persistent than expected",
+   "body": [
+    "The European Central Bank raised its three key interest rates by 25 basis points on Thursday to contain inflation intensified by the energy shock stemming from the Iran war, the AP reported. Effective December 23, the deposit facility rate will rise to 2.75%, the main refinancing rate to 2.90%, and the marginal lending rate to 3.15%, according to the ECB's Governing Council decision.",
+    "Bank officials said the energy shock that began in March has proved more persistent than previously projected, prompting Eurosystem staff to raise headline inflation forecasts to an average of 3.1% in both 2026 and 2027 before easing to 2.3% in 2028 and 2.0% in 2029. Core inflation excluding energy and food is now projected at 2.4% this year and 2.8% next year, while eurozone economic growth is forecast at 1.1% in 2026 and 1.4% annually from 2027 through 2029.",
+    "The rate hike followed the Bank of England's surprise decision earlier Thursday to hold its benchmark rate at 4% in a 5–4 vote while warning that a February increase remains possible, underscoring how renewed energy pressures are forcing European central banks back into a tighter stance."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/europe-economy-interest-rates-inflation-59351b1c2d7fcb6d5c946516bd9c9164"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "United Kingdom",
+   "headline": "U.K. Prime Minister Andy Burnham Plans to Abolish the 700-Year-Old House of Lords by 2030",
+   "dek": "Buckingham Palace took the unusual step of seeking assurances that legislative scrutiny will be safeguarded under a proposed elected senate",
+   "body": [
+    "British Prime Minister Andy Burnham unveiled a 200-page, 10-year plan Thursday proposing to abolish the unelected 700-year-old House of Lords and replace it with an elected 'Senate of the Nations and Regions' before 2030, the BBC and Washington Post reported. Burnham said he wants to pass legislation in the current parliament so voters can elect the new upper chamber at the next general election, arguing the overhaul would ensure 'every vote counts.'",
+    "Reforming the roughly 800-member body of lifetime appointees has long been a Labour Party aspiration, though the Washington Post noted that Burnham's pledge to eliminate it outright caught many observers by surprise. In an unusual intervention, Buckingham Palace said it was seeking assurances on how 'the existing strengths of the Upper Chamber, including in terms of experience and legislative scrutiny, will be safeguarded,' the BBC reported.",
+    "Speaking on LBC radio, Burnham said he would take the Palace's points seriously and was confident he could address its concerns, while opposition critics accused him of lacking a mandate for such a sweeping constitutional change."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o"
+    ],
+    [
+     "The Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Demographics",
+   "headline": "U.S. Migration Drops to Lowest Level Since the 1950s as 17 States Lose Population",
+   "dek": "New Census Bureau figures show net international migration turned negative through mid-2026, slowing national growth to its sharpest stall since World War II",
+   "body": [
+    "International migration to the United States fell to its lowest level since the 1950s over the 12 months through July 2026, with more foreign residents leaving the country than arriving for the first time in decades, the U.S. Census Bureau reported Thursday. While the nation as a whole added roughly half a million residents during that period, 17 states and Washington, D.C., saw their populations shrink — the largest number of states losing ground in a single year since 1945, NPR reported.",
+    "Twenty-six states recorded declines in international migration, according to the Washington Post's summary of the Census data. Federal researchers pointed to the Trump administration's immigration crackdown and deportation efforts as a major driver of the reversal, compounding a long-running decline in U.S. birthrates.",
+    "Demographers told NPR that if the trends continued through the second half of 2026, the overall U.S. population could tip into outright decline, raising fresh questions about labor supply and long-term funding for Social Security and Medicare."
+   ],
+   "sources": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+    ],
+    [
+     "The Washington Post",
+     "https://www.washingtonpost.com/nation/2026/12/17/us-census-data-reveals-lowest-international-migration-decades/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Justice",
+   "headline": "Five Charged in Cash-for-Clearances Scheme That Produced Over 1,000 Fraudulent Security Vetting Approvals",
+   "dek": "Prosecutors say two Navy insiders falsely sponsored applicants, leading to at least 240 federal jobs across Defense, Justice, Treasury, and Interior",
+   "body": [
+    "Federal prosecutors charged five people Thursday in a sprawling scheme to sell access to the U.S. national security clearance system for roughly $3,000 a pop, NBC News and the Daily Wire reported. U.S. Attorney for the District of Columbia Jeanine Pirro said two of the defendants abused their positions inside the U.S. Navy to falsely sponsor applicants through federal vetting.",
+    "Investigators said the operation generated more than 1,000 fraudulent security clearances and enabled at least 240 people to obtain government jobs, including roughly 180 positions at the Defense Department, 60 at the Justice Department, and others at the Treasury and Interior departments. Officials described the breach of vetting integrity as a major counterintelligence and insider-threat vulnerability.",
+    "The FBI and Justice Department did not immediately say how many of those clearance holders have already been removed from their posts as agencies audit the affected personnel files."
+   ],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145"
+    ],
+    [
+     "Daily Wire",
+     "https://www.dailywire.com/news/feds-bust-scheme-selling-access-to-the-government-for-3000"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Romania's defense ministry said authorities thwarted multiple Russian-linked sabotage plots targeting the country.",
+   "label": "Reuters",
+   "url": "https://www.reuters.com/business/aerospace-defense/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says-2026-12-17/"
+  },
+  {
+   "text": "Spanish police raided the Madrid headquarters of the far-right Vox party in an European Union investigation into suspected misuse of EU funds.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation"
+  },
+  {
+   "text": "Members of Cuba's government have approached Washington seeking help to secure safe passage out of the country, a U.S. official said.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says"
+  },
+  {
+   "text": "Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu became the first five nations approved to receive nearly $84 million from the UN loss and damage climate fund.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
+  },
+  {
+   "text": "Flowers Foods recalled batches of Dave's Killer Bread, Country Kitchen, and other brands across 12 states over possible aluminum fragments in loaves.",
+   "label": "The Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/17/flowers-foods-recalls-bread-12-states-over-aluminum-fragments-loaves/"
+  },
+  {
+   "text": "A 9-year-old third grader died in St. Louis after being found fatally injured by a large fan inside an elementary school's HVAC system; police are investigating how she got inside.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/girl-dies-hvac-system-st-louis-elementary-school/"
+  }
+ ]
+}
