@@ -1,0 +1,2225 @@
+{
+ "date": "2026-12-17",
+ "slug": "2026-12-17-morning",
+ "seq": 0,
+ "label": "Thursday, December 17, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 7:58 AM ET",
+ "pull": {
+  "headlines_pulled": 721,
+  "feeds_ok": 41,
+  "outlets": 29,
+  "window": "published since 6:30 p.m. ET on Wednesday, Dec. 16",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition rates a sample of 145 headlines, balanced across outlet types: wire services, major newspapers, broadcast and public radio, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above about 8% of the sample.",
+  "sampling_long": "Headlines published since 6:30 p.m. Eastern on Wednesday, around the time of the previous edition, were collected from 42 RSS feeds. The Guardian's feed returned an error, Deutsche Welle's items could not be dated, and Science Daily posted nothing in the window. That left 721 headlines from 29 outlets, many of them sports results, topic pages, lifestyle items and British and Australian local stories, which are excluded. The sample was cut to 145 rated headlines, chosen to balance outlet types: wire services (AP and Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS, NBC, ABC, NPR, Sky News), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Breitbart, New York Post, Daily Wire), tabloid-style outlets (Daily Mail, The Daily Beast), aggregators (Yahoo News), The Hill, Axios, and business, tech, science and health outlets (CNBC, MarketWatch, TechCrunch, The Verge, Ars Technica, STAT). Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's own published summary, syndicated copies of wire stories and other outlets' reporting of the same story; three Reuters headlines, one Wall Street Journal headline and one Politico headline were left out because they could not be checked this way. No single outlet makes up more than about 8% of the sample (the largest share is 6.9%, held by AP). Because tabloid and partisan outlets are included on purpose, the mix is not a random slice of all news, and small counts say little about any outlet overall.",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above about 8%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 11,
+   "headline": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The AP reports Trump vetoed the bill to compel release of more Epstein records, and the House planned to move to an override Thursday morning.",
+   "placement": "front"
+  },
+  {
+   "id": 24,
+   "headline": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The AP says Lutnick goes before the Senate Banking Committee Thursday as skeptical senators of both parties ask how Nvidia AI chips reached China.",
+   "placement": "front"
+  },
+  {
+   "id": 14,
+   "headline": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Philippine senators convicted Vice President Sara Duterte of amassing unexplained wealth, removing her from office and barring her from public office.",
+   "placement": "front"
+  },
+  {
+   "id": 25,
+   "headline": "TikTok fined $2 billion as EU targets features that keep users scrolling",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The European Commission fined TikTok 1.9 billion euros (about $2 billion) and ordered changes to features such as infinite scroll and autoplay.",
+   "placement": "front"
+  },
+  {
+   "id": 20,
+   "headline": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/aviation-safety-ntsb-dc-midair-collision-families-6ebbc8d7d69526f63a760370ebc3968a",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House passed the aviation safety bill written after the January 2025 midair collision near Washington, sending it to the president.",
+   "placement": "front"
+  },
+  {
+   "id": 22,
+   "headline": "House approves short-term extension of divisive national security surveillance measure",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/congress-fisa-surveillance-70b1586899796140280ffae0a35e3f73",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House approved a short-term extension of the Section 702 surveillance authority after a deal that cut the extension to about six months.",
+   "placement": "front"
+  },
+  {
+   "id": 47,
+   "headline": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-brussels-trump-17f3e3d451d25f20d9a5e1d25f844dc5",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: EU leaders welcomed Zelensky in Brussels after Trump said at the G20 that he doubts Zelensky wants a deal; the AP describes Trump drawing closer to Putin.",
+   "placement": "front"
+  },
+  {
+   "id": 9,
+   "headline": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Grid operator PJM said it may have to cut power to data centers to avoid rolling outages in the Washington area next summer.",
+   "placement": "more:19"
+  },
+  {
+   "id": 45,
+   "headline": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The AP reports federal officials found PFAS linked to sewage sludge in milk and beef samples and played down the health risk.",
+   "placement": "more:22"
+  },
+  {
+   "id": 40,
+   "headline": "Death toll in coal mine explosion in India rises to 33 as rescuers search for more survivors",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-caad8496470761ed5377c892d8fa0ab6",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The death toll from a coal mine explosion in West Bengal, India, rose to 33 as rescuers searched for others.",
+   "placement": "brief"
+  },
+  {
+   "id": 579,
+   "headline": "Trump vetoes Epstein bill requiring release of more files",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/trump-vetoes-new-bill-requiring-release-epstein-files-2026-12-17/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Reuters reports Trump vetoed the bill aimed at forcing the release of more Epstein records, setting up a clash with Congress.",
+   "placement": "front"
+  },
+  {
+   "id": 567,
+   "headline": "Philippine Senate convicts VP Duterte, disqualifies her from future office",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/philippine-senate-convicts-vp-duterte-disqualifies-her-future-office-2026-12-17/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Philippine Senate convicted Duterte and disqualified her from office, as the AP, BBC and others also reported.",
+   "placement": "front"
+  },
+  {
+   "id": 565,
+   "headline": "EU adopts 22nd package of sanctions against Russia",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Council of the EU adopted a 22nd sanctions package targeting Russian finance, energy and military industry and extended economic sanctions to 2029.",
+   "placement": "front"
+  },
+  {
+   "id": 578,
+   "headline": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Rep. Jamie Raskin opened an inquiry into whether the Justice Department and FBI shielded Nvidia's CEO, as The Hill also reported.",
+   "placement": "front"
+  },
+  {
+   "id": 590,
+   "headline": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Russian strikes on the Zaporizhzhia and Kharkiv regions killed eight people and wounded dozens, local officials said, as Al Jazeera also reported.",
+   "placement": "front"
+  },
+  {
+   "id": 616,
+   "headline": "Israel approves the advancement of new settlement plans in occupied West Bank",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/israel-approves-advancement-new-settlement-plans-occupied-west-bank-2026-12-16/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Israel's Higher Planning Council approved plans for about 3,000 new settlement housing units in the occupied West Bank.",
+   "placement": "more:11"
+  },
+  {
+   "id": 631,
+   "headline": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/middle-east/two-foreign-tankers-targeted-by-drones-iraqi-waters-state-media-says-2026-12-16/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Drones hit two oil tankers near Iraq's Basra port, setting one ablaze, and a third was targeted further offshore, officials said.",
+   "placement": "more:10"
+  },
+  {
+   "id": 508,
+   "headline": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump's veto message was read on the House floor less than an hour before the bill would have become law, and lawmakers vowed to override it.",
+   "placement": "front"
+  },
+  {
+   "id": 496,
+   "headline": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Per the Times' summary, Lutnick is claiming credit for chip-smuggling cases he once seemed inclined to set aside; CBS reported a related State Department warning.",
+   "placement": "front"
+  },
+  {
+   "id": 492,
+   "headline": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Merck and Moderna said an interim look at a mid-stage trial was encouraging enough to expand research; CNBC and STAT report the same.",
+   "placement": "more:17"
+  },
+  {
+   "id": 493,
+   "headline": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The EU fined TikTok a record amount under its digital rules over the 'harmful impact' of its addictive design.",
+   "placement": "front"
+  },
+  {
+   "id": 514,
+   "headline": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House rejected the defense policy bill again while leaders reached a compromise on a short FISA extension.",
+   "placement": "front"
+  },
+  {
+   "id": 515,
+   "headline": "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Congress cleared the air-traffic safety bill responding to the 2025 midair crash near Washington.",
+   "placement": "front"
+  },
+  {
+   "id": 531,
+   "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Philippine Senate convicted Sara Duterte of amassing unexplained wealth in her impeachment trial.",
+   "placement": "front"
+  },
+  {
+   "id": 517,
+   "headline": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Prime Minister Andy Burnham proposed abolishing the House of Lords and replacing it with an elected senate as part of a 10-year plan.",
+   "placement": "more:12"
+  },
+  {
+   "id": 528,
+   "headline": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Per the Times' summary, health officials are struggling to stop Ebola from spreading down the Congo River toward Kinshasa.",
+   "placement": "more:24"
+  },
+  {
+   "id": 705,
+   "headline": "Sara Duterte convicted in Philippines impeachment trial, will be removed from office",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Senate vote convicts Duterte, removes her from office and bars her from running again.",
+   "placement": "front"
+  },
+  {
+   "id": 706,
+   "headline": "U.S. Army officer accused of sending spy offer to Russia — by mail",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/17/us-army-officer-accused-sending-spy-offer-russia-by-mail/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A U.S. Army lieutenant colonel is accused of offering to spy for Russia in a letter sent by post, as the Daily Mail and others also report.",
+   "placement": ""
+  },
+  {
+   "id": 707,
+   "headline": "White House denies Trump changed Taiwan, chips policy in Xi dinner",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: White House officials pushed back on Beijing's account that Trump shifted on Taiwan or chips at his dinner with Xi; ABC reports the same denial on chips.",
+   "placement": "front"
+  },
+  {
+   "id": 711,
+   "headline": "Lutnick faces grueling Senate interrogation over AI chips",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A preview of Lutnick's Senate hearing; the Post's summary says he is expected to be more combative than Huang was.",
+   "placement": ""
+  },
+  {
+   "id": 713,
+   "headline": "Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/investigations/2026/12/16/trump-confirms-interest-historic-red-cross-headquarters-possibly-library-museum/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: In an interview with the Post, Trump confirmed interest in the Red Cross headquarters property near the White House.",
+   "placement": ""
+  },
+  {
+   "id": 710,
+   "headline": "Sick or elderly immigrants less likely to be spared detention under Trump",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/immigration/2026/12/17/sick-or-elderly-immigrants-less-likely-be-spared-detention-under-trump/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Per the Post's summary, ICE officers now have less leeway to release pregnant, sick or elderly immigrants than under past administrations.",
+   "placement": ""
+  },
+  {
+   "id": 702,
+   "headline": "Bank of England Holds Rates Steady",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Bank of England kept its key rate at 4% and said a rise early next year is possible.",
+   "placement": "front"
+  },
+  {
+   "id": 703,
+   "headline": "TikTok Hit by Record $2 Billion EU Fine",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/eu-fines-tiktok-more-than-2-billion-over-platform-design-42769c2e",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: EU officials fined TikTok a record $2 billion, saying its design is addictive and breaches the bloc's online-content rules.",
+   "placement": "front"
+  },
+  {
+   "id": 700,
+   "headline": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Per the Journal's summary, Iran has widened strikes to a range of commercial vessels without stopping the flow of oil.",
+   "placement": "more:10"
+  },
+  {
+   "id": 699,
+   "headline": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Burnham plans legislation to abolish the House of Lords, as the Times and Reuters also report.",
+   "placement": "more:12"
+  },
+  {
+   "id": 698,
+   "headline": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Per the Journal's summary, police reliance on facial-recognition matches has led to arrests of the wrong people.",
+   "placement": ""
+  },
+  {
+   "id": 153,
+   "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House will vote Thursday on overriding Trump's veto of the second Epstein files bill; the BBC notes the Senate timing is unclear.",
+   "placement": "front"
+  },
+  {
+   "id": 158,
+   "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Senate ousted Duterte and barred her from public office after finding her guilty of amassing unexplained wealth.",
+   "placement": "front"
+  },
+  {
+   "id": 159,
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Zelensky called Trump's claim that Ukraine doesn't want a deal 'nonsense' and said it shows Trump is 'taking Russia's side.'",
+   "placement": "front"
+  },
+  {
+   "id": 134,
+   "headline": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Bank of England held rates at 4% in a 5-4 vote and said a rise as soon as February is possible.",
+   "placement": "front"
+  },
+  {
+   "id": 137,
+   "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The European Commission fined TikTok €1.91bn and ordered it to remove addictive features such as infinite scroll in the EU.",
+   "placement": "front"
+  },
+  {
+   "id": 161,
+   "headline": "Nigeria hit by nationwide blackout after power grid collapse",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Nigeria's grid operator said the national grid collapsed after four transmission lines tripped, causing a nationwide blackout.",
+   "placement": "brief"
+  },
+  {
+   "id": 150,
+   "headline": "2026 expected to be UK's warmest year on record, Met Office says",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The Met Office said provisional figures show 2026 will be the UK's warmest year on record, beating 2025.",
+   "placement": "more:23"
+  },
+  {
+   "id": 167,
+   "headline": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Newly released Cabinet Office files show Tony Blair wanted to build a working relationship with Putin after their first call in 1999.",
+   "placement": "more:15"
+  },
+  {
+   "id": 491,
+   "headline": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump vetoed the second Epstein transparency bill less than an hour before it would have become law, and lawmakers planned an override vote.",
+   "placement": "front"
+  },
+  {
+   "id": 484,
+   "headline": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Senators acting as impeachment judges found Duterte guilty of amassing unexplained wealth.",
+   "placement": "front"
+  },
+  {
+   "id": 489,
+   "headline": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A preview of Lutnick's Senate Banking testimony amid the Nvidia scandal.",
+   "placement": "front"
+  },
+  {
+   "id": 488,
+   "headline": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Citing the Acacia Center for Justice, NPR reports judges ordered more than 30,000 unaccompanied children to leave the U.S. in 2026.",
+   "placement": "more:4"
+  },
+  {
+   "id": 487,
+   "headline": "How the head of the federal prison system is trying to fix a staffing crisis",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A profile of Bureau of Prisons Director William Marshall's efforts to address staff shortages.",
+   "placement": ""
+  },
+  {
+   "id": 192,
+   "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump vetoed the Epstein Files Transparency Act II in a message delivered minutes before the midnight deadline.",
+   "placement": "front"
+  },
+  {
+   "id": 189,
+   "headline": "Zelenskyy calls Trump claim Ukraine doesn't want peace \"nonsense\"",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Zelensky called Trump's claim 'nonsense' in a post on X quoting an interview with BFM TV.",
+   "placement": "front"
+  },
+  {
+   "id": 206,
+   "headline": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CBS reviewed a June 2026 State Department cable warning of 'systemic, industrial-scale' diversion of Nvidia chips through Taiwan.",
+   "placement": "front"
+  },
+  {
+   "id": 193,
+   "headline": "House passes aviation safety bill nearly 2 years after midair crash",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House passed the ROTOR Act in a near-unanimous vote; the Senate passed it unanimously last week.",
+   "placement": "front"
+  },
+  {
+   "id": 194,
+   "headline": "House renews controversial spy authority for 6 months",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House voted 333-88 to extend Section 702 until June 17, 2027.",
+   "placement": "front"
+  },
+  {
+   "id": 188,
+   "headline": "7 bodies found in suspected drug cartel graves near U.S. border",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/bodies-found-suspected-cartel-graves-near-us-border-mexico/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Mexican authorities reported graves with the remains of at least seven people in Chihuahua near the U.S. border, in an area where a cartel operates.",
+   "placement": "more:16"
+  },
+  {
+   "id": 195,
+   "headline": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daniel Duggan's wife said he had been extradited from Australia to face U.S. charges of training Chinese military pilots.",
+   "placement": "brief"
+  },
+  {
+   "id": 0,
+   "headline": "Lutnick faces questions about how restricted Nvidia chips allegedly ended up in China",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/lutnick-face-questions-restricted-nvidia-chips-allegedly-ended/story?id=138827082",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Lutnick appears before the Senate Banking Committee Thursday amid questions about the Megaspeed investigation and Nvidia chips reaching China.",
+   "placement": "front"
+  },
+  {
+   "id": 1,
+   "headline": "TikTok faces $2 billion fine from EU over 'addictive' design features",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Business/tiktok-faces-2-billion-fine-eu-addictive-design/story?id=138999546",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The European Commission fined TikTok about $2 billion under the Digital Services Act over its addictive design features.",
+   "placement": "front"
+  },
+  {
+   "id": 2,
+   "headline": "Arkansas state bar exam scandal: Former court official pleads not guilty to 82 counts",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/arkansas-state-bar-exam-scandal-former-court-official/story?id=138983826",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Former Arkansas court official Nancie Givens pleaded not guilty to 82 counts of tampering with public records.",
+   "placement": ""
+  },
+  {
+   "id": 6,
+   "headline": "Trump admin says no change in chip policy after report of willingness to export more",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A U.S. official told ABC there is no change to chip export policy after Chinese state media said Trump offered to export more chips.",
+   "placement": "front"
+  },
+  {
+   "id": 8,
+   "headline": "DHS terminates TPS for Sudanese nationals, leaving only 2 TPS programs in place",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/dhs-terminates-tps-sudanese-nationals-leaving-2-tps/story?id=138987881",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: DHS ended temporary protected status for Sudanese nationals effective Feb. 16.",
+   "placement": "more:0"
+  },
+  {
+   "id": 477,
+   "headline": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A preview of the Lutnick hearing, the first time a Trump Cabinet member answers questions under oath about the Nvidia chip scandal.",
+   "placement": "front"
+  },
+  {
+   "id": 478,
+   "headline": "Warrant issued for immigration agent charged in the killing of Alex Pretti",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/video/warrant-issued-for-immigration-agent-charged-in-the-killing-of-alex-pretti-275406917556",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A warrant was issued for the Border Patrol agent charged with murder in Alex Pretti's killing, as Breitbart's report on DHS's response also notes.",
+   "placement": "more:1"
+  },
+  {
+   "id": 480,
+   "headline": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Sen. Jeff Merkley objected to passing a stock-trading ban by unanimous consent, stalling it in the Senate.",
+   "placement": "front"
+  },
+  {
+   "id": 97,
+   "headline": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Russian attacks killed at least eight people in the Kharkiv and Zaporizhzhia regions as the EU adopted new sanctions.",
+   "placement": "front"
+  },
+  {
+   "id": 98,
+   "headline": "‘Streets on fire’: Political violence grips Israel for another night",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera reports another night of violent right-wing protests against Israel's new Eisenkot government.",
+   "placement": "more:8"
+  },
+  {
+   "id": 118,
+   "headline": "Philippine Senate votes to impeach VP Sara Duterte",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Fifteen senators voted to convict Duterte, removing her from office and ending her 2028 bid; strictly, the Senate convicted her after the House impeached her.",
+   "placement": "front"
+  },
+  {
+   "id": 121,
+   "headline": "US House rejects $1.15 trillion defence bill for third time",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House rejected the $1.15 trillion defense bill 205-216, its third failure in less than a week.",
+   "placement": "front"
+  },
+  {
+   "id": 120,
+   "headline": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Nepal called for an investigation after four Nepalese UN peacekeepers were killed by an Israeli strike in southern Syria.",
+   "placement": "more:9"
+  },
+  {
+   "id": 105,
+   "headline": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The European Public Prosecutor's Office searched Vox's Madrid headquarters in a probe into possible fraud against the EU budget.",
+   "placement": "more:13"
+  },
+  {
+   "id": 452,
+   "headline": "EU leaders agree Ukraine can take further step in membership bid",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: EU leaders agreed to open the full range of membership negotiations with Ukraine.",
+   "placement": "front"
+  },
+  {
+   "id": 446,
+   "headline": "France's Macron hits out at Le Pen's father over Holocaust remarks at survivor tribute",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261217-france-s-macron-hits-out-at-le-pen-s-father-over-holocaust-remarks-at-survivor-tribute",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Macron criticized Jean-Marie Le Pen's 'detail of history' remarks during the national tribute to Holocaust survivor Ginette Kolinka.",
+   "placement": "more:14"
+  },
+  {
+   "id": 449,
+   "headline": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24's press review cites a report that a Kremlin-run pollster asked Russians about using nuclear weapons in Ukraine.",
+   "placement": ""
+  },
+  {
+   "id": 457,
+   "headline": "With time running out, UN Security Council fails to break deadlock over UN chief",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Security Council's 11th informal poll produced no agreement on a successor to Guterres, who steps down Dec. 31.",
+   "placement": "brief"
+  },
+  {
+   "id": 465,
+   "headline": "Venezuela’s Maduro and wife seek dismissal of US charges on immunity grounds",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Maduro and Cilia Flores will ask a U.S. judge to dismiss charges on sovereign immunity grounds.",
+   "placement": "brief"
+  },
+  {
+   "id": 441,
+   "headline": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump vetoed the bill and called it 'unconstitutional' in his message to Congress.",
+   "placement": "front"
+  },
+  {
+   "id": 432,
+   "headline": "Lutnick faces Senate grilling over Nvidia chip exports: 'A full basket of excuses'",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/lutnick-faces-senate-grilling-over-nvidia-chip-exports-a-full-basket-excuses",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: A preview of the hearing; the quoted 'full basket of excuses' comes from Sen. Elizabeth Warren.",
+   "placement": "front"
+  },
+  {
+   "id": 418,
+   "headline": "House approves short-term extension of federal government's special spy powers despite bipartisan pushback",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/standalone-fisa-reauthorization-bill-clears-house-representatives-despite-bipartisan-opposition",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House passed a Section 702 extension through June 17, 2027, 333-88, despite concerns in both parties.",
+   "placement": "front"
+  },
+  {
+   "id": 440,
+   "headline": "Visitors can now carry firearms inside public areas of National Park Service buildings",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The National Park Service said visitors who lawfully carry firearms may do so in public areas of its buildings.",
+   "placement": "more:2"
+  },
+  {
+   "id": 439,
+   "headline": "FBI targets violent repeat offenders in NYC subway system with new federal crackdown",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Federal and local officials announced 'Operation Safe Passage' to bring repeat violent subway offenders into federal court.",
+   "placement": "more:3"
+  },
+  {
+   "id": 431,
+   "headline": "Minnesota prosecutor who charged Border Patrol agent drew outrage over no-prison plea deals in murder cases",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/minnesota-prosecutor-charged-border-agent-drew-outrage-no-prison-plea-deals-murder-cases",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The story reviews Hennepin County Attorney Mary Moriarty's record, including criticized plea deals, after she charged a Border Patrol agent.",
+   "placement": "more:1"
+  },
+  {
+   "id": 444,
+   "headline": "Biden-era abortion pill rules under scrutiny as study finds pregnancy-loss death rate surged nearly 50%",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/biden-era-abortion-pill-rules-scrutiny-study-finds-pregnancy-loss-death-rate-surged-nearly-50-percent",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The headline attributes the finding to a study, released by the Ethics and Public Policy Center, of CDC data after mifepristone rules were eased.",
+   "placement": ""
+  },
+  {
+   "id": 171,
+   "headline": "Bessent Declares Iran’s Regime ‘Dead’: No Iranian Oil on Water for First Time Since 1912",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/16/bessent-declares-irans-regime-dead-no-iranian-oil-1912/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Bessent said at a Miami forum that Iran's regime is effectively 'dead' and that no Iranian oil is on the water.",
+   "placement": ""
+  },
+  {
+   "id": 179,
+   "headline": "Mullin Ends Sudan's 'De Facto Amnesty' for 2,018 Migrants",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/immigration/2026/12/16/mullin-ends-sudan-tps-amnesty-2018-nationals/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: DHS Secretary Markwayne Mullin ended TPS for about 2,018 Sudanese nationals; 'de facto amnesty' is attributed language.",
+   "placement": "more:0"
+  },
+  {
+   "id": 182,
+   "headline": "GOP Sen. McCormick: China's Access to Our Best Chips 'Beyond Our Wildest Imagination'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/16/gop-sen-mccormick-chinas-access-to-our-best-chips-beyond-our-wildest-imagination/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Sen. Dave McCormick said on Fox News that Chinese access to advanced chips is 'far beyond our wildest imagination.'",
+   "placement": "front"
+  },
+  {
+   "id": 183,
+   "headline": "Poll: Republicans Back 'TrumpCare' by Wider Margin than Democrats",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/16/poll-republicans-back-trumpcare-by-wider-margin-than-democrats/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A Clarity Campaign Labs poll found net support for 'TrumpCare' of 25 points among Republicans and 11 among Democrats.",
+   "placement": ""
+  },
+  {
+   "id": 176,
+   "headline": "DHS: Minnesota Democrats Push 'Politically Motivated' Prosecution of ICE Agent",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/immigration/2026/12/16/dhs-minnesota-democrats-push-politically-motivated-prosecution-ice-agent/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: DHS called Minnesota's prosecution of the agent who shot Alex Pretti 'politically motivated'; the agent is with Border Patrol.",
+   "placement": "more:1"
+  },
+  {
+   "id": 550,
+   "headline": "House sets Thursday morning vote to override Trump veto of second Epstein files bill",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/17/us-news/house-sets-thursday-morning-vote-to-override-trump-veto-of-second-epstein-files-bill/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Rep. Thomas Massie said Speaker Johnson scheduled an override debate at 9 a.m. Thursday with a vote to follow.",
+   "placement": "front"
+  },
+  {
+   "id": 545,
+   "headline": "Read Trump’s full message vetoing bill to release more Epstein files",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/17/us-news/read-trumps-full-message-vetoing-bill-to-release-more-epstein-files/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Post publishes the text of Trump's veto message.",
+   "placement": "front"
+  },
+  {
+   "id": 553,
+   "headline": "Ex-Marine Daniel Duggan accused of training Chinese pilots extradited to US from Australia",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/17/us-news/ex-marine-daniel-duggan-extradited-to-us-from-australia-for-training-chinese-pilots/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daniel Duggan was extradited from Australia to face charges over training Chinese pilots.",
+   "placement": ""
+  },
+  {
+   "id": 558,
+   "headline": "Philippine VP Sara Duterte removed from office over unexplained wealth",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/17/world-news/philippine-vp-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Fifteen senators voted to convict Duterte, removing her and barring her from office for life.",
+   "placement": "front"
+  },
+  {
+   "id": 546,
+   "headline": "Cash-strapped Americans are enduring the most expensive December in history, expert fears",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/17/lifestyle/americans-are-experiencing-the-most-expensive-december-expert-says/",
+   "category": "Business & Tech",
+   "rating": "Stretched",
+   "reason": "Stretched: An economist told the Post that \"at least for the past 20 years\" this is \"one of the most, if not the most expensive December\" he has seen. That is a hedged view about two decades, not a finding that this is the most expensive December \"in history.\"",
+   "placement": "stretched"
+  },
+  {
+   "id": 544,
+   "headline": "American Airlines makes huge policy change — and it’s bad news for frequent flyers",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/17/lifestyle/american-airlines-raises-requirements-for-elite-frequent-flyer-status/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: American Airlines is raising elite-status requirements and cutting mileage earning for some members.",
+   "placement": ""
+  },
+  {
+   "id": 551,
+   "headline": "TikTok fined record $2B as EU targets harmful features that keep users scrolling",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/17/business/tiktok-fined-record-2b-as-eu-targets-features-that-keep-users-scrolling/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: EU regulators fined TikTok a record 1.9 billion euros over addictive design features.",
+   "placement": "front"
+  },
+  {
+   "id": 345,
+   "headline": "Trump sensationally vetoes Epstein files bill in the 11th hour, leaving both Republicans and Democrats fuming after voting to release never-before-seen documents",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16376119/Trump-vetoes-Epstein-Files-bill.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump vetoed the bill minutes before the deadline, drawing criticism from both parties; 'sensationally' is tabloid tone.",
+   "placement": ""
+  },
+  {
+   "id": 303,
+   "headline": "Trump's humiliating new nickname revealed in leaked British diplomatic cable… sparking frantic hunt for the culprit and apology to White House",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16375063/trump-angry-bird-leak-burnham.html",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The nickname is \"angry bird,\" from a leaked briefing by Britain's ambassador to the U.S., Sir Christian Turner, ahead of the G20. Britain has apologized and Prime Minister Andy Burnham ordered a hunt for the leaker. The headline withholds the nickname to draw clicks.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 297,
+   "headline": "US Army officer arrested on suspicion of espionage in Britain 'sent letter to Russian Embassy by Royal Mail offering to spy for Moscow'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16376605/US-Army-officer-arrested-espionage-Britain-letter-Russian-Embassy.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: A U.S. Army lieutenant colonel arrested in Britain allegedly mailed a letter to the Russian Embassy offering to spy.",
+   "placement": "brief"
+  },
+  {
+   "id": 281,
+   "headline": "Early Christmas present for borrowers as Bank of England HOLDS interest rates at 4% - defying expectations of another painful hike",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/money/markets/article-16376523/Early-Christmas-present-borrowers-Bank-England-HOLDS-rates-4-defying-expectations-painful-hike.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Bank of England unexpectedly held rates at 4%.",
+   "placement": "front"
+  },
+  {
+   "id": 351,
+   "headline": "Zelensky says Trump is taking Putin's side in peace talks following his G20 snub",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16376317/Zelensky-says-Trump-taking-Putins-peace-talks-following-G20-snub.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Zelensky said Trump was taking Russia's side after Trump's G20 remarks.",
+   "placement": "front"
+  },
+  {
+   "id": 398,
+   "headline": "MAGA civil war leaves Howard Lutnick facing 'live or die' showdown to save his job... as longtime Trump ally tries to throw him to wolves in desperate bid to save himself: 'It's a s***show'",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16368461/tim-scott-trump-howard-lutnick.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The story reports Lutnick faces a tough hearing and describes staff turnover and complaints about Banking Committee chair Tim Scott. Unnamed sources say Scott \"seems to be\" positioning himself by throwing Trump allies to the wolves; the headline states that speculation as fact and adds a \"MAGA civil war\" the story does not establish.",
+   "placement": "stretched"
+  },
+  {
+   "id": 376,
+   "headline": "AI workers buying guns, air filters and solar panels - with one even dusting down his bow and arrow - amid mounting panic about 2027 'Black Sky' event that could destroy civilization",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16373805/AI-workers-guns-bow-arrow-Black-Sky-civilization.html",
+   "category": "Business & Tech",
+   "rating": "Stretched",
+   "reason": "Stretched: Citing The Information, the story describes a few AI-lab employees and one investor couple stocking supplies or practicing at a gun range amid fears of an AI-caused \"Black Sky\" infrastructure failure. A handful of anecdotes does not show \"mounting panic,\" and nothing reported establishes an event that \"could destroy civilization.\"",
+   "placement": "stretched"
+  },
+  {
+   "id": 357,
+   "headline": "Network of international spy agencies codenamed Legoland is secretly sabotaging Russia's war machine - with major clue of UK involvement",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16373585/network-international-spy-group-sabotage-russia-war-ukraine-uk-clue.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Citing de Volkskrant, the story reports claims that a network of spy agencies is hacking Russian military systems.",
+   "placement": ""
+  },
+  {
+   "id": 253,
+   "headline": "Trump Hit With Instant Revolt Over ‘Sickening’ Epstein Move",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-hit-with-instant-revolt-over-sickening-epstein-veto",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Several Republicans, along with Democrats, condemned the veto and backed an override.",
+   "placement": ""
+  },
+  {
+   "id": 258,
+   "headline": "Trump Launches Wild Last-Minute Bid to Block Epstein Files",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-launches-wild-last-minute-bid-to-block-epstein-files",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump vetoed the bill 21 minutes before it would have become law; 'wild' is the outlet's tone.",
+   "placement": "front"
+  },
+  {
+   "id": 237,
+   "headline": "Secret White House Warning to Top Trump Goon Is Leaked",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/secret-white-house-warning-to-top-trump-goon-howard-lutnick-is-leaked",
+   "category": "Business & Tech",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The \"top Trump goon\" is Commerce Secretary Howard Lutnick, who is reportedly under White House instructions not to implicate others at his Senate hearing on the Nvidia chip scandal. The headline withholds his name and uses name-calling.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 248,
+   "headline": "Walls Close In On Trump’s DHS Chief as ICE Reckoning Looms",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/walls-close-in-on-trumps-dhs-chief-markwayne-mullin-as-ice-reckoning-looms",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Several House committees led by incoming Democratic chairs plan oversight of Homeland Security Secretary Markwayne Mullin and ICE next year, as Axios also reported. Planned hearings and probes are not \"walls closing in\"; no finding or action against Mullin is reported.",
+   "placement": "stretched"
+  },
+  {
+   "id": 247,
+   "headline": "Search for Lost Plane Uncovers Remarkable Discovery",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/search-for-lost-plane-uncovers-remarkable-discovery",
+   "category": "Science & Health",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The \"remarkable discovery\" is a shipwreck: researchers searching for a 1962 fighter jet found something far older, and the story's photo is credited to the Great Lakes Shipwreck Historical Society. The New York Post reports an intact 150-year-old wreck was found in Lake Superior during a search for an Air Force jet. The headline withholds what was found.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 271,
+   "headline": "Trump Push to Prosecute Democrat Humiliatingly Rejected",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-push-to-prosecute-alaska-democrat-senator-elect-mary-peltola-humiliatingly-rejected",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Alaska's Department of Public Safety said its investigation into the Senate race won by Democrat Mary Peltola found no evidence of state crimes. That ends a state probe; \"humiliatingly rejected\" is the outlet's characterization, and Breitbart reports a federal grand jury is still sitting.",
+   "placement": "stretched"
+  },
+  {
+   "id": 238,
+   "headline": "United Airlines Flight Declares Double Emergency",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/united-airlines-flight-declares-double-emergency",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A regional jet bound for Washington declared two emergencies, the story says.",
+   "placement": ""
+  },
+  {
+   "id": 409,
+   "headline": "Dem Pardoned By Trump Over Bribery Charges Hit With Another Ethics Bombshell",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/dem-pardoned-by-trump-over-bribery-charges-hit-with-another-ethics-bombshell",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A House Ethics subcommittee recommended censuring and fining Rep. Henry Cuellar over more than $500,000 in impermissible gifts.",
+   "placement": "more:7"
+  },
+  {
+   "id": 411,
+   "headline": "Nutcase Prosecutors Lynch ICE Agent In Minnesota",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/nutcase-prosecutors-lynch-ice-agent-in-minnesota",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: An opinion column about Hennepin County's murder charge against the Border Patrol agent who shot Alex Pretti. Prosecutors filed a charge, which the agent can contest in court; calling that a \"lynching\" misstates what happened, and the agent is with Border Patrol, not ICE.",
+   "placement": "stretched"
+  },
+  {
+   "id": 416,
+   "headline": "Data Center Tax Revenue Helps Lift Some Louisiana Teachers’ Bonuses Above $75K",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/data-center-tax-revenue-helps-lift-some-louisiana-teachers-bonuses-above-75k",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Tax revenue from Meta's data center funded large year-end bonuses for Richland Parish teachers.",
+   "placement": ""
+  },
+  {
+   "id": 679,
+   "headline": "Trump vetoes Epstein files bill at the last minute",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump vetoed the Epstein Files Transparency Act II, setting up a clash with Congress.",
+   "placement": "front"
+  },
+  {
+   "id": 683,
+   "headline": "House rejects $1.15 trillion annual defense policy bill for a third time",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House rejected the NDAA 205-216, its third failure.",
+   "placement": "front"
+  },
+  {
+   "id": 684,
+   "headline": "House votes to extend FISA 702 after Democrats strike deal",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House passed the FISA 702 extension 333-88 after Democrats struck a disclosure deal with the White House.",
+   "placement": "front"
+  },
+  {
+   "id": 682,
+   "headline": "House OKs aviation bill prompted by fatal DC midair crash, sending it to Trump",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The House approved the ROTOR Act, sending it to the president.",
+   "placement": "front"
+  },
+  {
+   "id": 678,
+   "headline": "Raskin launches probe into FBI handling of Huang affair",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: House Judiciary Democrats opened a probe into the FBI's handling of the Huang matter.",
+   "placement": "front"
+  },
+  {
+   "id": 687,
+   "headline": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Trump thanked Putin, Zelensky and his envoys for the 2,004-prisoner exchange.",
+   "placement": "front"
+  },
+  {
+   "id": 675,
+   "headline": "GOP senators raise warnings with Trump over freezing of Minnesota aid",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6286403-trump-freezes-mn-disaster-relief/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Republican senators raised concerns about the White House freezing federal aid to Minnesota.",
+   "placement": "more:1"
+  },
+  {
+   "id": 125,
+   "headline": "Trump vetoes bill calling for release of more Epstein files",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump vetoed the bill, calling it 'unconstitutional.'",
+   "placement": "front"
+  },
+  {
+   "id": 127,
+   "headline": "Senate Republicans sharpen their knives for Lutnick",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Axios reports Republican senators are prepared to press Lutnick hard at Thursday's hearing.",
+   "placement": "front"
+  },
+  {
+   "id": 129,
+   "headline": "How Democratic governors could test Trump's National Guard deployment",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: An analysis of how newly elected Democratic governors could complicate National Guard deployments.",
+   "placement": ""
+  },
+  {
+   "id": 131,
+   "headline": "\"Somebody's got to talk\": House Dems swarm ICE on four fronts",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: At least four House committees plan new oversight of DHS and ICE in 2027.",
+   "placement": "more:5"
+  },
+  {
+   "id": 223,
+   "headline": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Trump vetoed the bill before the midnight deadline and the House planned an override vote Thursday morning.",
+   "placement": "front"
+  },
+  {
+   "id": 225,
+   "headline": "Bank of England holds interest rates at 4%, against expectations",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Bank of England held at 4% in a 5-4 vote; markets had priced in more than an 80% chance of a hike.",
+   "placement": "front"
+  },
+  {
+   "id": 213,
+   "headline": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Merck and Moderna said an interim analysis showed encouraging signs, though a final readout is still to come.",
+   "placement": "more:17"
+  },
+  {
+   "id": 227,
+   "headline": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Senate passed the Connected Vehicle Security Act barring Chinese vehicles until at least 2042.",
+   "placement": "front"
+  },
+  {
+   "id": 226,
+   "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: A financial disclosure obtained by CNBC shows Dr. Oz missed an ethics divestment deadline and sold Ohio hospital bonds the day of a funding announcement.",
+   "placement": "more:6"
+  },
+  {
+   "id": 231,
+   "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Amazon and Microsoft joined the voluntary White House AI accord after Trump said they could.",
+   "placement": "more:18"
+  },
+  {
+   "id": 216,
+   "headline": "New York City Council votes on delivery bill Amazon has fought for months",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The New York City Council was set to vote on the Amazon-opposed delivery bill backed by Mayor Mamdani.",
+   "placement": ""
+  },
+  {
+   "id": 470,
+   "headline": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Moderna shares jumped sharply in premarket trading after the interim bladder cancer results, as CNBC and Bloomberg also reported.",
+   "placement": "more:17"
+  },
+  {
+   "id": 469,
+   "headline": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Per MarketWatch's summary, an explainer on why Lutnick's testimony matters for Huang and Nvidia.",
+   "placement": ""
+  },
+  {
+   "id": 474,
+   "headline": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: JPMorgan strategists say markets price in nearly twice the recession risk that economists forecast.",
+   "placement": ""
+  },
+  {
+   "id": 672,
+   "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Sworn statements from former researchers allege Anthropic and OpenAI relaxed safety practices under competitive pressure.",
+   "placement": "more:21"
+  },
+  {
+   "id": 670,
+   "headline": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Citing Bloomberg, retail staff describe the Vision Pro as feeling like 'a dead product' as Apple lets it fade.",
+   "placement": ""
+  },
+  {
+   "id": 694,
+   "headline": "Google is limiting Search results for users who aren’t signed in",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Google now shows only three pages of Search results before prompting users to sign in.",
+   "placement": "more:20"
+  },
+  {
+   "id": 122,
+   "headline": "ESA member states approve 1% of funding required for human spaceflight program",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: ESA states authorized reallocating funds for a human spaceflight program but approved no new money, a small share of what is needed.",
+   "placement": ""
+  },
+  {
+   "id": 659,
+   "headline": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The Merck-Moderna mRNA vaccine showed preliminary efficacy in a 210-patient bladder cancer study.",
+   "placement": "more:17"
+  },
+  {
+   "id": 663,
+   "headline": "How health insurers built a system that ensures they come out ahead",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: An investigation into contracts that let health insurers come out ahead at employers' expense.",
+   "placement": ""
+  },
+  {
+   "id": 667,
+   "headline": "Blair was keen to build strong relationship with Putin, newly released files reveal",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Released files show Blair wanted 'a firm basis for doing business' with Putin.",
+   "placement": "more:15"
+  },
+  {
+   "id": 668,
+   "headline": "TikTok fined record £1.6bn by EU",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: TikTok was fined a record 1.9bn euros (£1.6bn) by the EU.",
+   "placement": "front"
+  },
+  {
+   "id": 715,
+   "headline": "Emotional goodbyes mark the end of an era for departing Republican senators",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/tearful-farewells-echo-senate-republicans-050415078.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: An AP story via Yahoo on farewell speeches by departing Republican senators.",
+   "placement": ""
+  },
+  {
+   "id": 718,
+   "headline": "EU fines TikTok $2 billion for 'harmful impact' on users",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/eu-fines-tiktok-1-9-111209652.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The EU fined TikTok 1.91 billion euros; TikTok said it will appeal.",
+   "placement": "front"
+  },
+  {
+   "id": 719,
+   "headline": "Learjet fell at more than 50,000 feet per minute before Florida crash, NTSB says",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/learjet-that-crashed-in-florida-was-falling-at-over-50000-feet-per-minute-ntsb-report-says-101804976.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The NTSB's preliminary report says the Learjet was descending at more than 50,000 feet per minute before the Nov. 1 crash.",
+   "placement": "brief"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Sudanese Migrants Lose Temporary Protected Status",
+   "body": "DHS ended temporary protected status for Sudanese nationals effective Feb. 16, leaving only two TPS programs in place, ABC News reported. Breitbart said the decision affects about 2,018 people and quoted Secretary Markwayne Mullin saying a review found Sudan no longer qualifies.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/US/dhs-terminates-tps-sudanese-nationals-leaving-2-tps/story?id=138987881"
+    },
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/immigration/2026/12/16/mullin-ends-sudan-tps-amnesty-2018-nationals/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Warrant Issued for Agent Charged in Pretti Killing; GOP Senators Question Minnesota Aid Freeze",
+   "body": "A warrant was issued for the Border Patrol agent charged with murder in the January shooting of Alex Pretti, NBC News reported; DHS called the prosecution \"politically motivated,\" Breitbart reported. Republican senators raised concerns about the White House's decision to freeze federal disaster relief and grants to Minnesota, The Hill reported, and Fox News reviewed the charging prosecutor's record.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/video/warrant-issued-for-immigration-agent-charged-in-the-killing-of-alex-pretti-275406917556"
+    },
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/immigration/2026/12/16/dhs-minnesota-democrats-push-politically-motivated-prosecution-ice-agent/"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6286403-trump-freezes-mn-disaster-relief/"
+    },
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/us/minnesota-prosecutor-charged-border-agent-drew-outrage-no-prison-plea-deals-murder-cases"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Park Service Allows Guns in Public Areas of Its Buildings",
+   "body": "The National Park Service said visitors who lawfully carry firearms may do so in public areas such as visitor center lobbies and exhibit halls, but not in employee offices or restricted areas, Fox News reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Federal Crackdown Targets Repeat Violent Offenders on New York Subways",
+   "body": "Federal prosecutors and the FBI will work with the NYPD under \"Operation Safe Passage\" to bring violent subway cases into federal court, where penalties can be tougher, Fox News reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Judges Ordered More Than 30,000 Unaccompanied Children Out of the U.S. This Year",
+   "body": "Immigration judges ordered more than 30,000 children who entered the U.S. alone to leave in 2026, more than in any year of the previous decade, according to the Acacia Center for Justice, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "House Democrats Plan Oversight of DHS and ICE on Several Fronts",
+   "body": "At least four House committees are planning new oversight of the Department of Homeland Security in 2027, with a focus on ICE, Axios reported; incoming Homeland Security Committee chair Bennie Thompson said Mullin will testify.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Dr. Oz Missed Ethics Deadline, Disclosure Shows",
+   "body": "Dr. Mehmet Oz, who runs Medicare and Medicaid, missed his deadline to sell JPMorgan Chase shares by more than 15 months and sold Ohio hospital bonds the day he announced $92 million in federal health funding for the state, according to a disclosure obtained by CNBC.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Ethics Panel Recommends Censure of Rep. Cuellar",
+   "body": "A House Ethics investigative subcommittee found Rep. Henry Cuellar, D-Texas, accepted more than half a million dollars in impermissible gifts from foreign entities and recommended he be censured and fined, the Daily Wire reported. Cuellar, whom Trump pardoned in December 2025, denies wrongdoing.",
+   "sources": [
+    {
+     "label": "Daily Wire",
+     "url": "https://www.dailywire.com/news/dem-pardoned-by-trump-over-bribery-charges-hit-with-another-ethics-bombshell"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Violent Protests Against Israel's New Government Continue",
+   "body": "Right-wing supporters of ousted leader Benjamin Netanyahu staged another night of violent protests against Prime Minister Gadi Eisenkot's new minority government, which Eisenkot called \"racist\" violence, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Nepal Demands Probe After Israeli Strike Kills Peacekeepers in Syria",
+   "body": "Nepal called for an investigation after four of its citizens serving as U.N. peacekeepers in southern Syria were killed when an Israeli strike hit a U.N. facility, Al Jazeera reported. Prime Minister Balendra Shah called the attack \"unacceptable.\"",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Drones Hit Tankers Near Iraq's Basra Port",
+   "body": "Drones hit two oil tankers near Basra, setting one ablaze and forcing crews to evacuate, and a third was targeted further offshore, officials told Reuters. The Wall Street Journal reported that Iran has widened strikes to a range of commercial vessels without stopping the U.S.-backed flow of oil.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/two-foreign-tankers-targeted-by-drones-iraqi-waters-state-media-says-2026-12-16/"
+    },
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israel Advances New West Bank Settlement Plans",
+   "body": "Israel approved advancing plans for new settlement construction in the occupied West Bank, Reuters reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/israel-approves-advancement-new-settlement-plans-occupied-west-bank-2026-12-16/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Burnham Proposes Abolishing the House of Lords",
+   "body": "British Prime Minister Andy Burnham proposed replacing the unelected House of Lords with an elected senate as part of a 10-year plan for the country, The New York Times reported; The Wall Street Journal called it one of the biggest shake-ups of British democracy in centuries.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+    },
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "EU Prosecutors Search Spain's Vox Headquarters",
+   "body": "The European Public Prosecutor's Office searched the Madrid headquarters of Spain's far-right Vox party in an investigation into possible fraud against the EU budget and asked that the immunity of Vox MEP Jorge Buxadé be lifted, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Macron Rebukes Jean-Marie Le Pen at Holocaust Survivor's Tribute",
+   "body": "President Emmanuel Macron criticized Jean-Marie Le Pen's description of the Nazi gas chambers as a \"detail of history\" during a national tribute to Auschwitz survivor Ginette Kolinka, France 24 reported.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/video/20261217-france-s-macron-hits-out-at-le-pen-s-father-over-holocaust-remarks-at-survivor-tribute"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Released Files Show Blair Sought a Working Relationship With Putin",
+   "body": "Newly released Cabinet Office files show Tony Blair was keen to build a relationship with Vladimir Putin and saw \"a firm basis for doing business\" after their first phone call in 1999, the BBC and Sky News reported.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo"
+    },
+    {
+     "label": "Sky News",
+     "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Remains of Seven Found in Suspected Cartel Graves Near U.S. Border",
+   "body": "Mexican authorities said searchers found 10 graves with the remains of at least seven people in Chihuahua's Ascensión municipality, near the U.S. border, where an armed wing of the Juárez Cartel operates, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/bodies-found-suspected-cartel-graves-near-us-border-mexico/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Merck-Moderna Cancer Vaccine Shows Early Promise in Bladder Cancer",
+   "body": "Merck and Moderna said an interim look at a 210-patient mid-stage trial of their personalized mRNA vaccine with Keytruda in high-risk bladder cancer was encouraging enough to expand the program, though a final readout is still to come, CNBC and STAT reported. Moderna shares jumped sharply before the market opened, MarketWatch reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+    },
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html"
+    },
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Amazon and Microsoft Join White House AI Accord",
+   "body": "Amazon and Microsoft joined the voluntary White House AI pact that six other tech companies signed in September, after Trump said he had given them the go-ahead, CNBC reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Grid Operator Warns It May Cut Power to Data Centers",
+   "body": "PJM, which runs a grid serving 65 million people, said it may have to cut power to data centers to avoid rolling outages in the Washington area on the hottest days next summer, the AP reported.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Google Limits Search Results for Signed-Out Users",
+   "body": "Google Search now shows only the first three pages of results before prompting users to sign in, The Verge reported, confirming a report by Search Engine Roundtable.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Former Researchers Allege AI Labs Loosened Safety Practices",
+   "body": "Newly public sworn statements from former Anthropic and OpenAI researchers allege the companies relaxed safety requirements under competitive pressure, TechCrunch reported.",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Forever Chemicals From Sewage Sludge Found in Food",
+   "body": "An AP investigation found federal officials played down the risk after learning years ago that PFAS in sewage sludge used as fertilizer could get into milk and cattle; new testing commissioned by news organizations found concerning levels in beef and eggs from sludge-fertilized farms.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "2026 Set to Be UK's Warmest Year on Record",
+   "body": "The Met Office said provisional figures show 2026 will be the UK's warmest year on record, beating the record set in 2025, the BBC reported.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Ebola Edges Toward Kinshasa",
+   "body": "Health officials are racing to stop Ebola from traveling down the Congo River to Kinshasa, a city of about 17 million, but their efforts are faltering, The New York Times reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 546,
+   "supports": "An economist told the Post that \"at least for the past 20 years\" this is \"one of the most, if not the most expensive December\" he has seen. That is a hedged view about two decades, not a finding that this is the most expensive December \"in history.\""
+  },
+  {
+   "id": 398,
+   "supports": "The story reports Lutnick faces a tough hearing and describes staff turnover and complaints about Banking Committee chair Tim Scott. Unnamed sources say Scott \"seems to be\" positioning himself by throwing Trump allies to the wolves; the headline states that speculation as fact and adds a \"MAGA civil war\" the story does not establish."
+  },
+  {
+   "id": 376,
+   "supports": "Citing The Information, the story describes a few AI-lab employees and one investor couple stocking supplies or practicing at a gun range amid fears of an AI-caused \"Black Sky\" infrastructure failure. A handful of anecdotes does not show \"mounting panic,\" and nothing reported establishes an event that \"could destroy civilization.\""
+  },
+  {
+   "id": 248,
+   "supports": "Several House committees led by incoming Democratic chairs plan oversight of Homeland Security Secretary Markwayne Mullin and ICE next year, as Axios also reported. Planned hearings and probes are not \"walls closing in\"; no finding or action against Mullin is reported."
+  },
+  {
+   "id": 271,
+   "supports": "Alaska's Department of Public Safety said its investigation into the Senate race won by Democrat Mary Peltola found no evidence of state crimes. That ends a state probe; \"humiliatingly rejected\" is the outlet's characterization, and Breitbart reports a federal grand jury is still sitting."
+  },
+  {
+   "id": 411,
+   "supports": "An opinion column about Hennepin County's murder charge against the Border Patrol agent who shot Alex Pretti. Prosecutors filed a charge, which the agent can contest in court; calling that a \"lynching\" misstates what happened, and the agent is with Border Patrol, not ICE."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 303,
+   "actual": "The nickname is \"angry bird,\" from a leaked briefing by Britain's ambassador to the U.S., Sir Christian Turner, ahead of the G20. Britain has apologized and Prime Minister Andy Burnham ordered a hunt for the leaker. The headline withholds the nickname to draw clicks."
+  },
+  {
+   "id": 237,
+   "actual": "The \"top Trump goon\" is Commerce Secretary Howard Lutnick, who is reportedly under White House instructions not to implicate others at his Senate hearing on the Nvidia chip scandal. The headline withholds his name and uses name-calling."
+  },
+  {
+   "id": 247,
+   "actual": "The \"remarkable discovery\" is a shipwreck: researchers searching for a 1962 fighter jet found something far older, and the story's photo is credited to the Great Lakes Shipwreck Historical Society. The New York Post reports an intact 150-year-old wreck was found in Lake Superior during a search for an Air Force jet. The headline withholds what was found."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Epstein Files",
+   "headline": "Trump Vetoes Second Epstein Files Bill Minutes Before Deadline; House Schedules Override Vote",
+   "dek": "The measure passed the House 419-4 and the Senate unanimously; Trump called it unconstitutional and said it would harm victims, as members of both parties moved to override",
+   "body": [
+    "President Trump late Wednesday vetoed the Epstein Files Transparency Act II, which would compel the release of more Justice Department records on Jeffrey Epstein, in a message delivered to the House clerk minutes before the bill would have become law without his signature at 12:01 a.m. Thursday, CBS News reported. The message was read aloud on the House floor at 11:39 p.m., 21 minutes before the deadline, The Daily Beast reported, and NPR said it was the third veto of his second term. The bill passed the House 419-4 on Dec. 1 and the Senate unanimously a day later. It would let members of Congress, state attorneys general and Epstein survivors sue the Justice Department over records they believe were unlawfully withheld or redacted under the original 2025 law, CBS and the BBC reported.",
+    "In his six-page message, Trump called the bill unconstitutional and said the Justice Department had \"already released every permissible Epstein document without violating the privacy rights of victims,\" NPR and the New York Post reported. He argued it would expose the identities of victims and witnesses and would let state and local officials \"attack Federal Officers in Federal Court for simply doing their jobs.\" He called the case \"old, yesterday's news,\" said he had been \"fully exonerated,\" and wrote that lawmakers had the \"Epstein Yips,\" according to NPR and the AP. The Justice Department says it complied with the first law and earlier this month called the new bill \"deeply flawed,\" CBS reported, noting the department has said only about half of the roughly 6 million pages it holds would be made public.",
+    "Rep. Thomas Massie, R-Ky., who led both Epstein bills, said Speaker Mike Johnson scheduled an hour-long override debate starting at 9 a.m. Thursday, with a vote to follow, the Post reported. An override needs two-thirds of both chambers, and the BBC said it was unclear when the Senate would take it up. Massie called the veto \"terrible for republicans,\" and Sen. Tom Cotton and Rep. Tim Burchett also signaled support for an override, NPR reported. Senate Democratic leader Chuck Schumer called it \"one of the most pathetic presidential vetoes of all time,\" the AP reported. Johnson said Trump had \"great concerns\" about the files being used for political purposes but added, \"should the Epstein files be released? Of course,\" and said members would make their own decision."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/17/us-news/house-sets-thursday-morning-vote-to-override-trump-veto-of-second-epstein-files-bill/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/government/trump-vetoes-new-bill-requiring-release-epstein-files-2026-12-17/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+    ],
+    [
+     "The Daily Beast",
+     "https://www.thedailybeast.com/trump-launches-wild-last-minute-bid-to-block-epstein-files"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/17/us-news/read-trumps-full-message-vetoing-bill-to-release-more-epstein-files/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Nvidia",
+   "headline": "Lutnick Goes Before the Senate Under Oath Over How Nvidia Chips Reached China",
+   "dek": "A State Department cable warned in June of 'industrial-scale' smuggling through Taiwan; House Democrats open a probe of the FBI's handling of the Huang affair",
+   "body": [
+    "Commerce Secretary Howard Lutnick is set to testify Thursday before the Senate Banking Committee as senators examine how Nvidia's advanced AI chips reached China despite export controls, the AP reported. NBC News said it will be the first time a member of Trump's Cabinet answers questions under oath about the scandal, which NBC said began this fall with revelations that Nvidia CEO Jensen Huang had an affair with a woman U.S. intelligence determined was a Chinese government agent. A key question is why the Commerce Department did not act sooner against Megaspeed, a Singapore-based company accused of illegally diverting Nvidia chips to China, which it denies, ABC News reported. Lutnick initially backed out of testifying before agreeing to appear and saying he had \"nothing to hide.\"",
+    "CBS News reported on a June 2026 State Department cable from officials in Taiwan, with a section titled \"No U.S. Export Control Enforcement, No Fear,\" that warned of a \"systemic, industrial-scale diversion network\" and cited evidence that at least $1.2 billion in smuggled chips and hardware reached China through networks in and around Taiwan over 18 months. A Commerce spokesperson said the department \"has built the toughest export enforcement record in its history,\" citing 18 people charged across six investigations, and Lutnick has called the allegations \"completely false and bogus.\" The New York Times reported that Lutnick is claiming credit for smuggling cases he once seemed inclined to set aside. Sen. Elizabeth Warren, the committee's top Democrat, said he had offered \"a full basket of excuses,\" Fox News reported, and Republican Sen. Jim Banks told ABC that \"it's hard to blame another cabinet secretary when it's your department that has that authority.\"",
+    "Separately, House Judiciary Democrats led by Rep. Jamie Raskin opened a probe into the FBI's handling of the Huang matter, The Hill and Reuters reported. Sen. Dave McCormick, R-Pa., said on Fox News that Chinese access to advanced chips, including Nvidia's Blackwell line, is \"far beyond our wildest imagination,\" Breitbart reported. After Chinese state media said Trump told Xi Jinping the U.S. was willing to export more chips, a U.S. official told ABC News \"there is no change to our chip or semiconductor export policy,\" and The Washington Post reported that White House officials also disputed Beijing's account on Taiwan. The White House has said Trump \"maintains complete confidence\" in Lutnick, NBC reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/lutnick-face-questions-restricted-nvidia-chips-allegedly-ended/story?id=138827082"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/lutnick-faces-senate-grilling-over-nvidia-chip-exports-a-full-basket-excuses"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/clips/2026/12/16/gop-sen-mccormick-chinas-access-to-our-best-chips-beyond-our-wildest-imagination/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Philippines",
+   "headline": "Philippine Senate Convicts Sara Duterte, Removing the Vice President and Barring Her From Office",
+   "dek": "Fifteen senators found she amassed unexplained wealth, a blow to the 2028 presidential front-runner; she is the first vice president ousted after an impeachment conviction",
+   "body": [
+    "The Philippine Senate, sitting as an impeachment court, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth, removing her from office and barring her from holding public office, the BBC reported. Fifteen senators voted to convict and four to acquit, while Sen. Alan Peter Cayetano declined to vote and said there was a mistrial, according to an AP report published by the New York Post; 14 votes were needed. The charge involved more than 817 million pesos (about $12.7 million) in unexplained wealth. Presiding officer Sen. Chiz Escudero said his own computation showed large discrepancies between Duterte's declared and actual net worth from 2022 to last year. \"She has hidden wealth. She betrayed the public trust,\" he said, NPR reported.",
+    "Duterte, 48, the daughter of former President Rodrigo Duterte, who is on trial at the International Criminal Court, had been seen as the clear front-runner for the 2028 presidential election, the BBC and Al Jazeera reported. She has denied wrongdoing and did not attend the verdict; one of her lawyers called for calm and respect for the law. About 5,000 anti-riot police were deployed around the Senate as rival groups of protesters rallied, the Post reported. The BBC said she is the first vice president to be ousted after an impeachment conviction; a vacancy is usually filled by the president, who nominates a member of Congress subject to confirmation by both chambers."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/17/world-news/philippine-vp-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/asia-pacific/philippine-senate-convicts-vp-duterte-disqualifies-her-future-office-2026-12-17/"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Congress",
+   "headline": "House Rejects Defense Bill a Third Time but Extends Spy Powers and Sends Aviation Safety Bill to Trump",
+   "dek": "The $1.15 trillion NDAA failed 205-216; Section 702 was extended to June 2027, and the Senate passed a ban on Chinese cars",
+   "body": [
+    "The House on Wednesday rejected the $1.15 trillion National Defense Authorization Act for a third time, 205-216, with four Democrats voting yes and 15 Republicans voting no, The Hill reported, describing it as the bill's near-certain death in the chamber. It was the third failure in less than a week, and Al Jazeera said it could be a major blow to Defense Secretary Pete Hegseth, who has pushed for a large increase in military spending. The New York Times called it the latest setback for the annual defense policy bill.",
+    "The House voted 333-88 to extend Section 702 of the Foreign Intelligence Surveillance Act, which allows warrantless collection of noncitizens' communications abroad, until June 17, 2027, far shorter than the three-year extension leaders first sought, CBS News reported. The Hill said Democrats agreed after striking a deal with the White House to disclose how it has used Justice Department funds to make settlement payments to allies. The measure faces an uncertain path in the Senate in the final days of the session, CBS and Fox News reported.",
+    "The House also passed the ROTOR Act, written after the January 2025 midair collision between an Army helicopter and a passenger jet near Washington that killed 67 people, in a near-unanimous vote, sending it to the president after the Senate passed it unanimously last week, CBS and the AP reported. The Senate passed a bill barring Chinese vehicles from being imported, sold or made in the U.S. until at least 2042, CNBC reported. A push to ban lawmakers, the president and Supreme Court justices from buying individual stocks stalled in the Senate when Sen. Jeff Merkley, D-Ore., objected to a request to pass it by unanimous consent, NBC News reported."
+   ],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/standalone-fisa-reauthorization-bill-clears-house-representatives-despite-bipartisan-opposition"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/congress-fisa-surveillance-70b1586899796140280ffae0a35e3f73"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/aviation-safety-ntsb-dc-midair-collision-families-6ebbc8d7d69526f63a760370ebc3968a"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Ukraine",
+   "headline": "Zelensky Calls Trump's Claim 'Nonsense' as EU Opens Full Membership Talks and Adopts New Russia Sanctions",
+   "dek": "Russian strikes killed at least eight people in the Zaporizhzhia and Kharkiv regions; Trump thanked Putin and Zelensky for the war's largest prisoner exchange",
+   "body": [
+    "Ukrainian President Volodymyr Zelensky said Trump's assertion that Putin wants to end the war while he does not \"is nonsense\" and \"shows that he is taking Russia's side,\" in a post on X quoting an interview with France's BFM TV, CBS News reported. \"These are dangerous signals that are clearly not what mediation should look like,\" he said. At the close of the G20 summit, Trump said, \"Putin wants to make a deal. I don't believe Zelensky wants to make a deal,\" the BBC reported. Zelensky met European Commission President Ursula von der Leyen and European Council President António Costa in Brussels on Thursday and was due at NATO headquarters, the AP reported; asked what he wished for 2027, he said \"peace.\"",
+    "EU leaders agreed on Wednesday to advance Ukraine's bid to join the bloc by opening the full range of membership negotiations, France 24 reported. On Thursday the EU adopted its 22nd package of sanctions against Russia, Reuters reported. According to the Council of the EU's statement, it targets Russian finance, energy and military industry, freezes the assets of six more Russian banks, adds 163 listings and extends economic sanctions to the end of December 2029.",
+    "Russian strikes killed at least eight people and injured more than 70 in the Kharkiv and Zaporizhzhia regions over 24 hours, local officials said, Al Jazeera reported; in Kharkiv, three men and an 85-year-old woman were killed. Trump on Wednesday thanked Putin, Zelensky and envoys Steve Witkoff and Jared Kushner for an exchange of 2,004 prisoners of war over two days, the largest of the war, The Hill reported."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-zelenskyy-brussels-trump-17f3e3d451d25f20d9a5e1d25f844dc5"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16376317/Zelensky-says-Trump-taking-Putins-peace-talks-following-G20-snub.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Tech Regulation",
+   "headline": "EU Fines TikTok a Record €1.91 Billion and Orders It to Disable 'Addictive' Features",
+   "dek": "Regulators want infinite scroll and autoplay curbed, screen-time breaks added and minors kept off the app at night; TikTok says it will appeal",
+   "body": [
+    "The European Commission fined TikTok €1.91 billion (about $2 billion) on Thursday, the largest penalty yet under the bloc's Digital Services Act, saying the company neglected the harmful impact of its \"addictive\" design on the physical and mental well-being of users, particularly minors and vulnerable adults, ABC News and AFP, via Yahoo News, reported. The features cited include infinite scroll, autoplay, short videos and highly personalized feeds. The commission's investigation found TikTok failed to assess the \"serious risks\" its design posed to its 189 million users in the 27-nation bloc, the AP reported.",
+    "TikTok must disable key addictive features, add effective screen-time breaks and prevent minors from using the app at night, or face further fines, the AP reported. \"The app functions like a slot machine, that even minors can access 24/7,\" EU technology chief Henna Virkkunen said. The commission had told TikTok in February to change its design and was not satisfied with the changes it proposed; TikTok said it would appeal, AFP reported. Earlier fines under the law include €120 million against Elon Musk's X in December 2025 and penalties against AliExpress and Temu this year."
+   ],
+   "sources": [
+    [
+     "ABC News",
+     "https://abcnews.com/Business/tiktok-faces-2-billion-fine-eu-addictive-design/story?id=138999546"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+    ],
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/world/articles/eu-fines-tiktok-1-9-111209652.html"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/17/business/tiktok-fined-record-2b-as-eu-targets-features-that-keep-users-scrolling/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/tech/eu-fines-tiktok-more-than-2-billion-over-platform-design-42769c2e"
+    ],
+    [
+     "Sky News",
+     "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Economy",
+   "headline": "Bank of England Unexpectedly Holds Rates at 4% in 5-4 Vote, Says a February Rise Is Possible",
+   "dek": "Markets had priced in a hike; Governor Andrew Bailey said the case for back-to-back increases was not strong enough",
+   "body": [
+    "The Bank of England kept its key interest rate at 4% on Thursday in a 5-4 vote, with four members favoring a quarter-point increase, CNBC reported. Markets had priced in more than an 80% chance of a hike. Governor Andrew Bailey, who backed the hold, said evidence since the bank raised rates in November did not add up to \"a strong enough case for a back-to-back rate increase this month,\" and that \"if anything, my assessment of the news overall for inflationary pressure has been a little to the downside,\" the BBC reported. Policymakers warned that an increase \"as soon as February is possible.\" UK inflation held at 3.6% in the year to November, helped by falling fuel prices, and policymakers said they expect it to rise next year, the BBC reported."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/money/markets/article-16376523/Early-Christmas-present-borrowers-Bank-England-HOLDS-rates-4-defying-expectations-painful-hike.html"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Nigeria was hit by a nationwide blackout Wednesday after its national grid collapsed when four transmission lines tripped at once, cutting more than 838 megawatts of generation, the grid operator said.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+  },
+  {
+   "text": "Former U.S. Marine pilot Daniel Duggan, accused of illegally training Chinese military pilots, has been extradited from Australia to the U.S., his wife said.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/"
+  },
+  {
+   "text": "A U.S. Army lieutenant colonel arrested in Britain last month in a joint MI5, FBI and counter-terrorism operation allegedly mailed a letter to the Russian Embassy in London offering to spy for Moscow.",
+   "label": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16376605/US-Army-officer-arrested-espionage-Britain-letter-Russian-Embassy.html"
+  },
+  {
+   "text": "The U.N. Security Council failed for an 11th time to agree on a successor to Secretary-General António Guterres, who steps down Dec. 31 after a decade in office.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief"
+  },
+  {
+   "text": "The death toll from a coal mine explosion in West Bengal, India, rose to 33 as rescuers searched for more survivors.",
+   "label": "AP",
+   "url": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-caad8496470761ed5377c892d8fa0ab6"
+  },
+  {
+   "text": "Ousted Venezuelan leader Nicolás Maduro and his wife, Cilia Flores, are asking a U.S. judge on Thursday to dismiss drug trafficking, firearms and torture charges, arguing they are entitled to sovereign immunity.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds"
+  },
+  {
+   "text": "The NTSB's preliminary report says the Learjet that crashed into a Florida neighborhood on Nov. 1, killing all nine people aboard, was descending at more than 50,000 feet per minute at its last tracking signal.",
+   "label": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/learjet-that-crashed-in-florida-was-falling-at-over-50000-feet-per-minute-ntsb-report-says-101804976.html"
+  }
+ ]
+}
