@@ -1,0 +1,2111 @@
+{
+ "date": "2026-12-18",
+ "slug": "2026-12-18-morning",
+ "seq": 0,
+ "label": "Friday, December 18, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 8:02 AM ET",
+ "pull": {
+  "headlines_pulled": 562,
+  "feeds_ok": 40,
+  "outlets": 28,
+  "window": "published since 6:30 p.m. ET on Thursday, Dec. 17",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition rates a sample of 141 headlines across 28 outlets, balanced across wire services, major newspapers, broadcast and public radio, international outlets, right-leaning and left-leaning outlets, and tabloid or aggregator-style outlets, with no single outlet above about 8% of the sample.",
+  "sampling_long": "Headlines published since 6:30 p.m. Eastern on Thursday, around the time of the previous edition, were collected from 42 RSS feeds. The Guardian's feed returned a 403 error and AP's Google News search feed returned a 503, leaving 562 unique headlines across 28 outlets after deduplication; sports results, shopping posts, lifestyle fluff and local stories were excluded. The sample was cut to 141 rated headlines, balanced across wire services (Reuters), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, BBC), broadcast and public radio (CBS News, ABC News, NBC News, NPR, Sky News), international outlets (Al Jazeera, France 24), right-leaning outlets (Fox News, Breitbart, NY Post, Daily Wire), tabloid-style outlets (Daily Mail, The Daily Beast), political outlets (The Hill, Politico, Axios), aggregators (Yahoo News), and business, tech, science and health outlets (CNBC, MarketWatch, TechCrunch, The Verge, Ars Technica, STAT). Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's own published summary and corroborated reporting. No single outlet makes up more than 7.1% of the sample (largest share: Reuters with 10 headlines).",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above 7.1%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 417,
+   "headline": "Facebook-owner Meta's legal challenge against UK media regulator fails",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 419,
+   "headline": "Japan's biggest postwar military buildup reaches factories and homes",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 420,
+   "headline": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 421,
+   "headline": "Qualcomm confirms job cuts amid smartphone chip slump",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:16"
+  },
+  {
+   "id": 422,
+   "headline": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 423,
+   "headline": "Fourteen migrants, including children, drown off Italy's Lampedusa",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 426,
+   "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:14"
+  },
+  {
+   "id": 428,
+   "headline": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/uk/uk-pm-burnham-wants-consensual-path-new-400-member-senate-2026-12-18/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:8"
+  },
+  {
+   "id": 429,
+   "headline": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:17"
+  },
+  {
+   "id": 441,
+   "headline": "BOJ raises interest rates to 31-year high",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Reuters's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 356,
+   "headline": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:23"
+  },
+  {
+   "id": 358,
+   "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 359,
+   "headline": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:23"
+  },
+  {
+   "id": 361,
+   "headline": "Japan Declares Its Deflationary Days Over",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 362,
+   "headline": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 364,
+   "headline": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 370,
+   "headline": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:10"
+  },
+  {
+   "id": 374,
+   "headline": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 382,
+   "headline": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:4"
+  },
+  {
+   "id": 383,
+   "headline": "D.C. Files Suit to Block Last-Minute Approvals of Trump Projects",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:1"
+  },
+  {
+   "id": 47,
+   "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 50,
+   "headline": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 51,
+   "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:15"
+  },
+  {
+   "id": 59,
+   "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "brief"
+  },
+  {
+   "id": 60,
+   "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:20"
+  },
+  {
+   "id": 61,
+   "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 64,
+   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 65,
+   "headline": "German states back commission to assess possible AfD ban",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:10"
+  },
+  {
+   "id": 67,
+   "headline": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 85,
+   "headline": "Elizabeth Holmes seeks prison release, alleging suppressed data",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/elizabeth-holmes-seeks-prison-release-alleges-suppressed-data/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 86,
+   "headline": "Luigi Mangione to be sentenced in UnitedHealthcare CEO killing",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 87,
+   "headline": "14 migrants, including 6 children, dead in shipwreck off Italian island",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CBS News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 88,
+   "headline": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CBS News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 91,
+   "headline": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "brief"
+  },
+  {
+   "id": 94,
+   "headline": "USS George H.W. Bush's deployment extended amid Iran war",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CBS News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 107,
+   "headline": "15-year-old charged in the Jacky Liang attack to be released from custody",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:2"
+  },
+  {
+   "id": 108,
+   "headline": "Richard Glossip gets time served, probation in '97 killing",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:0"
+  },
+  {
+   "id": 15,
+   "headline": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 16,
+   "headline": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:13"
+  },
+  {
+   "id": 17,
+   "headline": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "brief"
+  },
+  {
+   "id": 19,
+   "headline": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:12"
+  },
+  {
+   "id": 24,
+   "headline": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "brief"
+  },
+  {
+   "id": 25,
+   "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 26,
+   "headline": "Ukraine strikes key bridge that connects Russia with Crimea",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 277,
+   "headline": "Luigi Mangione faces federal sentencing in the fatal shooting of UnitedHealthcare CEO and more top headlines",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/luigi-mangione-faces-federal-sentencing-fatal-shooting-unitedhealthcare-ceo-more-top-headlines",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Fox News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 290,
+   "headline": "Iconic imported brew beats out longtime American classics for No. 1 spot",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/food-drink/iconic-imported-brew-beats-out-longtime-american-classics-no-1-spot",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The unnamed \"iconic imported brew\" is a Mexican lager that topped Guinness and Budweiser in a YouGov favorability poll — while NielsenIQ data cited in the same summary shows Modelo and Michelob Ultra actually lead real sales at the register.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 294,
+   "headline": "Another big gun battle lands at the Supreme Court. This time it’s a fight over magazines",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/opinion/big-gun-battle-lands-supreme-court-fight-over-magazines",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Fox News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 295,
+   "headline": "Republicans erupt after farm bill leaves out ban on Chinese farmland purchases",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Fox News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 297,
+   "headline": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Fox News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 302,
+   "headline": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Fox News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 303,
+   "headline": "Erika Kirk puts GOP on notice at AmFest with stark warning for 2028 hopefuls",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/erika-kirk-puts-gop-notice-amfest-stark-warning-2028-hopefuls",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Fox News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 524,
+   "headline": "Trump’s Epstein veto incurs steep political cost, deepens suspicions",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 525,
+   "headline": "GOP senators express irritation with Lutnick blame-shifting on Nvidia chips",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Hill's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 526,
+   "headline": "House Ethics panel refers Ogles to DOJ for ‘misreporting’ campaign finances",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "brief"
+  },
+  {
+   "id": 528,
+   "headline": "Americans far more likely to turn to doctors for medical advice instead of AI, social media: Gallup",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/healthcare/6289746-ai-medical-advice-survey/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The Hill's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:22"
+  },
+  {
+   "id": 530,
+   "headline": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 531,
+   "headline": "Texas Republican calls for firing of Pentagon’s No. 3 official",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 532,
+   "headline": "State Department takes systems offline over potential data breach: Report",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "brief"
+  },
+  {
+   "id": 110,
+   "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:18"
+  },
+  {
+   "id": 113,
+   "headline": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 114,
+   "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 115,
+   "headline": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 117,
+   "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 120,
+   "headline": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 121,
+   "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 153,
+   "headline": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 163,
+   "headline": "Former death row inmate who only escaped execution due to mix-up can now walk free, judge rules",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16378723/Richard-Glossip-freed-execution-Oklahoma.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 167,
+   "headline": "How to prepare for bank armageddon: The warnings are terrifying. Now leading financial experts give their ten-point plan on what to do, how much to withdraw, where to keep it - and how to get your cash back",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/money/beatthescammers/article-16374373/prepare-bank-armageddon-warnings-financial-experts-plan-withdraw-cash.html",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Prime Minister Andy Burnham warned that an AI-driven cyberattack could potentially cause a temporary disruption where customers cannot withdraw funds from a bank. Turning a hypothetical resilience warning into \"bank armageddon\" with \"terrifying\" warnings dramatically inflates what was actually said.",
+   "placement": "stretched"
+  },
+  {
+   "id": 194,
+   "headline": "Now Burnham says he DOES want Britain to return to the EU 'in my lifetime'... just days after he appeared to drop his rejoin dream",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16379707/Now-Burnham-says-DOES-want-Britain-return-EU-lifetime-just-days-appeared-drop-rejoin-dream.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 205,
+   "headline": "Mark Zuckerberg's Meta loses High Court battle to curb Ofcom's powers to fine social media giants",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16379487/Mark-Zuckerbergs-Meta-loses-High-Court-battle-curb-Ofcoms-powers-fine-social-media-giants.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 215,
+   "headline": "Elizabeth Holmes demands to be released from prison and claims prosecutors concealed evidence in shock legal filing",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16378927/Elizabeth-Holmes-concealed-evidence-release.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 231,
+   "headline": "Arkansas Supreme Court loses second judge in a day as chief justice is suspended over growing scandal",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16378535/Arkansas-Supreme-Court-loses-second-judge-chief-justice-suspended-growing-scandal.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 125,
+   "headline": "Billionaire Heiress Shocks With Mar-a-Lago Party Appearance",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/billionaire-heiress-shocks-with-mar-a-lago-party-appearance",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The unnamed \"billionaire heiress\" is 27-year-old Isabela Herrera, who attended Monday's Mar-a-Lago G20 soirée as a guest of the Andrea Bocelli Foundation charity table. The headline withholds her name and inflates a charity-table appearance into \"shocks.\"",
+   "placement": "clickbait"
+  },
+  {
+   "id": 126,
+   "headline": "Putin Humiliated as His Threat Fails to Protect Crown Jewel",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/vladimir-putin-humiliated-as-his-threat-fails-to-protect-crimean-bridge",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: Russian officials confirmed Ukraine attacked the Crimean Bridge again and suspended traffic while inspecting for damage, which remained unclear. \"Putin Humiliated\" is editorial mind-reading, not a reported reaction from the Kremlin.",
+   "placement": "stretched"
+  },
+  {
+   "id": 127,
+   "headline": "Trump’s Frantic Race to Desecrate D.C. Hits Major Snag",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trumps-frantic-race-to-desecrate-dc-hits-major-snag",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The District of Columbia filed a federal lawsuit to block a special Dec. 31 National Capital Planning Commission vote on three White House-backed building projects. Calling a federal planning dispute a \"frantic race to desecrate D.C.\" replaces reporting with partisan invective.",
+   "placement": "stretched"
+  },
+  {
+   "id": 132,
+   "headline": "Tulsi Gabbard Twists the Knife After Trump’s Epstein Fiasco",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/tulsi-gabbard-twists-the-knife-after-trumps-epstein-fiasco",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Former Director of National Intelligence Tulsi Gabbard wrote on Substack that Congress \"did the right thing\" by overriding Trump's Epstein bill veto. Describing a brief policy disagreement as \"twisting the knife\" exaggerates her tone.",
+   "placement": "stretched"
+  },
+  {
+   "id": 133,
+   "headline": "Trump’s Cybersecurity Pick Busted as Obsessive QAnon Nut",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trumps-cybersecurity-pick-kirsten-davies-busted-as-obsessive-qanon-nut",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The story reports that incoming national cyber director Kirsten Davies shared QAnon and 2020 election posts in 2021–2022. Calling her an \"obsessive QAnon nut\" is name-calling rather than factual summary.",
+   "placement": "stretched"
+  },
+  {
+   "id": 147,
+   "headline": "First Epstein Suit Filed Since Trump Veto Override",
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/first-epstein-suit-filed-since-trump-veto-override",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Daily Beast's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 305,
+   "headline": "Houthi rebels tighten siege of key Yemeni city, Taiz",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 308,
+   "headline": "Mangione faces sentencing over killing of US health care boss",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: France 24's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 310,
+   "headline": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:9"
+  },
+  {
+   "id": 313,
+   "headline": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 316,
+   "headline": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:11"
+  },
+  {
+   "id": 344,
+   "headline": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: NPR's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:12"
+  },
+  {
+   "id": 346,
+   "headline": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 347,
+   "headline": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 349,
+   "headline": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 351,
+   "headline": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 72,
+   "headline": "Houston Police Turn over Zero Illegal Aliens to ICE Since Mayor's Order",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/immigration/2026/12/17/houston-police-turnover-zero-illegal-aliens-ice-mayors-order/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 74,
+   "headline": "California Court of Appeals Rules LADWP Cannot Be Held Liable for Palisades Fire Damages",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/17/california-court-appeals-ladwp-not-held-liable-palisades-fire-damages/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:5"
+  },
+  {
+   "id": 76,
+   "headline": "Tim Scott: Lutnick Could Have Put Megaspeed on Restricted List Himself",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/clips/2026/12/17/tim-scott-lutnick-could-have-put-megaspeed-on-restricted-list-himself/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 80,
+   "headline": "U.S. Signs Trade Deal with Colombia's Conservative Leaders",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/latin-america/2026/12/17/u-s-signs-reciprocal-trade-agreement-with-colombias-new-conservative-govt/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:6"
+  },
+  {
+   "id": 83,
+   "headline": "Incoming Oversight Chair Demands Every Epstein File Naming Trump by Dec. 24",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/17/incoming-oversight-chair-demands-every-epstein-file-naming-trump-by-dec-24/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 396,
+   "headline": "Judge lets Marine rapist walk free — ‘devastating’ teen victim: ‘I was completely blindsided’",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/18/us-news/judge-lets-marine-rapist-walk-free-devastating-teen-victim-i-was-completely-blindsided/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NY Post's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 399,
+   "headline": "Mom of Luigi Mangione victim Brian Thompson speaks out ahead sentencing, reveals her heartbreaking last text to son",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-speaks-out-ahead-of-luigi-mangione-sentencing-reveals-sons-heartbreaking-last-text/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NY Post's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 402,
+   "headline": "The muni bond market effectively shut down this week because of a glitch — and its administrator is staying tight-lipped",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/18/business/municipal-bond-market-effectively-shut-down-due-to-glitch-its-administrator-is-staying-tight-lipped/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: NY Post's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 403,
+   "headline": "Mistle-no: Best city for Christmas? Not NYC, according to shady new study",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/18/lifestyle/nyc-makes-shameful-showing-in-list-of-best-cities-for-christmas/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The ranking is WalletHub's routine annual comparison of 100 U.S. cities on holiday costs, shopping and search trends. Calling it a \"shady new study\" simply editorializes against the methodology because New York City scored poorly.",
+   "placement": "stretched"
+  },
+  {
+   "id": 405,
+   "headline": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution over campaign finance shenanigans",
+   "outlet": "NY Post",
+   "url": "https://nypost.com/2026/12/18/us-news/house-ethics-panel-refers-gop-rep-andy-ogles-for-possible-prosecution-over-campaign-finance-shenanigans/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NY Post's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 538,
+   "headline": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Wall Street Journal's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 539,
+   "headline": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Wall Street Journal's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 541,
+   "headline": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Wall Street Journal's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:17"
+  },
+  {
+   "id": 544,
+   "headline": "A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Wall Street Journal's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "front"
+  },
+  {
+   "id": 545,
+   "headline": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Wall Street Journal's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "brief"
+  },
+  {
+   "id": 553,
+   "headline": "Senate GOP leader questions Trump's Epstein veto after overwhelming override",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/article/trump-says-hell-veto-epstein-transparency-bill-again-and-again-as-it-returns-to-house-for-override-vote-140647847.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Yahoo News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 555,
+   "headline": "Richard Glossip walks free after facing 9 execution dates and 29 years locked up",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/richard-glossip-walks-free-after-facing-9-execution-dates-and-nearly-30-years-on-death-row-100338957.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Yahoo News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:0"
+  },
+  {
+   "id": 556,
+   "headline": "3 people killed in latest U.S. strike on alleged drug boat in Caribbean",
+   "outlet": "Yahoo News",
+   "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Yahoo News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "brief"
+  },
+  {
+   "id": 557,
+   "headline": "Pentagon extends USS George H.W. Bush's deployment for a third time amid Iran war",
+   "outlet": "Yahoo News",
+   "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Yahoo News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 560,
+   "headline": "D.C. sues Trump admin over efforts to ease approval process for president's projects",
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/washington-dc-sues-over-trump-015425495.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Yahoo News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:1"
+  },
+  {
+   "id": 0,
+   "headline": "'The enemy will not sit idle': Ukraine troops say they're braced for a hard winter",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/enemy-sit-idle-ukraine-troops-braced-hard-winter/story?id=138934919",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: ABC News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 1,
+   "headline": "Funeral set for Jie Cai Liang amid national outrage over fatal subway beating",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/profound-sadness-funeral-set-jie-cai-jacky-liang/story?id=139003262",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: ABC News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:2"
+  },
+  {
+   "id": 2,
+   "headline": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: ABC News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 11,
+   "headline": "'He follows orders' defense tells jury at trial of soldier who bet on Maduro raid",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/common-sense-prosecutor-tells-jury-trial-soldier-bet/story?id=139005851",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: ABC News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:3"
+  },
+  {
+   "id": 331,
+   "headline": "Senate and House Override Trump’s Veto of Epstein Files Bill",
+   "outlet": "NBC News",
+   "url": "https://www.today.com/video/epstein-files-bill-becomes-law-in-stunning-rebuke-of-trump-275511877514",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 333,
+   "headline": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 334,
+   "headline": "Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "front"
+  },
+  {
+   "id": 335,
+   "headline": "Wheelchair users face months of delays when seeking repairs",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/nightly-news/video/wheelchair-users-face-months-of-delays-when-seeking-repairs-275490373795",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC News's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 324,
+   "headline": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: MarketWatch's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 326,
+   "headline": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: MarketWatch's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:18"
+  },
+  {
+   "id": 327,
+   "headline": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: MarketWatch's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:18"
+  },
+  {
+   "id": 513,
+   "headline": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: STAT's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:21"
+  },
+  {
+   "id": 515,
+   "headline": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: STAT's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 516,
+   "headline": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: STAT's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 547,
+   "headline": "What daily life looks like in Cuba as U.S. pressure chokes the country",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/interactive/2026/12/18/what-daily-life-looks-like-cuba-us-pressure-chokes-economy/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Washington Post's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 550,
+   "headline": "The surprising and complicated impact of GLP-1s on our drinking habits",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/health/2026/12/18/surprising-complicated-impact-glp-1s-our-drinking-habits/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Washington Post's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 551,
+   "headline": "From Baylor to Syracuse, big-name colleges face steep deficits and cuts",
+   "outlet": "Washington Post",
+   "url": "https://www.washingtonpost.com/education/2026/12/18/baylor-syracuse-big-name-colleges-face-steep-deficits-cuts/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Washington Post's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 517,
+   "headline": "Ex-death row inmate who was served three last meals leaves court a free man",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/richard-glossip-death-row-inmate-served-three-last-meals-is-a-free-man-13625172",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Sky News's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:0"
+  },
+  {
+   "id": 518,
+   "headline": "India mine explosion deaths rise as hopes fade of finding survivors",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Sky News's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:11"
+  },
+  {
+   "id": 519,
+   "headline": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Sky News's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": "more:9"
+  },
+  {
+   "id": 40,
+   "headline": "How natural gas is gaining ground among Democrats",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Axios's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 41,
+   "headline": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/18/rosa-delauro-the-axios-show-trump",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Axios's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 42,
+   "headline": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Axios's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 535,
+   "headline": "TP-Link changed its name to Arqorem in the US",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Verge's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:19"
+  },
+  {
+   "id": 536,
+   "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Verge's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 537,
+   "headline": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Verge's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:7"
+  },
+  {
+   "id": 414,
+   "headline": "Trump’s ‘final nail in the coffin?’",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/video/2026/12/18/trumps-final-nail-in-the-coffin-2258434",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: The headline asks a dramatic Betteridge-style question — \"Trump's 'final nail in the coffin?'\" — without naming the Epstein veto override or substantiating that a single legislative defeat ends his political standing.",
+   "placement": "stretched"
+  },
+  {
+   "id": 416,
+   "headline": "Greg Casar is prepared to push his party to the left",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/video/2026/12/18/greg-casar-is-prepared-to-push-his-party-to-the-left-2258207",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Politico's headline aligns with its published summary and corroborated reporting on the story (automated full-page access was restricted).",
+   "placement": ""
+  },
+  {
+   "id": 271,
+   "headline": "A Liberal Accidentally Made The Best Conservative Movie Of All Time",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/a-liberal-accidentally-made-the-best-conservative-movie-of-all-time",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: The unnamed movie is the independent film \"Fjord,\" and the piece is one reviewer's subjective opinion praising it. Withholding both the title and filmmaker while claiming \"best of all time\" is classic curiosity-gap clickbait.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 272,
+   "headline": "The Line In Trump’s Epstein Veto Worth Reading Twice",
+   "outlet": "Daily Wire",
+   "url": "https://www.dailywire.com/news/the-line-in-trumps-epstein-veto-worth-reading-twice",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Daily Wire's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 520,
+   "headline": "Thinking Machines launches its real-time AI model in limited preview",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: TechCrunch's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": "more:19"
+  },
+  {
+   "id": 521,
+   "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: TechCrunch's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  },
+  {
+   "id": 39,
+   "headline": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Ars Technica's article directly supports the headline's core claim without hype or withheld key facts.",
+   "placement": ""
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Richard Glossip Walks Free After 29 Years Locked Up and Nine Execution Dates",
+   "body": "An Oklahoma judge sentenced former death row prisoner Richard Glossip, 63, to time served and probation Thursday for his role in a 1997 motel killing, crediting the nearly three decades he spent behind bars, CBS News, Yahoo News and Sky News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/"
+    },
+    {
+     "label": "Yahoo News",
+     "url": "https://www.yahoo.com/news/us/article/richard-glossip-walks-free-after-facing-9-execution-dates-and-nearly-30-years-on-death-row-100338957.html"
+    },
+    {
+     "label": "Sky News",
+     "url": "https://news.sky.com/story/richard-glossip-death-row-inmate-served-three-last-meals-is-a-free-man-13625172"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "D.C. Sues Trump Administration to Block Fast-Tracked Dec. 31 Project Approvals",
+   "body": "The District of Columbia and Attorney General Brian Schwalb filed a federal lawsuit Thursday to halt a special New Year's Eve planning board vote aimed at rushing through three White House-backed construction projects outside normal review, The New York Times and Yahoo News reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html"
+    },
+    {
+     "label": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/washington-dc-sues-over-trump-015425495.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Funeral Set in Brooklyn for Chef Jacky Liang as 15-Year-Old Suspect Is Released to Mother",
+   "body": "Mourners and public officials are gathering in Brooklyn Friday for the funeral of 42-year-old chef Jie Cai \"Jacky\" Liang, who died Dec. 4 after a Nov. 25 subway beating, ABC News reported. A family court judge released a 15-year-old girl charged in the attack to her mother's supervision with home-schooling required, CBS News said.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/US/profound-sadness-funeral-set-jie-cai-jacky-liang/story?id=139003262"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Defense Opens at Trial of U.S. Soldier Accused of $400,000 Polymarket Bet on Maduro Raid",
+   "body": "Attorneys for U.S. special forces soldier Gannon Van Dyke told a Manhattan federal jury \"he follows orders\" as his trial continued over charges that he used classified information about the operation that ousted Nicolás Maduro to win $400,000 on Polymarket, ABC News reported.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/US/common-sense-prosecutor-tells-jury-trial-soldier-bet/story?id=139005851"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "House Democrats Allege DHS Steered $1.4 Billion in Contracts to Firms Tied to Noem Supporter",
+   "body": "House Democrats said a whistleblower reported favoritism and mismanagement in $1.4 billion of Homeland Security contracts to purchase used jets and support immigrant \"self-deportation\" efforts, The New York Times reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "California Appeals Court Rules LADWP Not Liable for 2025 Pacific Palisades Fire Damages",
+   "body": "The California Court of Appeals ruled this week that the Los Angeles Department of Water and Power cannot be held liable for private property damages from the 2025 Pacific Palisades Fire, Breitbart reported.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/17/california-court-appeals-ladwp-not-held-liable-palisades-fire-damages/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "U.S. and Colombia Sign Reciprocal Trade Agreement Expanding Market Access",
+   "body": "The United States and Colombia's conservative government signed a new reciprocal trade agreement granting U.S. exporters broader access to Colombian markets, the White House announced, Breitbart reported.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/latin-america/2026/12/17/u-s-signs-reciprocal-trade-agreement-with-colombias-new-conservative-govt/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "NYC Council Passes Delivery Protection Act Limiting Amazon's Third-Party Deliveries",
+   "body": "The New York City Council approved the Delivery Protection Act restricting third-party delivery arrangements, a measure Amazon warned could force it to add up to $5 per order for city customers, The Verge reported.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "U.K. Prime Minister Andy Burnham Seeks Consensus on New 400-Member Senate After King's Intervention",
+   "body": "Following a rare intervention by King Charles, British Prime Minister Andy Burnham said he wants a cross-party consensus on replacing the House of Lords with a new 400-member Senate, Reuters reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/uk/uk-pm-burnham-wants-consensual-path-new-400-member-senate-2026-12-18/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Bondi Inquiry Finds No Intelligence Failure Before Deadly Attack but Warns Jewish Australians Remain at Risk",
+   "body": "An Australian inquiry into the deadly Bondi attack on a Jewish event concluded there was no intelligence failure that could have prevented it with extra counter-terror resources, but warned Jewish Australians remain at heightened risk, Sky News and France 24 reported.",
+   "sources": [
+    {
+     "label": "Sky News",
+     "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223"
+    },
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "German Upper House Backs Commission on Possible AfD Ban as Berlin Weighs Wider Spy Powers",
+   "body": "Germany's Bundesrat voted to create a commission assessing a potential ban on the far-right Alternative for Germany (AfD) party, the BBC reported, while The New York Times said Berlin is preparing a law granting broad new powers to intelligence agencies amid tensions with Russia.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Death Toll Rises in India Coal Mine Explosion as Hopes Fade for Survivors",
+   "body": "Dozens are feared dead following an explosion at a coal mine in India, with rescue teams still searching the site as hopes of finding additional survivors fade, France 24 and Sky News reported.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors"
+    },
+    {
+     "label": "Sky News",
+     "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Outgoing U.N. Chief António Guterres Bids Farewell, Admitting Failure to Protect Gaza and Ukraine Civilians",
+   "body": "Departing U.N. Secretary-General António Guterres said he leaves office \"deeply troubled\" and will carry the suffering of civilians the U.N. could not protect in Gaza, Ukraine, Myanmar and Sudan, NPR and Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Month-Old Baby Girl Dies From Extreme Cold in Gaza, Third Child Winter Death",
+   "body": "A one-month-old girl died from exposure to extreme cold in Gaza, bringing the enclave's child winter death toll to three amid Israel's ongoing blockade, Gaza's Health Ministry said, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Huawei Targets Over 2 Million AI Chips in 2027, Though Memory Shortages Threaten Goal",
+   "body": "Huawei aims to produce more than 2 million AI chips in 2027 as China pushes domestic alternatives to Nvidia, but supply bottlenecks in high-bandwidth memory threaten the target, sources told Reuters.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Cryptocurrency Thefts More Than Doubled in 2026 to a Record $9 Billion",
+   "body": "Cryptocurrency thefts surged past $9 billion (£7 billion) in 2026, more than doubling from the prior year on the back of major exchange and protocol heists, according to two market-intelligence firms cited by the BBC.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Qualcomm Confirms Job Cuts Amid Smartphone Chip Slump",
+   "body": "Chipmaker Qualcomm confirmed it is laying off workers as sluggish smartphone demand weighs on mobile processor sales, Reuters reported.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "JPMorgan Targets July for Post-Quantum Encryption as Banks Face Suspected State-Backed AI Cyberattacks",
+   "body": "JPMorgan Chase CEO Jamie Dimon told fellow bank chief executives the firm aims to adopt post-quantum encryption by July, Reuters reported, while The Wall Street Journal said U.S. banks are confronting AI-fueled cyberattacks suspected to originate from China and other state actors.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/"
+    },
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Micron Slides Despite Earnings Beat as AI Skepticism Lingers; Nike Turnaround Drags",
+   "body": "Micron topped quarterly estimates and reassured investors on AI infrastructure demand, yet its shares dropped amid fears that the memory boom is peaking, CNBC and MarketWatch reported. Separately, Nike posted another revenue decline led by weakness in Greater China, MarketWatch said.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+    },
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046"
+    },
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "TP-Link Rebrands U.S. Corporate Name to Arqorem; Thinking Machines Previews Real-Time AI",
+   "body": "Networking company TP-Link Systems changed its U.S. corporate name to Arqorem while keeping TP-Link branding on consumer products, The Verge reported. Meanwhile, Mira Murati's Thinking Machines Lab launched a limited public preview of its real-time AI model, TechCrunch said.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Anthropic Publishes Hundreds of Potential Biological Discoveries Generated by Claude",
+   "body": "AI lab Anthropic unveiled hundreds of potential biological findings generated by its Claude model and invited independent researchers to test and validate them, the BBC reported.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Experiments Show AI Agents Still Lack Reliable Scientific Reasoning",
+   "body": "New evaluations presented at the NeurIPS machine-learning conference indicate that current AI agents still struggle to reason reliably through open-ended scientific problems, STAT reported.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Gallup Finds Americans Still Prefer Doctors for Medical Advice, Though 31% Use AI Chatbots",
+   "body": "A West Health-Gallup survey released Thursday found doctors remain Americans' primary source of medical advice, even as 31% of U.S. adults report turning to AI chatbots for health information, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6289746-ai-medical-advice-survey/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Times Investigation Scrutinizes Colossal Biosciences' Claimed Dire Wolf Revival",
+   "body": "A New York Times investigation examined Colossal Biosciences' push to revive extinct species and questioned how closely the company's publicized \"dire wolf\" project matches its headline claims.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 167,
+   "supports": "Prime Minister Andy Burnham warned that an AI-driven cyberattack could potentially cause a temporary disruption where customers cannot withdraw funds from a bank. Turning a hypothetical resilience warning into \"bank armageddon\" with \"terrifying\" warnings dramatically inflates what was actually said."
+  },
+  {
+   "id": 126,
+   "supports": "Russian officials confirmed Ukraine attacked the Crimean Bridge again and suspended traffic while inspecting for damage, which remained unclear. \"Putin Humiliated\" is editorial mind-reading, not a reported reaction from the Kremlin."
+  },
+  {
+   "id": 127,
+   "supports": "The District of Columbia filed a federal lawsuit to block a special Dec. 31 National Capital Planning Commission vote on three White House-backed building projects. Calling a federal planning dispute a \"frantic race to desecrate D.C.\" replaces reporting with partisan invective."
+  },
+  {
+   "id": 132,
+   "supports": "Former Director of National Intelligence Tulsi Gabbard wrote on Substack that Congress \"did the right thing\" by overriding Trump's Epstein bill veto. Describing a brief policy disagreement as \"twisting the knife\" exaggerates her tone."
+  },
+  {
+   "id": 133,
+   "supports": "The story reports that incoming national cyber director Kirsten Davies shared QAnon and 2020 election posts in 2021–2022. Calling her an \"obsessive QAnon nut\" is name-calling rather than factual summary."
+  },
+  {
+   "id": 403,
+   "supports": "The ranking is WalletHub's routine annual comparison of 100 U.S. cities on holiday costs, shopping and search trends. Calling it a \"shady new study\" simply editorializes against the methodology because New York City scored poorly."
+  },
+  {
+   "id": 414,
+   "supports": "The headline asks a dramatic Betteridge-style question — \"Trump's 'final nail in the coffin?'\" — without naming the Epstein veto override or substantiating that a single legislative defeat ends his political standing."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 125,
+   "actual": "The unnamed \"billionaire heiress\" is 27-year-old Isabela Herrera, who attended Monday's Mar-a-Lago G20 soirée as a guest of the Andrea Bocelli Foundation charity table. The headline withholds her name and inflates a charity-table appearance into \"shocks.\""
+  },
+  {
+   "id": 271,
+   "actual": "The unnamed movie is the independent film \"Fjord,\" and the piece is one reviewer's subjective opinion praising it. Withholding both the title and filmmaker while claiming \"best of all time\" is classic curiosity-gap clickbait."
+  },
+  {
+   "id": 290,
+   "actual": "The unnamed \"iconic imported brew\" is a Mexican lager that topped Guinness and Budweiser in a YouGov favorability poll — while NielsenIQ data cited in the same summary shows Modelo and Michelob Ultra actually lead real sales at the register."
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Ukraine War",
+   "headline": "Ukraine Strikes Crimean Bridge a Week Before U.S.-Negotiated Holiday Ceasefire",
+   "dek": "Moscow-installed officials suspended traffic on the 12-mile Kerch Strait crossing after overnight drone strikes, a month after Ukrainian missiles damaged the road arch",
+   "body": [
+    "Ukraine struck the Crimean Bridge linking mainland Russia to occupied Crimea early Friday, prompting Moscow-appointed officials to halt traffic on the 12-mile crossing a week before a U.S.-negotiated holiday ceasefire is set to take effect, Reuters, CBS News and the BBC reported. Crimea's Russian-installed governor, Sergey Aksyonov, wrote on Telegram that \"the enemy has once again attacked the Crimean Bridge\" and that emergency crews were working at the scene. Kyiv did not immediately claim responsibility for the overnight strike.",
+    "Russia's Transport Ministry said Ukraine used drones in the attack, reported no casualties, and said specialists were inspecting the structure as train services resumed and other traffic was expected to reopen within hours, according to CBS News and the BBC. The extent of any structural damage remained unclear Friday morning, Al Jazeera reported.",
+    "Built after Russia's 2014 annexation of Crimea and inaugurated by President Vladimir Putin in 2018, the double-arched rail and road bridge is a vital military supply corridor to southern Ukraine. Friday's strike comes roughly a month after Ukrainian attacks battered the crossing three times in a single week in November, severing part of the roadway, and just days after Putin defended the invasion as legal at the G20 summit in Miami, Al Jazeera and the BBC noted."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+    ],
+    [
+     "Daily Mail",
+     "https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "China & Tech",
+   "headline": "DOJ Sought to Question Lutnick Lieutenant Over Nvidia Chip Smuggling as GOP Frustration Mounts",
+   "dek": "New reporting says the Commerce Secretary previously stalled export-control crackdowns, while Republican senators criticize his Senate testimony as incomplete",
+   "body": [
+    "The U.S. Justice Department sought to question a top lieutenant to Commerce Secretary Howard Lutnick over his role in the Nvidia AI chip-smuggling investigation, Reuters reported Friday, deepening scrutiny a day after Lutnick's combative Senate testimony. Separately, The New York Times reported that Lutnick appeared to have stalled chip-smuggling crackdowns before the scandal broke, even as he now claims credit for pursuing enforcement cases.",
+    "On Capitol Hill, Republican senators expressed growing irritation after Lutnick sought during Thursday's hearing to shift blame for advanced Nvidia chips reaching China onto Treasury Secretary Scott Bessent and other senior Trump administration trade officials, The Hill reported. GOP lawmakers said they now plan to call Bessent and U.S. Trade Representative Jamieson Greer to testify.",
+    "Sen. Tim Scott, R-S.C., pushed back directly on CNN, saying Lutnick \"had the pen to do it himself\" when it came to placing Singapore-linked firm Megaspeed on the Commerce Department's Entity List, Breitbart reported. \"What Lutnick said was not untrue. It was incomplete,\" Scott said, as CNBC and The Wall Street Journal noted that the bipartisan grilling leaves Nvidia's China export outlook under fresh political pressure."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/clips/2026/12/17/tim-scott-lutnick-could-have-put-megaspeed-on-restricted-list-himself/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Asia-Pacific",
+   "headline": "Japan Raises Interest Rates to 31-Year High and Boosts Defense Spending to Record $410 Billion",
+   "dek": "The Bank of Japan delivered its third hike of 2026 as Tokyo declares its deflationary era over and Prime Minister Sanae Takaichi expands military spending by 54%",
+   "body": [
+    "The Bank of Japan raised its benchmark interest rate by a quarter percentage point to 1.5% on Friday, a 31-year high, marking the first time since 1989 that Japan's central bank has hiked borrowing costs three times in a single year, CNBC, the BBC and Reuters reported. The policy board voted 7-2 in favor of the increase, with members Torichiro Asada and Ayano Sato dissenting, after November core inflation rose to 2.6% on surging energy and durable-goods prices.",
+    "The decision cements Japan's break from decades of ultra-low rates and falling prices, with The New York Times reporting that Tokyo has formally declared its deflationary era over. The central bank said businesses are steadily passing higher wage and input costs along to consumers, with energy prices up 7.7% year over year and fuel and utility bills jumping 8.9%.",
+    "The economic pivot coincided with a historic security expansion: Prime Minister Sanae Takaichi announced that Japan is boosting military spending by 54% to a record $410 billion with a wary eye on China, The New York Times reported. Reuters added that Japan's largest postwar defense buildup is now reshaping domestic factories and communities across the country."
+   ],
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Epstein Files",
+   "headline": "First Lawsuit Filed Under New Epstein Law as Incoming Oversight Chair Demands Trump Records by Dec. 24",
+   "dek": "Survivor Lara Blume McGee sued the Justice Department minutes after Congress's 415-5 and 98-1 veto override, while Rep. Robert Garcia cited the law's seven-day deadline",
+   "body": [
+    "Within minutes of Congress overriding President Trump's veto of the Epstein Files Transparency Act II on Thursday, Epstein survivor Lara Blume McGee filed the first lawsuit under the new statute in U.S. District Court in Washington, naming the Justice Department and Attorney General Todd Blanche as defendants, The Daily Beast and the BBC reported. The eight-page complaint, brought by Democracy Defenders Fund, seeks a court order compelling the release of withheld records while protecting victims' identities.",
+    "At the same time, Rep. Robert Garcia, D-Calif. — set to take the gavel of the House Oversight and Government Reform Committee next month — sent a letter demanding Blanche turn over all witness interview summaries (including FBI Form FD-302s), charging memos, and every record \"referencing or involving Donald Trump\" by Dec. 24, Breitbart reported. Garcia cited a provision of the newly enacted law that he said requires a response within seven days.",
+    "The House overrode Trump's midnight veto 415-5 and the Senate followed 98-1, with Sen. Tommy Tuberville of Alabama the sole dissenting senator, Yahoo News and the BBC reported. Trump told Maria Bartiromo the override was \"not surprising\" and insisted he has \"nothing to hide,\" arguing he vetoed the bill as unconstitutional, while Blanche signaled the department could mount legal challenges to its implementation."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+    ],
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/politics/article/trump-says-hell-veto-epstein-transparency-bill-again-and-again-as-it-returns-to-house-for-override-vote-140647847.html"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/17/incoming-oversight-chair-demands-every-epstein-file-naming-trump-by-dec-24/"
+    ],
+    [
+     "The Daily Beast",
+     "https://www.thedailybeast.com/first-epstein-suit-filed-since-trump-veto-override"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/"
+    ],
+    [
+     "NBC News",
+     "https://www.today.com/video/epstein-files-bill-becomes-law-in-stunning-rebuke-of-trump-275511877514"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Courts",
+   "headline": "Luigi Mangione Faces Federal Sentencing in Killing of UnitedHealthcare CEO Brian Thompson",
+   "dek": "Prosecutors seek life in prison and defense lawyers ask for 25 years ahead of Friday's hearing in Manhattan, as Thompson's mother speaks publicly for the first time",
+   "body": [
+    "Luigi Mangione is scheduled to be sentenced Friday morning in federal court in Manhattan after pleading guilty in August to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson in December 2024, CBS News, NBC News and the BBC reported. U.S. District Judge Margaret M. Garnett will impose the sentence on two federal counts — interstate stalking resulting in death and cyberstalking resulting in death — each carrying a maximum penalty of life in prison.",
+    "Federal prosecutors have urged Garnett to sentence the 28-year-old to life behind bars, while Mangione's defense attorneys have proposed a 25-year prison term, according to the BBC. Even after Friday's federal sentencing concludes, Mangione still faces a separate New York state murder and weapons trial next year after a state judge rejected his lawyers' double-jeopardy challenge, NBC News reported.",
+    "Ahead of the hearing, Thompson's family voiced their grief, NPR reported, and his 78-year-old mother, Pat Thompson, gave her first interview to The Times of London, recounting the final text she sent her 50-year-old son minutes before he was killed: \"I told him to have a good day and I'd be thinking about him,\" according to the New York Post."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
+    ],
+    [
+     "NY Post",
+     "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-speaks-out-ahead-of-luigi-mangione-sentencing-reveals-sons-heartbreaking-last-text/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Courts",
+   "headline": "Elizabeth Holmes Moves to Vacate Theranos Fraud Conviction, Alleging Prosecutors Concealed 28 Million Files",
+   "dek": "The jailed founder's attorneys asked a federal judge in California to overturn her 2022 conviction or grant an evidentiary hearing, claiming newly accessed lab records support her defense",
+   "body": [
+    "Elizabeth Holmes, the convicted founder of blood-testing startup Theranos, asked a federal judge in the Northern District of California on Thursday to vacate her conspiracy and investor wire-fraud convictions or order an evidentiary hearing, CBS News, the BBC and NBC News reported. Holmes, who was sentenced in 2022 to more than 11 years in prison, contends federal prosecutors suppressed critical defense evidence during her trial.",
+    "In the court filing, Holmes's lawyers say she recently gained access to more than 28 million files of patient data, test results and clinical-lab records that an early analysis suggests could show Theranos's technology produced accurate results, CBS News and Fox News reported. Her attorneys argue the government withheld that database and instead relied on anecdotal evidence to win her conviction.",
+    "A post attributed to Holmes on X declared, \"I believe to this day our inventions worked and that Theranos preserved its data,\" referencing a recent documentary on her case, CBS News and CNBC reported. The New York Times and Daily Mail noted the motion represents her latest long-shot bid to win release from federal prison."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/elizabeth-holmes-seeks-prison-release-alleges-suppressed-data/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Migration",
+   "headline": "At Least 14 Migrants, Including Six Children, Drown After Dinghy Strikes Rocks Off Italy's Lampedusa",
+   "dek": "Eight women and six children died in the dark shortly after midnight as rescuers pulled 32 survivors from the Mediterranean and searched for two still missing",
+   "body": [
+    "At least 14 migrants — six children and eight women — drowned early Friday after an eight-meter rubber dinghy carrying 49 people from Libya struck rocks near Cala Maluk on the southern side of Italy's Lampedusa island, CBS News, ABC News, the BBC and Reuters reported. Italian coast guard vessels and aircraft launched search operations around 1 a.m. local time for two people still believed missing, while survivors said another passenger had fallen overboard earlier during the crossing.",
+    "Thirty-two people survived, including one pulled directly from the sea by a coast guard patrol boat, ABC News reported. Red Cross officials and the coast guard said the passengers hailed from Ethiopia, Ghana, Nigeria, Sudan and Somalia.",
+    "Save the Children noted the boat went down \"just meters from safety\" on International Migrants Day, CBS News reported. Lampedusa Mayor Filippo Mannino told Italian media he was \"devastated\" by the latest fatal crossing along the central Mediterranean route from North Africa."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Iran War",
+   "headline": "Pentagon Extends USS George H.W. Bush Deployment a Third Time as Iranian Tanker Attacks Keep Brent Oil Near $90",
+   "dek": "Iran struck at least eight oil tankers in a single 24-hour span across the Gulf and Oman, pushing crude to a 5% weekly gain as the U.S. carrier passes eight months at sea",
+   "body": [
+    "The Pentagon has extended the deployment of the aircraft carrier USS George H.W. Bush for a third time amid the ongoing war with Iran, keeping the warship at sea after more than eight months since it left Norfolk, Virginia, in March, CBS News and Yahoo News reported. Carrier deployments typically run six to seven months, and families of crew members told CBS News the repeated extensions have compounded exhaustion.",
+    "At sea, Iranian forces escalated strikes against commercial shipping, hitting at least eight oil tankers in a single 24-hour period across the Persian Gulf, near Iraq's port of Basra, and off the United Arab Emirates in the Gulf of Oman — the largest single-day tally since the U.S.-Israeli war with Tehran began Feb. 28, CNBC and Al Jazeera reported. Iranian Supreme National Security Council Secretary Mohsen Rezaei said armed forces have orders to break the U.S. naval blockade in stages.",
+    "Brent crude dipped 0.6% Friday morning to $89.17 a barrel and West Texas Intermediate traded at $80.87, but both benchmarks remained on track for weekly gains of more than 5%, CNBC reported. Inside Iran, The Wall Street Journal noted that winter has compounded a severe domestic gas crisis, closing schools and causing blackouts following an earlier Israeli strike on a major gas field."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/"
+    ],
+    [
+     "Yahoo News",
+     "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "The U.S. military killed three people Thursday in a lethal strike on a small boat in the Caribbean Sea, the latest attack in the Trump administration's campaign against alleged drug traffickers in Latin America.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/"
+  },
+  {
+   "text": "The House Ethics Committee voted Thursday to refer Rep. Andy Ogles, R-Tenn., to the Justice Department, citing substantial evidence of alleged campaign-finance reporting violations.",
+   "label": "The Hill",
+   "url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/"
+  },
+  {
+   "text": "The State Department took some systems offline to investigate a potential security breach, according to an internal memo reviewed by Reuters amid a wave of cyberattacks on federal agencies.",
+   "label": "The Hill",
+   "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/"
+  },
+  {
+   "text": "Iraqi government forces took control of Jurf al-Sakhar after more than 12 years under the Iran-backed Kataib Hezbollah armed group, ahead of a planned visit by Iraq's prime minister.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold"
+  },
+  {
+   "text": "The U.N. Security Council is voting Friday on a French-drafted resolution setting limited tasks for UNIFIL peacekeepers in Lebanon as they prepare to withdraw.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon"
+  },
+  {
+   "text": "Meta lost its U.K. High Court legal challenge seeking to curb media regulator Ofcom's powers to impose fines under Britain's Online Safety Act.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo"
+  },
+  {
+   "text": "ExxonMobil and its partners reached a final investment decision on the $13.85 billion Papua LNG project, expected to produce about 6 million tons of liquefied natural gas a year.",
+   "label": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb"
+  }
+ ]
+}
