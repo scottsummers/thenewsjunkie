@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-20",
+  "slug": "2026-12-20-evening",
+  "seq": 1,
+  "label": "Sunday, December 20, 2026",
+  "edition": "Evening Edition",
+  "updated": "Updated 6:38 PM ET",
+  "pull": {
+    "headlines_pulled": 424,
+    "feeds_ok": 48,
+    "outlets": 22,
+    "window": "published since 7:00 a.m. ET on Sunday, Dec. 20",
+    "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+    "sampling": "This edition curates 46 of the biggest stories from the observed window across 22 outlets, balanced across major newspapers, broadcast and public radio, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating."
+  },
+  "front": [
+    {
+      "kicker": "Congress & National Security",
+      "headline": "Senate Passes AI Chip Export Controls Amid Nvidia Scandal as GOP Lawmakers Question Lutnick",
+      "dek": "Senators unanimously approved a trio of export-control bills overnight after the defense policy bill stalled, while Republicans pressed Commerce Secretary Howard Lutnick over his testimony.",
+      "body": [
+        "The U.S. Senate unanimously passed a trio of bipartisan bills early Sunday aimed at choking off China’s ability to acquire advanced American artificial intelligence chips, sending the package to the House as Washington reels from investigations into diverted Nvidia hardware. Lawmakers had originally hoped to attach the export controls to the annual defense policy bill, but moved quickly to pass the tech package on its own after the broader defense measure faltered during the Senate’s final overnight session of the year.",
+        "The legislative push follows revelations of a widening federal and congressional probe into how high-end Nvidia chips reached China through Megaspeed, alongside reports of an affair between Nvidia CEO Jensen Huang and a former Megaspeed executive. Sen. Elizabeth Warren, the top Democrat on the Senate Banking Committee, called the bills a critical step to keep advanced U.S. technology out of the hands of foreign adversaries, with the House expected to take up similar legislation as early as Monday.",
+        "On Sunday’s political talk shows, scrutiny also intensified on Commerce Secretary Howard Lutnick over his handling of chip export enforcement. Senate Banking Chair Tim Scott said it was hard to tell whether Lutnick gave the whole truth during last week’s hearing, while GOP Sen. John Kennedy of Louisiana said Lutnick was good at dodging and needed to give lawmakers straight answers."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        ],
+        [
+          "PBS News",
+          "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations"
+        ],
+        [
+          "The Washington Post",
+          "https://www.washingtonpost.com/business/2026/12/20/sen-tim-scott-says-hes-unsure-if-lutnick-gave-whole-truth-testimony/"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/"
+        ]
+      ]
+    },
+    {
+      "kicker": "Middle East",
+      "headline": "Netanyahu Calls for Toppling Eisenkot’s Government as Violent Protests Grip Tel Aviv",
+      "dek": "Right-wing demonstrations escalated across Israeli cities, injuring dozens of police officers and prompting arrests as the new prime minister prepares to meet President Trump.",
+      "body": [
+        "Former Israeli Prime Minister Benjamin Netanyahu urged supporters to keep demonstrating until they bring down Prime Minister Gadi Eisenkot’s newly formed government, as right-wing protests in Tel Aviv and other cities turned violent over the weekend. Addressing crowds by video, Netanyahu called Eisenkot’s coalition a government of lies, deceit, and broken trust.",
+        "Israeli officials said dozens of people were injured in the clashes, including at least 43 police officers, with several officers hospitalized after demonstrators hurled stones, set off fireworks, and lit bonfires on a major Tel Aviv highway. Security forces deployed water cannons and stun grenades and arrested dozens of protesters as crowds blocked roads and chanted slogans demanding the coalition’s ouster.",
+        "Eisenkot condemned the violence on Sunday and called for restraint and national unity while vowing not to surrender to street pressure. The domestic upheaval comes just ahead of Eisenkot’s first in-person meeting with President Trump on Tuesday, where Israeli officials say he plans to pitch a blunt, no-nonsense working relationship after White House frustration with Netanyahu."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html"
+        ],
+        [
+          "Washington Examiner",
+          "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/"
+        ],
+        [
+          "NBC News",
+          "https://www.today.com/video/netanyahu-urges-violent-protests-to-continue-against-eisenkot-275611717986"
+        ],
+        [
+          "Axios",
+          "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting"
+        ]
+      ]
+    },
+    {
+      "kicker": "Middle East",
+      "headline": "Gunfire Kills at Least One in Beirut After Mass Hezbollah Anti-Government Rally",
+      "dek": "Violence erupted as Hezbollah supporters dispersed from their largest demonstration in weeks, underscoring Lebanon’s deepening political power struggle.",
+      "body": [
+        "At least one person was killed and several others were wounded when gunfire broke out in Beirut on Sunday shortly after a massive anti-government rally organized by Hezbollah. The shooting followed hours of tense demonstrations in the Lebanese capital, where thousands of Hezbollah supporters had streamed into the streets for the group’s largest show of force in weeks.",
+        "The protest reflected escalating friction between Hezbollah and Lebanon’s central government over political authority, security arrangements, and the future of armed factions in the country. Witnesses and local reports described chaotic scenes as shots rang out while crowds were dispersing, prompting heightened security deployments across parts of the city.",
+        "The bloodshed comes at a sensitive diplomatic moment for Lebanon, with French President Emmanuel Macron expected to visit French United Nations peacekeepers in the country on Monday amid broader questions about the future of the UN mission in southern Lebanon."
+      ],
+      "sources": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
+        ],
+        [
+          "Sky News",
+          "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239"
+        ],
+        [
+          "PBS News",
+          "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks"
+        ]
+      ]
+    },
+    {
+      "kicker": "War in Ukraine",
+      "headline": "Ukraine Says Fresh Multi-Stage Strikes on Crimean Bridge Have Halted Transport",
+      "dek": "Kyiv’s General Staff reported overnight hits on the bridge’s arch and railway section, severing a vital Russian military supply line to the occupied peninsula.",
+      "body": [
+        "Ukraine’s military said Sunday that a new wave of overnight strikes on the strategic Crimean Bridge connecting mainland Russia to occupied Crimea has completely halted rail and road transport across the span. According to Ukraine’s General Staff, forces carried out a multi-stage operation targeting both the bridge’s arch and its railway section.",
+        "Satellite imagery captured a day earlier had shown Russian crews still working to repair damage from previous Ukrainian attacks on the Kerch Strait crossing. Kyiv has repeatedly targeted the bridge — a flagship infrastructure project prized by Russian President Vladimir Putin — in a sustained bid to choke off Russian military logistics in the nearly five-year war.",
+        "Disrupting rail traffic across the span carries outsized operational significance for Moscow, which relies heavily on rail freight to move ammunition, fuel, and heavy equipment into Crimea and southern Ukraine."
+      ],
+      "sources": [
+        [
+          "BBC",
+          "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        ],
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html"
+        ],
+        [
+          "Deutsche Welle",
+          "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss"
+        ]
+      ]
+    },
+    {
+      "kicker": "Washington",
+      "headline": "Epstein Files Veto Override Sparks Clash Among Rep. Massie, Melania Trump and Speaker Johnson",
+      "dek": "Following Congress’s 415–5 House override of President Trump’s veto, the first lady demanded an apology from Massie while outgoing Speaker Mike Johnson defended the vote.",
+      "body": [
+        "Fallout from Congress’s dramatic override of President Trump’s veto of the Epstein Files Transparency Act II dominated Sunday’s political talk shows, igniting a sharp public clash between Rep. Thomas Massie and First Lady Melania Trump. Melania Trump demanded that the Kentucky Republican correct the record and apologize after he suggested without providing evidence that the withheld records could contain embarrassing material about her and the president.",
+        "Massie stood by his remarks and dismissed White House and Justice Department warnings that the newly enacted law could face constitutional challenges. He said he was absolutely confident the statute is legally sound and argued that Congress only had to pass a second bill because the Justice Department failed to comply with the original disclosure mandate.",
+        "Meanwhile, outgoing House Speaker Mike Johnson — a longtime Trump ally — defended his decision to back the 415–5 override on CNN’s State of the Union. Johnson said he weighed the sum total of everything and concluded that the institutional equities of the House needed to be respected as Republicans prepare to hand control of both chambers to Democrats."
+      ],
+      "sources": [
+        [
+          "The Washington Post",
+          "https://www.washingtonpost.com/politics/2026/12/20/melania-trump-accuses-rep-thomas-massie-lies-over-epstein-comments/"
+        ],
+        [
+          "The Guardian",
+          "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+        ],
+        [
+          "NBC News",
+          "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691"
+        ],
+        [
+          "Washington Examiner",
+          "https://www.washingtonexaminer.com/news/house/4840930/massie-epstein-bill-constitutional-trump/"
+        ]
+      ]
+    },
+    {
+      "kicker": "Space & Tech",
+      "headline": "SpaceX Aborts 16th Starship Test Flight After Ground Fuel Leak Halts Countdown",
+      "dek": "Leaking ground propellant equipment stopped the launch attempt at Starbase, Texas, with SpaceX eyeing a possible retry on Monday.",
+      "body": [
+        "SpaceX scrubbed the 16th test flight of its super-sized Starship rocket on Sunday afternoon after a fuel leak was detected in ground-side propellant equipment at its Starbase facility in Texas. The world’s largest and most powerful rocket was nearly halfway fueled when the leak triggered an automatic halt to the launch countdown.",
+        "A company representative on SpaceX’s livestream confirmed the ground-system leak, while overcast skies and boats straying near the flight path had already complicated the afternoon launch window. SpaceX is using the flight series to demonstrate that both the massive booster and upper stage can be reliably recovered and reused.",
+        "The company said it could attempt to launch again as soon as Monday if engineers can resolve the ground equipment issue quickly and weather conditions cooperate."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+        ],
+        [
+          "PBS News",
+          "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship"
+        ]
+      ]
+    }
+  ],
+  "brief": [
+    {
+      "text": "Iran ordered a one-day government shutdown to conserve fuel and electricity as the country — despite holding some of the world’s largest natural gas reserves — grapples with acute energy shortages and a U.S. blockade.",
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/"
+    },
+    {
+      "text": "The death toll from a coal mine explosion in India’s West Bengal state rose to 50 as rescue operations entered their final phase and authorities urged families of missing miners to prepare for the worst.",
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss"
+    },
+    {
+      "text": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, according to the United Nations.",
+      "label": "France 24",
+      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+    },
+    {
+      "text": "Chile ordered Anglo American to suspend operations at its Los Bronces copper mine after a toxic spill polluted the Mapocho River.",
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
+    },
+    {
+      "text": "U.S. Southern Command said four people were killed late Saturday in a U.S. military strike on a vessel suspected of drug trafficking in the Caribbean.",
+      "label": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/policy/defense/4840954/us-strike-kills-four-suspected-drug-boat-caribbean/"
+    },
+    {
+      "text": "During his Sunday noon blessing at the Vatican, Pope Leo XIV welcomed Christmas diplomatic initiatives including a prisoner release in Cuba and a proposed ceasefire in Ukraine.",
+      "label": "NPR",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+    }
+  ],
+  "more": [
+    {
+      "section": "U.S.",
+      "headline": "Senate Confirms More Than 100 Trump Nominees Before GOP Loses Majority",
+      "body": "In its final lame-duck sprint before Democrats assume control of the chamber, the Senate confirmed a sweeping package of more than 100 executive branch nominees.",
+      "sources": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Senate Refuses to Confirm Trump’s Pick to Lead the Government Accountability Office",
+      "body": "Lawmakers declined to confirm Eric Ueland as comptroller general of the GAO after Democrats warned his appointment would undermine the nonpartisan watchdog’s independence.",
+      "sources": [
+        {
+          "label": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Senate Unanimously Bans Sexual Relationships Between Senators and Staff",
+      "body": "Early Sunday morning, the Senate adopted a new ethics rule formally prohibiting sexual relationships between sitting senators and Senate employees.",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/new-rule-bans-sexual-relationships-senators-employees-rcna615678"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Sen. Reed Says ‘Critical Issues’ Must Be Resolved After Defense Bill Stalls",
+      "body": "Following the Senate’s rare failure to advance the annual National Defense Authorization Act, Sen. Jack Reed urged colleagues to address unresolved policy disputes quickly.",
+      "sources": [
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Top U.S. Posts at the United Nations Near Vacancy Amid Turmoil and Harassment Claims",
+      "body": "With the former U.N. ambassador moving to become White House press secretary, his deputy fired, and another official under scrutiny, senior U.S. diplomatic posts at the U.N. are about to sit empty.",
+      "sources": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "JD Vance Heckled at Turning Point Conference Amid Reports of Nick Fuentes Coordination",
+      "body": "Vice President JD Vance drew boos and heckles from parts of the crowd at Turning Point USA’s AmericaFest in Phoenix, with reports linking some hecklers to white nationalist figure Nick Fuentes.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html"
+        },
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Upstate New York Governments Sue Trump Over Renaming Lake Ontario ‘Lake America’",
+      "body": "Two local governments in upstate New York filed suit challenging the president’s directive renaming Lake Ontario, calling the move unlawful and a dismissal of the lake’s Indigenous-derived name.",
+      "sources": [
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "SEC Says Gold Dealer Pitched by Eric and Lara Trump Misled Retirees",
+      "body": "Under an agreement former SEC attorneys described as unusual, Goldco and its executives agreed to pay $6.1 million in penalties over claims they misled retirees, with none of the money directed to investors.",
+      "sources": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/trump-promoted-gold-dealer-goldco-reaches-61-million-sec-deal/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "New York Gov. Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+      "body": "Gov. Kathy Hochul became the first governor to block plug-in balcony solar legislation, citing electrical safety concerns even as 10 other states and Washington, D.C. have enacted similar measures.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Sen. Elissa Slotkin Warns of a Potential ‘Cyber 9/11’ and Urges Congressional Action",
+      "body": "In an interview ahead of Democrats taking control of Congress, the Michigan senator and former CIA analyst urged lawmakers to establish stronger cybersecurity and AI guardrails.",
+      "sources": [
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Deadly Pickup Truck Explosion Near Tehran Sparks Assassination Claims",
+      "body": "An explosion in a pickup truck near Tehran killed two people, prompting Iran’s Fars News Agency to allege a targeted assassination while a local governor urged caution as investigators examine the blast.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "French Police Arrest Hundreds as Mass Cost-of-Living Protests Disrupt Christmas Season",
+      "body": "More than 70,000 demonstrators took to streets across France to protest rising living costs, leading to hundreds of arrests, tear-gas deployments, and sharp disruptions for holiday retailers.",
+      "sources": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "French Authorities Say They Foiled Plot Targeting Political Figures and Media Outlets",
+      "body": "France’s interior minister announced that security services disrupted a suspected terrorist plot aimed at political figures and news organizations.",
+      "sources": [
+        {
+          "label": "France 24",
+          "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "UK Warns Saudi Arabia That Diplomats Must Obey Law After Report Two Fled Country",
+      "body": "British officials reiterated that foreign diplomats must respect UK law following a report that two Saudi diplomats left the country after rape allegations from two women in London.",
+      "sources": [
+        {
+          "label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Australia’s Home Affairs, Aldi and Kmart Hit in Expanding Wave of Cyberattacks",
+      "body": "Australia’s cybersecurity department took several online forms and portals offline as government agencies and major retailers confront fallout from a wave of AI-fueled cyberattacks.",
+      "sources": [
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Unorthodox Deal With Venezuelan Billionaire Expands Trump’s Leverage Over Oil",
+      "body": "An unusual arrangement struck with a Venezuelan billionaire has moved President Trump closer to his long-sought goal of exerting U.S. control over Venezuelan crude flows.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "More Than 60 Palestinians Arrested in Israeli Raids Across Occupied West Bank",
+      "body": "Israeli forces detained more than 60 Palestinians in West Bank raids coinciding with a series of settler attacks that drew condemnation from France.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Hunger and Child Malnutrition Worsening Across Haiti, Aid Official Warns",
+      "body": "An International Rescue Committee official warned that gang violence and economic collapse are driving worsening hunger and acute child malnutrition across Haiti.",
+      "sources": [
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Serbia to Seek International Help in Probing Deadly Arms Factory Blast",
+      "body": "Serbia’s national security council agreed to internationalize the investigation into a fatal explosion at a domestic explosives plant.",
+      "sources": [
+        {
+          "label": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "South Africa’s U.S. Ambassador Dismisses Trump’s ‘White Genocide’ Claims as ‘Nonsense’",
+      "body": "Drawing on his own history in post-apartheid politics, Ambassador Roelf Meyer pushed back publicly against President Trump’s assertions of white genocide in South Africa.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "NATO Weighs Eastern Flank Defenses Amid Accusations of Russian Sabotage",
+      "body": "Western officials say Russia is conducting a hybrid campaign of sabotage and disruption across Europe to erode support for Ukraine, forcing NATO planners to rethink eastern defenses.",
+      "sources": [
+        {
+          "label": "PBS News",
+          "url": "https://www.pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "U.S. Workers’ Share of GDP Falls Below 50% for First Time Since Great Depression",
+      "body": "New economic data show combined U.S. worker compensation has slipped below half of gross domestic product, giving workers their smallest slice of the economic pie in nearly a century.",
+      "sources": [
+        {
+          "label": "New York Post",
+          "url": "https://nypost.com/2026/12/20/us-news/combined-income-of-us-workers-falls-below-50-of-gdp-for-first-time-since-great-depression/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Anthropic Moves to Block Claude From Being Used to Pretrain Rival AI Models",
+      "body": "Anthropic announced restrictions barring competitors from using its Claude models to pretrain new AI systems, drawing pushback from critics who accuse the company of trying to lock down future breakthroughs.",
+      "sources": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "AI Memory Boom Turns Micron Into One of the S&P 500’s Biggest Profit Engines",
+      "body": "Surging demand for high-bandwidth memory in AI data centers has put Micron on track to trail only Nvidia in projected S&P 500 operating profit next year.",
+      "sources": [
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "‘Dunesday’ Double Feature Drives Record $465 Million North American Box Office Weekend",
+      "body": "The simultaneous release of Avengers: Doomsday and Dune: Part Three propelled U.S. and Canada cinema ticket sales to a record $465 million weekend.",
+      "sources": [
+        {
+          "label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Stock Futures Edge Higher Ahead of Holiday-Shortened Wall Street Trading Week",
+      "body": "U.S. equity futures ticked up Sunday evening as investors prepared for a Christmas-shortened week following weekly gains across all three major indexes.",
+      "sources": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Amazon Water Crisis Tests Brazil’s Hydropower Grid as Data Centers Expand",
+      "body": "Low water levels and disputes over releases at the Belo Monte dam highlight growing strain on Brazil’s hydropower-dependent grid as energy-hungry data centers multiply.",
+      "sources": [
+        {
+          "label": "PBS News",
+          "url": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Senate Passes Bipartisan Health Cost Package and Confirms Surgeon General",
+      "body": "The Senate sent President Trump a broad health care bill extending program funding and expanding Medicare pharmacy coverage for flu tests and treatments, while confirming Nicole Saphier as surgeon general in a 50–47 vote to end a nearly two-year vacancy.",
+      "sources": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/20/senate-passes-bipartisan-health-care-measure/"
+        },
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/"
+        },
+        {
+          "label": "STAT",
+          "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Wisconsin Health Secretary Says State’s Measles Cases Are Undercounted",
+      "body": "Wisconsin Health Secretary Kirsten Johnson warned Sunday that official figures likely understate the state’s measles outbreak and urged residents to get vaccinated.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Scientists Look Beyond El Niño to Explain 2026’s Record Global Heat and Storms",
+      "body": "Climate researchers say El Niño alone cannot account for 2026’s extreme weather, which included an entire month with average global surface air temperatures more than 2°C above preindustrial levels.",
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Pre-Christmas Heatwave Warnings Issued Across Five Australian States",
+      "body": "Forecasters issued heatwave alerts for New South Wales, Victoria, Western Australia, South Australia, and Tasmania, with Melbourne expected to hit 41°C on Tuesday.",
+      "sources": [
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Drones and Refrigerated Vehicles Aim to Speed Blood Transfusions to Crash Victims",
+      "body": "With federal data showing 43% of motor vehicle crash fatalities were still alive when medics arrived, emergency responders are testing drones and refrigerated cars to deliver blood faster at the scene.",
+      "sources": [
+        {
+          "label": "PBS News",
+          "url": "https://www.pbs.org/newshour/health/faster-transfusions-could-save-thousands-of-crash-victims-drones-and-refrigerated-cars-are-helping"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "New York Doctor Fired After Pregnant Patients Allegedly Given Research Drugs Without Consent",
+      "body": "A New York City hospital dismissed a physician over allegations that dozens of pregnant patients were administered study drugs over roughly two years without their knowledge or consent.",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/doctor-fired-pregnant-patients-drugs-rcna615613"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Intact 1880 Schooner Shipwreck Discovered at the Bottom of Lake Superior",
+      "body": "Explorers located a remarkably intact 50-foot schooner resting on the floor of Lake Superior 145 years after a storm sank it — the ninth shipwreck of its captain’s career.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html"
+        }
+      ]
+    }
+  ]
+}
