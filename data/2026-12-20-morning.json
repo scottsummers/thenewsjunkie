@@ -1,0 +1,2099 @@
+{
+ "date": "2026-12-20",
+ "slug": "2026-12-20-morning",
+ "seq": 0,
+ "label": "Sunday, December 20, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 7:56 AM ET",
+ "pull": {
+  "headlines_pulled": 416,
+  "feeds_ok": 47,
+  "outlets": 40,
+  "window": "published since 5:30 p.m. ET on Saturday, Dec. 19",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition rates a sample of 160 headlines across 40 outlets, balanced across wire services, major newspapers, broadcast and public radio, international outlets, right-leaning and left-leaning outlets, business/tech, science/health, and tabloid or aggregator-style outlets, with no single outlet above 5.0% of the sample.",
+  "sampling_long": "Headlines published since 5:30 p.m. Eastern on Saturday, around the time of the previous edition, were collected from 54 RSS feeds plus direct wire and science checks (47 feeds responded cleanly; 416 unique non-sports headlines were pulled across 40 outlets after deduplication). Sports results, shopping posts, video-only promos and local news were excluded. The sample was balanced to 160 rated headlines across wire services (AP, Reuters, UPI), major newspapers (The New York Times, The Washington Post, The Wall Street Journal, The Guardian, Los Angeles Times), broadcast and public radio (BBC, ABC News, CBS News, NBC News, NPR, Sky News), international outlets (Al Jazeera, France 24, DW), political and opinion outlets across the spectrum (Politico, Axios, The Hill, Fox News, Breitbart, National Review, Reason, Vox, The Atlantic), business, tech, science and health outlets (Bloomberg, CNBC, MarketWatch, TechCrunch, The Verge, Ars Technica, Wired, Nature, Scientific American, STAT, Space.com), and tabloid/aggregator outlets (New York Post, Daily Mail, Raw Story). Where an article was behind a paywall or blocked automated access, its rating is based on the outlet's published summary and corroborated reporting. No single outlet makes up more than 5.0% of the sample (largest share: The New York Times with 8 headlines).",
+  "outlet_note": "Counts of the sampled headlines in this edition only. The sample is balanced across outlet types, with no single outlet above 5.0%; small counts say little about an outlet overall."
+ },
+ "ratings": [
+  {
+   "id": 0,
+   "headline": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: AP reports Russian strikes killed four in Ukraine as Kyiv attacked Crimea's Kerch Bridge for the second time in three days amid a barrage of roughly 200 drones and missiles.",
+   "placement": "front"
+  },
+  {
+   "id": 1,
+   "headline": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: AP accurately reports the Senate confirmed more than 100 executive branch nominees Sunday before Republicans relinquish the majority in January.",
+   "placement": "front"
+  },
+  {
+   "id": 2,
+   "headline": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+   "outlet": "AP",
+   "url": "https://apnews.com/article/hezbollah-lebanon-beirut-israel-1a1f0f8a5976e4c25bc5ad5976f13bb8",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: AP reports thousands of Hezbollah supporters streamed into central Beirut Sunday for their largest anti-government protest in weeks.",
+   "placement": "front"
+  },
+  {
+   "id": 3,
+   "headline": "Senate passes bill extending warrantless spy powers to 2027",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill accurately reports the Senate voted 73-25 early Sunday to extend FISA Section 702 surveillance authority through June 17, 2027.",
+   "placement": "front"
+  },
+  {
+   "id": 4,
+   "headline": "Senate wraps up session with marathon overnight votes",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill summarizes the Senate's overnight marathon session wrapping up lame-duck votes on nominees, FISA, and college sports.",
+   "placement": "front"
+  },
+  {
+   "id": 5,
+   "headline": "Senate rejects $1.15 trillion defense bill",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Hill accurately reports the Senate fell short of the 60 votes needed to advance the $1.15 trillion National Defense Authorization Act.",
+   "placement": "front"
+  },
+  {
+   "id": 6,
+   "headline": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Guardian accurately cites reporting that the administration notified Congress of plans to advance nearly $7 billion in offensive arms sales to Israel.",
+   "placement": "brief"
+  },
+  {
+   "id": 7,
+   "headline": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Guardian accurately reports the Pentagon's disclosure of four killed in a Caribbean boat strike alongside three survivors from a separate Pacific strike.",
+   "placement": "brief"
+  },
+  {
+   "id": 8,
+   "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/3fec1b0a85a0/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Reuters quotes a senior senator confirming plans for a Senate investigation into how the Trump administration led the United States into conflict with Iran.",
+   "placement": ""
+  },
+  {
+   "id": 9,
+   "headline": "The super El Niño is peaking — forecasts for 2027 are ominous",
+   "outlet": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03976-2",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Nature reports on climate models showing the peaking super El Niño and elevated global temperature and extreme-weather forecasts for 2027.",
+   "placement": "more:17"
+  },
+  {
+   "id": 10,
+   "headline": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
+   "outlet": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-04094-9",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Nature reports atmospheric carbon dioxide is accumulating at nearly double its decade-long average rate amid the super El Niño.",
+   "placement": ""
+  },
+  {
+   "id": 11,
+   "headline": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times accurately reports the Senate approved a FISA Section 702 surveillance extension while the annual defense policy bill stalled.",
+   "placement": "front"
+  },
+  {
+   "id": 12,
+   "headline": "Congress Gives Final Approval to Landmark College Sports Bill",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times accurately reports the Senate gave final congressional approval to national college sports legislation, sending it to President Trump.",
+   "placement": "front"
+  },
+  {
+   "id": 13,
+   "headline": "Senate blocks defense policy bill; approves FISA renewal",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CNBC accurately reports the Senate voted 56-42 to block consideration of the $1.15 trillion NDAA while approving a FISA Section 702 renewal.",
+   "placement": "front"
+  },
+  {
+   "id": 14,
+   "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CNBC accurately reports Congress approved a sweeping overhaul of college sports rules and sent the measure to President Trump.",
+   "placement": "front"
+  },
+  {
+   "id": 15,
+   "headline": "Senate wraps up votes for the year, leaving defense bill behind",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Politico accurately reports the Senate wrapped up its final votes of the year without advancing the annual defense policy bill.",
+   "placement": "front"
+  },
+  {
+   "id": 16,
+   "headline": "Senate sends college sports overhaul bill to Trump's desk",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/20/senate-college-sports-bill-vote-01222032",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Politico accurately reports the Senate passed the college sports overhaul and sent it to President Trump's desk.",
+   "placement": "front"
+  },
+  {
+   "id": 17,
+   "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: ABC News accurately reports the Senate approved the college sports overhaul 71-27, sending the bill to President Trump.",
+   "placement": "front"
+  },
+  {
+   "id": 18,
+   "headline": "Congress approves sweeping overhaul of college sports",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News accurately reports Congress gave final approval to national rules governing college athlete compensation and transfers.",
+   "placement": "front"
+  },
+  {
+   "id": 19,
+   "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR accurately reports Congress approved a sweeping overhaul of college sports and sent it to President Trump.",
+   "placement": "front"
+  },
+  {
+   "id": 20,
+   "headline": "US Senate sends college sports overhaul to Trump",
+   "outlet": "New York Post",
+   "url": "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The New York Post accurately reports the U.S. Senate passed the college sports overhaul and sent it to President Trump.",
+   "placement": "front"
+  },
+  {
+   "id": 21,
+   "headline": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera accurately reports Hezbollah supporters rallied near government headquarters in Beirut amid an intensifying political standoff.",
+   "placement": "front"
+  },
+  {
+   "id": 22,
+   "headline": "Hezbollah supporters set for show of force in major Beirut rally",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 accurately reports Hezbollah supporters mobilized in Beirut for a major rally amid tensions with Prime Minister Nawaf Salam's government.",
+   "placement": "front"
+  },
+  {
+   "id": 23,
+   "headline": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 accurately reports Hezbollah held a large demonstration in central Beirut as its standoff with the Lebanese government deepens.",
+   "placement": "front"
+  },
+  {
+   "id": 24,
+   "headline": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC accurately quotes Israeli Prime Minister Gadi Eisenkot telling his cabinet the government 'will not surrender to violence' after Tel Aviv protests turned violent.",
+   "placement": "front"
+  },
+  {
+   "id": 25,
+   "headline": "Dozens of protesters arrested and police injured in Israel clashes",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Sky News accurately reports dozens of protesters were arrested and police officers were injured during clashes at anti-government rallies in Israel.",
+   "placement": "front"
+  },
+  {
+   "id": 26,
+   "headline": "Dozens of police officers injured, 45 arrested in Tel Aviv protests",
+   "outlet": "UPI",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/19/protests-police-arrested-gadi-eisenkot-netanyahu/5071797733320/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: UPI accurately reports dozens of police officers were injured and 45 people arrested during violent Tel Aviv demonstrations.",
+   "placement": "front"
+  },
+  {
+   "id": 27,
+   "headline": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "outlet": "DW",
+   "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-top-1022-rdf",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: DW accurately reports anti-government protests in Israel turned violent as former Prime Minister Benjamin Netanyahu urged demonstrators to oust Eisenkot.",
+   "placement": "front"
+  },
+  {
+   "id": 28,
+   "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CNBC accurately reports Netanyahu called to topple Eisenkot's coalition as Tel Aviv demonstrations again turned violent.",
+   "placement": "front"
+  },
+  {
+   "id": 29,
+   "headline": "Tens of Thousands Flood Tel Aviv in Largest Protest Against Eisenkot Govt. — Netanyahu Vows to Fight ‘Everywhere’",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/19/tens-of-thousands-flood-tel-aviv-in-largest-protest-against-eisenkot-govt-netanyahu-vows-to-fight-everywhere/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart accurately reports tens of thousands rallied in Tel Aviv against Eisenkot's government as Netanyahu vowed to fight 'everywhere.'",
+   "placement": "front"
+  },
+  {
+   "id": 30,
+   "headline": "Israeli PM Gadi Eisenkot insists he 'will not surrender to violence' after protesters clash with riot police following Benjamin Netanyahu's call 'fight' to bring down new government",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16383369/Israeli-PM-Gadi-Eisenkot-insists-not-surrender-violence-protesters-clash-riot-police-following-Benjamin-Netanyahus-call-fight-bring-new-government.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail accurately quotes Eisenkot insisting he 'will not surrender to violence' after clashes between protesters and riot police in Tel Aviv.",
+   "placement": "front"
+  },
+  {
+   "id": 31,
+   "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Verge accurately reports OpenAI scientist Dan Roberts claimed the company solved the Birch and Swinnerton-Dyer conjecture, noting the result awaits independent verification.",
+   "placement": "front"
+  },
+  {
+   "id": 32,
+   "headline": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News cites two U.S. officials reporting ICE has begun preparations for nationwide arrests of Somali refugees following Secretary of State Marco Rubio's directive.",
+   "placement": "front"
+  },
+  {
+   "id": 33,
+   "headline": "Exclusive–Tommy Pigott Lays Out the Steps Behind Rubio’s Order on Ending Refugee Protections for Somalians",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/19/exclusive-tommy-pigott-lays-out-the-steps-behind-rubios-order-on-ending-refugee-protections-for-somalians/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart accurately summarizes State Department official Tommy Pigott's account of the steps behind Rubio's order ending refugee protections for Somalis.",
+   "placement": "front"
+  },
+  {
+   "id": 34,
+   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera accurately reports the Saudi-led coalition said a Houthi drone struck the Khazeen liquefied petroleum gas facility in Jeddah.",
+   "placement": "front"
+  },
+  {
+   "id": 35,
+   "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC accurately reports Australia's Department of Home Affairs took some non-core online services offline amid a wave of cyberattacks.",
+   "placement": "brief"
+  },
+  {
+   "id": 36,
+   "headline": "Cyberattack hits Australia’s Home Affairs Department",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera accurately reports Australia's Home Affairs Department is responding to a cyberattack affecting non-core online services.",
+   "placement": "brief"
+  },
+  {
+   "id": 37,
+   "headline": "Australia's department for national security hit by cyber attack",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Sky News accurately reports Australia's national security department was hit by a cyberattack affecting online portals.",
+   "placement": "brief"
+  },
+  {
+   "id": 38,
+   "headline": "Australia's Home Affairs Department hit in latest cyberattack",
+   "outlet": "DW",
+   "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-top-1022-rdf",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: DW accurately reports Australia's Home Affairs Department was hit in the latest wave of cyberattacks targeting Australian institutions.",
+   "placement": "brief"
+  },
+  {
+   "id": 39,
+   "headline": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News accurately reports the top two U.S. posts at the United Nations are about to be vacant following Tammy Bruce's firing and Mike Waltz's reassignment.",
+   "placement": "brief"
+  },
+  {
+   "id": 40,
+   "headline": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CBS News accurately reports the Pentagon said four people were killed Saturday in a U.S. strike on an alleged drug boat in the Caribbean.",
+   "placement": "brief"
+  },
+  {
+   "id": 41,
+   "headline": "Bangladesh deploys thousands of security personnel after protest deaths",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 accurately reports Bangladesh deployed thousands of security personnel Sunday after protest clashes killed eight.",
+   "placement": "brief"
+  },
+  {
+   "id": 42,
+   "headline": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR accurately quotes Transportation Department officials warning travelers to 'pack your patience' as storms threaten U.S. holiday travel.",
+   "placement": "brief"
+  },
+  {
+   "id": 43,
+   "headline": "Huge storm threatening Christmas travel on US East Coast: What to know",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera accurately reports a major storm system is threatening Christmas travel across the U.S. East Coast.",
+   "placement": "brief"
+  },
+  {
+   "id": 44,
+   "headline": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times details how canceled grants and rule changes at the National Cancer Institute have disrupted U.S. cancer research.",
+   "placement": "more:0"
+  },
+  {
+   "id": 45,
+   "headline": "Trump’s son and daughter-in-law pitched this gold dealer. The SEC says it misled retirees.",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/20/trump-promoted-gold-dealer-goldco-reaches-61-million-sec-deal/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Washington Post accurately reports Goldco reached a $6.1 million SEC settlement over allegations it misled retirees, noting endorsements by Donald Trump Jr. and Lara Trump.",
+   "placement": "more:1"
+  },
+  {
+   "id": 46,
+   "headline": "Denials climb for ‘Einstein visa’ that Melania Trump used",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/12/19/denials-climb-einstein-visa-that-melania-trump-used/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Washington Post accurately reports EB-1A 'Einstein visa' approval rates fell to 28% from 75% at the end of the Biden administration.",
+   "placement": "more:2"
+  },
+  {
+   "id": 47,
+   "headline": "Democrats target SpaceX in final days of Congress",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/20/democrats-target-spacex-starlink-starshield",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Axios accurately reports Democratic lawmakers are probing SpaceX over Starlink throttling reports in Ukraine and federal broadband rules.",
+   "placement": "more:3"
+  },
+  {
+   "id": 48,
+   "headline": "Border Patrol agent’s murder case tests where deadly force crosses the line into criminal conduct",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/border-patrol-agent-murder-case-tests-deadly-force-crosses-line-criminal-conduct",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Fox News accurately examines legal questions over Supremacy Clause immunity in the Minnesota second-degree murder case against Border Patrol agent Jesus Ochoa.",
+   "placement": "more:4"
+  },
+  {
+   "id": 49,
+   "headline": "FEMA unlocks $1 billion for 2028 Olympics security — far below L.A.'s estimated bill",
+   "outlet": "Los Angeles Times",
+   "url": "https://www.latimes.com/california/story/2026-12-19/fema-unlocks-1b-for-2028-olympics-safety-still-shy-of-la-ask",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Los Angeles Times accurately reports FEMA opened $1 billion in 2028 Olympics security grants, well below Los Angeles's estimated security costs.",
+   "placement": "more:5"
+  },
+  {
+   "id": 50,
+   "headline": "U.S. designates neo-Nazi group a foreign terrorist organization",
+   "outlet": "UPI",
+   "url": "https://www.upi.com/Top_News/US/2026/12/19/state-department-maniac-murder-cult-neo-nazi-terrorist-organization/6621797717696/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: UPI accurately reports the State Department designated the international neo-Nazi group Maniac Murder Cult a foreign terrorist organization.",
+   "placement": "more:6"
+  },
+  {
+   "id": 51,
+   "headline": "Serbia seeks international help to investigate factory explosion",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC accurately reports Serbia is seeking international assistance to investigate an explosives factory blast that killed 16 people.",
+   "placement": "more:7"
+  },
+  {
+   "id": 52,
+   "headline": "Serbia seeks international help in explosives blast probe",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CBS News accurately reports Serbian authorities requested international help investigating the deadly explosives factory blast.",
+   "placement": "more:7"
+  },
+  {
+   "id": 53,
+   "headline": "Jordan executes three men over deadly church shooting",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC accurately reports Jordan executed three men convicted in a deadly church shooting alongside six other inmates.",
+   "placement": "more:8"
+  },
+  {
+   "id": 54,
+   "headline": "Jordan executes 3 convicted in church attack, and other Mideast news",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/jordan-executes-3-convicted-church-attack-mideast-news-139070690",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: ABC News accurately reports Jordan executed three men convicted in a church attack as part of a regional Mideast roundup.",
+   "placement": "more:8"
+  },
+  {
+   "id": 55,
+   "headline": "Pakistan and India summon diplomats over border incident",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera accurately reports Pakistan and India summoned each other's diplomats over a deadly border incident.",
+   "placement": "more:9"
+  },
+  {
+   "id": 56,
+   "headline": "Pakistan and India in diplomatic spat over border killing",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: ABC News accurately reports Pakistan and India entered a diplomatic spat following a border killing.",
+   "placement": "more:9"
+  },
+  {
+   "id": 57,
+   "headline": "French foreign minister Barrot visits Israel in bid to reset strained ties",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 accurately reports French Foreign Minister Jean-Noël Barrot is visiting Jerusalem to reset ties with Israel's new government.",
+   "placement": "more:10"
+  },
+  {
+   "id": 58,
+   "headline": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 accurately reports Thai police are investigating possible human trafficking after 122 migrants were found on an uninhabited island.",
+   "placement": "more:11"
+  },
+  {
+   "id": 59,
+   "headline": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: ABC News accurately reports a Brazilian Supreme Court justice reduced sentences for dozens convicted in the 2023 pro-Bolsonaro riots.",
+   "placement": "more:12"
+  },
+  {
+   "id": 60,
+   "headline": "New Berkshire buys push its Delta stake above 10%",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC accurately reports Berkshire Hathaway disclosed purchases of more than 5 million Delta Air Lines shares, lifting its stake above 10%.",
+   "placement": "more:13"
+  },
+  {
+   "id": 61,
+   "headline": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CNBC accurately reports Gulf states are investing in oil pipeline expansions to reduce reliance on the Strait of Hormuz in 2027.",
+   "placement": "more:14"
+  },
+  {
+   "id": 62,
+   "headline": "The 7-year loan and other ways people are managing new-car sticker shock",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/transportation/2026/12/20/84-month-loan-other-ways-people-are-managing-new-car-sticker-shock/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Washington Post accurately reports buyers are increasingly turning to 84-month auto loans to cope with record new-car prices.",
+   "placement": "more:15"
+  },
+  {
+   "id": 63,
+   "headline": "China Approves Arrests in Sick-Pig Meat Probe, Report Says",
+   "outlet": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Bloomberg accurately reports Chinese prosecutors approved the arrest of 15 people in a Harbin sick-pig meat investigation.",
+   "placement": "more:16"
+  },
+  {
+   "id": 64,
+   "headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Ars Technica accurately examines how El Niño and underlying warming drove November 2026 global temperatures above 2°C over preindustrial levels.",
+   "placement": "more:17"
+  },
+  {
+   "id": 65,
+   "headline": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+   "outlet": "Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Space.com accurately reports SpaceX fueled a Starship Super Heavy booster at Kennedy Space Center ahead of its first Florida launch.",
+   "placement": "more:18"
+  },
+  {
+   "id": 66,
+   "headline": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+   "outlet": "Space.com",
+   "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Space.com accurately previews the Ursid meteor shower peaking overnight Dec. 21-22.",
+   "placement": "more:19"
+  },
+  {
+   "id": 67,
+   "headline": "The US Has a Poop Problem, and Congress Just Made It Worse",
+   "outlet": "Wired",
+   "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Wired's 'Poop Problem' framing exaggerates a permitting provision in the Bipartisan American Affordability and Jobs Act that weakens oversight of livestock manure at large farms.",
+   "placement": "stretched"
+  },
+  {
+   "id": 68,
+   "headline": "'Literal robbery': Fury as Trump sneaks $7B package past Congress on its way out the door",
+   "outlet": "Raw Story",
+   "url": "https://www.rawstory.com/trump-israel-2678790718/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Raw Story calls a formal State Department congressional notification of a $7 billion arms sale package 'literal robbery' and claims Trump 'sneaks' it past Congress.",
+   "placement": "stretched"
+  },
+  {
+   "id": 69,
+   "headline": "Ukraine strikes Putin's prized £3billion Crimea bridge in another attack as more than 200 drones and missiles batter pivotal crossing",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16383407/Ukraine-strikes-Putins-prized-3billion-Crimea-bridge-attack-200-drones-missiles-batter-pivotal-crossing.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: Daily Mail implies more than 200 drones and missiles battered the Kerch Bridge itself, whereas that total reflects Ukraine's broader overnight barrage across Crimea and Russian-held territory.",
+   "placement": "stretched"
+  },
+  {
+   "id": 70,
+   "headline": "Chaos in Arizona at Turning Point Event as JD Vance Mixes It Up with Heckler: ‘Get Your Ass on up Here’",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/19/chaos-in-arizona-at-turning-point-event-as-jd-vance-mixes-it-up-with-heckler-get-your-ass-on-up-here/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Breitbart labels JD Vance's Turning Point USA speech 'Chaos in Arizona' even though Vance exchanged barbs with hecklers and finished his remarks without the event descending into chaos.",
+   "placement": "stretched"
+  },
+  {
+   "id": 71,
+   "headline": "Intended as rallying cry, Vance's Turning Point USA speech derailed by boos",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: ABC News says Vance's Turning Point USA speech was 'derailed by boos,' though Vance engaged the hecklers and delivered his full address.",
+   "placement": "stretched"
+  },
+  {
+   "id": 72,
+   "headline": "The Dangers of Britain’s Coming Social Media Ban",
+   "outlet": "National Review",
+   "url": "https://www.nationalreview.com/article/the-dangers-of-britain-s-coming-social-media-ban",
+   "category": "World",
+   "rating": "Stretched",
+   "reason": "Stretched: National Review warns of 'Britain's Coming Social Media Ban' when the UK policy debate concerns age-based restrictions for minors rather than a general ban.",
+   "placement": "stretched"
+  },
+  {
+   "id": 73,
+   "headline": "Major online travel agency warns holiday travelers of third-party breach exposing passport, ID data",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/travel/major-online-travel-agency-warns-holiday-travelers-third-party-breach-exposing-passport-id-data",
+   "category": "Business & Tech",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Fox News withholds the company's name ('Major online travel agency') to force a click; the breach involves an outside vendor for Booking.com.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 74,
+   "headline": "Major energy company data breach exposes personal information",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/tech/major-energy-company-data-breach-exposes-personal-information",
+   "category": "Business & Tech",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Fox News withholds the company's name ('Major energy company') to force a click; the company is NRG Energy, parent of Reliant and Direct Energy.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 75,
+   "headline": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
+   "outlet": "New York Post",
+   "url": "https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: New York Post teases a 'remarkable 28-pound discovery' without saying it was 28 pounds of marijuana found in luggage at Portland International Airport.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 76,
+   "headline": "'Wow': Shock as Trump pick goes down in flames on Senate floor in overnight GOP mutiny",
+   "outlet": "Raw Story",
+   "url": "https://www.rawstory.com/nate-morris/",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Raw Story withholds the nominee's name behind ''Wow': Shock as Trump pick goes down in flames'; the rejected nominee was Colombia ambassador pick Nate Morris.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 77,
+   "headline": "America's closest allies now hiding secrets from Trump for one chilling reason: WSJ",
+   "outlet": "Raw Story",
+   "url": "https://www.rawstory.com/trump-putin-2678790744/",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Raw Story repackages a Wall Street Journal report behind a classic 'for one chilling reason' curiosity-gap tease.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 78,
+   "headline": "'Unfortunately, we have a massive nightmare...' Moment Royal Mail's ENTIRE sorting system crashes sparking piles of parcels, chaos and delays to millions of Christmas gifts",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16377809/Unfortunately-massive-nightmare-Moment-Royal-Mails-ENTIRE-sorting-crashes-sparking-piles-parcels-chaos-delays-millions-Christmas-gifts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "category": "World",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Daily Mail uses ALL-CAPS sensationalism ('ENTIRE sorting system crashes') for an undercover depot report on recurring glitches in Royal Mail's Zebra TC57 system.",
+   "placement": "clickbait"
+  },
+  {
+   "id": 79,
+   "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times details President Trump's unorthodox deal with a Venezuelan billionaire expanding U.S. leverage over Venezuelan oil.",
+   "placement": ""
+  },
+  {
+   "id": 80,
+   "headline": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times profiles a Nevada grocer struggling to cover customers and staff after federal food stamp cuts.",
+   "placement": ""
+  },
+  {
+   "id": 81,
+   "headline": "JD Vance Is Jeered During Speech at Conservative Conference",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times accurately reports Vice President JD Vance was jeered by hecklers during his speech at a conservative conference.",
+   "placement": ""
+  },
+  {
+   "id": 82,
+   "headline": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times analyzes how Black voter turnout contributed to Democratic wins in Southern midterm races.",
+   "placement": ""
+  },
+  {
+   "id": 83,
+   "headline": "How Can A.I. Be Moving So Fast and Changing So Little?",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The New York Times opinion piece examines why rapid AI advances have produced uneven real-world economic changes.",
+   "placement": ""
+  },
+  {
+   "id": 84,
+   "headline": "Trump wants a Venezuela gold rush, but armed groups control the mining regions",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/20/trump-wants-venezuela-gold-rush-armed-groups-control-mining-regions/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Washington Post reports satellite imagery and maps show armed groups control much of Venezuela's gold-mining regions.",
+   "placement": ""
+  },
+  {
+   "id": 85,
+   "headline": "The right’s fight over its most extreme elements takes on fresh urgency",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/20/rights-fight-over-its-most-extreme-elements-takes-fresh-urgency/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Washington Post examines intensifying conservative debates over extremist factions after Turning Point USA's conference.",
+   "placement": ""
+  },
+  {
+   "id": 86,
+   "headline": "JD Vance wants to define the GOP’s future. He still needs to convince young conservatives.",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/20/will-jd-vance-steer-gops-future-young-conservatives-arent-so-sure/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Washington Post accurately reports Vice President JD Vance faces skepticism from some young conservatives as he seeks to shape the GOP's future.",
+   "placement": ""
+  },
+  {
+   "id": 87,
+   "headline": "How threats to voting rights revived the NAACP, whose work fueled midterm wins",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/20/how-threats-voting-rights-revived-naacp-whose-work-fueled-midterm-wins/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Washington Post reports on how voting-rights disputes energized NAACP organizing ahead of the midterm elections.",
+   "placement": ""
+  },
+  {
+   "id": 88,
+   "headline": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Wall Street Journal reports European allies are alarmed by U.S. envoys floating a broad European security overhaul to Moscow.",
+   "placement": ""
+  },
+  {
+   "id": 89,
+   "headline": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=rss_worldnews",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Wall Street Journal reports on efforts marketing homes in contested West Bank territory to American buyers.",
+   "placement": ""
+  },
+  {
+   "id": 90,
+   "headline": "Nevada Has an Abundance of Empty Land—but Nowhere to Build",
+   "outlet": "The Wall Street Journal",
+   "url": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=rss_usnews",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Wall Street Journal examines how federal land ownership limits housing development across Nevada.",
+   "placement": ""
+  },
+  {
+   "id": 91,
+   "headline": "Vance calls out hecklers as he's booed at conservative conference",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: BBC accurately reports Vice President JD Vance confronted hecklers after being booed at Turning Point USA's AmericaFest.",
+   "placement": ""
+  },
+  {
+   "id": 92,
+   "headline": "Iran bans sale of GTA 6 over violence and nudity",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC accurately reports Iran's gaming regulator banned sales of Grand Theft Auto 6 over violence and nudity.",
+   "placement": ""
+  },
+  {
+   "id": 93,
+   "headline": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: BBC reports on a growing hiking trend in Kenya alongside rising concerns over mountain safety.",
+   "placement": ""
+  },
+  {
+   "id": 94,
+   "headline": "4 million Americans have no vote in Congress. Who represents them?",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR examines congressional representation for roughly 4 million Americans living in U.S. territories and Washington, D.C.",
+   "placement": ""
+  },
+  {
+   "id": 95,
+   "headline": "What to know about Trump Accounts — and its $1,000 gift",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NPR explains the eligibility rules and $1,000 federal seed contribution for the new Trump Accounts savings program.",
+   "placement": ""
+  },
+  {
+   "id": 96,
+   "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: NPR accurately reports thousands gathered in Tel Aviv for the largest protest yet against Prime Minister Gadi Eisenkot's government.",
+   "placement": ""
+  },
+  {
+   "id": 97,
+   "headline": "Timothée Chalamet calls for AI guardrails on SNL appearance",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: CBS News accurately reports actor Timothée Chalamet called for AI guardrails during his Saturday Night Live appearance.",
+   "placement": ""
+  },
+  {
+   "id": 98,
+   "headline": "Romania accuses Russia of attacking its ships, shoots down drone",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CBS News accurately reports Romania accused Russia of drone attacks on three cargo ships and shot down a drone.",
+   "placement": ""
+  },
+  {
+   "id": 99,
+   "headline": "Thousands of anti-government protesters rally in Tel Aviv",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CBS News accurately reports thousands of anti-government protesters rallied in Tel Aviv.",
+   "placement": ""
+  },
+  {
+   "id": 100,
+   "headline": "Murder suspect detained after escape from hospital in scrubs, law enforcement says",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/manhunt-underway-murder-suspect-escaped-hospital-scrubs-police/story?id=139045008",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: ABC News accurately reports police detained a murder suspect who escaped from Grady Memorial Hospital in Atlanta wearing scrubs.",
+   "placement": ""
+  },
+  {
+   "id": 101,
+   "headline": "What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/dune-part-cancellations-chinas-political-red-lines-139070950",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: ABC News explains China's cancellation of 'Dune: Part Three' screenings following a production designer's Dalai Lama remarks.",
+   "placement": ""
+  },
+  {
+   "id": 102,
+   "headline": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/zapatistas-join-mexicos-searching-mothers-historic-march-disappeared-139068126",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: ABC News accurately reports Zapatista members joined mothers of the disappeared in a Mexico City march.",
+   "placement": ""
+  },
+  {
+   "id": 103,
+   "headline": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: NBC News accurately reports Timothée Chalamet called for AI guardrails while hosting Saturday Night Live.",
+   "placement": ""
+  },
+  {
+   "id": 104,
+   "headline": "4 charged in deadly campsite shooting of Florida State student",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: NBC News accurately reports four people were charged in the fatal campsite shooting of a Florida State University student.",
+   "placement": ""
+  },
+  {
+   "id": 105,
+   "headline": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: NBC News accurately reports the Vatican's top representative in the Holy Land visited flooded displacement camps in Gaza ahead of Christmas.",
+   "placement": ""
+  },
+  {
+   "id": 106,
+   "headline": "Huckabee predicts ‘fruitful’ Trump-Eisenkot ties, touts US-Israel alliance, highlights Holy Land Christians",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Fox News accurately summarizes Mike Huckabee's remarks predicting strong U.S.-Israel ties under Trump and Eisenkot.",
+   "placement": ""
+  },
+  {
+   "id": 107,
+   "headline": "Spencer Pratt wages war on 'commies' in barnburner speech at Turning Point USA's AmericaFest",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/media/spencer-pratt-wages-war-commies-barnburner-speech-turning-point-usa-americafest",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Fox News's 'wages war on commies in barnburner speech' uses hyperbolic combat framing for a reality TV star's remarks at AmericaFest.",
+   "placement": ""
+  },
+  {
+   "id": 108,
+   "headline": "How fire saved eight 5,000-year-old bread loaves from rotting away",
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/food-drink/how-fire-saved-eight-5000-year-old-bread-loaves-rotting-away",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Fox News reports archaeologists found eight 5,000-year-old loaves of bread preserved by ancient charring.",
+   "placement": ""
+  },
+  {
+   "id": 109,
+   "headline": "How severe is Iran’s energy crisis as winter sets in?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera examines Iran's worsening winter electricity and gas shortages.",
+   "placement": ""
+  },
+  {
+   "id": 110,
+   "headline": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera analyzes Lebanon's political struggle over Hezbollah's future role.",
+   "placement": ""
+  },
+  {
+   "id": 111,
+   "headline": "War and poverty put pregnant women’s lives at risk in Yemen",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Al Jazeera reports conflict and poverty are severely increasing maternal health risks in Yemen.",
+   "placement": ""
+  },
+  {
+   "id": 112,
+   "headline": "73,000 people rallied across France amid heavy police presence",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 accurately cites France's Interior Ministry reporting 73,000 people rallied nationwide amid heavy police deployments.",
+   "placement": ""
+  },
+  {
+   "id": 113,
+   "headline": "Paris seeks to revive bilateral relations with Tel Aviv",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 accurately reports Paris is seeking to revive bilateral relations with Israel under the new government.",
+   "placement": ""
+  },
+  {
+   "id": 114,
+   "headline": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: France 24 reports Russian drone strikes have turned the Ukrainian city of Kramatorsk into a perilous front-line zone.",
+   "placement": ""
+  },
+  {
+   "id": 115,
+   "headline": "JD Vance booed by young conservatives at Turning Point event",
+   "outlet": "DW",
+   "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-top-1022-rdf",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: DW accurately reports Vice President JD Vance was booed by attendees at Turning Point USA's conference.",
+   "placement": ""
+  },
+  {
+   "id": 116,
+   "headline": "Germany news: Magdeburg marks 2 years since Christmas market attack",
+   "outlet": "DW",
+   "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-top-1022-rdf",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: DW accurately reports Germany marked the second anniversary of the Magdeburg Christmas market attack.",
+   "placement": ""
+  },
+  {
+   "id": 117,
+   "headline": "India news: Army divers join rescue efforts at coal mine",
+   "outlet": "DW",
+   "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-top-1022-rdf",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: DW accurately reports Indian army divers joined rescue efforts at a collapsed coal mine in West Bengal.",
+   "placement": ""
+  },
+  {
+   "id": 118,
+   "headline": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+   "outlet": "DW",
+   "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-top-1022-rdf",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: DW accurately reports Melania Trump accused Rep. Thomas Massie of 'lies' over Epstein-file claims.",
+   "placement": ""
+  },
+  {
+   "id": 119,
+   "headline": "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild",
+   "outlet": "Los Angeles Times",
+   "url": "https://www.latimes.com/world-nation/story/2026-12-20/caught-between-ceasefire-israeli-fire-lebanese-village-waits-to-rebuild",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Los Angeles Times reports on a southern Lebanese village struggling to rebuild amid ceasefire violations and Israeli strikes.",
+   "placement": ""
+  },
+  {
+   "id": 120,
+   "headline": "A new primary map opens a path for Kamala Harris in 2028",
+   "outlet": "Los Angeles Times",
+   "url": "https://www.latimes.com/politics/story/2026-12-20/new-primary-map-opens-path-for-kamala-harris-in-2028",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: The Los Angeles Times analyzes how a revamped Democratic primary calendar could aid Kamala Harris in 2028.",
+   "placement": ""
+  },
+  {
+   "id": 121,
+   "headline": "Climate change and a super El Niño are bringing deadly drought to Central America",
+   "outlet": "Los Angeles Times",
+   "url": "https://www.latimes.com/world-nation/story/2026-12-20/climate-change-super-el-nino-are-bringing-deadly-drought-to-central-america",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Los Angeles Times reports climate change and a super El Niño are intensifying severe drought in Central America.",
+   "placement": ""
+  },
+  {
+   "id": 122,
+   "headline": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+   "outlet": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Bloomberg reports Hong Kong's IPO momentum has slowed even as roughly 600 listing applications remain in the pipeline.",
+   "placement": ""
+  },
+  {
+   "id": 123,
+   "headline": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+   "outlet": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Bloomberg reports Japanese regulators and exchanges are taking steps to revive the country's small options market.",
+   "placement": ""
+  },
+  {
+   "id": 124,
+   "headline": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+   "outlet": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Bloomberg reports hedge funds are gaining leverage in credit markets amid heavy AI infrastructure borrowing.",
+   "placement": ""
+  },
+  {
+   "id": 125,
+   "headline": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+   "outlet": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Bloomberg accurately reports Chilean regulators ordered Anglo American to halt a mine for 10 days after a new spill.",
+   "placement": ""
+  },
+  {
+   "id": 126,
+   "headline": "Gensler Sees Office Demand Returning in 2027",
+   "outlet": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Bloomberg reports architecture firm Gensler projects a rebound in commercial office demand in 2027.",
+   "placement": ""
+  },
+  {
+   "id": 127,
+   "headline": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: CNBC accurately reports Vance confronted hecklers and criticized illegal immigration and corporate America at Turning Point USA.",
+   "placement": ""
+  },
+  {
+   "id": 128,
+   "headline": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: CNBC accurately reports French police arrested hundreds as anti-government protests erupted nationwide.",
+   "placement": ""
+  },
+  {
+   "id": 129,
+   "headline": "JD Vance booed and heckled at Turning Point conference",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Politico accurately reports Vice President JD Vance was booed and heckled during his Turning Point conference speech.",
+   "placement": ""
+  },
+  {
+   "id": 130,
+   "headline": "The not-so-merry math behind Christmas tree farming",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/20/christmas-tree-farms-rising-costs",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Axios examines rising labor, land, and weather costs squeezing U.S. Christmas tree farmers.",
+   "placement": ""
+  },
+  {
+   "id": 131,
+   "headline": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: TechCrunch reports New York Gov. Kathy Hochul's veto of a statewide bill leaves New York City's separate surveillance-pricing ban intact.",
+   "placement": ""
+  },
+  {
+   "id": 132,
+   "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: TechCrunch accurately quotes an FAA whistleblower warning that the rollout of an AI air-traffic tool has left controllers confused and frustrated.",
+   "placement": ""
+  },
+  {
+   "id": 133,
+   "headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: TechCrunch examines debate over whether Anthropic's restrictions on certain AI research reflect safety concerns or competitive strategy.",
+   "placement": ""
+  },
+  {
+   "id": 134,
+   "headline": "The year AI got better, and the backlash got worse",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Verge reviews how rapid AI model gains in 2026 coincided with growing public and political backlash.",
+   "placement": ""
+  },
+  {
+   "id": 135,
+   "headline": "Of course AI can’t make GTA VI",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Verge explains technical limitations preventing current AI tools from generating complex games like GTA VI.",
+   "placement": ""
+  },
+  {
+   "id": 136,
+   "headline": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: The Verge reports evidence suggesting LG tweaked TV firmware behavior during benchmark testing earlier this year.",
+   "placement": ""
+  },
+  {
+   "id": 137,
+   "headline": "Trump aims to cement lax methane rules for oil and gas",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Ars Technica reports the Trump administration is moving to lock in looser federal methane rules for oil and gas operations.",
+   "placement": ""
+  },
+  {
+   "id": 138,
+   "headline": "A common reaction may be damaging sperm in ways fertility tests may miss",
+   "outlet": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: Scientific American reports on research suggesting sugar-related chemical reactions may impair sperm in ways standard fertility tests miss.",
+   "placement": ""
+  },
+  {
+   "id": 139,
+   "headline": "Opinion: What do students gain from the first two years of medical school?",
+   "outlet": "STAT",
+   "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+   "category": "Science & Health",
+   "rating": "Matches",
+   "reason": "Matches: STAT opinion piece discusses how the first two years of medical school shape clinical training.",
+   "placement": ""
+  },
+  {
+   "id": 140,
+   "headline": "The AI panic over passwords",
+   "outlet": "Vox",
+   "url": "https://www.vox.com/explain-it-to-me/514772/ai-passwords-encryption-post-quantum",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: Vox examines whether AI advances actually threaten modern password encryption and explains post-quantum security efforts.",
+   "placement": ""
+  },
+  {
+   "id": 141,
+   "headline": "The Unlikely Deal Behind Israel’s New Government",
+   "outlet": "The Atlantic",
+   "url": "https://www.theatlantic.com/international/2026/12/israel-elections-lieberman-netanyahu/689861/?utm_source=feed",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: The Atlantic analyzes the coalition deal that brought Israel's new government to power.",
+   "placement": ""
+  },
+  {
+   "id": 142,
+   "headline": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "outlet": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "category": "Business & Tech",
+   "rating": "Matches",
+   "reason": "Matches: MarketWatch answers a reader's tax question about structuring a $300,000 legal settlement.",
+   "placement": ""
+  },
+  {
+   "id": 143,
+   "headline": "These Rooster Statues Help Comfort This Family's Autistic Daughter. The City Wants Them Gone.",
+   "outlet": "Reason",
+   "url": "https://reason.com/2026/12/20/these-rooster-statues-help-comfort-this-familys-autistic-daughter-the-city-wants-them-gone/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Reason reports on a municipal zoning dispute over a family's decorative rooster statues.",
+   "placement": ""
+  },
+  {
+   "id": 144,
+   "headline": "Democratic State Victories Will Kickstart the Curriculum Wars",
+   "outlet": "National Review",
+   "url": "https://www.nationalreview.com/article/democratic-state-victories-will-kickstart-the-curriculum-wars",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: National Review argues Democratic state-level election gains will renew state debates over public school curricula.",
+   "placement": ""
+  },
+  {
+   "id": 145,
+   "headline": "Melania Trump to Massie: 'Quote a Single Passage' or Apologize for 'Lies'",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/19/melania-trump-to-massie-quote-a-single-passage-or-apologize-for-lies/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart accurately quotes Melania Trump demanding Rep. Thomas Massie quote a passage or apologize for Epstein-file claims.",
+   "placement": ""
+  },
+  {
+   "id": 146,
+   "headline": "Exclusive — Sen. Jim Banks Urges Republicans to Fight Incoming Democrat Majority: ‘We Got to Do to Them What They Did to Us’",
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2026/12/19/exclusive-sen-jim-banks-urges-republicans-to-fight-incoming-democrat-majority-we-got-to-do-to-them-what-they-did-to-us/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: Breitbart accurately quotes Sen. Jim Banks urging Republicans to aggressively oppose the incoming Democratic majority.",
+   "placement": ""
+  },
+  {
+   "id": 147,
+   "headline": "Ex-captain charged with fraud over fake backpacks for school shootings",
+   "outlet": "UPI",
+   "url": "https://www.upi.com/Top_News/US/2026/12/19/school-shootings-fake-backpacks-captain-new-jersey/1581797730661/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: UPI accurately reports a former captain was charged with fraud over fake ballistic backpacks marketed for school shootings.",
+   "placement": ""
+  },
+  {
+   "id": 148,
+   "headline": "Melania Trump demands apology from Massie over Epstein allegations",
+   "outlet": "UPI",
+   "url": "https://www.upi.com/Top_News/US/2026/12/19/melania-trump-apology-thomas-massie-jeffrey-epstein/8891797728555/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: UPI accurately reports Melania Trump demanded an apology from Rep. Thomas Massie over Epstein allegations.",
+   "placement": ""
+  },
+  {
+   "id": 149,
+   "headline": "Trump: I'll meet with Kim Jong Un in 2027; may pull troops from S. Korea",
+   "outlet": "UPI",
+   "url": "https://www.upi.com/Top_News/US/2026/12/19/trump-north-korea-kim-jong-un/7751797697644/",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: UPI accurately quotes President Trump saying he expects to meet Kim Jong Un in 2027 and may reduce U.S. troops in South Korea.",
+   "placement": ""
+  },
+  {
+   "id": 150,
+   "headline": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
+   "outlet": "New York Post",
+   "url": "https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: New York Post's 'pastor's dream helped solve mountain mystery' sensationalizes a cold-case recovery where physical search efforts located remains.",
+   "placement": ""
+  },
+  {
+   "id": 151,
+   "headline": "PETA wants NORAD to give Rudolph the boot, replace Santa’s reindeer with electric sleigh",
+   "outlet": "New York Post",
+   "url": "https://nypost.com/2026/12/20/us-news/peta-wants-norad-to-give-rudolph-the-boot-replace-santas-reindeer-with-electric-sleigh/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: New York Post accurately reports PETA issued a publicity stunt asking NORAD to replace Rudolph with an electric sleigh.",
+   "placement": ""
+  },
+  {
+   "id": 152,
+   "headline": "Utah ski town slams parking offenders with steep fines: ‘Need to feel the pain’",
+   "outlet": "New York Post",
+   "url": "https://nypost.com/2026/12/20/us-news/utah-ski-town-slams-parking-offenders-with-steep-fines/",
+   "category": "U.S.",
+   "rating": "Matches",
+   "reason": "Matches: New York Post accurately reports a Utah ski town enacted steep fines to deter illegal parking.",
+   "placement": ""
+  },
+  {
+   "id": 153,
+   "headline": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail accurately reports Ukraine struck the Kerch Bridge in a fresh attack weeks after earlier damage to the crossing.",
+   "placement": ""
+  },
+  {
+   "id": 154,
+   "headline": "Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16379319/UK-oldest-Indian-restaurant-seeks-new-home-Veeraswamy-eviction.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail accurately reports London's Veeraswamy restaurant lost a court battle against eviction.",
+   "placement": ""
+  },
+  {
+   "id": 155,
+   "headline": "Burnham waves olive branch at the Palace after briefings furore as he admits it's 'entirely legitimate' for the King to question his plans to abolish the House of Lords",
+   "outlet": "Daily Mail",
+   "url": "https://www.dailymail.com/news/article-16383501/Burnham-olive-branch-Palace-briefings-plans-abolish-House-Lords.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "category": "World",
+   "rating": "Matches",
+   "reason": "Matches: Daily Mail reports Andy Burnham acknowledged it is legitimate for King Charles to question proposals to abolish the House of Lords.",
+   "placement": ""
+  },
+  {
+   "id": 156,
+   "headline": "Trump ramps up election fraud claims with early-morning announcement on 'classified' files",
+   "outlet": "Raw Story",
+   "url": "https://www.rawstory.com/trump-2678793458/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Raw Story amplifies an early-morning Truth Social post about 'classified' election files without evidence of new official declassification.",
+   "placement": ""
+  },
+  {
+   "id": 157,
+   "headline": "Trump spokesman's 'embarrassing' spin on Epstein veto leaves critics in stitches",
+   "outlet": "Raw Story",
+   "url": "https://www.rawstory.com/steven-cheung-2678790512/",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Raw Story uses 'embarrassing spin... leaves critics in stitches' social-media reaction bait instead of plainly reporting the spokesman's statement.",
+   "placement": ""
+  },
+  {
+   "id": 158,
+   "headline": "Trump's removal now 'more than possible' as 'demise' hits 'lightning speed': ex-governor",
+   "outlet": "Raw Story",
+   "url": "https://www.rawstory.com/trump-impeachment-2678790101/",
+   "category": "U.S.",
+   "rating": "Stretched",
+   "reason": "Stretched: Raw Story frames a former governor's speculation that Trump's removal is 'more than possible' and his 'demise' is at 'lightning speed' as hard political news.",
+   "placement": ""
+  },
+  {
+   "id": 159,
+   "headline": "Data guru makes bold prediction on Trump’s future as president's support in freefall",
+   "outlet": "Raw Story",
+   "url": "https://www.rawstory.com/trump-2678789845/",
+   "category": "U.S.",
+   "rating": "Clickbait",
+   "reason": "Clickbait: Raw Story withholds both the pollster's name and the actual prediction behind 'Data guru makes bold prediction on Trump's future.'",
+   "placement": ""
+  }
+ ],
+ "front": [
+  {
+   "kicker": "Congress",
+   "headline": "Senate Wraps Marathon Lame-Duck Session: Extends Spy Powers and Overhauls College Sports, but Blocks $1.15T Defense Bill",
+   "dek": "In the final hours before Republicans hand Congress to Democrats on Jan. 3, senators confirmed more than 100 Trump nominees, renewed FISA Section 702 through June 2027, and sent a landmark college sports bill to the White House — while failing to advance the annual NDAA.",
+   "body": [
+    "The U.S. Senate wrapped up a marathon overnight lame-duck session early Sunday with a burst of consequential votes — and a rare breakdown on annual defense policy. Senators voted 56-42 to block consideration of the $1.15 trillion National Defense Authorization Act, falling four votes short of the 60 needed to advance a measure Congress has passed every year for more than six decades.",
+    "Lawmakers did push through several major packages before adjourning. Early Sunday, the Senate voted 73-25 to extend Section 702 of the Foreign Intelligence Surveillance Act until June 17, 2027, paired with new disclosure requirements on Justice Department settlement funds. Senators also voted 71-27 to give final congressional approval to a sweeping overhaul of college sports establishing national rules on athlete compensation and transfers, sending the bill to President Donald Trump's desk.",
+    "In one of the outgoing Republican majority's final acts before Democrats take control of both chambers on Jan. 3, the Senate also confirmed more than 100 of Trump's executive branch nominees, including a new Consumer Financial Protection Bureau director, two SEC commissioners, five U.S. attorneys, roughly two dozen ambassadors and a new director of the National Counterterrorism Center. One nominee did fall short: seven Republicans joined Democrats to reject Colombia ambassador pick Nate Morris, 44-54."
+   ],
+   "sources": [
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Ukraine War",
+   "headline": "Ukraine Strikes Crimea's Kerch Bridge Again With Drones and Missiles as Russian Attacks Kill Four",
+   "dek": "Kyiv hit Russia's prized crossing to occupied Crimea for the second time in three days amid heavy long-range bombardments by both sides despite tentative U.S.-mediated talks.",
+   "body": [
+    "Russian attacks killed four people in southeastern Ukraine, officials said Sunday, as Ukrainian forces struck Russia's landmark Kerch Bridge linking occupied Crimea to the Russian mainland for the second time in three days.",
+    "The Associated Press reported that Kyiv launched a barrage of roughly 200 drones and missiles overnight, escalating long-range strikes even as front-line fighting remains largely deadlocked. The renewed assault follows an earlier Ukrainian attack weeks ago that damaged a road arch on the heavily fortified crossing.",
+    "Both Moscow and Kyiv have intensified aerial bombardments despite tentative diplomatic contacts under U.S.-mediated talks, which saw U.S. delegates attend the largest prisoner exchange of the war on Wednesday."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Middle East",
+   "headline": "Hezbollah Stages Biggest Anti-Government Rally in Weeks in Beirut as Lebanon Power Struggle Intensifies",
+   "dek": "Thousands of supporters streamed into central Beirut near government headquarters as tensions deepen between the militant group and Prime Minister Nawaf Salam's cabinet.",
+   "body": [
+    "Thousands of Hezbollah supporters streamed into central Beirut on Sunday for the militant group's largest anti-government demonstration in weeks, gathering within hundreds of meters of government buildings in a deliberate show of strength.",
+    "Vehicles poured into the capital from across Lebanon as the political standoff between Hezbollah and Prime Minister Nawaf Salam's government intensified. The mobilization is the group's biggest rally since Salam's cabinet escalated legal and political pressure on Hezbollah's network.",
+    "The confrontation underscores the fragile balance in Beirut, where Lebanon's government is trying to assert state authority while Hezbollah seeks to demonstrate it remains a potent domestic force despite heavy losses in its conflict with Israel."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/hezbollah-lebanon-beirut-israel-1a1f0f8a5976e4c25bc5ad5976f13bb8"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Israel",
+   "headline": "Israeli PM Eisenkot Vows Not to 'Surrender to Violence' After Tel Aviv Protests Injure Dozens of Police",
+   "dek": "Forty-five people were arrested overnight in the largest and most violent demonstration yet against Israel's new coalition, after Benjamin Netanyahu urged supporters to bring the government down.",
+   "body": [
+    "Israeli Prime Minister Gadi Eisenkot told his cabinet Sunday that his government 'will not surrender to violence' after overnight anti-government demonstrations in Tel Aviv left dozens of police officers injured and resulted in 45 arrests.",
+    "Thousands of right-wing protesters flooded the streets Saturday night in what Israeli media described as the largest and most violent rally since Eisenkot took office at the head of a coalition backed by Arab parties. Some demonstrators stamped on photographs of Eisenkot and chanted 'death to Arabs,' BBC reported.",
+    "The unrest followed fiery remarks from former Prime Minister Benjamin Netanyahu, who called the campaign against Eisenkot's government a 'fight' for the country and insisted Israel should be governed by a 'solid Jewish majority.' Eisenkot appealed for calm and urged opposition leaders to act responsibly."
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Sky News",
+     "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/19/protests-police-arrested-gadi-eisenkot-netanyahu/5071797733320/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Science & AI",
+   "headline": "OpenAI Claims It Solved a Second Millennium Prize Mathematics Problem",
+   "dek": "An OpenAI researcher posted a claimed solution to the Birch and Swinnerton-Dyer conjecture, weeks after rival Anthropic claimed to crack the Riemann hypothesis — though independent verification remains pending.",
+   "body": [
+    "OpenAI said Sunday it has solved one of mathematics' most famous open challenges, the Birch and Swinnerton-Dyer conjecture — one of the Clay Mathematics Institute's seven Millennium Prize Problems.",
+    "In an X post, OpenAI scientist Dan Roberts announced a 'millennial update' to the company's online repository of mathematical results. The Verge noted that the claim arrives just weeks after rival AI lab Anthropic claimed to have solved the Riemann hypothesis, another Millennium Prize problem.",
+    "As with Anthropic's claim, OpenAI's purported proof has not yet undergone full peer review or formal verification by the broader mathematics community — a rigorous process that historically takes months or years."
+   ],
+   "sources": [
+    [
+     "The Verge",
+     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Immigration",
+   "headline": "ICE Prepares for Nationwide Arrests of Somali Refugees Following Rubio Directive",
+   "dek": "Immigration officials asked sister agency USCIS over the weekend for lists of Somali refugees who entered legally but could now face arrest and deportation.",
+   "body": [
+    "U.S. Immigration and Customs Enforcement has begun preparations to arrest Somali refugees who entered the United States legally after Secretary of State Marco Rubio issued a directive Friday ending refugee protections for Somalis, two U.S. officials told CBS News.",
+    "Over the weekend, ICE requested lists from U.S. Citizenship and Immigration Services identifying Somali immigrants who could be targeted for arrest and removal under the new order, the officials said.",
+    "The move represents an unprecedented effort to revoke protections and expel refugees admitted through legal resettlement channels, and is expected to draw immediate legal challenges from immigrant advocacy groups."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/19/exclusive-tommy-pigott-lays-out-the-steps-behind-rubios-order-on-ending-refugee-protections-for-somalians/"
+    ]
+   ],
+   "rating": "Matches"
+  },
+  {
+   "kicker": "Middle East",
+   "headline": "Saudi-Led Coalition Says Houthi Drone Struck Gas Facility in Jeddah",
+   "dek": "The strike hit the Khazeen liquefied petroleum gas site hours after Yemen's Houthis threatened Saudi Red Sea ports in retaliation for coalition attacks on Ras Isa.",
+   "body": [
+    "The Saudi-led coalition fighting Yemen's Iran-aligned Houthis said Sunday that a Houthi drone struck the Khazeen liquefied petroleum gas facility in the Red Sea port city of Jeddah.",
+    "Coalition spokesperson Turki al-Malki confirmed authorities were responding to the incident. The strike came hours after Houthi leaders warned they would target Saudi Red Sea ports in retaliation for coalition strikes Saturday on three vessels accused of smuggling supplies to Yemen's Ras Isa fuel port.",
+    "The exchange marks a sharp escalation along the Red Sea corridor, coming days after a separate Houthi attack damaged the facade of Riyadh's Kingdom Tower on Dec. 9."
+   ],
+   "sources": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
+    ]
+   ],
+   "rating": "Matches"
+  }
+ ],
+ "brief": [
+  {
+   "text": "Australia's Department of Home Affairs took several non-core online forms and portals offline Sunday after a cyberattack — the latest in a wave of hacks hitting Australian retailers, banks, and government agencies.",
+   "label": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "The top two U.S. posts at the United Nations are about to go vacant following the firing of deputy ambassador Tammy Bruce amid harassment allegations and the reassignment of Ambassador Mike Waltz.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/"
+  },
+  {
+   "text": "Four people were killed Saturday in the third U.S. military strike in three days on an alleged drug-smuggling boat in Latin American waters, U.S. Southern Command announced.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/"
+  },
+  {
+   "text": "The Trump administration notified Congress of plans to advance nearly $7 billion in offensive weapons sales to Israel despite objections from senior congressional Democrats.",
+   "label": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+  },
+  {
+   "text": "Bangladesh deployed thousands of security personnel Sunday after clashes involving supporters of ousted Prime Minister Sheikh Hasina left eight people dead ahead of her possible return from exile.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+  },
+  {
+   "text": "The U.S. Transportation Department urged holiday travelers to 'pack your patience' as a major storm system threatens heavy snow, high winds and severe thunderstorms across the central and eastern U.S. starting Tuesday.",
+   "label": "NPR",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Lost Grants and Changed Rules Disrupt U.S. Cancer Research",
+   "body": "The National Cancer Institute has been caught up in the Trump administration's overhaul of federal science funding, disrupting clinical and laboratory work amid a period of major oncology breakthroughs.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Gold Dealer Pitched by Trump's Son and Daughter-in-Law Reaches $6.1M SEC Settlement",
+   "body": "Goldco and its executives agreed to pay $6.1 million in penalties to settle SEC allegations that the firm misled retirees, in an unusual deal that directs none of the money to investors.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/20/trump-promoted-gold-dealer-goldco-reaches-61-million-sec-deal/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Approval Rate for 'Einstein Visa' Drops From 75% to 28%",
+   "body": "Denials have surged for the EB-1A extraordinary-ability visa, with approval rates plunging from 75% at the end of the Biden administration to 28%.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2026/12/19/denials-climb-einstein-visa-that-melania-trump-used/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Democrats Step Up Scrutiny of SpaceX Over Starlink and Broadband Rules",
+   "body": "Democratic lawmakers are demanding answers about reported Starlink and Starshield throttling in Ukraine and questioning SpaceX's role in a federal broadband expansion program ahead of taking control of Congress.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/20/democrats-target-spacex-starlink-starshield"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Border Patrol Agent's Minnesota Murder Case Tests Federal Immunity",
+   "body": "Second-degree murder charges against Border Patrol agent Jesus Ochoa in Minnesota are emerging as a major legal test of whether Supremacy Clause immunity shields federal officers from state prosecution.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/border-patrol-agent-murder-case-tests-deadly-force-crosses-line-criminal-conduct"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "FEMA Opens $1 Billion in Security Funding for 2028 Los Angeles Olympics",
+   "body": "FEMA began accepting applications for $1 billion in public-safety grants for the 2028 Summer Games, though Los Angeles officials say the sum falls well short of projected security bills.",
+   "sources": [
+    {
+     "label": "Los Angeles Times",
+     "url": "https://www.latimes.com/california/story/2026-12-19/fema-unlocks-1b-for-2028-olympics-safety-still-shy-of-la-ask"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "State Department Designates Neo-Nazi Group Maniac Murder Cult as Foreign Terrorist Organization",
+   "body": "The State Department formally added the international neo-Nazi extremist network Maniac Murder Cult to its list of foreign terrorist organizations.",
+   "sources": [
+    {
+     "label": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/19/state-department-maniac-murder-cult-neo-nazi-terrorist-organization/6621797717696/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Serbia Seeks International Help to Investigate Deadly Explosives Factory Blast",
+   "body": "Belgrade requested foreign forensic assistance to investigate a munitions plant explosion that killed 16 people, saying it is ruling out no cause after reports linked the blast to Russian intelligence.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Jordan Executes Nine Inmates, Including Three Convicted in Church Attack",
+   "body": "Jordan carried out its largest mass execution in nearly a decade, putting to death three men convicted in a deadly church shooting alongside six other prisoners.",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/jordan-executes-3-convicted-church-attack-mideast-news-139070690"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Pakistan and India Summon Diplomats Over Border Shooting",
+   "body": "Islamabad and New Delhi summoned each other's envoys in a diplomatic spat after Pakistan rejected Indian claims of cross-border infiltration and accused Indian troops of shooting an unarmed civilian.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss"
+    },
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "French Foreign Minister Visits Jerusalem to Reset Strained Ties With Israel",
+   "body": "French Foreign Minister Jean-Noël Barrot traveled to Jerusalem on Sunday to meet Israeli counterpart Yair Lapid as Paris seeks to repair relations that deteriorated under former Prime Minister Benjamin Netanyahu.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Thai Police Probe Human Trafficking After 122 Migrants Found on Uninhabited Island",
+   "body": "Authorities in southern Thailand launched a trafficking investigation after discovering 122 migrants from Bangladesh and Myanmar, including Rohingya refugees, stranded on an uninhabited island near Krabi.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Brazilian Supreme Court Justice Reduces Sentences in 2023 Pro-Bolsonaro Riot Cases",
+   "body": "A Brazilian Supreme Court justice lowered prison terms for dozens of people convicted in the January 2023 attack on government buildings by supporters of former President Jair Bolsonaro.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Berkshire Hathaway Lifts Delta Air Lines Stake Above 10%",
+   "body": "Regulatory filings disclosed late Friday show Berkshire Hathaway bought more than 5 million additional Delta Air Lines shares since the end of the third quarter, pushing its holding past 10%.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Middle East Oil Pipeline Expansions Aim to Cut Strait of Hormuz Reliance in 2027",
+   "body": "Gulf producers are pouring capital into overland oil pipeline expansions after the Iran war underscored vulnerabilities along the Strait of Hormuz shipping chokepoint.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Car Buyers Stretch to Seven-Year Loans Amid Record New-Vehicle Prices",
+   "body": "High sticker prices and borrowing costs are pushing more American auto buyers into 84-month loans and higher monthly payments.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/transportation/2026/12/20/84-month-loan-other-ways-people-are-managing-new-car-sticker-shock/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "China Approves 15 Arrests in Harbin Sick-Pig Meat Investigation",
+   "body": "Prosecutors in northeastern China approved the arrest of 15 suspects in an escalating crackdown on the alleged slaughter and sale of sick and dying pigs in Harbin.",
+   "sources": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Super El Niño and Underlying Warming Drove Record 2°C November Heat Spike",
+   "body": "Average global surface air temperatures for November 2026 exceeded 2°C above preindustrial levels for the first time on record, with scientists warning of ominous extreme-weather forecasts for 2027.",
+   "sources": [
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+    },
+    {
+     "label": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03976-2"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "SpaceX Fuels Starship Super Heavy Booster Ahead of First Florida Launch",
+   "body": "SpaceX conducted a fueling test on a Super Heavy booster at NASA's Kennedy Space Center on Friday as it prepares for the first-ever Starship orbital launch from Florida.",
+   "sources": [
+    {
+     "label": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Ursid Meteor Shower Set to Peak Overnight Dec. 21–22",
+   "body": "Skywatchers can expect the annual Ursid meteor shower to reach peak activity overnight Monday into Tuesday as Earth passes through debris from Comet 8P/Tuttle.",
+   "sources": [
+    {
+     "label": "Space.com",
+     "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
+    }
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "id": 67,
+   "supports": "The article examines permitting provisions in the Bipartisan American Affordability and Jobs Act (BAAJA) that could ease federal oversight of livestock manure waste at large factory farms — not an acute nationwide sewage crisis."
+  },
+  {
+   "id": 68,
+   "supports": "The State Department formally notified Congress of a roughly $7 billion arms sale package (including offensive weapons for Israel) through standard notification channels rather than 'sneaking' it past lawmakers or committing 'robbery,' though the pre-holiday timing drew bipartisan criticism."
+  },
+  {
+   "id": 69,
+   "supports": "While AP confirmed Ukraine struck Crimea's Kerch Bridge for the second time in three days, the tally of more than 200 drones and missiles reflects Ukraine's broader overnight barrage across Crimea and Russian-held territory rather than all 200 targeting the bridge itself."
+  },
+  {
+   "id": 70,
+   "supports": "Vice President JD Vance was loudly booed and traded barbs with a heckler at Turning Point USA's AmericaFest, but he delivered his full speech without the event descending into disorder or being halted."
+  },
+  {
+   "id": 71,
+   "supports": "Hecklers repeatedly jeered Vice President Vance during his AmericaFest appearance and drew a direct response from the stage, but Vance completed his remarks rather than having the speech derailed."
+  },
+  {
+   "id": 72,
+   "supports": "The UK policy debate centers on age-based social media restrictions for minors rather than a blanket social media ban affecting the general public."
+  }
+ ],
+ "clickbait": [
+  {
+   "id": 73,
+   "actual": "Booking.com disclosed that an unauthorized third party may have accessed passport images, government IDs and selfies held by an outside vendor — withheld behind 'Major online travel agency.'"
+  },
+  {
+   "id": 74,
+   "actual": "NRG Energy (parent of Reliant and Direct Energy) disclosed a data breach exposing customer names, addresses and birth dates — withheld behind 'Major energy company.'"
+  },
+  {
+   "id": 75,
+   "actual": "TSA officers at Portland International Airport found roughly 28 pounds of marijuana in a suitcase, an incident TSA originally posted on its website Dec. 11 — withheld behind 'remarkable 28-pound discovery.'"
+  },
+  {
+   "id": 76,
+   "actual": "Seven Republican senators broke ranks early Sunday to reject Colombia ambassador nominee Nate Morris in a 44-54 vote — withheld behind ''Wow': Shock as Trump pick goes down in flames.'"
+  },
+  {
+   "id": 77,
+   "actual": "Repackages a Wall Street Journal report on European allies' unease over U.S. peace overtures to Moscow behind a classic 'for one chilling reason' curiosity-gap tease."
+  },
+  {
+   "id": 78,
+   "actual": "An undercover depot report describes recurring glitches in Royal Mail's Zebra TC57 sorting and tracking handheld system, inflated with ALL-CAPS framing into 'ENTIRE sorting system crashes.'"
+  }
+ ]
+}
