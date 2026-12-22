@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-22",
+  "slug": "2026-12-22-morning",
+  "seq": 0,
+  "label": "Tuesday, December 22, 2026",
+  "edition": "Morning Edition",
+  "updated": "Updated 7:54 AM ET",
+  "pull": {
+    "headlines_pulled": 493,
+    "feeds_ok": 41,
+    "outlets": 23,
+    "window": "published since 6:00 p.m. ET on Monday, Dec. 21",
+    "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+    "sampling": "This edition curates 46 of the biggest stories from the observed window across 23 outlets, balanced across major newspapers, broadcast and public radio, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating."
+  },
+  "front": [
+    {
+      "kicker": "Middle East",
+      "headline": "Iran Vows ‘Painful Revenge’ After Iraq Drone Strike and Assassination of Chemical-Weapons Scientist",
+      "dek": "Tehran’s top security official threatened retaliation after attacks in southern Iraq and a Tehran suburb killed an Iranian scientist and three other Iranians.",
+      "body": [
+        "Iran’s security chief warned Tuesday of “painful revenge” after deadly attacks in southern Iraq and Tehran sharply escalated regional tensions. Mohsen Rezaei wrote on X that Iran’s enemies had “resorted to hasty assassinations” and vowed retaliation, without naming a specific target.",
+        "Iran’s Foreign Ministry blamed the United States for Monday’s drone strike on a vehicle in southern Iraq’s Dhi Qar province along the highway linking Basra and Baghdad, which killed three Iranians and an Iraqi citizen. U.S. Central Command declined to comment on the strike.",
+        "Separately, three sources with direct knowledge told Axios that Reza Shahrabi Farahani, an Iranian scientist killed in a car bombing in a Tehran suburb on Sunday, had been leading Iran’s chemical weapons project. No country or group has claimed responsibility, though Iranian commentators have pointed to Israel, whose government declined to comment."
+      ],
+      "sources": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/"
+        ],
+        [
+          "Axios",
+          "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons"
+        ],
+        [
+          "New York Post",
+          "https://nypost.com/2026/12/22/world-news/iran-blames-us-for-rare-iraq-drone-strike-that-killed-3-iranians-and-an-iraqi/"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran"
+        ]
+      ]
+    },
+    {
+      "kicker": "Diplomacy",
+      "headline": "New Israeli Prime Minister Gadi Eisenkot Meets Trump at Mar-a-Lago With Iran Strategy Topping the Agenda",
+      "dek": "Just 12 days after taking office, Israel’s new leader is making his first overseas visit to reset frayed U.S.-Israeli ties over Iran and Gaza.",
+      "body": [
+        "Israeli Prime Minister Gadi Eisenkot is in Florida on Tuesday to meet President Donald Trump at Mar-a-Lago for the first time since taking power 12 days ago. The talks come amid heightened Middle East tensions, with potential next steps against Iran and a stalled Gaza peace plan at the center of the agenda.",
+        "Both leaders have signaled less eagerness than Eisenkot’s predecessor, Benjamin Netanyahu, to quickly resume large-scale strikes on Iran, after Trump grew frustrated with Netanyahu over Tehran and Gaza. Still, Eisenkot stressed before the meeting that Israel’s core red line remains unchanged.",
+        "“My uncompromising position for decades has been that Iran must not possess nuclear weapons, and we will do everything in our power” to prevent it, Eisenkot said ahead of the visit, which officials on both sides view as an early test of the new U.S.-Israeli working relationship."
+      ],
+      "sources": [
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
+        ],
+        [
+          "The Washington Post",
+          "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
+        ],
+        [
+          "The New York Times",
+          "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+        ],
+        [
+          "Fox News",
+          "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
+        ]
+      ]
+    },
+    {
+      "kicker": "Tech & Trade",
+      "headline": "Global Backlash and Chip-Stock Slide Follow Congress’s Passage of Tougher AI Export Controls",
+      "dek": "China, Europe and Japan pushed back on the Match Act package as Nvidia, AMD and ASML shares dropped in extended trading.",
+      "body": [
+        "International pushback mounted Tuesday after Congress overwhelmingly passed legislation tightening export controls on advanced U.S. artificial intelligence chips and chipmaking equipment. China’s Commerce Ministry warned of countermeasures if the U.S. presses ahead, while the European Commission and Japanese officials also raised objections to the new curbs.",
+        "Semiconductor shares fell following the vote, with Nvidia and AMD each down more than 4% in extended trading. Dutch chip-equipment giant ASML warned that the package — which includes the Multilateral Alignment of Technology Controls on Hardware Act, or Match Act — could worsen global chip shortages and accelerate Chinese alternatives.",
+        "The legislation, now awaiting President Trump’s signature, requires firms to track high-end chips to prevent smuggling to restricted countries and gained swift bipartisan momentum following congressional hearings into the Nvidia scandal."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        ],
+        [
+          "The New York Times",
+          "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+        ],
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+        ],
+        [
+          "MarketWatch",
+          "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024"
+        ]
+      ]
+    },
+    {
+      "kicker": "Tech & Regulation",
+      "headline": "FTC Sues Roblox and Its CEO Over ‘Empty Promises’ on Child Safety",
+      "dek": "Federal regulators allege the gaming platform made deliberate design choices that prioritized revenue and user engagement over protecting children.",
+      "body": [
+        "The U.S. Federal Trade Commission has sued Roblox and its chief executive, David Baszucki, accusing the hugely popular gaming platform of making “deliberate” design choices that prioritized revenue and user interaction over child safety.",
+        "In a partially redacted complaint filed in Utah federal court, the FTC alleged Roblox made “empty promises” about child protection with “devastating” consequences, pointing to claims that young users were exposed to explicit or harmful content on the platform.",
+        "A Roblox spokesperson rejected what the company called the FTC’s “flawed claims,” noting that the platform is certified by an FTC-approved children’s online privacy program and arguing Roblox has been an industry leader on youth safety."
+      ],
+      "sources": [
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
+        ]
+      ]
+    },
+    {
+      "kicker": "Washington",
+      "headline": "Trump Administration Agrees to Sell Red Cross Headquarters to President’s Library Foundation as Democrats Vow to Block Deal",
+      "dek": "The $25 million GSA sale of a prime block near the White House drew immediate Democratic condemnation as ‘corrupt self-dealing.’",
+      "body": [
+        "The Trump administration agreed Monday to sell a prime city block near the White House — home to the historic American Red Cross headquarters for more than a century — to President Donald Trump’s presidential library foundation for $25 million, according to The Washington Post.",
+        "The General Services Administration confirmed the agreement after closed-door negotiations between Trump-appointed agency officials and the president’s library foundation. The Post reported that the $25 million price tag is less than a quarter of the property’s assessed value, raising questions about whether the Red Cross will be able to remain in the building.",
+        "Incoming House Speaker Hakeem Jeffries called the transaction “the classic definition of corrupt self-dealing,” and Democratic lawmakers vowed to block it. The GSA maintained that the sale “followed all applicable laws.”"
+      ],
+      "sources": [
+        [
+          "The Washington Post",
+          "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+        ],
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"
+        ]
+      ]
+    },
+    {
+      "kicker": "Global Health",
+      "headline": "China Reports First MERS Coronavirus Cases in More Than a Decade",
+      "dek": "Three cases, including one death, were detected in Xinjiang’s capital of Urumqi, prompting extensive contact tracing.",
+      "body": [
+        "China has confirmed three cases of Middle East respiratory syndrome (MERS), including one death, marking the country’s first reported infections with the dangerous coronavirus since 2015, according to the World Health Organization.",
+        "The cases were detected in Urumqi, the capital of China’s western Xinjiang region, in late November and early December and formally reported to the WHO on Friday. All three patients were over 50 and had underlying medical conditions.",
+        "MERS can cause severe pneumonia and is often transmitted to humans from camels. Health authorities in China have launched extensive contact tracing to determine how the patients were infected and contain any further spread."
+      ],
+      "sources": [
+        [
+          "The Washington Post",
+          "https://www.washingtonpost.com/world/2026/12/22/china-reports-first-mers-virus-cases-over-decade/"
+        ],
+        [
+          "The New York Times",
+          "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
+        ]
+      ]
+    },
+    {
+      "kicker": "Space",
+      "headline": "SpaceX Targets Unprecedented Starship Upper-Stage Catch Today to Cap Flight 16",
+      "dek": "After catching the Super Heavy booster Monday, SpaceX aims to bring the orbital Ship back to the Starbase launch tower’s ‘chopsticks’ around 2:45 p.m. ET.",
+      "body": [
+        "SpaceX is set to attempt the first full recovery of an orbital-class rocket today, aiming to catch the upper stage of its Starship megarocket back at its Starbase launch tower in South Texas around 2:45 p.m. ET.",
+        "The uncrewed spacecraft has been orbiting Earth since lifting off Monday on Flight 16, roughly 6.5 minutes after which SpaceX caught the towering Super Heavy booster using the launch tower’s mechanical “chopstick” arms.",
+        "Bringing the Ship upper stage safely back to the same tower 22 hours later would complete a historic double-catch — recovering the entire rocket from nose cone to tail fins in a single mission and marking a major milestone toward rapid orbital reusability."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+        ],
+        [
+          "Space.com",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"
+        ],
+        [
+          "Ars Technica",
+          "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+        ]
+      ]
+    }
+  ],
+  "brief": [
+    {
+      "text": "Rep. Lauren Boebert (R-Colo.) abruptly resigned from Congress Monday, cutting her term nearly two weeks short after her midterm defeat and saying taxpayers shouldn’t pay her salary over the holidays.",
+      "label": "Fox News",
+      "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts"
+    },
+    {
+      "text": "President Volodymyr Zelensky said Ukraine carried out its first successful strike on a Russian military target using its domestically built FP-7 ballistic missile.",
+      "label": "New York Post",
+      "url": "https://nypost.com/2026/12/22/world-news/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/"
+    },
+    {
+      "text": "The FDA approved Gilead Sciences’ CAR-T cell therapy Zenddmya for multiple myeloma, intensifying competition in the blood-cancer market.",
+      "label": "STAT News",
+      "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/"
+    },
+    {
+      "text": "NASA says astronauts aboard the International Space Station are safe after one of the orbiting lab’s two external cooling systems shut down unexpectedly Monday.",
+      "label": "Space.com",
+      "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station"
+    },
+    {
+      "text": "Four Seasons frontman Frankie Valli, whose falsetto powered hits including “Sherry,” “Can’t Take My Eyes Off You” and “Grease” across a seven-decade career, has died at 92.",
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/"
+    },
+    {
+      "text": "Low-cost carrier Norse Atlantic filed for bankruptcy in Norway, blaming a surge in aviation fuel prices driven by the conflict with Iran.",
+      "label": "DW",
+      "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
+    }
+  ],
+  "more": [
+    {
+      "section": "U.S.",
+      "headline": "Cross-Country Storm Threatens Christmas Travel on FAA’s Busiest Flying Day",
+      "body": "Tens of millions of Americans face heavy rain, snow and gusty winds through Christmas Eve as the Pacific Northwest continues digging out from outages and East Coast hubs brace for delays.",
+      "sources": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+        },
+        {
+          "label": "New York Post",
+          "url": "https://nypost.com/2026/12/22/us-news/deluge-of-rain-and-50-mph-winds-expected-to-snarl-nyc-christmas-travel/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Congress Reauthorizes FISA Section 702 Warrantless Surveillance",
+      "body": "After a protracted standoff and a late-night vote, lawmakers extended the controversial foreign-intelligence surveillance authority while promising future reforms.",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Senate Confirms Dr. Nicole Saphier as U.S. Surgeon General",
+      "body": "Senate Republicans confirmed the radiologist and former Fox News contributor Sunday as part of a year-end push to fill top federal health posts.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Former U.S. Ambassador Convicted of Spying for Cuba Agrees to Be Stripped of Citizenship",
+      "body": "Victor Manuel Rocha, who is serving a 15-year federal prison sentence for acting as a covert Cuban agent for decades, agreed to lose his U.S. citizenship.",
+      "sources": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Judge Orders Release of Woman From Viral Seattle Airport ICE Arrest Video",
+      "body": "A federal judge ordered the release of 25-year-old Sofia Larrondo Hernandez Mejia, who was detained with her father in November while traveling to a family baptism in California.",
+      "sources": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "SpaceX Donates Millions of Shares to ‘Trump Accounts’ for Children",
+      "body": "With the contribution from Elon Musk’s rocket company, roughly $13 billion has now been deposited into special investment accounts for children under 18.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Lawmakers Leave Washington Without Voting on Bipartisan Organ-Donor Protection Bill",
+      "body": "Despite broad bipartisan backing, House leaders declined to bring up legislation shielding living organ donors from insurance and workplace discrimination before adjourning the 119th Congress.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html"
+        },
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Sen. Elissa Slotkin Introduces 18-Year Supreme Court Term-Limit Bill",
+      "body": "The Democratic senator’s proposal would establish 18-year limits for justices, a threshold that would immediately affect Chief Justice John Roberts and Justices Clarence Thomas and Samuel Alito.",
+      "sources": [
+        {
+          "label": "New York Post",
+          "url": "https://nypost.com/2026/12/22/us-news/senate-democrat-pitches-supreme-court-legislation-that-would-remove-three-conservative-justices/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Democratic Governors Split Over New Federal School-Choice Tax Credit",
+      "body": "Ahead of the program’s January launch, Republican-led states have largely lined up behind the first federal school-choice scholarship tax credit while Democratic governors remain divided.",
+      "sources": [
+        {
+          "label": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/education/4839710/democrat-governors-trump-school-choice-tax-credit/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Houston Mayor Pushes Back After DOJ Sues City Over Immigration Order",
+      "body": "The Justice Department sued Houston over a new policy limiting local police cooperation with federal immigration officers.",
+      "sources": [
+        {
+          "label": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "More Than Two Years After Hurricane Helene, Some Homeowners Finally Secure Buyouts",
+      "body": "Hundreds of North Carolina homeowners who applied for federal buyouts have begun receiving approvals after a lengthy wait, though many other storm victims remain in limbo.",
+      "sources": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/health/2026/12/21/two-years-after-hurricane-helene-some-nc-homeowners-secure-buyouts/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Utah Parole Board Denies Release to Parenting Influencer Ruby Franke",
+      "body": "The former YouTuber convicted in 2024 of child abuse will remain in prison for at least five more years following Monday’s decision.",
+      "sources": [
+        {
+          "label": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/parenting-influencer-ruby-franke-convicted-of-child-abuse-in-utah-not-granted-parole"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "GOP Mobilizes Against National Popular Vote Compact as 2028 Jockeying Heats Up",
+      "body": "Republicans are organizing to defend the Electoral College against state-level popular-vote efforts, even as far-right allies recruit former Trump aide John McEntee for a potential 2028 run.",
+      "sources": [
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/22/national-popular-vote-compact-electoral-college"
+        },
+        {
+          "label": "Politico",
+          "url": "https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "U.N. Security Council Names Guyana’s Catherine Pollard as ‘Caretaker’ Chief",
+      "body": "After an unprecedented deadlock over choosing the next U.N. secretary-general, the Security Council agreed to appoint Pollard on a temporary basis.",
+      "sources": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Germany Arrests Two Suspects Over Alleged Plot to Attack Weapons Factory",
+      "body": "Authorities detained two people suspected of planning an arson attack on an arms manufacturing plant in southern Germany.",
+      "sources": [
+        {
+          "label": "DW",
+          "url": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "India Bars Foreigners From Joining Anti-Government Protests",
+      "body": "New directives prohibit foreign nationals and overseas citizens from participating in anti-government demonstrations, weeks after a Bollywood actor was ordered to leave the country.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Nigeria Shuts Border Crossings After Niger Expels Nearly 13,000 Arab Migrants",
+      "body": "Nigerian authorities closed border crossings and opened talks with Chad over relocating the displaced migrants expelled from neighboring Niger.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "U.K. Tax Agency Denies Cover-Up Over Hack Stealing 8.5 Million People’s Data",
+      "body": "HM Revenue & Customs pushed back against demands from opposition lawmakers to explain why the massive breach was not disclosed earlier.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Greenland’s Prime Minister Says He Feared U.S. Seizure Amid Trump’s Annexation Push",
+      "body": "Prime Minister Jens-Frederik Nielsen said his government braced for worst-case scenarios — comparing the threat to Venezuela’s Nicolás Maduro — as NATO allies objected to U.S. demands over the territory.",
+      "sources": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/21/greenland-leader-feared-being-seized-by-us-like-venezuelas-maduro/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Russian Strikes Bring Cold and Threatened Layoffs to Ukraine’s Steel Hub",
+      "body": "In Kryvyi Rih, President Zelensky’s hometown, repeated Russian attacks have left a vital steelworks facing potential layoffs for thousands of workers.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Philip Young Sentenced to Life in U.K. for Drugging and Raping Wife With Other Men",
+      "body": "A British judge ordered Young to serve at least 24 years in prison in a case widely compared to France’s Gisèle Pelicot trial, as police appealed to identify a seventh suspect.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Israeli Forces Besiege West Bank’s Balata Camp, Arresting Dozens in Raids",
+      "body": "Residents of the densely populated camp near Nablus reported widespread arrests and home seizures during ongoing Israeli military operations.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Armenia’s Proposed Referendums Could Pivot Country Toward EU and Away From Moscow",
+      "body": "Prime Minister Nikol Pashinyan is pushing for two referendums next year that would let voters weigh European Union membership against staying in Russia’s economic orbit.",
+      "sources": [
+        {
+          "label": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "SAP Agrees to Acquire AI Business-Planning Startup Pigment in Reported $3 Billion Deal",
+      "body": "The German enterprise-software giant is expanding its artificial-intelligence push with the acquisition of the French planning platform.",
+      "sources": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "10-Year Treasury Yield Holds Above 5% as Gold Heads for Worst Year Since 2013",
+      "body": "Bond yields held steady Tuesday ahead of a key U.S. inflation gauge in a holiday-shortened week, while gold sat down nearly 17% on the year for its first annual drop in four years.",
+      "sources": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+        },
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Major Xbox Outage Prevents Players From Logging In and Launching Games",
+      "body": "Microsoft’s gaming service said engineers were investigating the widespread disruption and working to restore access.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Anthropic’s Frontier AI ‘Pause’ Isn’t Actually Slowing Development, Report Says",
+      "body": "Internal reporting indicates Anthropic’s high-profile pledge to slow frontier AI work has not materially reduced the pace of its model research.",
+      "sources": [
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Meta Lets Personal ‘Muse’ AI Agents Communicate and Collaborate in Shared Spaces",
+      "body": "Meta’s newly announced Muse Network enables users’ personal AI agents to coordinate directly with other Muse agents on shared goals.",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "EFF Releases Browser Extension Stripping AI Summaries From Google and Bing",
+      "body": "The Electronic Frontier Foundation’s new tool removes AI-generated overviews from search results while keeping traditional web links and search filters intact.",
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Seven-Year Trial Releasing Wolbachia-Infected Mosquitoes Shows Promise Against Dengue",
+      "body": "Preliminary findings from a long-running public-health effort adding virus-blocking bacteria to mosquito eggs point to meaningful reductions in dengue transmission.",
+      "sources": [
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Medical Residents Sound Alarm Over Proposed Rollback of Work-Hour Protections",
+      "body": "A national accrediting body has proposed easing scheduling limits for medical residency programs, raising fears of longer overnight shifts and less rest.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Six-Year Japanese Study Links Regular Cooking to Lower Dementia Risk",
+      "body": "Researchers analyzing data from nearly 11,000 adults aged 65 and older found that people who cooked regularly had a lower likelihood of developing dementia.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/healthcare/6296219-cooking-more-decreased-dementia-risk-study/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Scientists Identify Missing Pollen Nutrients That Boost Honeybee Colonies Up to 15-Fold",
+      "body": "Supplying key missing nutrients allowed honeybee colonies to raise far more developing young in lab and field trials, offering a potential lifeline for struggling pollinators.",
+      "sources": [
+        {
+          "label": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+        }
+      ]
+    }
+  ]
+}
