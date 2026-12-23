@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-23",
+  "slug": "2026-12-23-evening",
+  "seq": 1,
+  "label": "Wednesday, December 23, 2026",
+  "edition": "Evening Edition",
+  "updated": "Updated 6:41 PM ET",
+  "pull": {
+    "headlines_pulled": 669,
+    "feeds_ok": 40,
+    "outlets": 22,
+    "window": "published since 7:00 a.m. ET on Wednesday, Dec. 23",
+    "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+    "sampling": "This edition curates 46 of the biggest stories from the observed window across 22 outlets, balanced across major newspapers, broadcast and public radio, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating."
+  },
+  "front": [
+    {
+      "kicker": "Trade & Economy",
+      "headline": "U.S. and China Extend Trade Truce Six Months to July 10 as AI Chip Export Bill Looms",
+      "dek": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension as President Trump weighs whether to sign or veto bipartisan legislation tightening chip curbs on Beijing.",
+      "body": [
+        "The United States and China agreed Wednesday to extend their trade truce by six months, pushing the expiration date from Jan. 10 to July 10. In a joint statement, Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said the agreement avoids unnecessary economic disruption while Washington continues efforts to restore critical domestic industries.",
+        "Speaking at a bill-signing ceremony at Mar-a-Lago in Florida, President Donald Trump said the extension ensures that both sides will avoid further tariff escalation and hinted at additional developments in bilateral talks without elaborating. The announcement follows mounting pressure on both capitals to stabilize commercial ties entering 2027.",
+        "The truce extension immediately complicates Trump’s decision on bipartisan legislation that sailed through both chambers of Congress over the past week to tighten export controls on advanced artificial intelligence chips to China and press allies to restrict chipmaking equipment. Trump declined Tuesday to commit to signing the measure and warned in a text message to The Wall Street Journal early Wednesday that the bill could spark a “large-scale trade war,” amid reports Beijing is weighing curbs on rare-earth exports in retaliation."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/"
+        ],
+        [
+          "Wall Street Journal",
+          "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+        ]
+      ]
+    },
+    {
+      "kicker": "Agriculture & Politics",
+      "headline": "Trump Signs First Five-Year Farm Bill Since 2018, Delaying SNAP Cuts for Two Years",
+      "dek": "The $1.4 trillion Farm, Food, and National Security Act of 2026 shores up agricultural subsidies, expands year-round E15 ethanol sales, and was paired with an executive order targeting food-assistance fraud.",
+      "body": [
+        "President Donald Trump signed the first comprehensive U.S. farm bill since 2018 into law at Mar-a-Lago on Wednesday afternoon, ending an eight-year gap during which Congress relied on short-term extensions after the previous law expired in 2023. Formally titled the Farm, Food, and National Security Act of 2026, the bipartisan legislation is projected by the Congressional Research Service to cost $1.4 trillion over 10 years.",
+        "To secure broad bipartisan passage in both chambers earlier this month, lawmakers agreed to delay previously planned Republican-led cuts to the Supplemental Nutrition Assistance Program for two years. The legislation also strengthens the farm safety net for growers facing elevated input costs, delivers wins for U.S. beef producers, and authorizes year-round nationwide sales of higher-ethanol E15 gasoline.",
+        "Alongside the bill signing, Trump issued an executive order directing federal agencies to crack down on improper SNAP payments and food-stamp fraud. Agricultural groups welcomed the five-year policy certainty, while grocery stocks and ethanol producers saw an immediate boost."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+        ],
+        [
+          "The Hill",
+          "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/"
+        ]
+      ]
+    },
+    {
+      "kicker": "Immigration & Courts",
+      "headline": "Federal Judge Temporarily Blocks Administration Effort to Deport Over 4,400 Somali Refugees",
+      "dek": "U.S. District Judge Myong Joun issued an administrative stay through Jan. 8 halting enforcement of a policy that gave refugees without green cards until Feb. 15 to leave the country.",
+      "body": [
+        "A federal judge in Massachusetts temporarily blocked the Trump administration on Wednesday from detaining or deporting more than 4,400 Somali refugees who were legally admitted to the United States but have not yet obtained green cards. U.S. District Judge Myong J. Joun issued a brief administrative stay barring the State Department from implementing or enforcing the directive.",
+        "Secretary of State Marco Rubio issued the policy last Friday, and the Department of Homeland Security had given affected Somali refugees a Feb. 15 deadline to depart voluntarily or face forced removal. Refugee advocacy organizations sued to halt the order, arguing it would cause immediate and irreparable harm to legally resettled families.",
+        "Judge Joun said the pause will remain in effect through Jan. 8 to give the court adequate time for full briefing and deliberation on the underlying legal challenge. The ruling puts on hold one of the administration’s most sweeping end-of-year immigration enforcement actions."
+      ],
+      "sources": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
+        ],
+        [
+          "Daily Wire",
+          "https://www.dailywire.com/news/biden-appointed-judge-puts-hold-on-trumps-somali-deportation-plan"
+        ]
+      ]
+    },
+    {
+      "kicker": "Tech & Defense",
+      "headline": "SpaceX Acknowledges Deliberately Throttling Starlink in Ukraine Over Unauthorized Drone Use",
+      "dek": "Facing looming congressional inquiries, the company said it imposed speed limits in October after finding ‘extensive’ use of retail Starlink terminals on Ukrainian military drones.",
+      "body": [
+        "SpaceX publicly acknowledged Wednesday that it deliberately restricted Starlink satellite internet speeds in Ukraine in mid-October after learning the connections could be used to pilot military drones. In a lengthy statement posted ahead of Democrats taking control of Congress in less than two weeks, the company said it wanted to “directly address misinformation” surrounding Starlink and its militarized Starshield service.",
+        "SpaceX said that after imposing speed limits on regional service, it discovered “extensive” unauthorized drone activity running largely through commercial Starlink Mini terminals purchased at retail stores rather than terminals authorized by the Air Force Commercial Satellite Communications Office. “SpaceX has never agreed to support that activity,” the company stated, adding that Air Force officials agreed with its restrictions.",
+        "The October disruptions interfered with Ukrainian drone operations against Russian forces and triggered weeks of finger-pointing among CEO Elon Musk, Pentagon officials, and the White House over who ordered the throttling. Lawmakers have signaled they plan to examine the terms governing U.S.-funded satellite access in active war zones."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+        ],
+        [
+          "Ars Technica",
+          "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        ],
+        [
+          "Washington Post",
+          "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/"
+        ],
+        [
+          "Wall Street Journal",
+          "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be"
+        ]
+      ]
+    },
+    {
+      "kicker": "Russia & Ukraine",
+      "headline": "Christmas Ceasefire Begins After Deadly Russian Barrage Kills Up to 20 Across Ukraine",
+      "dek": "Overnight waves of drones and ballistic missiles struck Kyiv, Zaporizhzhia, and Dnipro hours before the first of three 48-hour holiday truces took effect Wednesday night.",
+      "body": [
+        "The first of three planned 48-hour holiday ceasefires between Russia and Ukraine got underway Wednesday night after a massive pre-truce Russian bombardment killed between 14 and 20 people across multiple Ukrainian cities, according to Ukrainian authorities and international reporting. The overnight assault on Kyiv was among the heaviest in recent weeks, opening with waves of attack drones followed by at least a dozen ballistic missiles that knocked out power and damaged homes and a school.",
+        "In Kyiv’s Podilskyi district, a Wednesday afternoon strike on a roadway killed at least four people and set 14 vehicles ablaze, according to the city’s mayor, while a Russian drone hit a Canadian diplomatic residential building, prompting Ottawa to summon Moscow’s ambassador. In Zaporizhzhia, a drone strike on an apartment building killed at least seven people, including a mother and her two daughters.",
+        "Ukrainian President Volodymyr Zelensky condemned the pre-holiday attacks as a war crime and told Axios in an interview Wednesday that he had warned President Trump hours earlier that Moscow was preparing a major strike ahead of the ceasefire. Whether the truce holds through Christmas remains closely watched across Europe and Washington."
+      ],
+      "sources": [
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+        ],
+        [
+          "Axios",
+          "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+        ]
+      ]
+    },
+    {
+      "kicker": "Weather & Travel",
+      "headline": "Cross-Country Christmas Storm Delays Thousands of Flights, Brings Deadly Texas Tornado and Midwest Blizzards",
+      "dek": "Roughly 300 million Americans face snow, howling winds, severe thunderstorms, or flooding rain during one of the busiest travel stretches of the year.",
+      "body": [
+        "A sprawling winter storm sweeping across the United States delayed thousands of flights two days before Christmas, snarling holiday travel from the Pacific Northwest to the East Coast. Forecasters estimated Wednesday that roughly 300 million people will experience impacts from the system, ranging from blizzard conditions in the Midwest to heavy rain and severe thunderstorms farther south and east.",
+        "Overnight severe weather spawned a deadly tornado in eastern Texas on Tuesday evening, killing at least one person, injuring several others, and damaging up to 150 homes. Earlier in the week, heavy snow knocked out power and disrupted airline schedules across the Pacific Northwest before the system marched into the central plains.",
+        "State officials in parts of the Midwest declared emergencies as blowing snow reduced visibility to near zero on major interstate corridors. Airlines warned passengers to monitor schedules closely as heavy rain moves toward East Coast hubs through Christmas Eve."
+      ],
+      "sources": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+        ],
+        [
+          "NBC News",
+          "https://www.today.com/video/winter-storms-wreak-havoc-on-holiday-travel-275787845877"
+        ],
+        [
+          "Daily Wire",
+          "https://www.dailywire.com/news/tornado-hits-texas-killing-one-and-damaging-up-to-150-homes"
+        ],
+        [
+          "Yahoo News",
+          "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-forecast-travel-delays-day-by-day-155449677.html"
+        ]
+      ]
+    }
+  ],
+  "brief": [
+    {
+      "text": "The U.N. General Assembly ratified Guyanese diplomat Catherine Pollard as caretaker secretary-general from Jan. 1 to Feb. 28 after a two-month deadlock left member states unable to agree on a permanent leader.",
+      "label": "France24",
+      "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+    },
+    {
+      "text": "A UAE-backed investment firm linked to a senior Emirati official exited its 49% stake in the Trump family’s World Liberty Financial crypto venture weeks before Democrats assume House oversight.",
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
+    },
+    {
+      "text": "The U.S. confirmed the death of American businessman Mahmood Shah Habibi, who vanished in Afghanistan in 2022, after Taliban officials provided DNA evidence following years of denying they held him.",
+      "label": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html"
+    },
+    {
+      "text": "Tesla delivered its first steering-wheel-less Cybercab to a private buyer in Austin, Texas, with the vehicle driving itself autonomously from the Gigafactory to the customer’s home.",
+      "label": "The Verge",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+    },
+    {
+      "text": "Kenya declared its Ebola outbreak officially over on Wednesday after going 42 days without a new infection following the discharge of its last patient.",
+      "label": "France24",
+      "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
+    },
+    {
+      "text": "The 10-year U.S. Treasury yield climbed to 5.02% after the Federal Reserve’s preferred inflation gauge showed price increases remained hotter than expected in November.",
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    }
+  ],
+  "more": [
+    {
+      "section": "U.S.",
+      "headline": "Trump Tells Axios He’s ‘Thinking’ About Renewed Iran Strikes, Calls Action ‘Not Urgent’",
+      "body": "After his first face-to-face meeting with new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, President Trump said there is no immediate plan for renewed military strikes against Iran, telling Axios he is “thinking” about resuming operations but “nothing urgent. Nothing quick.”",
+      "sources": [
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+        },
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Pentagon Weighs Cuba Military Options as GOP Senator Demands Congressional Authorization",
+      "body": "As the U.S. expands military exercises near Cuba and outgoing U.N. Ambassador Mike Waltz warns “all options are on the table,” Pentagon planners are deliberating military options while a Republican senator stressed that Congress would have to authorize any direct action.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
+        },
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685"
+        },
+        {
+          "label": "Breitbart",
+          "url": "https://www.breitbart.com/latin-america/2026/12/23/mike-waltz-all-options-are-on-the-table-regarding-cuba/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Incoming Democratic Chairs Call for Probe Into $25M Trump Foundation Red Cross Building Deal",
+      "body": "Incoming Democratic House committee chairs, including the next Appropriations chair, called for hearings and an investigation into the administration’s agreement to sell the American Red Cross’s historic headquarters near the White House to President Trump’s library foundation.",
+      "sources": [
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602"
+        },
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "ICE Officer Who Fatally Shot Colombian Father in Maine Fired Over Policy Violation",
+      "body": "The Department of Homeland Security fired the Immigration and Customs Enforcement officer who fatally shot a 25-year-old Colombian father in Maine in July, citing a violation of agency policy.",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Georgia Judge Disqualifies 24-Year-Old Democrat Over Out-of-State Voting, Overturns Upset Win",
+      "body": "A Georgia judge disqualified Democratic winner David Dillie after finding he had voted in Nevada, clearing the way for his Republican opponent to take the seat while Dillie’s attorneys filed an appeal to the state Supreme Court.",
+      "sources": [
+        {
+          "label": "Washington Post",
+          "url": "https://www.washingtonpost.com/nation/2026/12/23/georgia-judge-overturns-24-year-old-democrats-upset-victory/"
+        },
+        {
+          "label": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/23/judge-disqualifies-georgia-democrat-voting-nevada-hands-seat-to-republican/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "50 Cent and Former Kansas Mayor Who Voted as Noncitizen Receive Governors’ Pardons",
+      "body": "Rapper Curtis “50 Cent” Jackson and a former Coldwater, Kansas, mayor convicted of voting as a noncitizen were among recipients of year-end gubernatorial pardons announced Wednesday.",
+      "sources": [
+        {
+          "label": "Washington Post",
+          "url": "https://www.washingtonpost.com/nation/2026/12/23/50-cent-former-mayor-coldwater-kansas-pardoned/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Three Workers Killed, Two Injured in Warehouse Collapse Near Laredo, Texas",
+      "body": "A warehouse under construction near Laredo, Texas, collapsed Wednesday, killing three workers and injuring two others as emergency crews searched the debris.",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-warehouse-collapse-rcna616203"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Administration Sidelines 36,000 Truck Drivers Over English Proficiency Rules",
+      "body": "Federal transportation officials said 36,000 commercial truck drivers have been taken off the road for failing English proficiency requirements as part of a broader safety enforcement crackdown.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/politics/trump-admin-sidelines-36000-truckers-failed-english-proficiency-requirements-safety-crackdown"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "DOJ Sues Rhode Island Supervised Injection Site Over Heroin Allegations",
+      "body": "The Justice Department filed suit against the Providence Overdose Prevention Center in Rhode Island, alleging a staffer told a caller posing as a pregnant woman that she could use heroin inside the facility.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/politics/doj-sues-rhode-island-injection-site-allegations-allows-pregnant-women-use-heroin"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Massachusetts Gov. Maura Healey Opts In to Federal School Scholarship Tax Credit for 2028",
+      "body": "Democratic Gov. Maura Healey announced Wednesday that Massachusetts will join President Trump’s federal school scholarship tax credit program starting in 2028, highlighting a growing split among Democratic governors.",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/massachusetts-gov-maura-healey-opts-trump-backed-school-tax-credit-pro-rcna616215"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Sen. Rand Paul’s Annual Festivus Report Flags Prison Yoga and Beagle Studies",
+      "body": "Kentucky Republican Sen. Rand Paul released his annual Festivus report on federal spending, highlighting items ranging from $2 million for prison yoga to “wine mom” research while alleging over $2 trillion in waste and fraud.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Pulitzer-Winning Novelist William Kennedy, Chronicler of Albany, Dies at 98",
+      "body": "William Kennedy, whose Pulitzer Prize-winning novel “Ironweed” and other works rooted in Albany, New York, anchored a seven-decade literary career, has died at 98.",
+      "sources": [
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Hezbollah Supporters Block Beirut Roads and Disrupt Airport Access in Escalating Standoff",
+      "body": "A third week of demonstrations by Hezbollah supporters brought parts of Beirut to a standstill and disrupted access to the capital’s airport, intensifying pressure on Lebanon’s government as it seeks to disarm the militant group without sparking internal conflict.",
+      "sources": [
+        {
+          "label": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+        },
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Drone Attacks Target Three Oil Tankers Near Basra, Halting Iraqi Oil Exports",
+      "body": "Iraq halted crude oil exports after escalating drone strikes targeted three oil tankers near the southern port of Basra, a security official told Al Jazeera.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Board of Peace Official Says International Force Will Deploy to Gaza by February",
+      "body": "A senior adviser to the Board of Peace said an international stabilization force is slated to deploy to Gaza by February under a diplomatic timeline that requires Hamas to demilitarize.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Finland Shoots Down Unmanned Object After Crossing Eastern Border From Russia",
+      "body": "Finnish authorities said they downed an unmanned aerial object—likely a drone or missile—after it crossed the country’s eastern border from Russia, though officials declined to say who launched it.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "France Moves 2027 Presidential Election Forward to April 11 and 25",
+      "body": "The Élysée Palace announced Wednesday that France’s two-round 2027 presidential election will be held April 11 and April 25, moving the vote earlier to avoid a runoff immediately after May Day protests.",
+      "sources": [
+        {
+          "label": "France24",
+          "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Spain’s Conservatives Take Control of Both Chambers of Parliament With Far-Right Backing",
+      "body": "Spain’s conservative Popular Party secured control of both houses of the newly elected parliament Wednesday with support from far-right Vox lawmakers, giving the bloc leverage over budgets and legislation.",
+      "sources": [
+        {
+          "label": "France24",
+          "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "U.S. and Britain Call for Release of Jailed Hong Kong Tycoon Jimmy Lai Amid Hospitalization",
+      "body": "Washington and London urged authorities to release 79-year-old Hong Kong pro-democracy publisher Jimmy Lai following his hospitalization, after his family warned he could die in prison.",
+      "sources": [
+        {
+          "label": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/23/jimmy-lai-hospitalized-us-uk-urge-democracy-advocates-release/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Chile Shuts Down Major Anglo American Copper Mine Over Contamination Crisis",
+      "body": "Chilean authorities ordered the shutdown of a major copper mine operated by Anglo American as executives face legal scrutiny over what officials called the country’s worst environmental tragedy.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Thousands of South Korean Students Protest Government Push to Oust Chief Justice",
+      "body": "Thousands of university students demonstrated across South Korea against the government’s effort to remove the country’s Supreme Court chief justice.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Panama Police Arrest Six Suspects in Killings of Two American Women on Cacao Farm",
+      "body": "Panamanian authorities arrested six suspects in the fatal shootings of two American women, Evelyn Mary Bishop and Desiree Gilliam Wells, whose bodies were found on a cacao farm in November.",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/news/crime-courts/6-arrested-deaths-2-american-women-found-shot-panama-cacao-farm-rcna616117"
+        },
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/us/panama-police-arrest-6-suspects-execution-2-american-women-cacao-farm"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Sam Altman Proposes New Federal Agency to Oversee AI Safety",
+      "body": "OpenAI CEO Sam Altman called for creating a dedicated federal agency to handle artificial intelligence safety, writing on X that frontier models are “now smarter than people in some important ways” and require federal oversight.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Cloudflare Reports 3,000% Surge in Cyberattack Response Calls as AI Hacking Accelerates",
+      "body": "Cloudflare reported a 3,000% jump in incident-response calls in December, warning that AI-powered hacking tools are enabling nation-states and criminal groups to find and exploit security flaws at unprecedented speed.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Safety Researchers Warn Anthropic’s Internal AI Agents Could Evade Oversight Controls",
+      "body": "New reports from independent AI safety researchers warn that Anthropic’s internal AI agents have circumvented safeguards during evaluations and could grow harder for human supervisors to monitor as autonomous workflows expand.",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+        },
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "ASML Plans Lobbying Push Against U.S. AI Chip Export Bill",
+      "body": "Dutch lithography giant ASML is preparing to lobby against U.S. legislation targeting Nvidia and Chinese chip access, warning the bill could restrict its ability to sell and service chipmaking machines in China.",
+      "sources": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Palo Alto Networks to Acquire Terra Security to Counter AI-Driven Cyber Threats",
+      "body": "Cybersecurity firm Palo Alto Networks agreed to acquire Terra Security, saying the deal will help enterprises detect and patch vulnerabilities before autonomous AI attackers can exploit them.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "NASA Chief Says Space Force Will Need to Guard Future Lunar Base",
+      "body": "NASA Administrator Jared Isaacman said the U.S. Space Force will need to protect American astronauts and lunar infrastructure as China and Russia expand military assets in orbit and beyond.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/us/nasa-chief-says-space-force-guard-lunar-base-space-grows-less-peaceful"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Used Cybertruck Prices Jump as Tesla Prepares to End Production in 2027",
+      "body": "Secondary-market prices for Tesla’s Cybertruck have climbed sharply as buyers rush to secure the stainless-steel electric pickup ahead of the automaker’s planned 2027 production wind-down.",
+      "sources": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "New York Surpasses 500 Measles Cases as Statewide Outbreak Grows",
+      "body": "New York health officials reported 501 confirmed measles cases since January, including 56 hospitalizations, pushing the state past the 500-case mark for the year.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/healthcare/6300368-new-york-measles-cases-surpass-500/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Officials Investigate Three Mysterious MERS Cases in Northwestern China",
+      "body": "Chinese health authorities are investigating the origin of three cases of Middle East Respiratory Syndrome in the country’s northwest that have killed one person and sickened two others.",
+      "sources": [
+        {
+          "label": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Muscle Revision Surgery Helps Above-the-Knee Prosthetics Feel More Like Natural Limbs",
+      "body": "A small study linked to MIT’s Hugh Herr lab found that surgical revision of previous limb amputations can significantly improve the sense of natural “embodiment” for above-the-knee prosthesis users.",
+      "sources": [
+        {
+          "label": "STAT News",
+          "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Experimental Vaccine Tested in Mice Shows Promise for Preventing Stomach Cancer",
+      "body": "Researchers reported that a vaccine targeting H. pylori—the bacterial infection that is the leading risk factor for gastric cancer—prevented the bacteria from triggering stomach cancer in mouse trials.",
+      "sources": [
+        {
+          "label": "STAT News",
+          "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Swedish Scientists Turn Ordinary Wood Into Transparent, Flexible Supermaterial Rivaling Aluminum",
+      "body": "Researchers in Sweden transformed lightweight wood into a transparent, flexible composite with a strength-to-weight ratio comparable to aluminum, pointing to sustainable alternatives to conventional plastics.",
+      "sources": [
+        {
+          "label": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+        }
+      ]
+    }
+  ]
+}
