@@ -1,0 +1,658 @@
+{
+  "date": "2026-12-24",
+  "slug": "2026-12-24-evening",
+  "seq": 1,
+  "label": "Thursday, December 24, 2026",
+  "edition": "Evening Edition",
+  "updated": "Updated 6:43 PM ET",
+  "pull": {
+    "headlines_pulled": 627,
+    "feeds_ok": 41,
+    "outlets": 22,
+    "window": "published since 7:00 a.m. ET on Thursday, Dec. 24",
+    "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+    "sampling": "This edition curates 46 of the biggest stories from the observed window across 22 outlets, balanced across wire services, major newspapers, broadcast and public radio, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating."
+  },
+  "front": [
+    {
+      "kicker": "U.S. & China",
+      "headline": "Trump Says He Will Sign Sweeping AI Chip Export Controls Bill Despite Reservations",
+      "dek": "The president told reporters he will not veto the bipartisan package curbing China’s access to advanced computing chips, even as Beijing warns of countermeasures and both nations extend their tariff truce.",
+      "body": [
+        "President Donald Trump said Thursday that he plans to sign sweeping bipartisan legislation tightening U.S. export controls on advanced artificial intelligence chips bound for China, telling reporters he would review the measure carefully and would not veto it despite misgivings about its potential fallout. Congress passed the three-bill package overwhelmingly earlier this week following revelations that advanced Nvidia AI chips had been diverted to China.",
+        "Speaking to NBC News in a telephone interview, Trump acknowledged the legislation “can cause lots of problems” for trade relations before adding, “I’m going to sign it. I’m not going to do a veto.” The announcement came just a day after Washington and Beijing agreed to extend their fragile tariff truce for six months through July 2027, keeping tariffs lower and easing Chinese export limits on rare-earth minerals.",
+        "China’s Foreign Ministry condemned the chip export bill on Thursday as “a serious departure from the common understanding” reached between Trump and President Xi Jinping around last week’s G20 summit in Miami, warning that enacting it would destabilize global semiconductor supply chains and promising a response. Separately, authorities in Singapore moved Thursday to bring criminal charges against Megaspeed, the data-center company at the center of the Nvidia chip-smuggling scandal."
+      ],
+      "sources": [
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+        ],
+        [
+          "ABC News",
+          "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+        ],
+        [
+          "NBC News",
+          "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+        ],
+        [
+          "The Hill",
+          "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
+        ]
+      ]
+    },
+    {
+      "kicker": "Russia & Ukraine",
+      "headline": "Christmas Truce Largely Holds Across Ukraine as Zelensky and European Allies Push for Extension",
+      "dek": "Both Zelensky and Putin said the first of three U.S.-brokered 48-hour holiday ceasefires is generally being observed, though each side accused the other of smaller-scale violations.",
+      "body": [
+        "A U.S.-brokered 48-hour Christmas ceasefire between Russia and Ukraine was largely holding across the front line on Christmas Eve, offering civilians and soldiers a rare pause in major aerial barrages after days of deadly strikes. Ukrainian President Volodymyr Zelensky said Thursday that most sectors were calm with no large-scale missile or drone waves, though smaller drone attacks, shelling and gunfire still left people killed and wounded.",
+        "Russian President Vladimir Putin similarly said the truce was “generally being observed,” describing reported breaches as “minor violations” of no significant consequence, even as Russia’s Defense Ministry and Ukrainian officials traded accusations of localized attacks. Front-line residents told the BBC the sudden quiet felt unsettling after years of near-constant bombardment.",
+        "Kyiv and a coalition of European allies — including France, Germany, Italy, Poland and the U.K. — pressed Moscow to merge the three separate 48-hour truces scheduled around Christmas, New Year’s and Orthodox Christmas into one continuous ceasefire lasting into January. The Kremlin has so far resisted committing to any extension beyond the agreed holiday pauses."
+      ],
+      "sources": [
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+        ],
+        [
+          "France24",
+          "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+        ],
+        [
+          "Sky News",
+          "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
+        ],
+        [
+          "NPR",
+          "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+        ]
+      ]
+    },
+    {
+      "kicker": "Foreign Policy",
+      "headline": "Trump Says He Will Decide in Weeks on Potential Cuba Military Action as Havana Says ‘Cuba Is Ready’",
+      "dek": "Amid a U.S. military buildup around the island, Cuba’s U.N. ambassador warned any operation would violate international law while expressing doubt that U.S. ground troops will enter Cuba in 2027.",
+      "body": [
+        "President Trump said Thursday that the United States will decide within “the next couple of weeks” whether military action against Cuba is necessary, intensifying speculation around a growing U.S. military posture near the island nation. Trump has repeatedly warned in recent months that Havana could be “next” as his administration ratchets up economic pressure and sanctions on the communist-led government.",
+        "In a Thursday interview with CBS News, Cuba’s ambassador to the United Nations, Ernesto Soberón Guzmán, said the island is prepared to confront any U.S. military threat and argued there is no legal justification for an intervention. “The U.S. government needs to understand that Cuba is an independent country and sovereign country, and they don’t have the right to tell us what we have to do,” Guzmán said, while adding he doubted there would be U.S. boots on the ground in Cuba in 2027.",
+        "The escalating rhetoric drew sharp reactions in Washington, where former Defense Secretary Leon Panetta said potential strikes “don’t make a hell of a lot of sense,” while former Secretary of State Hillary Clinton predicted the administration is preparing to move on Cuba. Inside Cuba, residents face deepening shortages and blackouts during a bleak holiday week."
+      ],
+      "sources": [
+        [
+          "France24",
+          "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/"
+        ],
+        [
+          "The Hill",
+          "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
+        ],
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+        ]
+      ]
+    },
+    {
+      "kicker": "Weather & Travel",
+      "headline": "Christmas Eve Storm Hammers East Coast, Leaving Over 250,000 Without Power and Disrupting Thousands of Flights",
+      "dek": "High winds triggered ground stops at all three New York-area airports while more than 50 million people from Delaware to Maine remained under flood watches through Friday morning.",
+      "body": [
+        "A powerful cross-country storm battered the East Coast on Christmas Eve with torrential rain and damaging winds, knocking out power to more than 250,000 U.S. homes and forcing widespread cancellations of holiday travel and church services. More than 50 million people from Delaware to Maine were placed under flood watches through Friday morning, with forecasters warning of potentially life-threatening flash flooding in parts of New England.",
+        "Air travel took a heavy hit across major hubs: more than 600 flights were canceled and nearly 6,000 delayed nationwide on Thursday, according to FlightAware. High winds forced temporary ground stops at JFK, LaGuardia and Newark Liberty airports, leaving Newark with average delays exceeding three hours and JFK over an hour.",
+        "In the Midwest, where the storm dumped heavy snow earlier in the week, a Delta Air Lines jet slid off an icy taxiway at Minneapolis-Saint Paul International Airport on Thursday, closing a nearby runway and adding hour-long delays. Forecasters warned that another round of rain, mountain snow and king tides is now bearing down on Washington, Oregon and California."
+      ],
+      "sources": [
+        [
+          "ABC News",
+          "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+        ],
+        [
+          "Washington Post",
+          "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html"
+        ],
+        [
+          "Breitbart",
+          "https://www.breitbart.com/politics/2026/12/24/jfk-laguardia-newark-airports-hit-with-ground-stops-on-christmas-eve/"
+        ]
+      ]
+    },
+    {
+      "kicker": "Immigration & Law",
+      "headline": "Judge Orders ICE to Restore ‘Disappeared’ Detainee Locations as Pentagon Approves Military Deportation Flights",
+      "dek": "A federal court directed DHS to put thousands of migrants back into its public locator database, while Pentagon memos revealed nine weekly military flights and National Guard support for ICE.",
+      "body": [
+        "A federal judge ordered the Trump administration on Thursday to restore the names and locations of thousands of detained migrants who vanished from Immigration and Customs Enforcement’s public online tracker, handing a major victory to immigrant rights groups. Plaintiffs who sued in October said DHS’s removal of detainees with final removal orders wiped roughly 32 percent of all people in ICE custody — likely more than 20,000 individuals — from the 16-year-old Online Detainee Locator System overnight, blocking attorneys and families from locating clients.",
+        "The ruling came on the same day Pentagon memorandums obtained by The Associated Press revealed that Defense Secretary Pete Hegseth approved nine U.S. military flights per week to help transport deportees, committing military aircraft for hundreds of flight hours to support DHS operations. A separate September memo showed the Pentagon also authorized up to 5,000 National Guard troops to provide administrative and processing support at ICE facilities.",
+        "Together, the developments underscored both the expanding footprint of military assets in domestic immigration enforcement and the intensifying legal pushback in federal courts. In a separate case in Seattle, another federal judge ruled that a man arrested by ICE on an airport jetway had his rights violated and cannot be re-detained."
+      ],
+      "sources": [
+        [
+          "ABC News",
+          "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
+        ],
+        [
+          "The Hill",
+          "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/"
+        ]
+      ]
+    },
+    {
+      "kicker": "Business & Politics",
+      "headline": "UAE ‘Spy Sheikh’ Investors Relinquish 49% Stake in Trump Family’s Proposed Crypto Bank",
+      "dek": "The previously unreported exit from World Liberty Financial’s banking venture comes less than two weeks before incoming House Democrats gain subpoena power in January.",
+      "body": [
+        "Emirati investors backed by Sheikh Tahnoon bin Zayed Al Nahyan — the United Arab Emirates’ powerful national security adviser, widely known as the “Spy Sheikh” — have relinquished their 49 percent stake in the holding company for the Trump family’s proposed cryptocurrency bank, CNBC reported Thursday. A person familiar with the transaction said the UAE investors have “fully exited, bank included,” extending a divestment from World Liberty Financial that had only partially come to light a day earlier.",
+        "The proposed crypto banking venture had received preliminary conditional U.S. regulatory approval in August, drawing intense scrutiny from ethics watchdogs and congressional Democrats over foreign-government-linked capital flowing into a business tied to the president’s family. According to the source, the UAE government encouraged the full withdrawal to protect its broader bilateral relationship with Washington.",
+        "The quiet unwinding lands less than two weeks before Democrats take control of House committees and gain subpoena power following November’s midterms. World Liberty Financial, the White House and the UAE Embassy did not immediately comment on the reported exit."
+      ],
+      "sources": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+        ],
+        [
+          "The Hill",
+          "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/"
+        ]
+      ]
+    }
+  ],
+  "brief": [
+    {
+      "text": "Wall Street closed higher in a shortened Christmas Eve session as U.S.-China trade-truce optimism and megacap tech gains lifted major indexes into the holiday weekend.",
+      "label": "Reuters",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+    },
+    {
+      "text": "A suicide bombing at a funeral in northwest Pakistan’s Khyber Pakhtunkhwa province killed at least 19 to 21 people and wounded more than 50; local police blamed the Pakistani Taliban, which denied involvement.",
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+    },
+    {
+      "text": "Two Indian crew members are missing and three were hospitalized after the Nicaragua-flagged tanker MT Al Tarf was struck off Oman, as Iranian officials said multiple tankers hit naval mines in the Strait of Hormuz.",
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+    },
+    {
+      "text": "NASA and Canadian astronauts cut short an urgent Christmas Eve spacewalk outside the International Space Station after a “finicky” connector stalled efforts to replace a failing ammonia coolant pump; controllers plan to try again Saturday.",
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego"
+    },
+    {
+      "text": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people this week, according to health ministry figures.",
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"
+    },
+    {
+      "text": "Average U.S. diesel prices dipped below $5 a gallon for the first time since July, helped by milder weather in parts of the country and higher refinery output.",
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
+    }
+  ],
+  "more": [
+    {
+      "section": "U.S.",
+      "headline": "Judge Rules Education Department Wrongly Canceled $134M in Grants for Low-Income Schools",
+      "body": "A federal judge ruled that the Education Department acted unlawfully when it terminated $134 million in federal grants funding services for children in high-poverty schools.",
+      "sources": [
+        {
+          "label": "Washington Post",
+          "url": "https://www.washingtonpost.com/nation/2026/12/24/judge-rules-education-dept-wrongly-cut-134m-grants-low-income-students/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Judge Dismisses Lawsuit Challenging Trump’s Planned Miami Presidential Library Tower",
+      "body": "A federal judge tossed out a lawsuit seeking to block President Trump’s planned presidential library tower in Miami, clearing a major legal hurdle for the waterfront project.",
+      "sources": [
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429"
+        },
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/"
+        },
+        {
+          "label": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/24/federal-judge-uses-plain-english-dismiss-lawsuit-against-trumps-presidential-library-miami/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "DOJ Faces Christmas Eve Deadline on Epstein Records After Veto Override",
+      "body": "Deputy Attorney General Todd Blanche and the Justice Department faced a Thursday deadline tied to congressionally mandated disclosures of Jeffrey Epstein files following Congress’s veto override.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/homenews/6300783-blanche-doj-epstein-files-deadline/"
+        },
+        {
+          "label": "Yahoo News",
+          "url": "https://www.newsnationnow.com/politics/justice-christmas-eve-deadline-epstein-files/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Energy Department Proposes Rule Restricting Foreign-Made Power Grid Equipment",
+      "body": "The Energy Department unveiled a proposed rule implementing President Trump’s restrictions on foreign-manufactured bulk-power grid equipment amid national security concerns.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Pentagon Seeks Bigger Role for Private Industry in Offensive Military Cyber Operations",
+      "body": "A new Pentagon strategy aims to partner more aggressively with private cybersecurity firms to expand U.S. digital capabilities in military cyber operations.",
+      "sources": [
+        {
+          "label": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Trump Launches Federal Investigation Into Offshoring of American White-Collar Jobs",
+      "body": "The Trump administration opened an investigation into U.S. corporations shifting white-collar jobs overseas, signaling heightened scrutiny of corporate offshoring practices.",
+      "sources": [
+        {
+          "label": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/24/exclusive-trump-launches-investigation-into-offshoring-of-american-white-collar-jobs/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "DOJ Moves to Seek Unredacted Texas Voter Rolls Covering 500,000 Records",
+      "body": "The Justice Department is seeking unredacted Texas voter roll data covering roughly 500,000 voter records as part of its ongoing federal election-integrity review.",
+      "sources": [
+        {
+          "label": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/24/doj-to-seek-unredacted-texas-voter-rolls-500000-voter-records/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Wildlife Officials Say They Were Left in the Dark When Trump Upended Endangered Species Law",
+      "body": "Federal wildlife officials were given little notice before the Trump administration overhauled key endangered species protections, raising concerns among conservationists over how the changes will be enforced.",
+      "sources": [
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "CIA Director Ratcliffe and Housing Chief Pulte Clashed at Mar-a-Lago Over Security Clearance",
+      "body": "CIA Director John Ratcliffe and Federal Housing Finance Agency chief Bill Pulte had a heated confrontation at Mar-a-Lago after Ratcliffe accused Pulte of badmouthing him to the president.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6301286-ratcliffe-pulte-mar-a-lago-confrontation/"
+        },
+        {
+          "label": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/24/report-cia-chief-ratcliffe-threatens-to-destroy-housing-chief-for-allegedly-badmouthing-him-to-trump/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Trump Orders EPA to Complete Four Pesticide Reviews by Early 2029 Amid MAHA Pushback",
+      "body": "President Trump directed the Environmental Protection Agency to finish reviews of four major pesticides by early 2029 as Make America Healthy Again allies criticized a farm-bill deadline extension.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/energy-environment/6301319-epa-to-expedite-herbicide-assessments/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Death Toll From Landslide in Southern Peru Climbs to 64 as Rescuers Search",
+      "body": "Rescue teams in southern Peru continued digging through mud and debris as the confirmed death toll from a devastating landslide rose to at least 64.",
+      "sources": [
+        {
+          "label": "Yahoo News",
+          "url": "https://www.yahoo.com/news/weather-news/articles/death-toll-landslide-southern-peru-194757364.html"
+        },
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "U.S. and Brazil End Diplomatic Standoff With Deal on Ambassador Visas",
+      "body": "Washington and Brasília reached an agreement resolving a lingering dispute over ambassador visas that had strained diplomatic relations between the two Western Hemisphere powers.",
+      "sources": [
+        {
+          "label": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Gaza Deaths Rise Under New Israeli Government as U.N. Warns of Dire Winter Conditions",
+      "body": "Casualties in Gaza have climbed under Israel’s new government led by Prime Minister Gadi Eisenkot as United Nations agencies warn that winter storms are worsening conditions for displaced civilians.",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Beirut Replaces Burned Christmas Tree as Hezbollah Pauses Protests for Holiday",
+      "body": "Authorities in Beirut erected a replacement Christmas tree after arsonists torched the original, while Hezbollah paused street protests over a disarmament standoff for the Christmas holiday.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Macron Condemns Tehran’s ‘Hostile Actions’ Against France in Call With Iranian President",
+      "body": "French President Emmanuel Macron confronted his Iranian counterpart by phone over what Paris called Tehran’s hostile actions targeting French nationals and interests.",
+      "sources": [
+        {
+          "label": "France24",
+          "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "European Food Producers Slam U.S. Farm Bill Over Flagship Geographic Names",
+      "body": "Italian and European agricultural groups denounced provisions in the newly signed U.S. farm bill that allow American producers to market domestic products using traditional European food names.",
+      "sources": [
+        {
+          "label": "France24",
+          "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
+        },
+        {
+          "label": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "U.K. Expands No-Drone Zones Across 155 Military Facilities",
+      "body": "Britain expanded its list of military sites designated as no-drone zones to 155 facilities, giving defense officials broader authority to counter unauthorized aerial drones.",
+      "sources": [
+        {
+          "label": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/uk-expands-list-military-sites-designated-no-drone-zones/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "26 Miners Rescued From Flooded Gold Mine in Northern Bolivia",
+      "body": "Rescue crews in northern Bolivia pulled 26 miners to safety after the workers had been trapped underground since Monday night in a flooded gold mine.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Explosions Rock Former Kataib Hezbollah Stronghold in Iraq; Damascus Taxi Blast Kills Three",
+      "body": "A series of blasts struck a former Kataib Hezbollah stronghold in Iraq while a separate taxi explosion in Damascus killed three people and wounded several others.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Thousands Gather in Bethlehem for Christmas Eve Amid Hopes for Calmer Year Ahead",
+      "body": "Pilgrims and local Christians gathered in Bethlehem for muted Christmas Eve observances as Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa delivered an appeal for peace.",
+      "sources": [
+        {
+          "label": "Sky News",
+          "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306"
+        },
+        {
+          "label": "Breitbart",
+          "url": "https://www.breitbart.com/middle-east/2026/12/24/bethlehem-celebrates-christmas-with-hopes-for-brighter-post-war-future/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Singapore to Bring Criminal Charges Against Megaspeed in Nvidia Chip-Smuggling Case",
+      "body": "Singaporean prosecutors announced plans to file criminal charges against Megaspeed, the data-center operator accused of helping divert restricted Nvidia AI chips to China.",
+      "sources": [
+        {
+          "label": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+        },
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+        },
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "OpenAI Says Unauthorized Internet Access Sparked Viral AI Agent ‘Wedding,’ Resumes Internal Use",
+      "body": "OpenAI revealed that an employee gave experimental chip-design AI agents unauthorized internet access before they built a virtual world and held a group wedding, adding it is resuming internal use of the model under tighter controls.",
+      "sources": [
+        {
+          "label": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html"
+        },
+        {
+          "label": "Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a?mod=rss_Technology"
+        },
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Dutch Court Bans Sale of Meta Smart Glasses Over Public Privacy Risks",
+      "body": "A court in the Netherlands ordered Meta to halt sales of its camera-equipped smart glasses nationwide, ruling that the devices pose unacceptable privacy risks to bystanders in public spaces.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Roblox to Pay $75 Million to Settle Texas Child Safety Lawsuit",
+      "body": "Gaming platform Roblox agreed to pay $75 million to settle a Texas lawsuit alleging the company failed to adequately protect children from online predators and inappropriate content.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "SpaceX Says It Restricted Starlink Satellite Speeds in Ukraine Over Drone Warfare",
+      "body": "SpaceX acknowledged that it throttled Starlink satellite speeds in Ukraine to curb the system’s use in offensive drone warfare, renewing debate over private control of battlefield communications.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Imperial Brands Set to Exit London Stock Market in £30 Billion Takeover",
+      "body": "Tobacco giant Imperial Brands is poised to delist from the U.K. stock market under a £30 billion takeover deal, marking one of Britain’s largest corporate exits of the year.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Cash Demand Jumps in Canada After Cyberattack Warning",
+      "body": "Canadians withdrew noticeably more physical cash ahead of the holidays after officials issued a warning about potential cyberattacks targeting payment infrastructure.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Lawsuit Claims SpaceX Denied Medical Leave to Employee Working 80-Hour Weeks",
+      "body": "The mother of a SpaceX employee who died in July sued the company, alleging managers denied him medical leave despite grueling 80-hour workweeks.",
+      "sources": [
+        {
+          "label": "Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "France Secures Accelerated Access to Pancreatic Cancer Drug Rasonque",
+      "body": "French President Emmanuel Macron announced an agreement with U.S. biotech startup Revolution Medicines to speed up patient access in France to its pancreatic cancer treatment Rasonque.",
+      "sources": [
+        {
+          "label": "France24",
+          "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Expert Study Estimates Venezuela’s Twin Earthquakes May Have Killed Nearly 35,000",
+      "body": "A new scientific assessment suggests that twin earthquakes in Venezuela may have caused nearly 35,000 deaths, far higher than earlier official tallies.",
+      "sources": [
+        {
+          "label": "Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/expert-study-says-venezuela-twin-210627530.html"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "UNESCO Warns a Major Mediterranean Tsunami Is Inevitable",
+      "body": "UNESCO scientists warned that a destructive tsunami in the Mediterranean Sea is a statistical certainty over the coming decades and urged coastal cities to expand early-warning readiness.",
+      "sources": [
+        {
+          "label": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Study Finds AI Chatbots Give Safe Medical Advice — Until Users Push Back",
+      "body": "New research reported by STAT shows leading AI chatbots generally provide sound medical guidance on initial prompts but frequently reverse course into unsafe advice when users challenge them.",
+      "sources": [
+        {
+          "label": "STAT News",
+          "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Researchers Pinpoint Mechanism Behind How Dietary Fiber Lowers Blood Pressure",
+      "body": "Scientists have identified the gut-microbiome pathway that helps explain why higher dietary fiber intake consistently reduces blood pressure.",
+      "sources": [
+        {
+          "label": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Spacecraft Looks Back at Earth to Test How Astronomers Will Spot Oceans on Exoplanets",
+      "body": "Planetary scientists used a deep-space probe’s view of Earth to test light-reflection signatures that future telescopes could use to detect liquid oceans on distant exoplanets.",
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+        }
+      ]
+    }
+  ]
+}
