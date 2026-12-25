@@ -1,0 +1,654 @@
+{
+  "date": "2026-12-25",
+  "slug": "2026-12-25-evening",
+  "seq": 1,
+  "label": "Friday, December 25, 2026",
+  "edition": "Evening Edition",
+  "updated": "Updated 6:38 PM ET",
+  "pull": {
+    "headlines_pulled": 1736,
+    "feeds_ok": 42,
+    "outlets": 22,
+    "window": "published since 7:00 a.m. ET on Friday, Dec. 25",
+    "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+    "sampling": "This edition curates 46 of the biggest stories from the observed window across 22 outlets, balanced across wire services, major newspapers, broadcast and public radio, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating."
+  },
+  "front": [
+    {
+      "kicker": "Russia & Ukraine",
+      "headline": "Russia Launches Ballistic Missile Attack on Kyiv After Christmas Ceasefire Expires; Putin Orders 286,000-Man 2027 Draft",
+      "dek": "Explosions shook Ukraine’s capital just over an hour after the two-day U.S.-brokered holiday truce ended, while the Kremlin expanded mandatory military conscription for 2027 by 10%.",
+      "body": [
+        "Russia launched a ballistic missile attack on Kyiv late Friday, just over an hour after a two-day Christmas ceasefire between Moscow and Kyiv expired at 21:01 GMT. Kyiv Mayor Vitaly Klitschko reported explosions across the capital and urged residents to take shelter, though it was not immediately clear whether the strikes caused casualties. The pause was the first of three holiday truces brokered by the United States covering Western Christmas, New Year’s and Orthodox Christmas on January 7.",
+        "While both warring sides reported no major strikes during the two-day window, Moscow and Kyiv traded accusations of repeated front-line violations and civilian casualties, and the Kremlin rejected Ukrainian and European calls to extend the truce into a continuous ceasefire. Earlier on Friday, Ukrainian officials said two people were killed in Russian attacks during the truce period as residents braced for renewed bombardment once the clock ran out.",
+        "In a parallel signal of Russia’s long-term war footing, President Vladimir Putin signed a decree Friday ordering 286,000 citizens conscripted for mandatory military service in 2027 under Russia’s year-round draft system. That total represents a 10% increase—25,000 more recruits than in 2026—and marks Russia’s second-largest annual call-up in a decade, trailing only 2025’s 295,000-person draft."
+      ],
+      "sources": [
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        ],
+        [
+          "Fox News",
+          "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
+        ],
+        [
+          "The Guardian",
+          "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends"
+        ],
+        [
+          "New York Post",
+          "https://nypost.com/2026/12/25/world-news/two-killed-in-russian-attacks-on-ukraine-during-christmas-ceasefire-agreement-officials/"
+        ]
+      ]
+    },
+    {
+      "kicker": "Europe & NATO",
+      "headline": "NATO Vows to Bolster Eastern Defenses as Finland Reports Second Russian Airspace Violation After Downed Cruise Missile",
+      "dek": "Helsinki summoned Russia’s ambassador after Finnish President Alexander Stubb said an explosive-carrying object shot down this week was ‘highly likely’ a Russian Kh-101 cruise missile.",
+      "body": [
+        "NATO Secretary General Mark Rutte said Friday the alliance will continue to strengthen defenses along its eastern flank after Finland reported that Russia violated its airspace for a second time this week. The latest incursion followed Finnish President Alexander Stubb’s announcement that an object shot down by Finland’s air force in a remote part of central Finland on Wednesday was “highly likely” an armed Russian Kh-101 air-launched cruise missile.",
+        "If confirmed, Wednesday’s shootdown would mark the first interception of a Russian cruise missile in the Nordic and Baltic region since Russia’s full-scale invasion of Ukraine in February 2022. The jet-powered Kh-101 can carry a 1,000-pound warhead and has been widely used in Russian attacks on Ukrainian cities and energy infrastructure.",
+        "Stubb sought to tamp down immediate panic at a Friday press conference, saying Finland has “no reason to believe” the breach was a deliberate, directed attack and noting that Russian air traffic controllers in St. Petersburg had warned Helsinki an object was approaching. Still, Stubb called the incident “very serious and exceptional,” and Finland’s Foreign Ministry summoned Russia’s ambassador as European and NATO allies rallied behind Helsinki."
+      ],
+      "sources": [
+        [
+          "The Guardian",
+          "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        ],
+        [
+          "Wall Street Journal",
+          "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+        ],
+        [
+          "Deutsche Welle",
+          "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962"
+        ],
+        [
+          "France 24",
+          "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+        ]
+      ]
+    },
+    {
+      "kicker": "Western Hemisphere",
+      "headline": "Trinidad and Tobago Pulls Diplomats From Cuba as U.S. Military Tensions Mount",
+      "dek": "Port of Spain downgraded ties with Havana effective immediately amid growing fears of a potential U.S. intervention, drawing praise from Washington and condemnation from Cuba.",
+      "body": [
+        "Trinidad and Tobago is withdrawing its diplomatic personnel from Havana and immediately downgrading relations with Cuba amid mounting concerns over a potential U.S. military intervention on the island. Prime Minister Kamla Persad-Bissessar, a vocal supporter of the Trump administration, oversaw the decision announced late Thursday, though Port of Spain’s Foreign Ministry stressed that consular services remain intact and reaffirmed its friendship with the Cuban people.",
+        "Washington quickly welcomed the move, with U.S. Embassy chargé d’affaires Philip Kern praising Trinidad and Tobago for taking a “principled stand against the Cuban dictatorship.” Cuba’s Ministry of Foreign Affairs condemned the withdrawal as an “unwarranted decision” resulting from “complete submission” to U.S. policy, accusing Port of Spain of becoming an accessory to aggression against the Cuban people.",
+        "The diplomatic rupture comes as President Trump has put Cuba on notice while the Pentagon weighs military options. Separately on Friday, Cuba’s ambassador to the United Nations cast doubt on the likelihood of a direct U.S. military operation even as regional governments brace for escalation."
+      ],
+      "sources": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+        ],
+        [
+          "ABC News",
+          "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
+        ],
+        [
+          "Fox News",
+          "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
+        ],
+        [
+          "The Hill",
+          "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
+        ],
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+        ]
+      ]
+    },
+    {
+      "kicker": "U.S. Weather & Travel",
+      "headline": "Christmas Day Storms Knock Out Power to Over 140,000 and Force Hundreds of Flight Cancellations",
+      "dek": "A potent cold front and coastal storm system battered the East Coast and Great Lakes with wind, rain, flooding and heavy snow, compounding Christmas Eve travel chaos.",
+      "body": [
+        "Powerful winter storms stretching from Christmas Eve into Christmas Day left more than 140,000 U.S. homes and businesses without electricity by Friday afternoon and disrupted holiday travel nationwide. FlightAware data showed more than 400 U.S. flights canceled and over 2,600 delayed on Friday, following nearly 800 cancellations on Christmas Eve during a peak holiday window in which AAA projected more than 120 million Americans would travel.",
+        "Power outages peaked above 200,000 customers on Friday morning—led by more than 100,000 in Maine, 22,000 in Connecticut and 11,000 in New York—before crews began restoring service across New England and the Mid-Atlantic. The National Weather Service warned that a potent cold front following unseasonably warm East Coast weather would continue to bring gusty winds, thunderstorms and snow across the Great Lakes and Northeast.",
+        "In western New York, Erie County issued a travel advisory urging residents to stay off snow-blanketed roads. Farther west, separate storm impacts buried all lanes of California’s Pacific Coast Highway north of Malibu under a landslide and sent a Delta jet carrying 196 people sliding off a runway in Minneapolis."
+      ],
+      "sources": [
+        [
+          "NBC News",
+          "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400"
+        ],
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+        ],
+        [
+          "Fox News",
+          "https://www.foxnews.com/us/storms-force-hundreds-us-flight-cancellations-nearly-1900-delays-christmas-day"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+        ],
+        [
+          "NPR",
+          "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+        ]
+      ]
+    },
+    {
+      "kicker": "Africa",
+      "headline": "At Least 19 Killed in Christmas Day Charity Stampede in Southern Nigeria",
+      "dek": "Twelve others were injured in Calabar after crowds gathered expecting a holiday rice distribution, prompting Amnesty International Nigeria to cite worsening poverty and food insecurity.",
+      "body": [
+        "At least 19 people were killed and 12 others injured Friday in a stampede at a Christmas charity gathering in Calabar, the capital of Cross River State in southeastern Nigeria. Police spokesman Sunday Eitokpah Akata told the Associated Press that the victims verified at local hospitals included 15 women and four men, among them a child, as grieving families arrived to identify loved ones.",
+        "Authorities said the event was organized by a senator at the secretariat of the City Boy Movement, a youth-led group campaigning for President Bola Tinubu’s reelection in January’s vote. A spokesman for the group said that while its premises were used, it did not organize the gathering; local residents said word had spread of a planned rice distribution, though no rice had been distributed when the crush occurred.",
+        "Police said the exact cause of the stampede remained under investigation. Amnesty International Nigeria called for a full inquiry, calling the tragedy a “chilling reminder that the current economic crisis has exacerbated the level of food insecurity amongst those living in poverty.”"
+      ],
+      "sources": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
+        ],
+        [
+          "ABC News",
+          "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+        ],
+        [
+          "Deutsche Welle",
+          "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330"
+        ]
+      ]
+    },
+    {
+      "kicker": "World & Technology",
+      "headline": "King Charles III Echoes Pope Leo XIV in Christmas Day Warnings Over Artificial Intelligence and Humanity",
+      "dek": "In addresses delivered hours apart, the British monarch and the American-born pontiff urged compassion and moral restraint as rapid technological advances reshape daily life.",
+      "body": [
+        "Britain’s King Charles III used his fifth annual Christmas Day broadcast on Friday to warn against letting the “white heat” of artificial intelligence eclipse the “light of humanity,” delivering his televised address from his private residence at Highgrove House for the first time. Reflecting on his great-grandfather King George V’s Christmas broadcast more than a century ago, the 78-year-old monarch said modern technology carries “almost limitless” potential for both tremendous good and great harm, and urged people to hold fast to compassion, selflessness and forgiveness.",
+        "The king’s warning closely echoed Pope Leo XIV’s Urbi et Orbi Christmas Day address from St. Peter’s Basilica earlier Friday. Speaking to roughly 25,000 people in St. Peter’s Square, the pontiff called for a “renewed awakening of conscience,” warning that unchecked technological change and competing economic interests risk eroding human dignity.",
+        "Alongside his cautions on AI, Pope Leo lamented “the darkness and cold” endured by civilians—especially children—caught in ongoing conflicts in Ukraine, Gaza and Sudan, and appealed for humanitarian aid and peace."
+      ],
+      "sources": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/"
+        ],
+        [
+          "The Guardian",
+          "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        ],
+        [
+          "New York Times",
+          "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
+        ],
+        [
+          "Washington Post",
+          "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/"
+        ],
+        [
+          "NBC News",
+          "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999"
+        ],
+        [
+          "NPR",
+          "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+        ],
+        [
+          "Deutsche Welle",
+          "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623"
+        ]
+      ]
+    }
+  ],
+  "brief": [
+    {
+      "text": "Iran’s Islamic Revolutionary Guard Corps warned Friday that any renewed U.S. military strikes would trigger retaliation turning American-linked AI and cloud infrastructure across the Persian Gulf “into ashes.”",
+      "label": "Fox News",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+    },
+    {
+      "text": "China’s Commerce Ministry warned that bipartisan U.S. AI chip export controls—which President Trump said Thursday he plans to sign—will cause “massive disruption and chaos” across global supply chains.",
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+    },
+    {
+      "text": "The death toll from an El Niño-linked mudslide in southeastern Peru rose to 73 on Friday, with dozens of people still missing, according to local officials.",
+      "label": "France 24",
+      "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
+    },
+    {
+      "text": "Pakistan shut down Al Jazeera’s Islamabad bureau and banned its operations in the country on Friday, drawing sharp condemnation from the Qatari broadcaster as a “serious escalation” against press freedom.",
+      "label": "France 24",
+      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
+    },
+    {
+      "text": "Bangladesh is bracing for unrest as ousted former Prime Minister Sheikh Hasina’s party says she plans to end more than two years of exile in India and return home despite a death sentence for crimes against humanity.",
+      "label": "France 24",
+      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh"
+    },
+    {
+      "text": "New York Gov. Kathy Hochul extended the state’s moratorium on new large data centers through the end of 2027, touting what she called the nation’s strongest safeguards even as critics said the pause falls short.",
+      "label": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters"
+    }
+  ],
+  "more": [
+    {
+      "section": "U.S.",
+      "headline": "Incoming House Oversight Chair Clashes With DOJ Over Newly Enacted Epstein Files Law",
+      "body": "Rep. Robert Garcia (D-Calif.), the incoming House Oversight Committee chair, accused the Trump administration of a “cover-up” after the Justice Department failed to hand over requested Jeffrey Epstein records, including communications with President Trump. The clash follows Congress’s override of Trump’s veto to enact the disclosure law.",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414"
+        },
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+        },
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Trump Uses Christmas Message to Target Crime, Immigration and Midterm Losses; Questions Russia Tie to Serbia Blasts",
+      "body": "In a lengthy Truth Social Christmas greeting, President Trump excluded violent criminals, criticized blue-state crime and argued Republicans would not have suffered heavy midterm losses had he been on the ballot. Separately, Trump questioned intelligence assessments linking Moscow to deadly blasts at a Serbian explosives plant, asking, “Why would it be Russia?”",
+      "sources": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
+        },
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post"
+        },
+        {
+          "label": "NBC News (Serbia)",
+          "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Federal Judge Rules ICE Violated Mexican Man’s Rights in Viral Seattle Airport Arrest",
+      "body": "U.S. District Judge Tiffany M. Cartwright ruled that Immigration and Customs Enforcement violated the rights of Ricardo Larrondo Mendoza during a viral arrest at Seattle-Tacoma International Airport, citing his pending asylum claim.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Hegseth Names Evangelical Activist With Reported Racist, Homophobic Posts to Pentagon Religious Affairs Office",
+      "body": "Defense Secretary Pete Hegseth appointed evangelical Christian activist Ryan Higgins to direct the Pentagon’s newly created office overseeing religious affairs, drawing accusations of abuse of power over Higgins’s reported history of homophobic and racist posts.",
+      "sources": [
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "National Average Diesel Prices Drop Below $5 a Gallon for First Time in Months",
+      "body": "Average U.S. diesel prices fell to roughly $4.97 a gallon on Friday, dipping below $5 for the first time in months after spiking to a AAA record average of $6.52 in September.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "U.S. Holiday Retail Spending Projected to Cross $1 Trillion This Season",
+      "body": "Total U.S. holiday spending is on track to surpass $1 trillion this season even as consumer surveys show roughly half of Americans planned to buy fewer gifts.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Landslide Buries All Lanes of Pacific Coast Highway North of Malibu",
+      "body": "A Christmas Eve landslide sent rocks and dirt across every lane of California’s Pacific Coast Highway north of Malibu, prompting authorities to close State Route 1 indefinitely in both directions.",
+      "sources": [
+        {
+          "label": "Yahoo News",
+          "url": "https://www.yahoo.com/news/weather-news/articles/landslide-shuts-down-pacific-coast-175707213.html"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Delta Jet Carrying 196 Slides Off Runway in Minneapolis; Con Edison Substation Catches Fire in NYC",
+      "body": "A Delta Air Lines jet carrying 196 people slid off a runway at Minneapolis-Saint Paul International Airport during winter weather. Separately in New York City, an explosion and fire erupted at a Con Edison power substation early Christmas Day, drawing 79 firefighters and emergency personnel.",
+      "sources": [
+        {
+          "label": "Breitbart (Delta)",
+          "url": "https://www.breitbart.com/weather/2026/12/25/video-minnesota-delta-airlines-jet-carrying-196-people-slides-off-runway-in-winter-storm/"
+        },
+        {
+          "label": "Breitbart (NYC)",
+          "url": "https://www.breitbart.com/local/2026/12/25/watch-nyc-power-station-bursts-flames-79-firefighters-emergency-personnel-respond/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Former Virginia Gov. Youngkin Struck Last-Day Deal to Return Confederate Statues to Display, Report Says",
+      "body": "On his final day in office on Jan. 16, former Virginia Gov. Glenn Youngkin signed a 100-year loan agreement to transfer two previously removed Confederate statues—including a monument to Gen. Robert E. Lee—so they can be displayed again.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6302170-youngkin-preserves-confederate-statues/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "High Housing Costs Fuel Surge in Multigenerational Living Across the U.S.",
+      "body": "Elevated home prices and rents are pushing more American families into multigenerational households, whether parents making room for adult children or adult children taking in aging parents.",
+      "sources": [
+        {
+          "label": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Faith Leaders Across Spectrum Warn Against Granting Legal Personhood to AI",
+      "body": "Religious leaders across denominations and political lines signed an open letter warning that extending legal rights or personhood to artificial intelligence would harm society, declaring that “human identity and human destiny are at stake.”",
+      "sources": [
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Sudan’s Rival Armies Clash Near Ethiopian Border as Artillery Injures Civilians",
+      "body": "Sudan’s military and the paramilitary Rapid Support Forces traded claims of victory after heavy fighting near the Ethiopian border. Sudan’s army accused the RSF of launching attacks from Ethiopian territory, while cross-border artillery fire struck Ethiopian towns and injured dozens of civilians.",
+      "sources": [
+        {
+          "label": "Deutsche Welle",
+          "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Airstrike Hits Yemen’s Ras Isa Fuel Port as Fighting Displaces Thousands in Taiz",
+      "body": "Houthi media reported two people killed in an airstrike on Yemen’s Ras Isa fuel port as thousands of families fled renewed fighting in southwestern Taiz province, where the Houthis claimed territorial gains.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Israeli Strikes Leave Widespread Destruction Across Gaza on Christmas Day",
+      "body": "Fresh Israeli military strikes caused widespread destruction across parts of the Gaza Strip on Friday as humanitarian groups continued warning of severe shortages facing displaced families.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Brazil Swelters on Christmas Day as Rio de Janeiro Hits Highest Heat Alert",
+      "body": "Rio de Janeiro entered its highest heat alert level on Christmas Day as an intense heat wave gripped southeastern Brazil, with São Paulo also under alert after recording its hottest temperature in three years.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Maldives Enacts Permanent Entry Ban on Israeli Passport Holders",
+      "body": "Maldives President Mohamed Muizzu signed a new immigration law permanently barring anyone holding Israeli citizenship from entering the Indian Ocean island nation.",
+      "sources": [
+        {
+          "label": "New York Post",
+          "url": "https://nypost.com/2026/12/25/world-news/maldives-permanently-bans-israelis-under-new-immigration-law/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Spain’s King Felipe VI Urges National Debate on Immigration Management in Christmas Address",
+      "body": "In his annual Christmas broadcast, Spain’s King Felipe VI urged citizens and political leaders to engage in a constructive national debate on how to manage immigration.",
+      "sources": [
+        {
+          "label": "Breitbart",
+          "url": "https://www.breitbart.com/europe/2026/12/25/king-felipe-vi-calls-for-debate-on-immigration-management-during-christmas-address/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Qatar Turns to U.S. Natural Gas Purchases as Strait of Hormuz Risks Reshape Energy Flows",
+      "body": "Despite sitting atop one of the world’s largest natural gas reservoirs, Qatar—which historically shipped virtually all its seaborne LNG through the Strait of Hormuz—has begun buying natural gas from the United States to adapt to regional war disruptions.",
+      "sources": [
+        {
+          "label": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Kinshasa Flooding Toll Reaches at Least 115 After Ndjili River Overflows",
+      "body": "Torrential rains that began Monday caused the Ndjili River to burst its banks in the Democratic Republic of Congo’s capital, Kinshasa, triggering deadly landslides and overwhelming drainage systems in flooding that has killed at least 115 people.",
+      "sources": [
+        {
+          "label": "France 24",
+          "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Germany Funds Study to Replace U.S.-Engineered Missile Engine After Arms-Rule Carveout",
+      "body": "Berlin has allocated funding to evaluate alternatives to the American-engineered engine used in its Taurus Neo cruise missile after Washington eased certain arms rules while leaving that propulsion system under U.S. export control restrictions.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Russia Pours Millions Into Anti-Abortion Drive as Birth Rate Hits Two-Century Low",
+      "body": "Facing its lowest birth rate in two centuries, the Russian state is channeling millions of rubles into controversial anti-abortion campaigns and demographic initiatives.",
+      "sources": [
+        {
+          "label": "Deutsche Welle",
+          "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "LinkedIn Co-Founder Reid Hoffman Warns of ‘Cybersecurity Apocalypse’ in 2027",
+      "body": "LinkedIn co-founder Reid Hoffman warned that a “cybersecurity apocalypse slash hurricane” driven by AI-enabled attacks has already begun, echoing warnings from federal agencies urging companies to overhaul aging cyber defenses.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Suspected AI-Powered Hack Exposes Data of 860,000 Travelers to South Korea",
+      "body": "South Korean authorities are investigating a major breach of the country’s customs declaration system that exposed names, birth dates and passport details of an estimated 860,000 travelers in what officials suspect was an AI-assisted attack.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "‘AI Pace-Quitting’ Emerges as a Defining 2026 Tech Trend Amid Safety Fears",
+      "body": "TechCrunch reports that 2026 saw a wave of AI researchers “pace-quitting” major labs over fears that model development is outstripping safety guardrails, fueling louder calls for regulation heading into 2027.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Volkswagen Reels From $6.5 Billion Quarterly Loss Amid China Auto Crisis",
+      "body": "Volkswagen Group is confronting an existential crisis after posting a $6.5 billion quarterly loss, with fierce Chinese EV competition eroding its core market and raising questions about the 89-year-old automaker’s future.",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "European Companies Seek Stronger Defenses Against Rising Russian Sabotage Threats",
+      "body": "Concerns over energy, defense and transport infrastructure are mounting across Europe following a foiled attack in Germany and a deadly explosives-plant blast in Serbia, pushing private companies to invest in physical and cyber protection.",
+      "sources": [
+        {
+          "label": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "New Paper Details Nine Ways AI Companies Minimize U.S. Tax Bills",
+      "body": "A new economic paper highlights nine mechanisms through which major artificial intelligence firms can leverage U.S. tax rules and depreciation incentives to reduce their federal tax liabilities.",
+      "sources": [
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Australia Enters 2027 Facing Tech Turmoil Over Teen Social Media Ban and Cyberattacks",
+      "body": "After pioneering a world-first under-16 social media ban in 2026, Australia is grappling with teens bypassing age checks, surging data-center demand and AI-fueled cyberattacks heading into the new year.",
+      "sources": [
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "91% of England’s NHS Hospital Trusts Miss Key Cancer Treatment Target, Leaving 100,000 Waiting",
+      "body": "A Guardian investigation found that 91% of NHS hospital trusts in England failed to meet the benchmark for starting cancer treatment on time, leaving roughly 100,000 patients facing delays that medical experts called unacceptable.",
+      "sources": [
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Structured Exercise Cuts Irregular Heartbeat Burden by 45%, Clinical Trial Finds",
+      "body": "A year-long clinical trial published in The BMJ found that atrial fibrillation patients who followed a structured exercise program spent 45% less time experiencing abnormal heart rhythms than those receiving standard care alone.",
+      "sources": [
+        {
+          "label": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Stopping and Restarting Ozempic May Blunt Weight-Loss Benefits, Mouse Study Suggests",
+      "body": "Researchers reported that repeatedly pausing and restarting GLP-1 drugs such as Ozempic or Wegovy reduced their weight-loss effectiveness in mice—even after two months of resumed treatment—potentially by triggering a muscle-preserving biological response.",
+      "sources": [
+        {
+          "label": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "GLP-1 Medications Linked to Lower Risk of Obstructive Sleep Apnea",
+      "body": "New research adds to evidence that GLP-1 weight-loss therapies may lower the risk of obstructive sleep apnea, a condition in which relaxed throat muscles repeatedly block the airway during sleep.",
+      "sources": [
+        {
+          "label": "The Hill",
+          "url": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Elon Musk Says Neuralink’s ‘Blindsight’ Implant Is Ready Pending Federal Approval",
+      "body": "Elon Musk announced that Neuralink’s brain-chip implant designed to restore sight to blind patients, dubbed Blindsight, is ready for deployment and awaiting regulatory clearance from federal authorities.",
+      "sources": [
+        {
+          "label": "The Daily Wire",
+          "url": "https://www.dailywire.com/news/musk-says-implant-to-help-the-blind-see-is-ready-but-one-hurdle-remains"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Warming Arctic Waters Draw 16,000 Baleen Whales to New East Greenland Feeding Grounds",
+      "body": "Rising ocean temperatures and retreating sea ice have turned waters off East Greenland into an unexpected feeding hotspot for roughly 16,000 baleen whales, a shift scientists say could reshape local Arctic marine ecosystems.",
+      "sources": [
+        {
+          "label": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+        }
+      ]
+    }
+  ]
+}
