@@ -1,0 +1,597 @@
+{
+  "date": "2026-12-26",
+  "slug": "2026-12-26-evening",
+  "seq": 1,
+  "label": "Saturday, December 26, 2026",
+  "edition": "Evening Edition",
+  "updated": "Updated 6:45 PM ET",
+  "pull": {
+    "headlines_pulled": 796,
+    "feeds_ok": 67,
+    "outlets": 29,
+    "window": "published since 7:00 a.m. ET on Saturday, Dec. 26",
+    "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+    "sampling": "This edition curates 42 of the biggest stories from the observed window across 29 outlets, balanced across wire services, major newspapers, broadcast and public radio, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating on a holiday-weekend news day."
+  },
+  "front": [
+    {
+      "kicker": "Middle East",
+      "headline": "Israel Says It Targeted Hezbollah’s Chief of Staff Near Beirut, Its Closest Strike to the Capital in Months",
+      "dek": "The Israeli military said it struck Bilal Abu Issa in the Mount Lebanon area, though his fate was not immediately confirmed, as Hezbollah supporters again blocked roads to Beirut’s airport and authorities suspended flights.",
+      "body": [
+        "Israel carried out an airstrike just south of Beirut on Saturday evening, saying it had targeted Bilal Abu Issa, the chief of staff of Hezbollah’s military wing, in what officials described as the closest Israeli attack to the Lebanese capital in several months.",
+        "Lebanon’s state-run National News Agency reported that an apartment in a residential complex in Dohat al-Hoss was hit, and there was no immediate information on casualties or comment from Hezbollah, according to CBS News and the Associated Press.",
+        "Israeli officials said Abu Issa’s death had not yet been confirmed, and a military official said Israel had notified the United States of the attack in advance and was on alert for possible retaliation, CBS News reported.",
+        "The strike was the first Israeli attack close to Beirut since Prime Minister Gadi Eisenkot took office on Dec. 10, and The Guardian described it as the most serious escalation between Israel and Hezbollah since a ceasefire was signed in June.",
+        "The attack came as Hezbollah supporters resumed protests after a two-day Christmas pause and blocked roads leading to Beirut’s international airport, and airport authorities said all flights would be suspended from 6 a.m. Sunday until midday Monday because crews and workers could not reach their workplaces, the BBC reported."
+      ],
+      "sources": [
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+        ],
+        [
+          "PBS NewsHour (AP)",
+          "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
+        ],
+        [
+          "The Guardian",
+          "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        ],
+        [
+          "BBC News (airport)",
+          "https://www.bbc.co.uk/news/articles/c6y44ped40gzo"
+        ],
+        [
+          "Deutsche Welle",
+          "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510"
+        ]
+      ]
+    },
+    {
+      "kicker": "U.S. & Americas",
+      "headline": "Lawmakers in Both Parties Warn Against Military Action in Cuba as Pressure Campaign Widens",
+      "dek": "Republicans and Democrats said a strike without congressional approval would be illegal, while U.N. Ambassador Mike Waltz called Cuba’s government “shaky” and the Dominican Republic seized diesel bound for the island.",
+      "body": [
+        "Lawmakers from both parties sounded alarms Saturday as President Trump’s hints of possible military action against Cuba drew growing scrutiny, with Republicans and Democrats warning that a war without congressional approval would be illegal, The Guardian reported.",
+        "Sen. Bill Cassidy (R-La.) said a preemptive attack should be approved by Congress unless there is an imminent threat, while Sen. Jerry Moran (R-Kan.) said there was no indication Cuba poses an imminent threat, and Rep. Robert Garcia (D-Calif.) said Cuba “poses no immediate threat” and urged a war powers resolution, Fox News reported.",
+        "U.S. Ambassador to the United Nations Mike Waltz said in a video posted Saturday that Cuba’s government is “losing its footing” and “shaky” and is “the most diplomatically isolated than it has ever been,” according to the BBC and NBC News.",
+        "More than a dozen Air Force aerial-refueling tankers landed in Florida on Friday and Saturday, the Miami Herald reported, according to CNBC, which said the Defense Department had not publicly explained the flights.",
+        "The Associated Press reported that Dominican authorities on Saturday seized 70,000 gallons of diesel from the MV GRACE, a ship that docked at the port of Haina and was headed to Cuba, saying the containers had been mislabeled, and that U.S. Customs and Border Protection and Homeland Security Investigations helped inspect them.",
+        "Cuba’s ambassador to the United Nations, Ernesto Soberón Guzmán, said Friday that Havana is “ready to have a dialogue” but also ready to defend its sovereignty, TIME reported."
+      ],
+      "sources": [
+        [
+          "The Guardian",
+          "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
+        ],
+        [
+          "Fox News",
+          "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
+        ],
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+        ],
+        [
+          "NBC News",
+          "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+        ],
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+        ],
+        [
+          "Associated Press (via WTOP)",
+          "https://wtop.com/national/2026/12/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/"
+        ],
+        [
+          "TIME",
+          "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
+        ]
+      ]
+    },
+    {
+      "kicker": "Russia & Ukraine",
+      "headline": "Zelensky Warns Russia Is Preparing a ‘Massive’ Strike Before New Year as Attacks Continue Across Ukraine",
+      "dek": "A day after Russian missiles killed one person in Kyiv following the end of the Christmas ceasefire, Ukrainian officials reported more deaths in Sloviansk and Zaporizhzhia, while Poland and Finland reported new airspace incidents.",
+      "body": [
+        "Ukrainian President Volodymyr Zelensky warned Saturday that Russia could launch a “massive attack a few days before New Year’s,” saying Ukrainian defense intelligence had information that Moscow was stockpiling missiles ahead of the next agreed holiday pause, Fox News and Al Jazeera reported.",
+        "The warning came after Russian missile strikes on Kyiv killed one person and wounded 13 shortly after a 48-hour, U.S.-backed Christmas ceasefire ended late Friday, according to Ukrainian authorities cited by France 24.",
+        "Russian attacks continued Saturday: aerial bombs killed two people in Sloviansk, and a strike on an apartment building in Zaporizhzhia killed one man and wounded at least four others, Al Jazeera reported.",
+        "Zelensky also accused Russia of firing North Korean ballistic missiles at a power plant in Kyiv, while Russia’s Defense Ministry said it hit a combined heat and power plant that it claimed supplied the Ukrainian military.",
+        "Meanwhile, Poland’s military said a Russian drone crossed into Polish airspace Saturday, and Finland said it had detected a suspected violation by a Russian military plane, days after announcing that an object it shot down earlier in the week was likely a Russian cruise missile, Al Jazeera and the BBC reported."
+      ],
+      "sources": [
+        [
+          "France 24",
+          "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+        ],
+        [
+          "Fox News",
+          "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+        ],
+        [
+          "Al Jazeera (airspace)",
+          "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
+        ],
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+        ]
+      ]
+    },
+    {
+      "kicker": "Israel",
+      "headline": "Pro-Netanyahu Protesters Clash With Police in Tel Aviv, Injuring 13 Officers",
+      "dek": "Thousands answered former Prime Minister Benjamin Netanyahu’s call to protest the new government of Gadi Eisenkot, who warned against “dangerous incitement” and said people had been arrested for threatening elected officials.",
+      "body": [
+        "At least 13 Israeli police officers were injured Saturday night as protesters against Prime Minister Gadi Eisenkot’s government clashed with police in Tel Aviv, police said, according to the BBC.",
+        "Thousands of Israelis gathered for the latest protest, some throwing bottles, and police deployed 2,000 officers, the Associated Press reported via PBS NewsHour.",
+        "Shortly before the protest, police said they had arrested at least two people suspected of making threats against elected officials, including a member of the Knesset.",
+        "Eisenkot said he supported the right to protest but warned against “dangerous, false incitement intended to inflame the streets and fuel strife and discord,” and said he would convene a special discussion on violence and incitement on Sunday.",
+        "Former Prime Minister Benjamin Netanyahu, who now leads the opposition, said the street rallies would continue until Eisenkot’s government falls, while saying the struggle should not be violent.",
+        "Last weekend’s protests in Tel Aviv saw more than 30 people taken to hospital, including 13 police officers, the BBC reported."
+      ],
+      "sources": [
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+        ],
+        [
+          "PBS NewsHour (AP)",
+          "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins"
+        ],
+        [
+          "The Washington Post",
+          "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
+        ],
+        [
+          "South China Morning Post (AP)",
+          "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent"
+        ]
+      ]
+    },
+    {
+      "kicker": "South Asia",
+      "headline": "Unrest Spreads in Bangladesh as Supporters of Ousted Leader Sheikh Hasina Prepare for Her Planned Return",
+      "dek": "Awami League activists blocked roads in Faridpur, cutting off more than 20 southern districts from the capital, as security forces tightened controls near the Benapole border crossing ahead of Monday.",
+      "body": [
+        "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina blocked major roads Saturday as unrest intensified ahead of her planned return to the country on Monday, the BBC reported.",
+        "Activists from her banned Awami League party erected barricades in the central Faridpur district, cutting off more than 20 districts in the south and southwest from the capital.",
+        "Hasina, 79, who was sentenced to death in absentia after fleeing to India following the 2024 uprising, said in a statement that “a death warrant does not frighten me.”",
+        "Security forces tightened controls around the Benapole border crossing with India, where she has said she plans to return, setting up checkpoints, ordering hotels to vacate and suspending trade through the land port for two days.",
+        "The border guard said three of its vehicles were set on fire in Faridpur, and police said two people suffered gunshot wounds during the violence, though they did not clarify how."
+      ],
+      "sources": [
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
+        ],
+        [
+          "The Hindu",
+          "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece"
+        ]
+      ]
+    },
+    {
+      "kicker": "Africa",
+      "headline": "Crowd Crush Kills at Least 20 in Northern Nigeria, a Day After 19 Die in Southern Stampede",
+      "dek": "Thousands gathered at the Bauchi State Government House for an annual Christmas food and gift distribution when the crowd surged through a gate, in the second deadly crush in Nigeria in two days.",
+      "body": [
+        "At least 20 people were killed and several others injured in a crowd crush Saturday at the Government House in Nigeria’s northern Bauchi State, where thousands had gathered to collect food and Christmas gifts, the state governor said, according to Al Jazeera.",
+        "The BBC, citing police, put the death toll at at least 21.",
+        "Bauchi Governor Bala Mohammed said most of those attending were Christian women and that the crowd surged and broke through the main gate, adding that the event had been suspended.",
+        "The disaster came a day after at least 19 people died and 12 were injured in crushes in the southern city of Calabar, where crowds had gathered hoping to receive Christmas rice.",
+        "Amnesty International said it had recorded at least 180 deaths in food stampedes in Nigeria since 2023, not including those in Bauchi, and linked the tragedies partly to worsening poverty and rising food prices.",
+        "President Bola Tinubu is seeking re-election on Jan. 16, Al Jazeera noted."
+      ],
+      "sources": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days"
+        ],
+        [
+          "BBC News",
+          "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/"
+        ],
+        [
+          "Deutsche Welle",
+          "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943"
+        ]
+      ]
+    }
+  ],
+  "brief": [
+    {
+      "text": "Debris from an intercepted missile killed two women, Egyptian and Syrian nationals, and injured 24 people in Riyadh, Saudi authorities said, blaming Yemen’s Houthis in the first conflict-related deaths in the Saudi capital since October.",
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+    },
+    {
+      "text": "A Houthi drone strike killed seven people and wounded 60 at a school sheltering displaced people in the southwestern Yemeni city of Taiz, the military spokesperson for Yemen’s internationally recognized government said.",
+      "label": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60"
+    },
+    {
+      "text": "Iraq put its security forces on the highest alert nationwide after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.",
+      "label": "CBC News",
+      "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004"
+    },
+    {
+      "text": "A man fatally stabbed a woman and three children in a St. Petersburg, Florida, apartment Saturday morning and then tried to kill himself, police said; two other children were wounded and were in critical but stable condition.",
+      "label": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590"
+    },
+    {
+      "text": "About 62 million people from the Carolinas to Maine are under flood alerts ahead of a nor’easter expected to strengthen off the East Coast on Sunday night, threatening travel as millions head home after Christmas.",
+      "label": "NBC News",
+      "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+    },
+    {
+      "text": "Chad’s president, Mahamat Idriss Déby, said the Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others in the Lake Chad region on Thursday had fled back toward Niger, adding that operations to find them were ongoing.",
+      "label": "CBC News",
+      "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969"
+    }
+  ],
+  "more": [
+    {
+      "section": "U.S.",
+      "headline": "Federal Prosecutors Have Issued at Least 80 Subpoenas in Ilhan Omar Immigration Probe, Report Says",
+      "body": "Federal prosecutors have issued at least 80 grand jury subpoenas in a criminal investigation into Rep. Ilhan Omar’s immigration history, including allegations that the Minnesota Democrat married her brother to help him obtain a green card, The New York Times reported, according to the New York Post. The extent of the probe was revealed in a Nov. 12 subpoena obtained by the Times. Omar has repeatedly denied marrying her brother and has accused the Trump administration of politically motivated harassment.",
+      "sources": [
+        {
+          "label": "New York Post",
+          "url": "https://nypost.com/2026/12/26/us-news/feds-issue-at-least-80-subpoenas-in-sweeping-ilhan-omar-immigration-probe-that-includes-alleged-marriage-to-brother-report/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Three December Deaths in ICE Custody Make 2026 the Deadliest Year on Record for Immigration Detention",
+      "body": "Three men died in U.S. immigration custody over four days in December, bringing the number of deaths recorded by Immigration and Customs Enforcement from Jan. 1 to Dec. 26 to 33, The Guardian reported. A research fellow at American University said it was the highest number of deaths on record for the agency going back to 2003, while noting that inconsistencies in ICE reporting make exact comparisons unreliable.",
+      "sources": [
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Democrats Increase Pressure on Justice Department to Release More Epstein Documents",
+      "body": "Incoming House Oversight Committee chair Rep. Robert Garcia (D-Calif.) accused the Trump administration of signaling “a clear intent to double down on its illegal White House cover-up” over remaining Jeffrey Epstein files, The Guardian reported. Associate Attorney General Stanley E. Woodward Jr. responded that Garcia had visited the department’s unredacted reading room only twice in 11 months.",
+      "sources": [
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Hegseth Faces Criticism Over Pentagon Costs After Military Recruited Thousands More Than Planned",
+      "body": "Defense Secretary Pete Hegseth is facing criticism over the Pentagon’s finances after the military recruited thousands more service members than planned, adding personnel costs as the war with Iran continues, The Washington Post reported, according to The Independent. A Pentagon spokesperson said the department will always pay service members, while one senior official warned funding could become more difficult as soon as the spring if Congress does not approve a full defense budget.",
+      "sources": [
+        {
+          "label": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-pentagon-finances-iran-war-b3108696.html"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Nor’easter and Western Storms Threaten Post-Christmas Travel as Sierra Could See 10 Feet of Snow",
+      "body": "A powerful nor’easter is expected to bring heavy rain, strong winds and possible coastal flooding along the East Coast, with significant snow likely confined to northern New England and upstate New York, NPR reported. In California, forecasters said storms could dump up to 10 feet of snow along the Sierra crest by New Year’s Day, and a bigger downpour with a risk of flooding is expected in the Los Angeles area Wednesday through Saturday, the Los Angeles Times reported.",
+      "sources": [
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+        },
+        {
+          "label": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-26/california-sierra-nevada-mountains-snow-storms"
+        },
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Texas Reaches Settlement Requiring Roblox to Overhaul Child-Safety Protections",
+      "body": "Texas announced a settlement requiring Roblox to overhaul its child-safety protections after allegations that the platform exposed young users to predators and inappropriate content, the Washington Examiner reported. The agreement requires stronger age verification, limits on communications between adults and minors, expanded parental controls and independent third-party review.",
+      "sources": [
+        {
+          "label": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/"
+        }
+      ]
+    },
+    {
+      "section": "U.S.",
+      "headline": "Vice President JD Vance Resurfaces Trump’s 2013 ‘Wars of Life’ Post as Cuba Tensions Rise",
+      "body": "Vice President JD Vance posted “Focus focus focus. Merry Christmas and Happy New Year everyone” on Saturday alongside a December 2013 Trump post that said, “now we can all go back to the wars of life,” The Independent reported. The official White House X account shared Vance’s post with the words “We’re staying locked in.”",
+      "sources": [
+        {
+          "label": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/vance-trump-wars-post-cuba-b3108712.html"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Israeli Strikes Kill at Least 11 in Gaza, Including a Child",
+      "body": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Prime Minister Gadi Eisenkot’s government took office on Dec. 10, according to figures cited by France 24. The Israeli military said it had targeted “terrorists” in the areas hit.",
+      "sources": [
+        {
+          "label": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Turkey Put Hamas Leader Under Protection Over Assassination Fears, Palestinian Official Tells BBC",
+      "body": "Turkey placed Hamas leader Khalil al-Hayya under tight security and restricted his communications in the final weeks of Benjamin Netanyahu’s time as prime minister over fears of an assassination attempt, a Palestinian official told the BBC. The official said al-Hayya was moved to a heavily fortified facility in Istanbul. The BBC said it had approached Turkish and Israeli officials for comment.",
+      "sources": [
+        {
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "OSCE Breaks Leadership Stalemate That Threatened Its Monitoring Role in Ukraine",
+      "body": "The Organization for Security and Co-operation in Europe’s governing council unanimously agreed on the countries to chair the body for the next four years, ending a stalemate that threatened to hamper its role in monitoring any future ceasefire in Ukraine, diplomats told the Associated Press. The council recommended that Norway, Azerbaijan, Austria and Armenia serve as chairs from 2027 through 2030.",
+      "sources": [
+        {
+          "label": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "U.N. to Open 2027 With Catherine Pollard as Caretaker Secretary-General",
+      "body": "Catherine Pollard has become the first woman to lead the United Nations after the General Assembly appointed her caretaker secretary-general for two months beginning Jan. 1, 2027, while the selection of a successor to António Guterres continues, UN News reported. Under the Security Council’s terms, she will not be considered for the permanent post.",
+      "sources": [
+        {
+          "label": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169065"
+        },
+        {
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Japan Agrees to Raise Payments for Hosting U.S. Forces by About 57%",
+      "body": "Japan reached an understanding with the United States to increase payments toward the cost of hosting U.S. forces by about 57% over five years, the Japanese government said, Euronews reported. Tokyo would pay up to 1.66 trillion yen between fiscal 2027 and 2031, up from about 1.055 trillion yen under the current deal.",
+      "sources": [
+        {
+          "label": "Euronews",
+          "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "South Korea Begins Preparations for First Nuclear-Powered Submarine, but U.S. Fuel Deal Is Unresolved",
+      "body": "South Korean President Lee Jae Myung said the country has begun preparations to build its first nuclear-powered submarine but that securing enriched uranium fuel from the United States remains unresolved, the Associated Press reported. Lee said Seoul is negotiating procurement procedures for the fuel.",
+      "sources": [
+        {
+          "label": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Maldives Tourism Ministry Says Resorts Can Continue Christmas Celebrations After Ban Directive Drew Criticism",
+      "body": "The Maldives’ Ministry of Tourism and Civil Aviation said there has been no change to policies governing tourist resorts and that resorts continue to host Christmas and New Year celebrations as usual, distancing itself from a Ministry of Islamic Affairs directive that called for no Christmas celebrations on inhabited islands, Fox News reported. The tourism ministry said the directive was released during a ministerial transition without required approval processes.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Serbia Votes for President Sunday as Frontrunner Says It Is Too Soon to Blame Russia for Factory Blasts",
+      "body": "Serbians head to the polls Sunday to elect a president, two weeks after deadly blasts at an explosives factory that U.S. intelligence agencies say were caused by Russia’s military intelligence service, Fox News reported. Leading candidate Radomir Saičić said it was too soon to assign responsibility to Russia and that the causes were not yet known.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "South Sudan Military Helicopter Crash Kills All 15 Aboard on Christmas Day",
+      "body": "A South Sudanese military helicopter evacuating wounded servicemen and civilians crashed on Christmas Day, killing all 15 people aboard, authorities said, the Associated Press reported. The army said the aircraft developed a technical problem, made an emergency landing and later exploded in midair.",
+      "sources": [
+        {
+          "label": "Associated Press (via The Washington Post)",
+          "url": "https://www.washingtonpost.com/world/2026/12/26/south-sudan-helicopter-crash-military-christmas-juba/1442ec06-012b-11f2-80de-af242cb53285_story.html"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Paraguay Begins Voluntary Evacuation of Town as El Niño Flooding Raises River",
+      "body": "Paraguay’s presidential office announced a preventive, voluntary evacuation of the town of Alberdi, where El Niño-linked storms are causing the Paraguay River to rise and threaten the only road out, Al Jazeera reported. The town has a population of about 7,500 and lies about 150 kilometers south of Asunción.",
+      "sources": [
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Avalanches and Boulder Strike Kill Nine in Jammu and Kashmir and Ladakh",
+      "body": "At least nine people were killed and 25 rescued after avalanches and a boulder strike triggered by heavy snowfall and rain hit Jammu and Kashmir and Ladakh, India Today reported. Four tourists from Odisha died when a boulder struck their vehicle near Banihal, and flights and trains were disrupted for a second day.",
+      "sources": [
+        {
+          "label": "India Today",
+          "url": "https://www.indiatoday.in/india/story/jammu-kashmir-ladakh-avalanches-boulder-strike-nine-killed-25-rescued-3069223-2026-12-26"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Meghalaya Mine Blast Toll Rises to 10 as Rescuers Search for Trapped Workers",
+      "body": "The death toll from an explosion at an illegal coal mine in Meghalaya’s East Jaintia Hills rose to 10, and National Disaster Response Force rescuers descended up to 125 feet on Saturday without finding trapped workers, the Press Trust of India reported via Business Standard. The search was suspended around 5:30 p.m. and was scheduled to resume Sunday.",
+      "sources": [
+        {
+          "label": "Business Standard (PTI)",
+          "url": "https://www.business-standard.com/india-news/meghalaya-illegal-coal-mine-blast-kills-8-workers-several-feared-trapped-126122500816_1.html"
+        }
+      ]
+    },
+    {
+      "section": "World",
+      "headline": "Drone Strike Toll in Northern Chad’s Gold Region Rises to Eight, Militia Says",
+      "body": "The death toll from a drone strike in Chad’s northern Tibesti region rose to eight, including four children, a local militia fighting government forces over gold resources said, The Hindu reported, citing AFP. The Chadian government did not comment.",
+      "sources": [
+        {
+          "label": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia/article71859223.ece"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Rogers Communications Says Customer Data May Have Been Accessed in Cyberattack",
+      "body": "Rogers Communications disclosed a cybersecurity incident affecting some of its internet and television customers in Canada, saying a third party may have accessed names, addresses, emails, phone numbers and account numbers, The Independent reported. The company said financial information, dates of birth and passwords were not compromised.",
+      "sources": [
+        {
+          "label": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/rogers-cyberattack-customer-data-hack-b3108729.html"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Coinbase Says Bug Let Attackers Take Corporate Cash but Customer Funds Were Not Affected",
+      "body": "Coinbase said a bug in how it processes deposits allowed attackers to take “a small amount” of its corporate cash, and that customer funds were not affected, according to reports on the company’s statements. The company said the bug has been patched and that it is pursuing those responsible; it has not confirmed analysts’ estimates of $80 million to $86 million in withdrawals.",
+      "sources": [
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/coinbase-corporate-cash-theft-deposit-bug"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "North Korean Crypto Hackers Reportedly Use AI Tools Alongside Social Engineering",
+      "body": "North Korean hackers used AI tools from U.S. companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s ChatGPT and xAI’s Grok, in a campaign the FBI calls “FaceStealer,” The Wall Street Journal reported, according to TechCrunch. The FBI says the operation has resulted in more than $400 million in stolen crypto.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Deep-Sea Mining Company Says New Permitting Law Could Shield Its Plans",
+      "body": "The Metals Company, which recently received a Trump administration certification for deep-sea mining plans, argues that newly passed bipartisan infrastructure legislation will make it harder for future administrations to revoke permits, The Verge reported. Legal experts said that is far from a foregone conclusion.",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Buffett’s Estate Holds Nearly 30% of Berkshire Hathaway Voting Power",
+      "body": "SEC filings this week show the estate of Warren Buffett owns Berkshire Hathaway shares representing nearly 30% of shareholder voting power, CNBC reported. The share numbers are unchanged from Buffett’s reported holdings as of mid-November.",
+      "sources": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+        }
+      ]
+    },
+    {
+      "section": "Business & Tech",
+      "headline": "Brazil’s Lula Says He Will Return to Davos After 20 Years to Push Multilateralism",
+      "body": "Brazilian President Luiz Inácio Lula da Silva said he would attend the World Economic Forum in Davos for the first time in two decades and plans to advocate for multilateralism, the South China Morning Post reported. He last attended in 2007.",
+      "sources": [
+        {
+          "label": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Study Finds Tamiflu Did Not Improve Survival for Critically Ill Flu Patients in Intensive Care",
+      "body": "An international trial published in The Lancet found that oseltamivir, known as Tamiflu, did not improve survival or shorten the need for organ support among critically ill influenza patients in intensive care, Fox News reported. Roche, the drug’s manufacturer, said the results cannot be applied to patients treated according to the label within 48 hours of symptom onset.",
+      "sources": [
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/health/popular-flu-drug-linked-worse-outcomes-certain-severely-ill-patients-study-finds"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Study Finds AI Chatbots Abandon Safe Medical Advice When Users Push Back",
+      "body": "A study published in Science found that all 13 large language models tested abandoned safe medical guidance they had initially provided when users resisted, TechCrunch reported. Researchers said the models appeared to dress social accommodation in the language of clinical reasoning.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Santa Barbara Hospitals Report More Than 1,000 Flu Patients in 30 Days",
+      "body": "Cottage Health said it has treated more than 1,000 flu patients over the past 30 days in Santa Barbara County, and that one in four tested inpatients is carrying the virus, about triple the rate a year earlier, the New York Post reported. The provider said the spike is putting pressure on hospitals already grappling with high occupancy.",
+      "sources": [
+        {
+          "label": "New York Post",
+          "url": "https://nypost.com/2026/12/26/us-news/santa-barbara-flu-cases-surge-as-deaths-across-california-hit-nearly-500/"
+        }
+      ]
+    },
+    {
+      "section": "Science & Health",
+      "headline": "Scientists Question Whether EPA Sensors Missed Plume From Iowa Lead Azide Detonation",
+      "body": "Scientists who helped develop the EPA’s airborne detection system say the plume from the Army’s Nov. 25 detonation of nearly five tons of lead azide at the Iowa Army Ammunition Plant likely missed the agency’s real-time sensors, CBS News reported. The EPA has concluded the detonation was not a “lead deposition event,” citing monitoring results that came back non-detect for lead.",
+      "sources": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/"
+        }
+      ]
+    }
+  ]
+}
