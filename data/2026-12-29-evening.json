@@ -1,0 +1,634 @@
+{
+ "date": "2026-12-29",
+ "slug": "2026-12-29-evening",
+ "seq": 1,
+ "label": "Tuesday, December 29, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:40 PM ET",
+ "pull": {
+  "headlines_pulled": 926,
+  "feeds_ok": 64,
+  "outlets": 28,
+  "window": "published since 7:00 a.m. ET on Tuesday, Dec. 29",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition curates 50 of the biggest stories from the observed window across 28 outlets, balanced across wire-fed and broadcast outlets, major newspapers, public media, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating on a day still dominated by the aftermath of the U.S. strikes on Cuba."
+ },
+ "front": [
+  {
+   "kicker": "U.S. & Americas",
+   "headline": "U.S. Defends Cuba Strikes at Emergency U.N. Security Council Meeting",
+   "dek": "Secretary-General Ant\u00f3nio Guterres called the strikes a violation of international law, while U.S. Ambassador Mike Waltz cited a growing military threat.",
+   "body": [
+    "The United States defended its strikes on Cuba at an emergency meeting of the U.N. Security Council on Tuesday, where China, Russia and other members condemned the attack and urged Washington to refrain from further strikes, BBC News reported. U.N. Secretary-General Ant\u00f3nio Guterres called the operation a violation of international law and urged the two governments to use diplomatic channels to reduce tensions, according to Fox News.",
+    "U.S. Ambassador Mike Waltz said the strikes were intended to protect U.S. territory and shipping lanes from Cuban drones, BBC News reported. He also called on Cubans to \u201cdemand the freedom to choose your own leaders,\u201d with Al Jazeera reporting that Colombia\u2019s envoy expressed support for the U.S. action. BBC News reported that Waltz offered no new evidence for the U.S. claims, and Al Jazeera reported that Havana has denied posing a threat to the United States.",
+    "Cuban representative Ernesto Sober\u00f3n Guzm\u00e1n rejected the U.S. justification as false and described his country as peaceful, BBC News reported; Russia\u2019s envoy said there \u201ccan be no justification\u201d for the strikes, and China\u2019s ambassador questioned who was undermining international peace. Cuba severed diplomatic ties with Washington after Monday\u2019s attack on a military facility at the Port of Havana."
+   ],
+   "sources": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
+    ]
+   ]
+  },
+  {
+   "kicker": "Politics",
+   "headline": "Democrats Plan House Vote to Limit Cuba Military Action as Republicans Split",
+   "dek": "An early Washington Post poll found 58% of respondents disapproved of the strikes, while Republicans remain divided.",
+   "body": [
+    "Democrats who will take control of Congress in January plan a House vote next Tuesday on a war powers resolution aimed at limiting further U.S. military action in Cuba, The Hill reported, citing Rep. Gregory Meeks of New York, the incoming chair of the House Foreign Affairs Committee, who said he is working on a joint resolution with Sen. Chris Coons of Delaware, the incoming chair of the Senate Foreign Relations Committee.",
+    "Democrats have overwhelmingly condemned Monday\u2019s strike, while Republicans have offered a more mixed response, Time reported. According to Time, former Rep. Marjorie Taylor Greene and outgoing Rep. Thomas Massie criticized the attack; Breitbart reported that Rep. Maria Salazar of Florida defended the decision, citing the possible threat from Cuban drones. Sen. Lisa Murkowski of Alaska said the administration had not adequately consulted Congress and needed to seek legal authorization before taking further action.",
+    "About 58% of more than 1,000 Americans surveyed by The Washington Post on Monday disapproved of the operation, 27% supported it and 15% were unsure, Time reported. President Trump has said Cuba was covertly developing drones, missiles and other weapons that threatened the United States, a claim the Cuban government rejects."
+   ],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/"
+    ],
+    [
+     "Time",
+     "https://time.com/article/2026/12/29/americans-us-cuba-strike-attack-polls/"
+    ],
+    [
+     "Time",
+     "https://time.com/article/2026/12/29/trump-cuba-strike-attack-response-republicans/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/clips/2026/12/29/gop-rep-salazar-the-cuban-regime-is-the-ayatollahs-of-the-caribbean/"
+    ]
+   ]
+  },
+  {
+   "kicker": "Weather",
+   "headline": "Storms Leave at Least Four Dead in the East as California Braces for Heavy Rain and Snow",
+   "dek": "More than 600,000 customers lost power after a powerful nor\u2019easter, and evacuation warnings cover parts of Southern California.",
+   "body": [
+    "At least four people have died after a powerful nor\u2019easter intensified into a bomb cyclone and battered the East Coast with wind, rain and snow, BBC News reported. Falling trees killed all four, including a highway worker, in Virginia, West Virginia and near New York City. More than 600,000 customers were without power, and Virginia Gov. Abigail Spanberger declared a state of emergency.",
+    "A series of atmospheric river storms began reaching California on Tuesday, with forecasters expecting days of heavy rain, snow and dangerous winds, Yahoo News reported. Parts of the state could receive up to a foot of rain over the next week, and higher elevations could see 6 to 12 feet of snow; evacuation warnings were issued near burn scars in Los Angeles\u2019s Pacific Palisades and Altadena neighborhoods.",
+    "Downtown Los Angeles canceled a New Year\u2019s Eve celebration at Grand Park because of expected rain and lightning, the Los Angeles Times reported. The Rose Parade in Pasadena is still scheduled for Friday morning."
+   ],
+   "sources": [
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/weather-news/article/an-unrelenting-series-of-storms-begins-to-pound-the-west-coast-as-millions-prepare-for-days-of-heavy-rain-and-snow-181636316.html"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Los Angeles Times",
+     "https://www.latimes.com/california/story/2026-12-29/downtown-la-new-years-celebration-canceled-due-to-incoming-storms"
+    ]
+   ]
+  },
+  {
+   "kicker": "World",
+   "headline": "Russia and Ukraine Set to Exchange 1,400 Prisoners Ahead of New Year Ceasefire",
+   "dek": "The swap is expected to complete the war\u2019s largest prisoner exchange, even as Kyiv warns of a new Russian missile attack.",
+   "body": [
+    "Russia and Ukraine are preparing to exchange 700 prisoners from each side this week, ahead of a ceasefire planned to begin Thursday and run through Jan. 2, PBS NewsHour reported, citing The Associated Press. Ukrainian official Davyd Arakhamia said the exchange would take place Wednesday, while Russia\u2019s chief negotiator, Vladimir Medinsky, said it would extend over two days.",
+    "President Trump said the swap would take place in Belarus on Wednesday and Thursday and called the exchanges \u201ca powerful reminder of what can be achieved through Diplomacy.\u201d The exchange is expected to bring this month\u2019s total to just over 3,400 prisoners, making it the largest of the war.",
+    "Fighting continued Tuesday, with three people killed and four wounded in two Russian attacks on the Ukrainian city of Zaporizhzhia, according to regional authorities cited by PBS NewsHour. President Volodymyr Zelenskyy has warned that Ukraine\u2019s intelligence indicates Russia is preparing a new large-scale strike this week, as Ukraine faces shortages of air defense systems. Both sides accused each other of violating an earlier 48-hour ceasefire around Christmas."
+   ],
+   "sources": [
+    [
+     "PBS NewsHour",
+     "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+    ]
+   ]
+  },
+  {
+   "kicker": "Politics",
+   "headline": "Judge Says Paid Early Access to Trump\u2019s Truth Social Posts Is Likely Unconstitutional",
+   "dek": "The $100,000-a-month service gives Wall Street firms access to market-moving posts milliseconds before the public.",
+   "body": [
+    "A federal judge said Tuesday that President Trump is likely violating the Constitution by allowing Wall Street firms to pay $100,000 a month to receive his market-moving Truth Social posts before the general public, CBS News reported. Judge J. Paul Oetken ruled in a lawsuit brought by The Intercept and the Freedom of the Press Foundation, and he rejected the administration\u2019s request to dismiss the case.",
+    "Oetken said any court order would have to be limited to government announcements and declined to block Trump from posting on Truth Social altogether. He said he would not issue an order until lawyers file additional arguments, which are due Jan. 15.",
+    "Trump is the largest shareholder in Trump Media & Technology Group, the parent company of Truth Social. A spokesperson for the company told CBS News that the president\u2019s information is distributed through many platforms, several of which offer subscription services, and accused the plaintiffs of trying to censor him."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+    ],
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/politics/articles/judge-president-trump-likely-violates-210208115.html"
+    ]
+   ]
+  },
+  {
+   "kicker": "Business & Tech",
+   "headline": "Google Says Attacker Stole Code From Two Gemini AI Models",
+   "dek": "Alphabet disclosed the breach in a securities filing and said there were no signs that customer data had been accessed.",
+   "body": [
+    "Google\u2019s parent company, Alphabet, said Tuesday that an attacker stole code from versions of two of its Gemini artificial intelligence models by breaking into a cloud testing environment, CNBC reported. In a filing with the Securities and Exchange Commission, the company said the hacker exploited a vulnerability involving an employee credential on Dec. 24 and 25 and obtained code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "Google said its security teams blocked the attacker\u2019s access and that it found no signs of model tampering, insider involvement or unauthorized access to customer, user or training data. The company also said there was no indication that other models, including unreleased ones, had been accessed.",
+    "Google said it is working with law enforcement to investigate the incident and identify the attacker. Alphabet shares fell 1.6% on Tuesday, CNBC reported."
+   ],
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    ]
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "text": "Trump was briefed in 2025 on Israeli intelligence indicating that Iran had delivered drones to Cuba, according to three people familiar with the matter, The Hindu reported, citing Reuters. Two other people said U.S. intelligence over the past year had not corroborated that report, and Reuters could not determine what role it played in the decision to strike.",
+   "label": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece"
+  },
+  {
+   "text": "Cuban authorities have detained at least seven opposition figures since Monday\u2019s U.S. strike, human rights groups reported Tuesday. Two of those detained have since been released, according to the groups Cubalex and Justicia 11J.",
+   "label": "South China Morning Post",
+   "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say"
+  },
+  {
+   "text": "Top artificial intelligence executives, including those leading Anthropic, Alphabet, Meta, OpenAI and SpaceX, will testify before the House Energy and Commerce Committee on Feb. 9, incoming chair Frank Pallone announced. Sen. Bernie Sanders separately asked several technology leaders to testify about AI\u2019s risks to the economy and other sectors.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+  },
+  {
+   "text": "Oil futures fell Tuesday as continued oil flows from the Persian Gulf eased concerns about stepped-up Iranian attacks on shipping and Tehran\u2019s rejection of direct talks with the United States.",
+   "label": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews"
+  },
+  {
+   "text": "Vice President JD Vance was meeting Tuesday with Israeli national security adviser Nitzan Alon to discuss the way forward in the Iran war, Axios reported, citing two U.S. sources. The sources said Trump is still considering resuming major combat operations in Iran in the coming weeks.",
+   "label": "Axios",
+   "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
+  },
+  {
+   "text": "Trump signed the bipartisan Health Care Extenders and Improvement Act into law, a White House spokesperson said Tuesday. Congress passed the package, which combines several smaller bills, before leaving Washington for the year.",
+   "label": "The Hill",
+   "url": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Cuban Americans Divided Between Hope and Worry After U.S. Strikes",
+   "body": "Crowds celebrated Monday\u2019s U.S. strike in Miami\u2019s Little Havana, where some Cuban Americans told ABC News they hoped it could lead to political change. Others expressed concern for relatives on the island.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/GMA/News/cuban-americans-speak-us-military-strike-cuba/story?id=139234639"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump Hosts Counter-Cartel Coalition Leaders at Mar-a-Lago",
+   "body": "Trump convened leaders of the Shield of the Americas, a regional coalition formed in March to counter drug trafficking and cartels, a day after the Cuba strikes exposed divisions across the hemisphere, Fox News reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Court Revokes Citizenship of Former Ambassador Who Spied for Cuba",
+   "body": "A federal court entered a judgment revoking the U.S. citizenship of Victor Manuel Rocha, a former ambassador to Bolivia who secretly worked for Cuban intelligence, Breitbart reported. The judge signed the consent judgment last week, making the revocation retroactive to 1978.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/latin-america/2026/12/29/former-u-s-ambassador-spied-cuba-stripped-american-citizenship/"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "One Dead, Five Injured After Shooting at Northern California Sikh Temple",
+   "body": "Navdeep Randhava, 35, died after a Sunday shooting at a Sikh temple in French Camp that left five other men injured, CBS News reported. The sheriff\u2019s office said nothing indicated the shooting was motivated by anti-religious bias.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/"
+    },
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Woman Fatally Shot by Oregon Police Was Unarmed, Investigators Say",
+   "body": "Oregon investigators determined that Katie Timmerman, 26, was unarmed when a police officer fatally shot her earlier this month as she traveled from Washington state to Utah to spend Christmas with her family, The Washington Post reported. Body camera footage from the officer has not been made public.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/video/woman-shot-and-killed-by-police-officer-in-oregon-was-unarmed-investigators-say/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Wyoming Governor Declares Emergency After Cyberattacks on State Systems",
+   "body": "Gov. Mark Gordon declared a state of emergency after a series of cyberattacks on Wyoming government websites and applications, in which officials said hackers used artificial intelligence tools, ABC News reported. Gordon said personal information belonging to some residents was taken.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "No Explosives Found After Bomb Threat on Frontier Airlines Flight",
+   "body": "Authorities searched a Frontier Airlines plane after it landed safely at New York\u2019s LaGuardia Airport on Tuesday following a bomb threat, ABC News reported. The airline said nothing concerning was found.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Business/wireStory/frontier-airlines-plane-swept-new-york-after-bomb-139246777"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Two F-16s Collide While Taxiing at Tucson Airport",
+   "body": "Two Arizona National Guard F-16 fighter jets collided on the ground at Tucson International Airport on Tuesday, and both pilots were undergoing medical evaluation, Fox News reported. The Federal Aviation Administration is investigating.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/us/two-f-16s-catch-fire-after-ground-collision-airport-runway-in-arizona"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Big Island Brush Fire Forces Evacuations",
+   "body": "A brush fire north of Kailua-Kona on Hawaii\u2019s Big Island grew to at least 600 acres and threatened dozens of homes, prompting mandatory evacuation orders, PBS NewsHour reported.",
+   "sources": [
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Airlines Cancel Flights to Cuba; FAA Eases Some Airspace Restrictions",
+   "body": "Several airlines have canceled or rerouted flights after U.S. and European regulators warned against entering Cuban airspace, The Independent reported; American Airlines suspended its Cuba flights through Jan. 1. The FAA eased some of the restrictions it imposed Monday, The Hill reported.",
+   "sources": [
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/flights-airlines-canceled-cuba-us-military-strikes-b3109769.html"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Putin Expresses Solidarity With Cuba in Call With D\u00edaz-Canel",
+   "body": "Russian President Vladimir Putin expressed his \u201cfirm solidarity\u201d with Cuba during a Tuesday call with Cuban President Miguel D\u00edaz-Canel, Euronews reported, citing the Kremlin.",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana"
+    },
+    {
+     "label": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/world/4847273/putin-solidarity-cuba-diaz-canel-us-strikes/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "North Korea\u2019s Kim Condemns U.S. Attack on Cuba",
+   "body": "North Korean leader Kim Jong-un called the U.S. attack on Cuba \u201cthe gravest form of violation of sovereignty,\u201d while also describing his personal relations with Trump as excellent, the South China Morning Post reported, citing North Korean state media.",
+   "sources": [
+    {
+     "label": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Taiwan Rejects Trump\u2019s Suggestions That Island Is Part of China",
+   "body": "Taiwan\u2019s government pushed back against Trump\u2019s repeated suggestions that the self-ruled island is part of China, PBS NewsHour reported. Some experts told CNBC that the U.S. strike on Cuba could embolden China\u2019s long-term ambitions toward Taiwan.",
+   "sources": [
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Trump Claims \u2018Total Control\u2019 of Strait of Hormuz as Iran Reports Mine Strikes",
+   "body": "Trump said the United States has \u201ctotal control\u201d of the Strait of Hormuz, CNBC reported. Iran\u2019s Revolutionary Guard Navy said Tuesday that three oil tankers struck mines in the strait, according to Iranian state media.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Houthi Health Ministry Says Strike on Yemeni Port Killed at Least 28",
+   "body": "The Houthi-run Health Ministry said a strike Monday evening in Mokha killed at least 28 people and blamed Saudi Arabia, The Hindu reported. The Associated Press could not independently verify the claims.",
+   "sources": [
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "At Least 69 Die in a Week at RSF-Run Prison in Sudan, Doctors Say",
+   "body": "At least 69 inmates died between Dec. 21 and 27 at a prison controlled by Sudan\u2019s Rapid Support Forces in Darfur amid an outbreak of acute watery diarrhea, the Sudan Doctors Network said, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Doctors Without Borders Suspends Two Clinics in South Sudan",
+   "body": "M\u00e9decins Sans Fronti\u00e8res halted operations at two clinics in South Sudan for at least six weeks after staff members were held at gunpoint in two separate attacks, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Iraq Orders Dismantling of Iran-Backed Brigade",
+   "body": "Iraqi Prime Minister Ali al-Zaidi ordered the dismantling of a brigade belonging to the Al-Nujaba movement and its integration into government-approved forces, The Hindu reported.",
+   "sources": [
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Death Toll From Unrest in Bangladesh Rises to at Least 17",
+   "body": "At least 17 people have died in violence surrounding former Prime Minister Sheikh Hasina\u2019s failed attempt to return from India, authorities said Tuesday, according to the South China Morning Post.",
+   "sources": [
+    {
+     "label": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Poland\u2019s Tusk Accuses Russia of Trying to Divide NATO",
+   "body": "Polish Prime Minister Donald Tusk said Moscow was trying to divide NATO allies by expressing regret over a missile that entered Finnish airspace while denying responsibility for a drone that fell in Poland, France 24 reported. Finnish President Alexander Stubb told BBC News that Putin had apologized for the missile.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
+    },
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Spain\u2019s King Asks Conservative Leader Feij\u00f3o to Form Government",
+   "body": "King Felipe asked People\u2019s Party leader Alberto N\u00fa\u00f1ez Feij\u00f3o to form Spain\u2019s next government after his party won the most seats in November\u2019s snap election, Deutsche Welle reported. The party fell short of a majority, but Vox has said it will back him.",
+   "sources": [
+    {
+     "label": "Deutsche Welle",
+     "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Mongolia Enthrones 11-Year-Old as Buddhist Leader Amid China\u2019s Criticism",
+   "body": "Mongolia enthroned an 11-year-old boy as the 10th Bogd Gegeen, the country\u2019s leader of Tibetan Buddhism, in a ceremony supported by the Dalai Lama, NPR reported. China, which claims authority over selecting Tibetan Buddhist leaders, urged Mongolia to respect its position.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "More Than 5,700 People Died Trying to Reach Spain This Year, Group Says",
+   "body": "The migration rights group Caminando Fronteras documented 5,735 deaths through Dec. 15, mostly on the Atlantic route to the Canary Islands, Al Jazeera reported.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Overloaded Truck Crash Kills at Least 41 in Northern Nigeria",
+   "body": "An overloaded truck carrying 112 passengers crashed in northern Nigeria on Monday, killing at least 41 people and injuring 71, authorities said, according to PBS NewsHour. Officials said the driver was speeding and lost control.",
+   "sources": [
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/an-overloaded-truck-crashes-in-nigeria-killing-at-least-41"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Six Still Missing After Deadly Building Collapse in Germany",
+   "body": "Rescuers were still searching Tuesday for six people missing after an explosion and building collapse in Leverkusen killed at least two people, the South China Morning Post reported. Police suspect a resident may have triggered the blast.",
+   "sources": [
+    {
+     "label": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Treasury Yields Rise Ahead of Federal Reserve Minutes",
+   "body": "The benchmark 10-year Treasury yield rose to 5.064% on Tuesday as investors awaited Wednesday\u2019s release of minutes from the Federal Reserve\u2019s December meeting, CNBC reported. The Fed raised rates that month and indicated at least two more increases in 2027.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Cuba Strikes Raise Concerns About U.S. Energy Shipping Routes",
+   "body": "The U.S. strikes have drawn attention to the security of shipping lanes near Cuba used by nearly all U.S. exports of liquefied natural gas, The Verge reported. Some analysts said the administration\u2019s action could itself create risks to those routes.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Johnson & Johnson Proceeds With $5.5 Billion Talc Settlement",
+   "body": "Johnson & Johnson said it is moving ahead with a $5.5 billion settlement of tens of thousands of lawsuits alleging that its talc products cause ovarian cancer, The Hindu reported. The company plans an initial $3 billion payment in the first quarter of 2027.",
+   "sources": [
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Hyundai and Kia Settle Engine Fire Claims for $80 Million",
+   "body": "Hyundai and Kia agreed to pay $80 million to settle claims by 51 attorneys general that the automakers were slow to recall vehicles that could catch fire, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "U.S. Expands Tesla Door Handle Investigation to Nearly 3.7 Million Vehicles",
+   "body": "The National Highway Traffic Safety Administration expanded its investigation of Tesla\u2019s electronic door handles from 174,000 Model Y vehicles to nearly 3.7 million vehicles across five models, Al Jazeera reported. Regulators are examining whether the handles could fail and trap people inside.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Judge Pauses Approval of New Stock Derivatives",
+   "body": "A federal judge temporarily halted approvals that allowed Coinbase, Kalshi and Bitnomial to offer single-stock perpetual contracts, Yahoo News reported. The judge found that the Commodity Futures Trading Commission likely exceeded its authority.",
+   "sources": [
+    {
+     "label": "Yahoo News",
+     "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Spain\u2019s Tax Agency Reports Second Data Breach in Two Weeks",
+   "body": "Spain\u2019s Tax Agency warned that it detected unauthorized access on Dec. 26 that exposed taxpayers\u2019 personal data, Euronews reported.",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "U.S. Measles Cases Near 10,000, Highest in More Than 30 Years",
+   "body": "The United States has recorded nearly 10,000 measles cases and at least 23 measles-related deaths in 2026, according to CDC data cited by CBS News. The outbreaks led the country to lose the measles elimination status it had held since 2000.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Astronauts Finish Space Station Cooling Pump Repairs",
+   "body": "Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon completed the third of three spacewalks to replace a cooling pump on the International Space Station, CBC News reported. Menon had brief difficulty getting back through the airlock before safely re-entering.",
+   "sources": [
+    {
+     "label": "CBC News",
+     "url": "https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754?cmp=rss"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Apollo Moon Rocks Challenge Theory on Origin of Earth\u2019s Oceans",
+   "body": "An analysis of Apollo Moon rocks indicates that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth\u2019s water, ScienceDaily reported.",
+   "sources": [
+    {
+     "label": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "SpaceX Seeks Approval for 605-Satellite Network Around the Moon",
+   "body": "SpaceX is seeking U.S. approval for Lunarlink, a proposed network of 605 satellites that would relay communications to and from the Moon, the South China Morning Post reported.",
+   "sources": [
+    {
+     "label": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379734/spacex-seeks-us-approval-lunarlink-satellite-network-around-moon"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "White House Strategy Says U.S. Is Prepared to Destroy Space Threats",
+   "body": "A new White House strategy says the United States is prepared to destroy enemy threats in space and is pursuing military missions around the Moon, Axios reported.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Hawaii\u2019s Kilauea Sets Record During 59th Eruptive Episode",
+   "body": "Kilauea sent lava 650 feet into the air on Monday, and the U.S. Geological Survey recorded a record peak lava effusion rate for the volcano\u2019s current series of eruptions, BBC News reported.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
