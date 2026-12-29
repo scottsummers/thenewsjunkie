@@ -1,0 +1,776 @@
+{
+ "date": "2026-12-29",
+ "slug": "2026-12-29-morning",
+ "seq": 0,
+ "label": "Tuesday, December 29, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 7:57 AM ET",
+ "pull": {
+  "headlines_pulled": 769,
+  "feeds_ok": 63,
+  "outlets": 29,
+  "window": "published since 6:00 p.m. ET on Monday, Dec. 28",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition curates 49 of the biggest stories from the observed window across 29 outlets, balanced across wire-fed and broadcast outlets, major newspapers, public radio, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating on a morning still dominated by the fallout from the U.S. strikes on Cuba."
+ },
+ "front": [
+  {
+   "kicker": "U.S. & Americas",
+   "headline": "U.N. Security Council Meets on U.S. Strikes on Cuba as Allies and Rivals Voice Alarm",
+   "dek": "Cuba has severed diplomatic ties with Washington, while Macron and U.N. chief Ant\u00f3nio Guterres say the attack violated international law.",
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
+    ]
+   ],
+   "body": [
+    "The United Nations Security Council is set to hold an emergency meeting Tuesday on the U.S. airstrikes on Cuba, CBS News and NPR reported, after Havana called for the session and announced it was cutting diplomatic relations with Washington. \u201cOn behalf of the government of the Republic of Cuba, I declare diplomatic relations with the United States of America to be severed,\u201d Foreign Minister Bruno Rodr\u00edguez told a press conference in Havana, The Hindu reported, citing Reuters. Cuba said the attack injured one person.",
+    "French President Emmanuel Macron and U.N. Secretary-General Ant\u00f3nio Guterres said the strikes violated international law, BBC News reported. The German government said it had not received \u201csufficient information to suggest that a military intervention would be consistent with international law,\u201d and Britain\u2019s government said Tuesday it cannot support the strikes and called for de-escalation, according to CBS News and Al Jazeera.",
+    "Brazil, Canada and Mexico urged the United States to refrain from \u201cfurther military action\u201d and to respect Cuba\u2019s sovereignty and self-determination, France 24 reported. Russia\u2019s foreign ministry called the attack \u201cblatant\u201d and \u201cunprovoked,\u201d while China called it \u201carbitrary\u201d and offered support for Cuba to defend its sovereignty, CBS News reported. Trump allies in Colombia and Argentina applauded the strike, according to the BBC.",
+    "President Trump has said he ordered a \u201cprecision strike\u201d to destroy Cuba\u2019s \u201coffensive drone and missile program,\u201d and he warned that any retaliation would be met with \u201cdevastating\u201d force. CBS reported that Trump and Secretary of State Marco Rubio are set to attend a dinner for the \u201cShield of Americas,\u201d a U.S.-led group of Latin American countries set up to deal with drug trafficking."
+   ]
+  },
+  {
+   "kicker": "Cuba Strike",
+   "headline": "Experts Question Trump\u2019s Claim That Cuba\u2019s Drones Threatened the U.S. Homeland",
+   "dek": "Analysts say the weapons in images the president posted look short-range and rudimentary; Trump acknowledged he had no evidence an attack was imminent.",
+   "sources": [
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "ABC News (Australia)",
+     "https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212"
+    ],
+    [
+     "NBC News",
+     "https://www.today.com/video/how-urgent-was-the-threat-of-cuban-drones-to-the-united-states-276018245504"
+    ],
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/"
+    ]
+   ],
+   "body": [
+    "Defense analysts are casting doubt on President Trump\u2019s argument that Cuba\u2019s drones posed a direct threat to the United States. Weapons experts told The New York Times that the images Trump posted appeared to show short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland.",
+    "The photos shared on Truth Social appear to show attack drones, including what analysts describe as one-way and \u201cloitering\u201d variants, larger drones and a torpedo-like cylinder on a trailer, BBC News reported. Director of National Intelligence Jay Clayton told reporters at Mar-a-Lago that the capability represented \u201ca change in the threat landscape\u201d in the region.",
+    "Experts told ABC News (Australia) the devices appeared rudimentary and short-range, and the International Institute for Strategic Studies\u2019 Military Balance 2026 report describes Cuba\u2019s inventory as almost entirely legacy Soviet-era systems, with \u201clittle in the way of a domestic defense industry.\u201d NBC News reported that experts see the fleet as small and crudely built, with limited range and speed that could be detected, jammed or shot down.",
+    "Trump acknowledged he had no evidence that an attack was imminent, Yahoo News reported, and Reuters cited two U.S. officials as saying the intelligence does not indicate Cuba has the capability to launch a drone attack. Weapons experts who spoke to The Hill were divided on the president\u2019s claims."
+   ]
+  },
+  {
+   "kicker": "Politics",
+   "headline": "Democrats Push War Powers Measure and Rubio Testimony as Cuba Strikes Split Congress",
+   "dek": "Most Republicans back the operation, but Democrats who take control of Congress Jan. 3 say the administration hasn\u2019t justified it.",
+   "sources": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/"
+    ],
+    [
+     "NBC News",
+     "https://www.today.com/video/us-strike-on-cuba-prompts-international-condemnation-276015685950"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6305256-marjorie-taylor-greene-donald-trump-cuba-2028/"
+    ]
+   ],
+   "body": [
+    "Democrats say the Trump administration has not adequately justified the Cuba strikes and are vowing to rein in the president with a war powers measure to block further action, BBC News reported, after senior members of both parties were briefed Monday. Top Democrats also threatened to curb military funding.",
+    "Democrats are preparing to examine the White House\u2019s justification starting as soon as their new majority takes power Jan. 3, The Hill reported. Sen. Chris Coons (D-Del.) sent Secretary of State Marco Rubio a letter requesting his testimony before the Senate Foreign Relations Committee late next month.",
+    "The strikes drew outrage from Democrats and pushback from a handful of Republicans, though GOP leaders backed the operation, CBS News reported. NBC News reported that lawmakers from both parties are calling for evidence that Cuba posed an imminent threat. Former Rep. Marjorie Taylor Greene (R-Ga.) told CNN that Americans \u201cvoted no more foreign wars in 2024\u201d and \u201cvoted no more wars in 2026,\u201d according to The Hill."
+   ]
+  },
+  {
+   "kicker": "Middle East",
+   "headline": "Trump Claims \u2018Total Control\u2019 of Hormuz as Mines and Attacks Keep Hitting Shipping",
+   "dek": "U.S. forces destroyed another Iranian sea drone, Iran says three tankers struck mines, and Tehran rejects talks unless sanctions and the blockade end.",
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/28/u-s-forces-destroy-irgc-sea-drone-suspected-laying-mines-strait-hormuz/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
+    ],
+    [
+     "Yahoo News (Reuters)",
+     "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html"
+    ]
+   ],
+   "body": [
+    "President Trump said Monday that the United States had gained \u201ctotal control\u201d of the Strait of Hormuz, telling reporters at Mar-a-Lago that Iran was in its \u201cfinal period.\u201d \u201cWe\u2019re taking out more oil now than we did before the war started,\u201d he said, according to CNBC.",
+    "U.S. Central Command said its forces destroyed an Iranian sea drone suspected of trying to lay mines in the strait on Monday, at least the third such operation in the past month, Breitbart and Fox News reported. Iran\u2019s Revolutionary Guard navy said Tuesday that three oil tankers struck mines in the strait, causing \u201cexplosions and intense fires,\u201d according to Iranian state media cited by CNBC; those claims could not be independently verified.",
+    "Qatar\u2019s Nakilat said its gas carrier Bu Samra was struck by unidentified objects in the strait, with no crew injuries, Al Jazeera reported. CNBC noted that at least 13 vessels, mostly oil tankers, were reported attacked in and around the strait from Dec. 14 to 20, the highest weekly tally since the war began in February.",
+    "Iran will not negotiate with the United States unless sanctions are lifted and the U.S. naval blockade ends, Foreign Ministry spokesperson Esmaeil Baghaei said Monday, after Washington offered direct talks that excluded both issues, Reuters reported."
+   ]
+  },
+  {
+   "kicker": "Weather",
+   "headline": "Bomb Cyclone Kills at Least 3 and Knocks Out Power to Hundreds of Thousands on the East Coast",
+   "dek": "The nor\u2019easter snarled post-Christmas travel with more than 1,750 canceled flights before weakening along the New England coast.",
+   "sources": [
+    [
+     "Yahoo News",
+     "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/28/several-dead-powerful-storm-hits-east-coast-rain-snow/"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/nightly-news/video/millions-face-flood-alerts-from-virginia-to-maine-275993157572"
+    ],
+    [
+     "Los Angeles Times",
+     "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide"
+    ]
+   ],
+   "body": [
+    "A nor\u2019easter that intensified into a bomb cyclone Monday morning has killed at least three people and knocked out power to hundreds of thousands of customers along the East Coast, Yahoo News reported, citing the Weather Channel and the Associated Press.",
+    "Two people died when a tree fell on them in rural Virginia early Monday, and a man was killed later in the day in a New York City suburb when a tree came down on his car, The Independent reported. Heavy snow in the southern Appalachians left drivers stranded for hours on highways in western Virginia, and more than 1,750 U.S. flights were canceled.",
+    "In its 3 a.m. Tuesday forecast, the National Weather Service said the storm had begun to weaken as it moved along the New England coast, with rain and higher-elevation snow expected to ease through Tuesday as it heads toward Canada. NBC News reported millions under flood alerts from Virginia to Maine.",
+    "On the other coast, the Los Angeles Times reported that new El Ni\u00f1o-fueled storms are expected to bring days of rain to California, raising concerns about flooding, mudslides, coastal erosion and blizzard conditions in the Sierra."
+   ]
+  },
+  {
+   "kicker": "Europe",
+   "headline": "Putin Takes Responsibility for Russian Missile That Crossed Into Finland",
+   "dek": "In a rare admission, the Russian leader blamed a \u201ctechnical malfunction\u201d; Finland says it will buy an \u20ac80 million anti-drone radar system.",
+   "sources": [
+    [
+     "France 24",
+     "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
+    ]
+   ],
+   "body": [
+    "Russian President Vladimir Putin on Monday took responsibility for a Russian cruise missile that violated Finnish airspace on Dec. 23, blaming a \u201ctechnical malfunction\u201d for an incident that had alarmed Finland\u2019s NATO and EU partners, France 24 reported. NPR called it a rare admission for the usually defiant Russian leader.",
+    "Putin\u2019s comments to journalists were aired by state channel Russia 24, and he had spoken earlier by phone with Finnish President Alexander Stubb about the incursion, according to France 24. CBS News also reported Putin saying the missile crossed into Finland unintentionally.",
+    "Finland plans to buy an \u20ac80 million anti-drone radar system after the incident, Euronews reported. The country shares a 1,340-kilometer border with Russia and ended decades of neutrality by joining NATO in 2023."
+   ]
+  },
+  {
+   "kicker": "Middle East",
+   "headline": "Gaza Death Toll Reaches 75,000, Health Ministry Says, as Storm Threatens Tent Camps",
+   "dek": "More than a year after a U.S.-brokered ceasefire took effect, Israeli strikes have killed at least 1,849 Palestinians since the truce began, the ministry says.",
+   "sources": [
+    [
+     "France 24",
+     "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
+    ]
+   ],
+   "body": [
+    "Gaza\u2019s Hamas-run health ministry said Monday that the territory\u2019s death toll has reached 75,000, more than a year after a U.S.-brokered ceasefire took effect, France 24 reported. Thousands more people remain missing beneath the rubble, and the ministry says continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.",
+    "Israel says it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations, NPR reported.",
+    "Gaza\u2019s Winter Emergency Committee warned that 230,000 families are at risk of flooding as a storm brings more rain to tent camps, Al Jazeera reported."
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "text": "Cuba\u2019s break in diplomatic ties after the U.S. strikes has raised the prospect of an evacuation of the U.S. Embassy in Havana, potentially leaving American staff a short window to close the mission and leave, with U.S. carriers barred from Cuban airspace.",
+   "label": "South China Morning Post",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379632/what-happens-us-diplomats-havana-after-cuba-cut-ties"
+  },
+  {
+   "text": "Bangladesh condemned ousted Prime Minister Sheikh Hasina\u2019s failed attempt to return from India, renewed its extradition request and questioned the \u201cextent of facilitation\u201d by Indian authorities; Dhaka summoned India\u2019s high commissioner, according to a news report cited by The Hindu.",
+   "label": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece"
+  },
+  {
+   "text": "Russia and Ukraine will each exchange 700 prisoners of war on Wednesday and Thursday, a Russian lawmaker said, following earlier U.S.-brokered swaps this month.",
+   "label": "France 24",
+   "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
+  },
+  {
+   "text": "The U.N. humanitarian chief warned of \u201calarming\u201d reports of civilian casualties and thousands fleeing fighting in Sudan\u2019s Gedaref state near Ethiopia; Sudan has recalled its ambassador to Ethiopia, accusing it of backing the RSF, which Ethiopia denies.",
+   "label": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "Saudi airstrikes on the Yemeni port city of Mocha killed at least 15 people; a Houthi spokesperson said the strikes targeted workers and paramedics.",
+   "label": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/middle-east/saudi-strike-yemen-port-houthi-b3109393.html"
+  },
+  {
+   "text": "A speeding truck carrying more than 100 people crashed on the Lapai-Lambata road in Nigeria\u2019s Niger state, killing at least 41, road safety officials told Reuters.",
+   "label": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Satellite and Ground Images Show At Least 8 Buildings Damaged at Havana Port",
+   "body": "Photos and videos show the impact concentrated in the military installation at the port of Havana, with one building leveled and at least seven others damaged, The Washington Post reported. What was inside the buildings remains unclear; The New York Times said they appear to be warehouses, offices or possibly maintenance facilities.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "American Airlines Pauses Cuba Flights Until at Least Jan. 2 After FAA Airspace Ban",
+   "body": "The FAA closed Cuban airspace to commercial flights after the strike, prompting American Airlines, which runs more U.S.-Cuba flights than any other U.S. carrier, to pause service through New Year\u2019s Day, CNBC reported. Major airlines also rerouted around the island, The Independent reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    },
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/travel/news-and-advice/miami-cuba-havana-flights-delays-b3109524.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Little Havana Celebrates as Thousands March in Havana Against the Strikes",
+   "body": "Hundreds of Cubans gathered in Miami\u2019s Little Havana to celebrate the U.S. attack, NPR reported. In Havana, thousands marched with President Miguel D\u00edaz-Canel to condemn the strikes, according to Al Jazeera.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Well-Timed Polymarket Bets on the Cuba Strike Raise Insider-Trading Questions",
+   "body": "Dozens of Polymarket accounts, some newly created, made suspiciously advantageous bets on a U.S. attack on Cuba hours before the strikes, then withdrew their profits, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Markets Largely Shrug Off the Strike on Cuba",
+   "body": "The strike produced a muted market reaction even as it raised questions about the administration\u2019s next steps, CNBC reported. MarketWatch looked at what it would take for a market shock to tip the U.S. into recession.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
+    },
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Cuba Says Ra\u00fal Castro, 95, Is Prepared to Die on Cuban Soil",
+   "body": "Cuba\u2019s foreign minister said former leader Ra\u00fal Castro is prepared to die on Cuban territory if necessary, the New York Post reported, amid reports he fears a capture operation like the one that seized Nicol\u00e1s Maduro in January.",
+   "sources": [
+    {
+     "label": "New York Post",
+     "url": "https://nypost.com/2026/12/29/us-news/raul-castro-95-orders-family-to-kill-him-if-us-tries-to-capture-him-in-maduro-style-operation-report/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Vance Was Not Heavily Involved in Planning the Cuba Operation, Sources Say",
+   "body": "Vice President JD Vance was not heavily involved in planning or executing the strikes, sources told CBS News.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/vance-cuba-military-strikes-trump/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Oregon Woman Fatally Shot by Police Was Unarmed, State Police Say",
+   "body": "Katherine \u201cKatie\u201d Timmerman, 26, who was shot by a police officer in a grocery store parking lot in Burns, Ore., on Dec. 15, did not have a weapon, Oregon State Police said Monday, according to Yahoo News. The New York Times said the case had been shrouded in mystery for much of the month.",
+   "sources": [
+    {
+     "label": "Yahoo News",
+     "url": "https://abcnews.com/US/woman-fatally-shot-oregon-officer-weapon-police/story?id=139223757"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "One Dead, Five Wounded in Shooting at Sikh Temple in Northern California",
+   "body": "A shooting Sunday evening at a Sikh temple in French Camp, Calif., left one man dead and five injured, the San Joaquin County Sheriff\u2019s Office said. Investigators say there\u2019s no indication the Sikh community was intentionally targeted, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/"
+    },
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/california-sikh-temple-shooting-french-camp-b3109425.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "75-Year-Old Charged in 1970 Killing of Colorado Cheerleader",
+   "body": "Prosecutors charged a 75-year-old man with murder and kidnapping in the 1970 killing of 15-year-old Marilee Burt, NBC News reported; CBS News said DNA testing helped lead to the arrest.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/advanced-dna-testing-arrest-1970-murder-colorado-teenager/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Brush Fire on Hawaii\u2019s Big Island Prompts Mandatory Evacuations",
+   "body": "An uncontained brush fire spread to about 140 acres on the western side of Hawaii\u2019s Big Island, prompting mandatory evacuation orders for some residents, Yahoo News reported.",
+   "sources": [
+    {
+     "label": "Yahoo News",
+     "url": "https://abcnews.com/US/hawaiian-brush-fire-spreads-140-acres-prompting-evacuation/story?id=139229435"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Minnesota Human Services Employee Sues Over Alleged Retaliation for Fraud Concerns",
+   "body": "Faye Bernstein says she began raising fraud concerns at the Minnesota Department of Human Services in 2019 and was retaliated against; her lawsuit became public over the weekend, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/"
+    },
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Poll Co-Authored by Trump\u2019s Pollster Puts His Approval at 33%",
+   "body": "An AARP national survey conducted in part by the firm of Trump\u2019s longtime chief pollster found 33% approval and 64% disapproval of the president\u2019s job performance, Breitbart reported.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/28/trump-chief-pollster-co-authors-poll-31-points-underwater/"
+    },
+    {
+     "label": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/damning-new-poll-reveals-depth-of-donald-trumps-popularity-crisis"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Red Cross Deal Renews Scrutiny of Trump Library Foundation Donations",
+   "body": "Trump\u2019s presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees, and watchdogs and Democrats want to know whether donors got anything in return, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Democrats\u2019 Supreme Court Reform Push Gains Momentum With New Majority",
+   "body": "Democrats\u2019 return to power in Congress is reviving a yearslong campaign to rein in the Supreme Court, Axios reported.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Cuba Strikes Become an Early Test for 2028 Hopefuls, Including Rubio",
+   "body": "Potential Democratic candidates are using the strikes to stake out anti-war positions, Politico reported, while Rubio\u2019s allies argue the gamble will strengthen him should he run in 2028.",
+   "sources": [
+    {
+     "label": "Politico",
+     "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993"
+    },
+    {
+     "label": "Politico",
+     "url": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Mongolia Recognizes 11-Year-Old Boy as New Buddhist Spiritual Leader",
+   "body": "In a ceremony at Gandantegchenling Monastery, the boy was recognized as the 10th reincarnation of the Jebtsundamba Khutuktu, ABC News (Australia) reported. The Independent examined why the choice could raise tensions with China.",
+   "sources": [
+    {
+     "label": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070"
+    },
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/asia/mongolia-spiritual-leader-china-dalai-lama-b3109446.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Seven Killed as Ethnic Violence Flares in India\u2019s Manipur",
+   "body": "Seven Naga men were shot dead in an ambush in India\u2019s Manipur state, Deutsche Welle reported, and a former chief minister demanded action amid ongoing ethnic strife, according to Al Jazeera.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss"
+    },
+    {
+     "label": "Deutsche Welle",
+     "url": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Malaysia\u2019s Anwar Drops Zahid as Deputy Prime Minister",
+   "body": "Prime Minister Anwar Ibrahim removed Ahmad Zahid Hamidi as deputy prime minister and offered him a new role after Barisan Nasional\u2019s attempt to withdraw support, The Hindu reported.",
+   "sources": [
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "ISIS-Linked Militants Behead at Least 34 Christians in Mozambique, Report Says",
+   "body": "Insurgents linked to the Islamic State beheaded at least 34 Christian men abducted from a church service in Mozambique and then burned the church, the New York Post reported.",
+   "sources": [
+    {
+     "label": "New York Post",
+     "url": "https://nypost.com/2026/12/29/world-news/isis-linked-terrorists-behead-at-least-34-christians-kidnapped-from-mozambique-church-they-then-set-fire-to/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Several Missing After Apartment Building Collapse in Leverkusen, Germany",
+   "body": "Rescuers are searching for several people after an apartment building collapsed in Leverkusen, killing at least two, Deutsche Welle reported.",
+   "sources": [
+    {
+     "label": "Deutsche Welle",
+     "url": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Taiwan Pushes Back After Trump Calls It Part of China",
+   "body": "Taiwan\u2019s foreign ministry said the island is a separate country after Trump referred to it as part of China in a post opposing export controls on AI chips, Breitbart reported. The New York Times reported the Cuba strike sends unsettling signals for Taiwan.",
+   "sources": [
+    {
+     "label": "Breitbart",
+     "url": "https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "China Hails \u2018Historic\u2019 Year in U.S. Ties While Condemning Cuba Strike",
+   "body": "Foreign Minister Wang Yi praised a \u201chistoric\u201d year in relations with Washington, The Hindu reported, even as Beijing criticized the U.S. attack on Cuba, according to Al Jazeera.",
+   "sources": [
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "El Ni\u00f1o Heat Wave Kills 13 in Bolivia as Paraguay River Hits Record Levels",
+   "body": "Bolivia reported 13 deaths in an El Ni\u00f1o-linked heat wave, The Hindu reported, while Paraguay declared a nationwide climate disaster as record river flooding forced evacuations in Asunci\u00f3n and Alberdi, Euronews reported.",
+   "sources": [
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece"
+    },
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Treasury Yields Rise After Weak Auctions, Ahead of Fed Minutes",
+   "body": "Yields rose Tuesday ahead of a $44 billion seven-year note auction and Wednesday\u2019s release of the Fed\u2019s December minutes, after Monday\u2019s two- and five-year auctions drew subdued demand, CNBC reported. MarketWatch said weak U.S. auctions are pushing global bond markets lower.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    },
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Anthropic Removes Hidden Claude Desktop Scanner After Backlash",
+   "body": "Anthropic removed an undisclosed \u201cUmber Finch\u201d module from the Claude Desktop app that gathered information about some users\u2019 devices, The Verge reported. An Anthropic staffer said it was meant to catch account farms and resellers and did not read chats, the Los Angeles Times reported; Axios said some users are canceling.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+     "label": "Los Angeles Times",
+     "url": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy"
+    },
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "New U.S. Chip Curbs Test the Trade Truce With China; Pentagon Delists CXMT",
+   "body": "Export-controls legislation is testing a six-month extension of the U.S.-China trade truce, CNBC reported. Separately, the U.S. is removing memory chipmaker CXMT from a Pentagon list of companies accused of aiding China\u2019s military, The Independent reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+    },
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/pentagon-removes-cxmt-blacklist-b3109409.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "body": "Internal documents show how Singapore-based Megaspeed became a conduit for American AI chips to China, The New York Times reported; the South China Morning Post examined Singapore\u2019s powers to police the AI chip trade.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+    },
+    {
+     "label": "South China Morning Post",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Toyota, Honda and Hyundai Set to Outsell Detroit\u2019s Big Three in U.S. for First Time",
+   "body": "The three Asian automakers combined are projected to narrowly beat GM, Ford and Stellantis in U.S. sales this year, The Washington Post reported.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "OpenAI Could Lead the Next Wave of IPOs in 2027",
+   "body": "After a historic 2026 on Wall Street, OpenAI, Databricks, Lambda AI and Nscale are among potential IPO candidates for 2027, MarketWatch reported.",
+   "sources": [
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "HBO\u2019s \u2018Harry Potter\u2019 Series Draws a Record 46.8 Million Viewers",
+   "body": "The show broke HBO\u2019s previous record, held by \u201cHouse of the Dragon,\u201d by nearly 20 million viewers, BBC News reported.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "label": "New York Post",
+     "url": "https://nypost.com/2026/12/29/entertainment/harry-potter-tv-series-brings-record-audience-to-hbo/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Astronauts Make Third Spacewalk Attempt to Fix Broken ISS Pump",
+   "body": "NASA\u2019s Anil Menon and the Canadian Space Agency\u2019s Joshua Kutryk conducted a spacewalk Tuesday in a third attempt to repair a broken pump on the International Space Station, France 24 reported.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Climate Change Linked to 19 of 24 Extreme Weather Events in 2026, Report Says",
+   "body": "Heat waves, fires and floods struck six continents, with El Ni\u00f1o only part of the story, according to a new climate report, Al Jazeera reported. NBC News said more El Ni\u00f1o-fueled extremes are ahead.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss"
+    },
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/weather-year-in-review-el-nino-2026-rcna612926"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Scientists See New Promise for Alzheimer\u2019s Treatments After Years of Failures",
+   "body": "Researchers are pushing ahead with a new suite of treatments targeting different aspects of the disease, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/health/pharma/why-scientists-see-promise-for-alzheimers-breakthroughs-after-years-of-failures-d618cd16?mod=rss_Technology"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Greek Hospitals Require Masks in Some Areas as Flu and COVID Surge",
+   "body": "Emergency department visits are up 30% to 40% from the same day in 2025, Greece\u2019s health minister said, with the wave expected to peak after the holidays, Euronews reported.",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/masks-mandatory-in-areas-of-some-greek-hospitals-due-to-flu-and-coronavirus-spike"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "\u2018Fireball\u2019 Quadrantid Meteor Shower to Peak Jan. 3\u20134",
+   "body": "Sky watchers can expect the Quadrantid meteor shower to peak between Jan. 3 and 4, BBC News reported.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
