@@ -1,0 +1,638 @@
+{
+ "date": "2026-12-30",
+ "slug": "2026-12-30-evening",
+ "seq": 1,
+ "label": "Wednesday, December 30, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:36 PM ET",
+ "pull": {
+  "headlines_pulled": 878,
+  "feeds_ok": 64,
+  "outlets": 28,
+  "window": "published since 7:00 a.m. ET on Wednesday, Dec. 30",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition curates 50 of the biggest stories from the observed window across 28 outlets, balanced across wire-fed and broadcast outlets, major newspapers, public media, international outlets, political and right-leaning outlets, and business, tech, science and health publications, covering the fallout from the U.S. strikes on Cuba, the Russia-Ukraine ceasefire and other national and world news."
+ },
+ "front": [
+  {
+   "kicker": "U.S. & Cuba",
+   "headline": "Trump Notifies Congress of Cuba Strikes as Havana Rejects U.S. Justification",
+   "dek": "The White House called Monday\u2019s attack limited and said no ground forces were involved. Cuba\u2019s president vowed his country would not \u201ckneel before the empire.\u201d",
+   "body": [
+    "President Trump sent Congress a formal notification on Wednesday describing Monday\u2019s U.S. strikes on Cuba as a response to threats from the Cuban government\u2019s unmanned weapons systems, ABC News reported.",
+    "In the letter, required within 48 hours of the start of hostilities under the War Powers Resolution, Trump said the strikes destroyed facilities at the La Habana Naval Shipyard, involved no ground forces and were designed to minimize civilian casualties. The letter added that U.S. forces remain ready to defend Guantanamo Bay and the U.S. Embassy in Havana if Cuba escalates the situation.",
+    "Cuban President Miguel D\u00edaz-Canel, in an interview broadcast on state-run Radio Rebelde, said Cuba \u201cwill not kneel before the empire\u201d and dismissed U.S. claims that the drones shown by American officials posed any threat, BBC News reported. He also said parts of the targeted site were used to make kitchen appliances and accused Washington of spreading falsehoods.",
+    "Germany joined France and Britain on Wednesday in questioning the legality of the attack, while Switzerland said it was ready to mediate if either government requested it, Al Jazeera reported."
+   ],
+   "sources": [
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows"
+    ]
+   ]
+  },
+  {
+   "kicker": "Russia-Ukraine War",
+   "headline": "New Year Ceasefire Takes Hold After Russia and Ukraine Exchange 700 Prisoners",
+   "dek": "The 48-hour truce followed deadly strikes by both sides. The Kremlin said new peace talks could take place in January.",
+   "body": [
+    "A 48-hour ceasefire between Russia and Ukraine took effect Wednesday and is due to last until the evening of Jan. 1, BBC News reported. It began at 4 p.m. ET and is the second of three planned holiday truces, following one over Christmas.",
+    "Before the pause, each side released 350 prisoners in Belarus, the first half of an exchange of 1,400 prisoners scheduled over two days, ABC News reported. Hours earlier, Russian attacks knocked out power and water for thousands of Ukrainians, and the governor of Russia\u2019s Kursk region said a Ukrainian drone strike on Lgov had killed 18 people, including a four-year-old child.",
+    "In Kryvyi Rih, Ukrainian officials said all miners who had been trapped underground by a blackout caused by Russian strikes had been brought to the surface, the Kyiv Post reported.",
+    "President Trump said after speaking with Russian President Vladimir Putin that he had a \u201cstrong feeling\u201d Putin wanted to end the war; Ukrainian President Volodymyr Zelenskyy pointed to continued Russian strikes on Ukraine\u2019s power grid, according to ABC News. The Kremlin said U.S. envoys were working toward a new round of talks in Abu Dhabi as early as January, Al Jazeera reported."
+   ],
+   "sources": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+    ],
+    [
+     "Kyiv Post",
+     "https://www.kyivpost.com/post/94252"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+    ]
+   ]
+  },
+  {
+   "kicker": "Iran",
+   "headline": "Trump\u2019s National Security Aides Meet on Next Steps Toward Iran",
+   "dek": "Officials gathered at Mar-a-Lago as the president considers renewed military action, Reuters reported.",
+   "body": [
+    "Top national security aides to President Trump gathered at his Mar-a-Lago club in Florida on Wednesday to discuss next steps on Iran, two people familiar with the meeting told Reuters.",
+    "One of the people said the National Security Council meeting was set to cover potential military action, and the second said Cuba could also be on the agenda. Trump has repeatedly warned that he could renew military operations against Iran, and he has suggested Iran may have supplied drones in Cuba that were targeted in Monday\u2019s U.S. strikes.",
+    "The meeting came as shipping remained under threat in the region. An unidentified projectile struck a vehicle carrier in the Gulf of Oman on Wednesday, causing a fire, the United Kingdom Maritime Trade Operations agency said, according to a separate Reuters report; the agency also reported an attack on a tanker entering the Strait of Hormuz on Tuesday.",
+    "Any further military action would face scrutiny from Democrats, who take control of Congress next week and have promised investigations into Trump\u2019s use of force without their input, Reuters reported. The White House did not immediately respond to a request for comment on the meeting."
+   ],
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/"
+    ]
+   ]
+  },
+  {
+   "kicker": "Weather",
+   "headline": "California Storm Floods Communities and Threatens New Year\u2019s Weekend",
+   "dek": "Nearly 40 million people are under weather alerts, and the most dangerous conditions in Southern California are forecast for Friday.",
+   "body": [
+    "A massive winter storm brought flash flooding and blizzard conditions to Northern and Central California on Wednesday, with Southern California bracing for heavy rain later in the week, the Associated Press reported.",
+    "Nearly the entire state, almost 40 million people, was under some kind of weather alert Wednesday afternoon, ABC News reported. Evacuation orders were issued for parts of Santa Cruz and Monterey counties after nearly 6 inches of rain fell, flooding left thousands without power, and streets in parts of Marin County were under as much as 3 feet of water, the AP reported.",
+    "In San Jose, part of the Guadalupe River crested at a record high, according to ABC News, and Yosemite National Park closed for Wednesday and Thursday. Forecasters expect the worst rain and flooding in Southern California on Friday, with areas scarred by wildfires especially vulnerable to mudslides.",
+    "Organizers of the Rose Parade and the Rose Bowl in Pasadena said they were monitoring the storm but had not changed their plans, the AP reported."
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/extreme-weather-storm-atmospheric-river-california-ffe48bea22cfd558ddaefb13eaa188ce"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+    ]
+   ]
+  },
+  {
+   "kicker": "Economy",
+   "headline": "Fed Minutes Signal More Rate Hikes as Stocks Fall for a Third Day",
+   "dek": "Almost all Federal Reserve officials judged that further increases would likely be appropriate. The Dow ended below 50,000.",
+   "body": [
+    "Federal Reserve officials indicated at their Dec. 8\u20139 meeting that additional interest rate increases would likely be needed because inflation has persisted, according to minutes released Wednesday and reported by CNBC.",
+    "The central bank unanimously raised its key rate by a quarter percentage point at that meeting, to a range of 4% to 4.25%, and its projections pointed to at least two more increases in 2027. A couple of participants saw some merit in a larger half-point increase at the December meeting, and some said bigger moves could become appropriate if inflation did not show convincing progress toward the Fed\u2019s 2% target.",
+    "U.S. stocks closed lower Wednesday for the third straight day on lighter-than-usual holiday trading, the Associated Press reported. The S&P 500 and the Nasdaq each fell 0.8%, and the Dow Jones Industrial Average dropped 1%.",
+    "With one trading day left in 2026, the S&P 500 is up about 7.1% for the year but is on pace for a fourth consecutive monthly loss, the AP reported. U.S. stock and bond markets will be closed Friday."
+   ],
+   "sources": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad"
+    ]
+   ]
+  },
+  {
+   "kicker": "Technology",
+   "headline": "Snap to Pay Up to $500 Million and Add Teen Protections in Settlement With States",
+   "dek": "The agreement resolves claims that Snapchat used addictive features that harm young users.",
+   "body": [
+    "Snap, the owner of Snapchat, announced Wednesday that it will pay up to $500 million to settle a lawsuit by dozens of states alleging that it designed the app to addict young users, CBS News reported.",
+    "The agreement covers attorneys general in 38 states and Washington, D.C., and requires changes for users ages 13 to 17, according to the company\u2019s regulatory filing. Those changes include age verification, stronger parental controls, default daily time limits, fewer notifications during school hours and limits on access at night.",
+    "Children and their parents will also be able to control or disable features such as Snapstreaks, CBS News reported. The settlement follows Meta\u2019s August agreement to pay up to $18 billion and add stronger child-safety measures to its platforms, the Associated Press reported via PBS NewsHour.",
+    "Snap said the agreement reflected more than two years of work to strengthen protections for teenagers and give parents more control, the AP reported."
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+    ],
+    [
+     "PBS NewsHour (AP)",
+     "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+    ]
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "text": "President Trump signed a bipartisan bill banning prediction markets from offering bets on war, terrorism, assassinations, U.S. military activities or anyone\u2019s death. Both chambers of Congress passed the measure unanimously.",
+   "label": "Washington Examiner",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/"
+  },
+  {
+   "text": "Trump signed a law making the Historic Greenwood District in Tulsa, site of the 1921 Tulsa Race Massacre, a national monument under the protection of the National Park Service.",
+   "label": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument"
+  },
+  {
+   "text": "South Korea\u2019s Fair Trade Commission blocked Naver Financial from an $11 billion takeover of Dunamu, operator of the country\u2019s largest cryptocurrency exchange, citing competition risks.",
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange"
+  },
+  {
+   "text": "A Brazilian Supreme Court justice rejected a request to reduce former President Jair Bolsonaro\u2019s 27-year sentence for plotting a coup, despite a newly approved law designed to reduce such punishments.",
+   "label": "South China Morning Post",
+   "url": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot"
+  },
+  {
+   "text": "Trump signed legislation establishing Route 66 as a national historic trail, enacting a long-awaited federal measure aimed at preserving the highway.",
+   "label": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/route-66-national-historic-trail-trump-b3110377.html"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Cubans in U.S. Fear Deportation to Other Countries",
+   "body": "After the U.S. strikes, Cuba severed ties with Washington and stopped accepting deportation flights, leaving some Cubans in the United States worried they could be sent to third countries, NBC News reported. White House border czar Tom Homan said the administration would use third-country deportations for Cubans who entered the country illegally, The Hill reported.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/6308504-homan-third-country-cuban-deportations/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Air Traffic Begins to Return to Havana",
+   "body": "Limited air traffic began returning to Havana after Monday\u2019s strikes, with one regional airline flight landing Tuesday and a handful of cargo and charter flights arriving Wednesday, Reuters reported. The Federal Aviation Administration narrowed its ban on U.S. airlines over Cuba but extended restrictions over the eastern part of the island through Friday, and a European advisory to avoid Cuban airspace remains in place through Jan. 4.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/aerospace-defense/american-commercial-jets-fly-over-cuba-en-route-jamaica-first-since-military-2026-12-30/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Former Law Firm Attorney Suspected of Working for Chinese Intelligence",
+   "body": "The Justice Department is investigating Tingting Liu, a former WilmerHale attorney suspected of working for Chinese intelligence and using her job to gain access to U.S. officials in Beijing, Fox News reported. Her current whereabouts are unknown. WilmerHale said it fired Liu, cooperated with federal authorities and launched an internal review after learning of the allegations in 2024, and that the activities did not appear to target the firm or its clients.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/us/ex-lawyer-elite-firm-wilmerhale-targeted-us-officials-chinese-intelligence-whereabouts-unknown"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Justice Department Sues California Over State Limits on Immigration Enforcement",
+   "body": "The Trump administration sued California on Wednesday seeking to overturn state laws signed by Gov. Gavin Newsom that restrict federal immigration enforcement, The Independent reported. The laws include one allowing individuals to sue immigration agents for alleged rights violations and another restricting immigration arrests near state courthouses; the administration argues they unlawfully regulate federal officers.",
+   "sources": [
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-sues-california-ice-newsom-no-kings-b3110367.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Interior Department Restores Mining Leases Near Boundary Waters",
+   "body": "The Trump administration reinstated two leases on Wednesday to mine in Superior National Forest in Minnesota, near the Boundary Waters Canoe Area Wilderness, The Hill reported. The Biden administration had canceled the leases held by Twin Metals; environmental advocates and Democrats have raised concerns about mining so close to the wilderness area.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "New Mexico Panel Finds Institutional Failures Allowed Epstein\u2019s Abuse",
+   "body": "Years of failures at the state and federal levels allowed Jeffrey Epstein to abuse women and girls at his New Mexico ranch without facing criminal charges in the state, a special committee of the New Mexico Legislature concluded in a report released Wednesday, NPR reported.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "New York Police Report No Credible Threats to Times Square Celebration",
+   "body": "New York City officials said there are no specific, credible threats to Thursday\u2019s New Year\u2019s Eve ball drop in Times Square, although the threat environment remains heightened since the start of the war with Iran, Fox News reported. Police said they would deploy a large presence for the event, which is expected to draw roughly 1 million people.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Appeals Court Deepens Split Over Mandatory Immigration Detention",
+   "body": "A divided panel of the 7th U.S. Circuit Court of Appeals rejected a bid for release by a Somali man who has been held in immigration detention for two years, the Washington Examiner reported. The 2-1 decision adds to disagreements among federal appeals courts ahead of a broader Supreme Court case on immigration detention.",
+   "sources": [
+    {
+     "label": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/justice/4847977/seventh-circuit-deepens-split-illegal-immigrant-detention/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Rubio Spoke With Ra\u00fal Castro\u2019s Grandson After Strikes",
+   "body": "Secretary of State Marco Rubio spoke by phone on Monday with Ra\u00fal Guillermo Rodr\u00edguez Castro, the grandson of former Cuban leader Ra\u00fal Castro, after the U.S. strikes, CBS News reported, citing a U.S. official and another source. Rodr\u00edguez Castro holds no formal government position but has served as the channel between the Trump administration and the Castro family; the call was first reported by The New York Times.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Netanyahu Denies Knowledge of Reported Israeli Intelligence on Cuba",
+   "body": "Former Israeli Prime Minister Benjamin Netanyahu denied knowing of any Israeli intelligence shared with the United States about Iranian deliveries of drones to Cuba, Al Jazeera reported. His Wednesday statement responded to a Reuters report, based on anonymous sources, that Israeli intelligence provided such information to the U.S. government in June 2025.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Cuban Government Pressuring Dissidents After U.S. Strike, Rights Groups Say",
+   "body": "The Cuban government has detained and surveilled activists, journalists and other dissenting voices since the U.S. strike on Havana, rights groups said, according to the Associated Press. The groups said security forces had also surrounded some individuals\u2019 homes, raising concern about a wider wave of detentions.",
+   "sources": [
+    {
+     "label": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israel Strikes Vehicle in Northern Lebanon",
+   "body": "The Israeli military said it struck a Hezbollah weapons shipment in Tripoli, northern Lebanon, on Wednesday, Deutsche Welle reported. Lebanese media said the target was a Syrian-registered passenger bus and that no one was injured. The Lebanese army said it found no weapons, Al Jazeera reported, describing the strike as the first Israeli attack in northern Lebanon since a U.S.-brokered ceasefire in June.",
+   "sources": [
+    {
+     "label": "Deutsche Welle",
+     "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israel Says Detained American Is Suspected of Terrorist Group Membership",
+   "body": "Israel\u2019s Shin Bet security agency is holding Hatem Mohtaseb, a 34-year-old American citizen, on suspicion that he belongs to the Popular Front for the Liberation of Palestine, which the United States designates as a terrorist organization, CBS News reported. His lawyer said Mohtaseb was detained Sunday while crossing between the West Bank and Jordan and has been barred from meeting his lawyer; Democratic lawmakers have criticized the detention.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/us-citizen-hatem-mohtaseb-detained-israel-suspected-member-terror-group/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Pentagon Reports Increase in Chinese Military Activity Around Taiwan",
+   "body": "China increased the pace of its military operations around Taiwan in 2025 and improved its ability to take the island by force, according to the Pentagon\u2019s annual report on China\u2019s military power, the Associated Press reported. The report said the growing capabilities and activity heightened the potential for crises involving the United States and its regional allies.",
+   "sources": [
+    {
+     "label": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "North Korea\u2019s Kim Cites Cuba Strike in Defending Nuclear Arsenal",
+   "body": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and cited the U.S. strikes on Cuba as he urged his country to strengthen its defenses, the Associated Press reported via PBS NewsHour. Kim said he still has good feelings toward President Trump, but that North Korea would remain confrontational as long as Washington maintains a hostile policy.",
+   "sources": [
+    {
+     "label": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Thirty-Four People Found Dead After Abductions From Mozambique Churches",
+   "body": "The bodies of 34 people were found beheaded after gunmen abducted worshippers from three churches in northern Mozambique, the Catholic bishop of Lichinga told BBC News. The bishop said more people had been taken and feared the death toll would rise. Mozambique\u2019s government condemned the violence.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Sudan Accuses Ethiopia of Allowing Rebel Attacks",
+   "body": "Sudan\u2019s foreign minister accused Ethiopia on Wednesday of allowing its territory to be used by rebel groups, following clashes between the Sudanese army and the paramilitary Rapid Support Forces near the two countries\u2019 border, Al Jazeera reported. Ethiopia rejects that accusation, The Hindu reported, and has accused Sudan\u2019s army of trying to draw it into Sudan\u2019s civil war as thousands of civilians flee the border area.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
+    },
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Spanish King Nominates Feij\u00f3o for Prime Minister",
+   "body": "Spain\u2019s King Felipe VI nominated Alberto N\u00fa\u00f1ez Feij\u00f3o, leader of the right-wing People\u2019s Party, as a candidate for prime minister, Al Jazeera reported. The far-right Vox party has pledged to support Feij\u00f3o, who said he wants Parliament to vote in mid-January.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "India Creates Commission to Redraw Electoral Map",
+   "body": "India has set up a commission that will have two years to redraw the country\u2019s electoral constituencies, Deutsche Welle reported. The overhaul approved by Parliament would expand the lower house from 543 to 816 seats, with a possible increase to 850; opposition parties fear the changes will favor Prime Minister Narendra Modi\u2019s Bharatiya Janata Party.",
+   "sources": [
+    {
+     "label": "Deutsche Welle",
+     "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "UAE Charges FlyDubai Co-Pilot in Alleged Hijacking Attempt",
+   "body": "The United Arab Emirates will try a FlyDubai co-pilot on terrorism charges over an alleged attempt in September to hijack a flight to Israel, ABC News reported. Prosecutors said the accused attacked the captain and that passengers thwarted the attempt.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/International/pilot-charged-terrorism-attempted-hijacking-flydubai-flight-prosecutors/story?id=139257683"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "United Nations Prepares for Caretaker Leadership",
+   "body": "The United Nations will be led by a caretaker secretary-general for the first time in 65 years because major powers failed to agree on a successor, the Associated Press reported. Catherine Pollard takes over on Friday for two months.",
+   "sources": [
+    {
+     "label": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Greece to Restrict Social Media for Children Under 15",
+   "body": "Greece will bar children under 15 from holding accounts on social media starting Jan. 1, becoming the first European Union country to impose such a ban, the Associated Press reported via PBS NewsHour. Greece\u2019s Parliament approved the law in October.",
+   "sources": [
+    {
+     "label": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Trump Vetoes Three Bills, Including Changes to Permitting Law",
+   "body": "President Trump vetoed three bills on Wednesday, including a Colorado water pipeline project and changes to a permitting reform law, The Hill reported. The permitting bill would have strengthened protections for Native American sacred sites and farmers, The Washington Post reported. Former Rep. Lauren Boebert, who had championed the Colorado pipeline, criticized that veto.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/"
+    },
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/30/trump-vetoes-bill-give-indian-tribes-more-leeway-review-projects/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Trump Signs Law Limiting His Family\u2019s Gains From Export-Import Bank",
+   "body": "President Trump signed legislation Wednesday reauthorizing the Export-Import Bank, the government\u2019s official export credit agency, for five more years, The Hill reported. The law also restricts Trump and his family from profiting from the bank\u2019s transactions and was among 103 bills he signed during the day.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Fetterman Joins Senate Foreign Relations Committee",
+   "body": "Incoming Senate Majority Leader Chuck Schumer assigned Sen. John Fetterman of Pennsylvania to the Senate Foreign Relations Committee, Al Jazeera reported. Fetterman is one of the Democratic Party\u2019s most outspoken supporters of Israel, and the assignment has highlighted divisions among Democrats over Israel and Gaza.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Moderate Democrats Criticize Socialists\u2019 Statement on Cuba",
+   "body": "Reps. Ritchie Torres and Tom Suozzi, moderate Democrats from New York, criticized the Democratic Socialists of America after the group described Cuba\u2019s government as an example of an alternative to U.S. imperialism, the New York Post reported. The DSA issued its statement on Tuesday in response to the U.S. strikes.",
+   "sources": [
+    {
+     "label": "New York Post",
+     "url": "https://nypost.com/2026/12/30/us-news/moderate-dems-torres-suozzi-blast-dsa-for-glorifying-cuban-regime-after-trump-attack/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "House Republican Panel Finds Security Failures Before Jan. 6 Attack",
+   "body": "A Republican-led House subcommittee released a 107-page report Wednesday finding a series of security and intelligence failures before the Jan. 6, 2021, attack on the Capitol, The Hill reported. The report said the discovery of two pipe bombs diverted law enforcement resources away from the Capitol, and it found fault with the FBI, the Secret Service and the Defense Department.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/house/6308657-jan-6-report-house-gop-pipe-bombs-fbi-secret-service-dod/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Khanna and Beshear Plan January Launches for 2028",
+   "body": "Rep. Ro Khanna of California and Kentucky Gov. Andy Beshear plan to announce presidential campaigns in January, Politico reported. The announcements would be among the first serious steps toward what could be a crowded 2028 Democratic primary.",
+   "sources": [
+    {
+     "label": "Politico",
+     "url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "U.S. Officials Urge Quick Replacement of Encryption Threatened by AI",
+   "body": "U.S. officials on Wednesday urged organizations to secure systems that rely on four categories of cryptography made vulnerable by recent mathematical discoveries from American AI labs, Nextgov/FCW reported. They called for immediate action on three of the categories, including an older digital signature standard that some critical infrastructure operators may still use.",
+   "sources": [
+    {
+     "label": "Nextgov/FCW",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Schumer Calls for AI Safeguards After Google Breach",
+   "body": "Incoming Senate Majority Leader Chuck Schumer called on Congress to strengthen safeguards on artificial intelligence after Google disclosed that a hacker stole code from two of its Gemini 4 models, The Hill reported. Google has separately said it will limit what its newest AI models can do to help break encryption, but it has not said whether those changes are related to the theft, the Los Angeles Times reported.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/"
+    },
+    {
+     "label": "Los Angeles Times",
+     "url": "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Hyundai and Kia Agree to $80 Million Settlement Over Engine Fires",
+   "body": "Hyundai and Kia agreed to pay $80 million to settle claims by 51 attorneys general that they were slow to recall vehicles prone to catching fire, CBS News reported. The case involves problems with some four-cylinder vehicles that led to nine recalls covering 2.5 million vehicles nationwide between 2015 and 2021.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "U.S. Diesel Posts Record Annual Average Price",
+   "body": "The average price of diesel in the United States for 2026 is set to finish at about $5.21 a gallon, the highest annual average on record, according to GasBuddy analyst Patrick De Haan, the Washington Examiner reported. That exceeds the previous high of $4.98 in 2022 and comes after a year in which conflicts abroad drove sharp swings in fuel prices.",
+   "sources": [
+    {
+     "label": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4848190/us-diesel-prices-hit-yearly-record-high/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Restaurant Bankruptcies Reach Record in 2026",
+   "body": "At least 790 restaurants filed for bankruptcy protection in 2026 as of Dec. 16, more than in any year since BankruptcyData began tracking filings in 2018, CNBC reported. The total is 20% higher than in all of 2025, as consumers dine out less frequently and borrowing costs rise.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Bitcoin Heads for First Back-to-Back Losing Years",
+   "body": "Bitcoin is down about 45% in 2026 after slipping 6% in 2025, putting it on course for its first two consecutive annual losses, Yahoo Finance reported. The overall cryptocurrency market has lost about $1.2 trillion in value this year.",
+   "sources": [
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/bitcoin-is-headed-for-its-first-back-to-back-losing-years-ever--the-depths-of-despair-182345963.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "French Prime Minister Warns of AI-Driven Cyberattacks",
+   "body": "French Prime Minister S\u00e9bastien Lecornu warned Wednesday of an unprecedented wave of cyberattacks enabled by artificial intelligence, France 24 reported. His comments followed an overnight attack that defaced the website of France\u2019s National Assembly; a site providing information about parliamentary elections was also attacked.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "U.S. Measles Cases Approach 10,000 for the Year",
+   "body": "The Centers for Disease Control and Prevention reported 9,934 U.S. measles cases in 2026 as of Tuesday, up sharply from 2,300 in 2025, The Hill reported. Cases have been reported in 45 states and Washington, D.C., Fox News reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/health/us-sees-nearly-10000-measles-cases-2026-reports-all-but-5-states"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Oxford-Led Team Develops AI to Detect Hidden Heart Attack Risk",
+   "body": "An international team led by researchers at the University of Oxford developed an AI tool that detects inflammation around the heart\u2019s arteries, including in patients whose scans show no calcium deposits, Euronews reported. The tool looks for changes in fatty tissue that are invisible to the human eye and could help doctors identify heart attack risk years in advance.",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Trump Signs Law to Protect Giant Sequoias From Wildfire",
+   "body": "President Trump signed the Save Our Sequoias Act on Tuesday, streamlining approvals to remove vegetation around giant sequoia groves in California and to replant groves damaged by fire, the Los Angeles Times reported. Nearly a fifth of mature sequoias, which grow naturally only in the Sierra Nevada, have been killed by wildfires over the past decade.",
+   "sources": [
+    {
+     "label": "Los Angeles Times",
+     "url": "https://www.latimes.com/environment/story/2026-12-30/trump-signs-bill-to-protect-californias-giant-sequoias-from-wildfire"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Doctors Say So-Called Mystery Winter Virus Is Likely Adenovirus",
+   "body": "Doctors say many people describing a lingering \u201cmystery virus\u201d on social media could have adenovirus, a common virus that can cause cold-like symptoms, NBC News reported. Adenoviruses can also cause gastrointestinal problems and pink eye, and nearly 50 types infect humans.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971"
+    }
+   ]
+  }
+ ]
+}
