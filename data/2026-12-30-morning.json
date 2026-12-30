@@ -1,0 +1,681 @@
+{
+ "date": "2026-12-30",
+ "slug": "2026-12-30-morning",
+ "seq": 0,
+ "label": "Wednesday, December 30, 2026",
+ "edition": "Morning Edition",
+ "updated": "Updated 8:15 AM ET",
+ "pull": {
+  "headlines_pulled": 845,
+  "feeds_ok": 64,
+  "outlets": 26,
+  "window": "published since 6:00 p.m. ET on Tuesday, Dec. 29",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition curates 52 of the biggest stories from the observed window across 26 outlets, balanced across wire-fed and broadcast outlets, major newspapers, public media, international outlets, political and right-leaning outlets, and business, tech, science and health publications, with no single outlet dominating on a morning still shaped by the fallout from the U.S. strikes on Cuba."
+ },
+ "front": [
+  {
+   "kicker": "Cuba Strike",
+   "headline": "Trump Hails “Extremely Good Talks” With Cuba and Vows a “Free Cuba” at Mar-a-Lago Summit",
+   "dek": "A day after U.S. strikes on a Havana naval shipyard, Trump told Latin American allies Rubio had delivered U.S. “terms” to Havana.",
+   "body": [
+    "President Trump vowed to “drive Communism out of our hemisphere” at a Tuesday evening meeting of the Shield of the Americas, a Trump-aligned regional security group that includes Argentina, Colombia and El Salvador, NPR reported. The gathering at Mar-a-Lago came hours after the strikes were widely condemned by allies and adversaries at an emergency U.N. Security Council meeting.",
+    "Trump said Secretary of State Marco Rubio had delivered the U.S. “terms” to Cuba and that the two governments were having “extremely good talks,” CBS News and ABC News reported. “We want to see, ideally, a free Cuba,” he said, adding that the U.S. was examining where alleged Cuban drones came from and that they “could have been Iran.” The New York Times reported that Rubio spoke by phone with Raúl Castro’s grandson after the attack, telling him the U.S. still wanted a deal and could take further military action if there was no progress.",
+    "Cuban President Miguel Díaz-Canel has called the attack “completely unjustified” and said Cuba never acquired or developed offensive weapons to attack U.S. territory, according to NPR. Trump also repeatedly invoked the failed 1961 Bay of Pigs invasion, saying of President Kennedy, “Didn’t work out, but at least he tried,” CBS News reported."
+   ],
+   "sources": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
+    ]
+   ]
+  },
+  {
+   "kicker": "Europe",
+   "headline": "Russia Pounds Ukraine Hours Before New Year Truce; Hundreds of Miners Trapped",
+   "dek": "A large prisoner exchange began Wednesday as both sides traded deadly strikes ahead of the second U.S.-brokered holiday ceasefire.",
+   "body": [
+    "Russia launched waves of overnight strikes across Ukraine ahead of a 48-hour New Year ceasefire, killing at least one person in Kyiv and knocking out power and water for thousands, BBC News reported. Russian authorities said a Ukrainian drone strike killed 10 people and injured 27 in Lgov, in the Kursk border region; Ukraine did not comment.",
+    "In President Volodymyr Zelenskyy’s hometown of Kryvyi Rih, 223 miners were trapped underground when bombardment knocked out power across the city, and a rescue operation was launched to reach them, the New York Post reported, citing the city’s defense council head Oleksandr Vilkul. Grid operator Ukrenergo said emergency power cuts hit Kyiv and nine other regions.",
+    "A major prisoner exchange between the two countries began early Wednesday, NBC News reported. The truce is set to run from 11 p.m. local time through the end of New Year’s Day, with a third planned for Orthodox Christmas on Jan. 6–7; BBC News noted that the Christmas truce largely held but was preceded and followed by large Russian strikes."
+   ],
+   "sources": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+    ],
+    [
+     "New York Post",
+     "https://nypost.com/2026/12/30/world-news/russian-strikes-trap-223-miners-in-zelenskys-hometown-hours-before-holiday-ceasefire/"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
+    ]
+   ]
+  },
+  {
+   "kicker": "Asia",
+   "headline": "Kim Jong Un Vows to Expand Nuclear Arsenal, Citing U.S. Strike on Cuba",
+   "dek": "The North Korean leader called the strikes “tyrannical and outrageous” but said he still has “good feelings” toward Trump.",
+   "body": [
+    "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and “permanently cement” the country as a nuclear weapons state, telling the country’s rubber-stamp parliament that the United States is a “rogue state” destabilizing the international order, the Associated Press reported via PBS NewsHour.",
+    "Kim condemned the U.S. strikes on Cuba as the Trump administration’s latest use of force after actions in Venezuela and Iran, and said his arsenal, including long-range weapons that could potentially reach the U.S. mainland, would protect the North against such aggression. The New York Times reported that Kim said the attack gave Pyongyang fresh incentive to deploy more long-range missiles.",
+    "Kim said he still has “good feelings” toward Trump, whom he met three times during Trump’s first term, but that the North would remain confrontational as long as Washington keeps a hostile policy, the AP reported. The Wall Street Journal said Kim left the door open to a meeting with Trump but set the bar high."
+   ],
+   "sources": [
+    [
+     "PBS NewsHour (AP)",
+     "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/29/north-korean-leader-vows-expand-nuclear-arsenal-condemns-us-cuba/"
+    ]
+   ]
+  },
+  {
+   "kicker": "Weather",
+   "headline": "Nor’easter Leaves at Least Six Dead as Massive Storm Slams California Before New Year’s",
+   "dek": "Forecasters issued a rare “high risk” flooding warning for Southern California on New Year’s Day.",
+   "body": [
+    "At least six people have died in road incidents linked to a nor’easter that hit the East Coast with wind, rain and snow, with deaths reported in Virginia, West Virginia and New York, BBC News reported. The storm left as many as 600,000 customers without power at its peak; Virginia Gov. Abigail Spanberger declared a state of emergency, and nearly 100,000 customers there were still without power Wednesday morning.",
+    "On the West Coast, a massive storm that moved into California late Tuesday threatens several days of soaking rain, powerful winds, high surf and several feet of mountain snow, NPR reported. Marin County briefly ordered evacuations near San Anselmo Creek as it flooded, and the town of Fairfax activated its flood siren.",
+    "The National Weather Service issued a rare “high risk” warning for excessive rainfall in the Los Angeles area on Friday, Jan. 1, warning of life-threatening flash flooding and mudslides, the Los Angeles Times reported. CBS News reported officials may have to decide whether to postpone the Rose Parade."
+   ],
+   "sources": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+    ],
+    [
+     "Los Angeles Times",
+     "https://www.latimes.com/california/story/2026-12-29/storm-slams-northern-part-of-state-as-socal-forecast-becomes-more-dire"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/"
+    ]
+   ]
+  },
+  {
+   "kicker": "Tech",
+   "headline": "Google Says Hacker Stole Code for Two Gemini AI Models Over Christmas",
+   "dek": "Alphabet said the attacker exploited an employee credential to reach a testing environment; it reported no signs of model tampering.",
+   "body": [
+    "Google said Tuesday that a hacker broke into a cloud-based testing platform over Christmas and copied code for two of its newest AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, BBC News and France 24 reported.",
+    "In a Dec. 29 filing, Alphabet said the attacker exploited “a vulnerability involving an employee credential,” that its security team has blocked the access and that it is working with law enforcement to identify the attacker, the Los Angeles Times reported. Google said there were “no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.”",
+    "France 24 noted that the company did not address whether the underlying model weights were copied. Concerns about AI security have grown in recent months after high-profile incidents involving models from OpenAI and Anthropic."
+   ],
+   "sources": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
+    ],
+    [
+     "Los Angeles Times",
+     "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft"
+    ]
+   ]
+  },
+  {
+   "kicker": "Cuba Strike",
+   "headline": "Pope Leo Urges Urgent U.S.-Cuba Talks and Respect for Cuban Sovereignty",
+   "dek": "In the Vatican’s first reaction to the strikes, the American pope said Cubans’ welfare must guide every decision.",
+   "body": [
+    "Pope Leo XIV called Wednesday for urgent talks between the United States and Cuba, saying at the end of his weekly general audience that it is “more urgent than ever” that the two governments “engage in a sincere and constructive dialogue,” the Associated Press reported via ABC News.",
+    "The pope said any negotiations must put the welfare of the Cuban people at their center and respect the island’s national sovereignty, warning against actions that could worsen conditions for “a people already severely tested by a serious economic crisis,” The Independent reported. CBS News said he also condemned “all forms of violence.”",
+    "It was the Holy See’s first public response to the U.S. airstrikes on a Havana naval shipyard, which Washington says posed a threat to U.S. security, according to the AP and Reuters via CBC News."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588"
+    ],
+    [
+     "CBC News (Reuters)",
+     "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/pope-leo-cuba-us-strikes-b3110029.html"
+    ]
+   ]
+  },
+  {
+   "kicker": "Politics",
+   "headline": "Incoming Democratic Congress Plans Vote to Halt Military Action in Cuba",
+   "dek": "Democrats, who take control Jan. 3, say they will pair a Cuba resolution with an earlier plan to end the war with Iran.",
+   "body": [
+    "Democrats who had already planned to push a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba, with a vote planned next week, The New York Times reported.",
+    "Fox News reported that Democrats plan to limit Trump’s war authorities, call top administration officials to public hearings and use government funding to stop overseas conflicts once they take control of Congress on Jan. 3, 2027.",
+    "The Washington Times reported that Trump and his team defended the strike as necessary and justified on Tuesday, dismissing criticism from lawmakers of both parties and the United Nations, as some Democrats floated impeachment."
+   ],
+   "sources": [
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/29/trump-team-pushes-back-cuba-criticism-democrats-float-impeachment/"
+    ]
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "text": "A federal judge said President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month for early access to his market-moving Truth Social posts, CBS News reported.",
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+  },
+  {
+   "text": "Two F-16 fighter jets collided at Tucson International Airport, sparking a fire; both pilots escaped safely, NBC News reported.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/nightly-news/video/two-f-16-fighter-jets-collide-at-tucson-airport-276060229793"
+  },
+  {
+   "text": "Philomena Lee, whose decades-long search for the son taken from her at an Irish convent inspired an Oscar-nominated film, has died at 93, BBC News reported.",
+   "label": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "Turkey has shipped out its Russian-made S-400 missile system, which had blocked it from buying U.S. F-35 fighter jets, The Wall Street Journal reported.",
+   "label": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews"
+  },
+  {
+   "text": "Former Israeli Prime Minister Benjamin Netanyahu says he can’t vacate the official residence until security measures at his private home are in place, The Washington Post reported.",
+   "label": "The Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
+  },
+  {
+   "text": "An 11-year-old boy whom the Dalai Lama recognized in 2023 has become Mongolia’s top Buddhist leader, BBC News reported.",
+   "label": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Waltz Declines to Say Cuba Posed an Imminent Threat",
+   "body": "U.S. Ambassador to the U.N. Mike Waltz, who will become White House press secretary, said Trump “wasn’t going to wait” for Cuba to act against the U.S.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/politics/trump-administration/mike-waltz-declines-say-cuba-posed-imminent-threat-us-rcna616970"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Experts Challenge Trump’s Claims About Cuba’s Drone Program",
+   "body": "Trump cited Cuba’s evolving drone capabilities as justification for the strikes, but experts cast doubt on the threat.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Thousands of Americans Feared Stranded in Cuba After Flights Canceled",
+   "body": "Multiple flights to and from Havana were canceled after Monday’s strikes, leaving thousands of U.S. citizens thought to be stuck on the island, CNN reported.",
+   "sources": [
+    {
+     "label": "Yahoo News (CNN)",
+     "url": "https://www.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+   "body": "Cuba once sent troops around the globe; one veteran intelligence officer said that now “their boats don’t float, their planes don’t fly.”",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump Says Weapons in Cuba Could Have Come From Iran",
+   "body": "Speaking to the Shield of the Americas leaders, Trump said Cuba could have obtained “very powerful” weapons from Iran.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Nikki Haley Criticizes Trump Over Cuba Strikes",
+   "body": "The former U.N. ambassador faulted the strikes in a social media post on Tuesday.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "U.K. Declines to Back Trump’s Cuba Strikes",
+   "body": "Britain has not seen evidence the attacks are justified under international law, The Independent reported, as international backlash grows.",
+   "sources": [
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Cubans Fear Being Caught Up in a Wider War",
+   "body": "Havana residents told the Post they worry about escalation and government crackdowns as their president vows not to make concessions to Trump.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/29/cubans-wait-uncertainty-their-leaders-stick-an-old-playbook/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Cuba Strikes Put Key Energy Shipping Routes at Risk",
+   "body": "The Verge examined how the conflict threatens energy shipping lanes near the Florida Strait.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Questions Mount Over Fatal Police Shooting of Unarmed Woman in Oregon",
+   "body": "Bystander video appears to show the moments after police shot 26-year-old Katherine Timmerman in Eastern Oregon.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/video/mounting-questions-over-fatal-police-shooting-unarmed-woman-oregon/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "U.S. Flu Cases Rise Heading Into New Year’s Weekend",
+   "body": "Health officials warn the flu is spreading amid holiday gatherings.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Cyberattacks Push Wyoming to Declare Emergency and Deploy National Guard",
+   "body": "Wyoming joins Maryland, Missouri and Kansas in issuing emergency declarations this month, as officials link the incidents to a wider campaign targeting state web applications.",
+   "sources": [
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/wyoming-cyberattacks-state-of-emergency-national-guard-b3109851.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "The Year in Trump’s Immigration Crackdown",
+   "body": "Arrests hit record highs in 2026 while actual deportations dipped, NBC News reported in a year-end review.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Border Drug Seizures Hit Highest Level Since Trump’s First Term",
+   "body": "Federal law enforcement seized far more illegal drugs at the nation’s borders over the past year.",
+   "sources": [
+    {
+     "label": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/crime/4838849/drug-seizures-us-border-highest-level-trump-first-term/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Elizabeth Holmes Pushes to Vacate Theranos Fraud Conviction",
+   "body": "Holmes’ new legal team alleges prosecutors withheld Theranos data that could have helped her defense; prosecutors call the bid “repackaged.”",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/nightly-news/video/elizabeth-holmes-gets-chance-to-overturn-conviction-276060741655"
+    },
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/elizabeth-holmes-theranos-fraud-conviction-b3109950.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "How Deportees Overpowered Guards and Escaped a Plane in Ecuador",
+   "body": "PBS NewsHour looked at how a group of deportees from the U.S. escaped during a removal flight.",
+   "sources": [
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/how-deportees-from-u-s-overpowered-guards-and-escaped-plane-in-ecuador"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Over 1,000 Small Businesses Ask Incoming Congress for Tariff Relief",
+   "body": "The businesses signed a letter to the Democrats who will lead the next Congress.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Medicare for All Faces an Uncertain 2028 Future Among Democrats",
+   "body": "The plan’s loudest champions are passing on the presidential race, leaving it unclear who will carry it.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Medicaid Work Requirements Begin in a Wave of States Friday",
+   "body": "Hospitals and nonprofits are scrambling to help recipients stay enrolled and expect “chaos.”",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Planning Panel Set to Weigh Trump Projects on New Year’s Eve",
+   "body": "The National Capital Planning Commission plans to consider Trump’s golf course and other projects days before its makeup shifts to include more Democrats.",
+   "sources": [
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Rain Floods Gaza Tents for a Second Day",
+   "body": "The U.N. says flooding at 16 displacement sites has affected more than 3,100 people, with crews short of pumps and fuel.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Bangladesh Launches Security Crackdown After Hasina’s Failed Return",
+   "body": "Authorities say the operation targets “terrorism” after the former prime minister’s attempted return triggered violence.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Eight Killed in German Building Collapse; Resident Investigated",
+   "body": "A seven-year-old girl was among the dead, and police are examining footage that appears to show a glow in the building beforehand.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Finland Shoots Down Russian Cruise Missile That Entered Its Airspace",
+   "body": "Putin blamed a malfunction for the Kh-101 breach, while Finnish President Alexander Stubb blamed Moscow, Fox News reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Iran Warns South Korea Over Naval Operations Near Hormuz",
+   "body": "Tehran said Seoul would face “consequences” for expanding naval operations closer to Iranian waters.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Houthis Claim Attacks on Saudi Energy Facilities; Tanker Hit at Port",
+   "body": "Yemen’s Houthi rebels said they targeted energy sites in Saudi Arabia and called for the evacuation of Red Sea ports.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "UAE Orders Trial of FlyDubai Co-Pilot in Attempted Hijacking",
+   "body": "Prosecutors say the airman claimed responsibility in a video praising al-Qaeda filmed before the attempt.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israel Weighs 427 New Settlement Homes in the West Bank",
+   "body": "Peace Now says the plans would legalize an outpost near Beit Sahour and add nearly 400 homes in Bruchin.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Treasury Yields Edge Higher Ahead of Fed Minutes",
+   "body": "Investors await minutes from the Federal Reserve’s December meeting as traders weigh a January rate hike.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Dow and S&P 500 Post First ‘Death Crosses’ Since April 2025",
+   "body": "Analysts say the signal is often a lagging indicator but worth watching.",
+   "sources": [
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Claude Desktop Privacy Backlash Tests Anthropic’s Safety Pitch",
+   "body": "An undisclosed test in Anthropic’s desktop app collected device data, prompting some users to cancel, CNBC and Axios reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+    },
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Oracle Lines Up to $15.7 Billion in Broadcom Chips for OpenAI",
+   "body": "Oracle could buy the custom chips and lease them to OpenAI, reducing its reliance on Nvidia for inference, The Information reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "China’s Stocks Head for Worst Year Since 2022",
+   "body": "Chinese shares lagged despite the country’s rise as an AI powerhouse.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "EU Anti-Deforestation Law Takes Effect",
+   "body": "The law banning sales of goods grown on deforested land came into force Wednesday after years of delay.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "France’s National Assembly Website Knocked Offline by Cyberattack",
+   "body": "The site was inaccessible after an overnight attack, with a notice saying it was under maintenance.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Meta AI Chief Alexandr Wang Apologizes for Speech on AI Replacing Humans",
+   "body": "Wang apologized after remarks predicting AI would replace “stupid” humans; TechCrunch reported on the private comments.",
+   "sources": [
+    {
+     "label": "Yahoo News",
+     "url": "https://people.com/meta-ai-chief-apologizes-after-profanity-filled-speech-predicting-ai-will-replace-humans-12429690"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Rare Disease Patients Got First-Ever Treatments in 2026",
+   "body": "Roughly half of the rare disease drugs the FDA approved this year were the first treatments for their conditions.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "How the Super El Niño Will Shape 2027",
+   "body": "The record El Niño that marked 2026 may have even more influence next year.",
+   "sources": [
+    {
+     "label": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/how-the-super-el-nino-will-define-2027/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "A Coloring Book Helps Fight Measles Among the Amish",
+   "body": "A retired nurse and local health workers are leaning on personal relationships to combat a fast-spreading outbreak.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/health/2026/12/30/one-womans-unlikely-tool-fight-measles-among-amish-coloring-book/"
+    }
+   ]
+  }
+ ]
+}
