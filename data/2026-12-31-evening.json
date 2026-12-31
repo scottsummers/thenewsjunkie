@@ -1,0 +1,644 @@
+{
+ "date": "2026-12-31",
+ "slug": "2026-12-31-evening",
+ "seq": 1,
+ "label": "Thursday, December 31, 2026",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:41 PM ET",
+ "pull": {
+  "headlines_pulled": 923,
+  "feeds_ok": 66,
+  "outlets": 22,
+  "window": "published since 7:00 a.m. ET on Thursday, Dec. 31",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition curates 48 of the biggest stories from the observed window across 22 outlets, balanced across wire-fed and broadcast outlets, major newspapers, public media, international outlets, political and right-leaning outlets, and business, tech, science and health publications, on a New Year’s Eve led by President Trump weighing new strikes on Iran, fresh questions about the Cuba strikes and new tariffs on Canadian autos."
+ },
+ "front": [
+  {
+   "kicker": "U.S. & Iran",
+   "headline": "Trump Says No Decision Yet on New Iran Strikes as Oil Surges and Tehran Says It Is “Locked and Loaded”",
+   "dek": "Brent crude jumped 7% on the day and finished 2026 up 48%, while Saudi Arabia said Iran’s Houthi allies have begun laying mines in the southern Red Sea.",
+   "body": [
+    "President Trump told Axios in a brief phone call Thursday that he hasn’t decided whether to relaunch major strikes against Iran, though U.S. officials say he is considering a new military campaign in the coming days. A Wednesday meeting with his top national security advisers fueled speculation that strikes could be imminent.",
+    "Iranian Foreign Minister Abbas Araghchi said Iran was ready for any new attack. “Our powerful armed forces are locked and loaded to confront any new aggression,” he told a news conference, BBC News reported. The BBC noted that the war began in February with a joint U.S.-Israeli attack that killed Supreme Leader Ayatollah Ali Khamenei, and that a preliminary June deal to end it collapsed within weeks as Iran resumed attacks on shipping around the Strait of Hormuz.",
+    "Markets reacted sharply. Brent crude rose 7% to close at $90.33 a barrel and U.S. West Texas Intermediate gained 5.9% to $80.87, CNBC reported; WTI finished 2026 up nearly 41% and Brent up 48%. Separately, the Saudi-led coalition said Yemen’s Houthis have started deploying “drifting naval mines” in the southern Red Sea and that 26 have been found and removed so far.",
+    "At home, The New York Times reported that some Republicans are warning Trump against escalation, noting the war has divided the party and was seen as a major liability in the midterm elections."
+   ],
+   "sources": [
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html"
+    ]
+   ]
+  },
+  {
+   "kicker": "U.S. & Cuba",
+   "headline": "Trump Confirms Cuban Drone Briefing as Intelligence Reports Raise Doubts About Strike Rationale",
+   "dek": "Trump said he was told Cuban drones could target Mar-a-Lago, after reports that a CIA assessment found the drones couldn’t reach the U.S. mainland.",
+   "body": [
+    "President Trump told NBC News on Thursday that he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate, but downplayed the danger. “It’s not dangerous as long as we know about it,” he said.",
+    "The interview came after reports, first by CBS News, that a CIA assessment found Cuban-made drones were not capable of reaching the U.S. mainland, BBC News reported. The CIA said it had provided “numerous intelligence products” on Cuba’s drone capabilities to Congress and criticized the leak, while former Israeli Prime Minister Benjamin Netanyahu denied knowledge of the threat. Trump also said his administration is working to get stranded Americans out of Cuba.",
+    "In Havana, President Miguel Díaz-Canel has activated the country’s territorial defense system, and Foreign Minister Bruno Rodríguez Parrilla said Cuba’s leaders “will fight here and will die here if necessary,” Fox News reported, citing Reuters. Cuban authorities freed opposition leader Manuel Cuesta Morúa after a detention of about 57 hours that followed the U.S. strikes, but rights groups say he has been placed under house arrest, Al Jazeera reported.",
+    "American Airlines has resumed flights over most of Cuba’s airspace after the FAA reopened it, CBS News reported, though flights to and from the island remain paused until Jan. 2."
+   ],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/"
+    ]
+   ]
+  },
+  {
+   "kicker": "Trade",
+   "headline": "Trump Raises Tariffs on Canadian Cars and Auto Parts to 35%, Adds 15% Duty on Refined Copper",
+   "dek": "The auto increase stops short of the 50% rate Trump had threatened, but analysts warn of disruption and higher prices.",
+   "body": [
+    "The White House said Thursday it will raise the tariff on Canadian cars and auto parts to 35% from 25%, with the increase taking effect within one week of the Commerce Department’s Federal Register notice, ABC News reported.",
+    "The move stops short of the 50% tariff Trump had originally threatened to impose in the new year, The Hill reported. The Wall Street Journal said the step back from earlier threats still risks major disruption for the auto sector and price increases for consumers, and The New York Times noted it comes as Democrats prepare to try to undo the president’s duties when they take control of Congress.",
+    "Trump also imposed a 15% tariff on refined copper imports starting Jan. 1, rising to 30% in 2028. U.S. copper futures jumped 10% to $6.031 a pound, their best day since July 2025, CNBC reported, as buyers raced to secure supply and analysts warned of higher manufacturing costs."
+   ],
+   "sources": [
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/"
+    ],
+    [
+     "The Wall Street Journal",
+     "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    ]
+   ]
+  },
+  {
+   "kicker": "Weather",
+   "headline": "Atmospheric River Pummels Southern California, Forcing First-Ever Postponement of the Rose Parade",
+   "dek": "Debris flows, flooding and a suspected tornado upended New Year’s Eve, and the parade will now roll on Saturday.",
+   "body": [
+    "A powerful atmospheric river storm unleashed heavy rain on Southern California on Thursday, triggering debris flows, flooding roads, spurring evacuations and upending New Year’s Eve celebrations, the Los Angeles Times reported. Weather officials suspect a tornado touched down in Altadena.",
+    "The storm had already hammered Northern California earlier in the week, creating white-out conditions in the Sierra Nevada that shut ski resorts and shattering hourly rainfall records. A 30-foot section of the Avila Beach Pier collapsed into the ocean, and floodwater poured through the Madonna Inn in San Luis Obispo.",
+    "The forecast led officials to postpone the 138th Rose Parade in Pasadena for the first time in its history, the Associated Press reported via PBS. The New York Times reported the parade will proceed Saturday, while the Rose Bowl game will be played as scheduled on Friday. Scientists told the Times the relentless storms offer a preview of a hotter planet with more extreme weather."
+   ],
+   "sources": [
+    [
+     "Los Angeles Times",
+     "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm"
+    ],
+    [
+     "PBS News",
+     "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
+    ]
+   ]
+  },
+  {
+   "kicker": "Russia & Ukraine",
+   "headline": "Russia and Ukraine Swap 700 Prisoners as New Year Truce Largely Holds Despite Accusations",
+   "dek": "The 48-hour pause is the second of three U.S.-brokered holiday ceasefires meant to build trust for peace talks.",
+   "body": [
+    "Russia and Ukraine exchanged 700 prisoners of war as a 48-hour New Year ceasefire took hold, Al Jazeera reported. The truce is the second of three holiday ceasefires brokered by the United States, which hopes the pauses and prisoner releases will build trust and advance stalled negotiations.",
+    "BBC News reported that the ceasefire, which began late Wednesday and runs until the evening of Jan. 1, appeared to be largely holding. Still, the mayor of Kharkiv said a drone attack killed a 16-year-old boy, and Ukrainian military officials said three people had been killed and 11 injured since the truce took effect.",
+    "Russia’s Defense Ministry accused Ukrainian forces of 420 violations but acknowledged that fighting along the front line had decreased, while both governments traded accusations within hours of the start, The Washington Times reported. In Kyiv, residents enjoyed a night without air-raid sirens, though many still face power cuts and expect attacks to resume once the truce expires."
+   ],
+   "sources": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/31/russia-ukraine-trade-ceasefire-violation-accusations/"
+    ]
+   ]
+  },
+  {
+   "kicker": "Washington",
+   "headline": "Planning Panel Approves Trump’s East Potomac Golf Overhaul Days Before Democrats Take Congress",
+   "dek": "The 7-4 New Year’s Eve vote came after nearly five hours of public opposition.",
+   "body": [
+    "The National Capital Planning Commission voted 7-4 on Thursday to approve President Trump’s overhaul of East Potomac Park, a public park and golf complex in Washington, into a championship-level golf facility, NPR reported, after nearly five hours of fervent public dissent.",
+    "The vote does not mean the project will break ground immediately, but it moves Trump’s vision closer to reality; locals fear losing access to the municipal course and surrounding recreation space. Some opponents had sued to stop the meeting, BBC News reported.",
+    "The Associated Press, via PBS, reported that the vote granted both preliminary and final approval just before the new Democratic Congress is sworn in Sunday and gains a chance to change the commission’s makeup. Commission chair Mark Paoletta called another session for Saturday, hinting at more changes and sparking an hourlong exchange with District officials."
+   ],
+   "sources": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+    ],
+    [
+     "PBS News",
+     "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c9p88knenvzeo"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+    ]
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "text": "EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations while keeping his agency role, President Trump announced Thursday.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285"
+  },
+  {
+   "text": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir amid heavy snowfall, an Indian minister said.",
+   "label": "PBS News",
+   "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
+  },
+  {
+   "text": "Virginia Gov. Abigail Spanberger declared a state of emergency over escalating cyberattacks on state systems, activating the National Guard; it is the fifth state this month to do so.",
+   "label": "The Washington Times",
+   "url": "https://www.washingtontimes.com/news/2026/dec/31/virginia-declares-state-emergency-cyberattacks-activates-national/"
+  },
+  {
+   "text": "Trump signed an aviation safety law requiring aircraft in crowded airspace near airports to carry systems that help pilots locate nearby aircraft, a response to the deadly 2025 midair collision near Washington.",
+   "label": "PBS News",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision"
+  },
+  {
+   "text": "Trump signed the bipartisan Connected Vehicle Security Act, barring Chinese autos from the U.S. for at least 15 years.",
+   "label": "PBS News",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Trump Bans Money Transfers From the U.S. to Somalia",
+   "body": "President Trump issued an executive order Wednesday banning money transfers from the United States to Somalia. Axios reported the sweeping ban goes further than limits on North Korea, though Somalia is a U.S. partner.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+    },
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "DOJ Probes Lawyer Accused of Targeting U.S. Diplomats for Sex",
+   "body": "The Justice Department is investigating an attorney who was quietly fired from WilmerHale after federal authorities alerted the firm to her suspected ties to Chinese intelligence, CBS News reported.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Report Says Abuse at Epstein’s New Mexico Ranch Was Ignored for Decades",
+   "body": "After a nine-month investigation, a New Mexico state commission said “institutional failures” allowed the abuse of at least nine women at Jeffrey Epstein’s ranch beginning as early as 1996.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Chief Justice Roberts Stresses Judicial Independence in Year-End Report",
+   "body": "In his annual report on the judiciary, Chief Justice John Roberts emphasized cooperation among the courts, Congress and the president as Democrats push for Supreme Court changes.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/31/chief-justice-roberts-extols-independence-democrats-push-supreme-court-changes/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Tulsa Race Massacre Site Becomes a National Monument",
+   "body": "More than a century after the 1921 massacre, the site has been designated a national monument. “I thank God that I have lived to see this day,” said Lessie Benningfield Randle, the last-known living survivor.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2026/12/31/trump-signs-bill-designating-tulsa-massacre-site-national-monument/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Medicaid Work Requirements Take Effect Jan. 1, and Many States Aren’t Ready",
+   "body": "New Medicaid work requirements begin with the new year, and states face administrative challenges that could put eligible people’s coverage at risk. Many of the more than 65 million Americans on Medicaid could be affected.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
+    },
+    {
+     "label": "Time",
+     "url": "https://time.com/article/2026/12/31/medicaid-work-requirements-big-beautiful-bill/"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Trump Signs Law Extending Civil Rights Cold Case Review",
+   "body": "A bipartisan law gives a federal board until 2030 to pry loose government records on lynchings, racist killings and other unsolved civil rights-era cases, Axios reported.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Trump Directs DOJ to Revive Red Scare–Era Law Over Cuba Ties",
+   "body": "Trump directed the Justice Department to revive enforcement of a largely dormant Red Scare–era law against people and groups with alleged ties to Cuba’s communist government. Axios said the move escalates his campaign against domestic political opponents.",
+   "sources": [
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Republicans Condemn Trump’s Latest Vetoes and Eye Overrides",
+   "body": "Trump’s vetoes of bills that would tweak recent permitting reform and ease construction of a Colorado water pipeline drew bipartisan criticism and calls for overrides.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/energy-environment/6310951-republicans-trump-veto-permitting-reform/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "House Democrats Plan Monday Vote to Repeal Medicaid Cuts",
+   "body": "House Democrats will vote Monday to repeal Medicaid cuts in Trump’s 2025 tax and spending law, incoming Speaker Hakeem Jeffries said, the Washington Examiner reported.",
+   "sources": [
+    {
+     "label": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/house/4849316/democrats-to-vote-reverse-medicaid-cuts-hakeem-jeffries/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Pelosi Says Impeachment “Always on the Table”",
+   "body": "Former House Speaker Nancy Pelosi told CBS News that Democrats have an oversight responsibility, saying “impeachment is always on the table” for Trump or Cabinet members.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/video/pelosi-impeachment-is-always-on-the-table/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Ethics Panel Finds Rep. Nancy Mace Overcharged Housing Program",
+   "body": "A House Ethics Committee investigation found Rep. Nancy Mace (R-S.C.) overcharged a lawmaker living-expense program by at least $11,000; staff recommended she repay the money.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://washingtonpost.com/politics/2026/12/31/rep-nancy-mace-overcharged-housing-reimbursement-program-ethics-review-finds/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "State Department Fires Appointee Over Videos With McEntee",
+   "body": "A State Department political appointee was fired after appearing in videos with John McEntee, a conservative influencer critical of senior Trump administration officials.",
+   "sources": [
+    {
+     "label": "The Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/state-department-official-fired-appearances-livestreamer-who-insulted/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "House Panel Accuses Ivy League Schools of Acting as a Tuition ‘Cartel’",
+   "body": "The House Judiciary Committee and Chairman Jim Jordan accused Ivy League universities of using third parties to share information on admissions, tuition and financial aid methods.",
+   "sources": [
+    {
+     "label": "New York Post",
+     "url": "https://nypost.com/2026/12/31/business/house-committee-accuses-ivy-leagues-of-collusion-acting-as-cartel-to-drive-up-tuitions/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Netanyahu Refuses to Leave Prime Minister’s Residence",
+   "body": "Benjamin Netanyahu has refused to move out of the official prime minister’s apartment, forcing his successor, Gadi Eisenkot, to stay at a hotel, The New York Times reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Macron Says “History Will Judge” His Decade in Power",
+   "body": "In his final New Year’s Eve address as president, Emmanuel Macron said history will judge his 10 years in office and called serving France “the greatest honor” of his life.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Xi’s New Year Speech Projects a Resilient China",
+   "body": "Chinese leader Xi Jinping’s televised New Year message touted China’s strength in technology and diplomacy, setting up an expected fourth term, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Panama’s Ex-President Martinelli Sentenced in Odebrecht Case",
+   "body": "Former Panamanian President Ricardo Martinelli was sentenced to 10 years for laundering bribes from Brazilian builder Odebrecht during his 2009–2014 term.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Islamic State Militants Behead 34 Catholics in Mozambique",
+   "body": "An insurgent group in northern Mozambique has carried out several attacks on churches in recent weeks, according to church leaders.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "UN Condemns Drone Strike That Killed Al Jazeera Cameraman in Sudan",
+   "body": "UN spokesperson Stéphane Dujarric condemned a drone strike on a hotel in Sudan that killed an Al Jazeera cameraman.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Hungary’s Magyar Urges Calm After Killing of Roma Girl",
+   "body": "Prime Minister Péter Magyar urged calm after the “horrific” shooting death of a nine-year-old Roma girl. The Roma are Hungary’s largest minority, about 7% of the population.",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Pakistan Says 23 Soldiers and 45 Militants Killed in Two Provinces",
+   "body": "Eighteen of the soldiers died in a drone attack on a security post in Balochistan near the Afghan border, the military said.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "U.S. Extends Temporary Protected Status for Ukrainians",
+   "body": "In a rare move, the Trump administration continued TPS for Ukraine after ending the status for 15 other countries.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "10-Year Treasury Yield Ends 2026 Above 5%",
+   "body": "The 10-year yield jumped to 5.2%, ending a year above 5% for the first time since 2001, as investors weighed inflation, rate hikes and political risk.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Mortgage Rates Climb to 7.25%, a Six-Week High",
+   "body": "The average 30-year U.S. mortgage rate rose to 7.25%, another setback for home shoppers facing elevated borrowing costs.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Jobless Claims Edge Up but Remain Near Historic Lows",
+   "body": "Despite fears of AI-driven layoffs, the job market has been stable this year, with unemployment near 4%.",
+   "sources": [
+    {
+     "label": "PBS News",
+     "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Judge Halts Single-Stock Perpetual Futures at Kalshi, Coinbase",
+   "body": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Hackers Race to Exploit iPhone Vulnerabilities",
+   "body": "Security experts say attackers are quickly shifting tactics to exploit newly found flaws affecting millions of iPhones.",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Airlines Urge Trump Not to Tariff Brazilian Jets",
+   "body": "Several airlines and industry groups said a proposed 10% tariff on Brazilian aircraft could disrupt operations and raise fares.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Canadians Pull Record Cash After Cyberattack Warning",
+   "body": "Dollars in circulation surged after Ottawa advised keeping emergency cash in case of AI-assisted cyberattacks on financial firms.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Kushner and Iger Sign Deal to Buy the Lakers for $12.5 Billion",
+   "body": "Jeanie Buss will drop her lawsuit against her siblings so the sale can be finalized with NBA approval in early 2027.",
+   "sources": [
+    {
+     "label": "Los Angeles Times",
+     "url": "https://www.latimes.com/sports/lakers/story/2026-12-31/kushner-iger-sign-agreement-to-purchase-lakers-for-12-5-billion"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Judge Declines to Block California’s Child Social-Media Law",
+   "body": "A federal judge rejected bids by Meta, Google and TikTok to block parts of a law barring “addictive features” for users under 16.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Nearly 500 Pesticide Chemicals Flagged for Possible Breast Cancer Risk",
+   "body": "Researchers identified nearly 500 chemicals used in pesticide products that may raise breast cancer risk, many with limited safety scrutiny.",
+   "sources": [
+    {
+     "label": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "FCC Approves Starcloud’s Orbital Data Center Plan",
+   "body": "Regulators approved Starcloud’s plan for 88,000 satellites serving as data centers in low-Earth orbit, the second such U.S. project.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Weight-Loss Drug Boom Has U.S. Factories Humming",
+   "body": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Italy Reports Covid Variant Cases Outpacing Seasonal Flu",
+   "body": "Cases of the Perijove variant exceed normal seasonal flu, according to Italy’s National Institute of Health.",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/italys-perijove-covid-variant-more-frequent-than-seasonal-flu-data-show"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "NASA Probe Treats Earth as an Exoplanet",
+   "body": "NASA’s OSIRIS-APEX studied Earth as if it were a distant world, using ocean sunglint to help scientists search for habitable planets.",
+   "sources": [
+    {
+     "label": "Space.com",
+     "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets"
+    }
+   ]
+  }
+ ]
+}
