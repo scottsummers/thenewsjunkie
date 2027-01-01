@@ -1,0 +1,592 @@
+{
+ "date": "2027-01-01",
+ "slug": "2027-01-01-evening",
+ "seq": 1,
+ "label": "Friday, January 1, 2027",
+ "edition": "Evening Edition",
+ "updated": "Updated 6:43 PM ET",
+ "pull": {
+  "headlines_pulled": 753,
+  "feeds_ok": 66,
+  "outlets": 22,
+  "window": "published since 7:30 a.m. ET on Friday, Jan. 1",
+  "excluded": "sports, betting promotions, shopping and affiliate posts, topic pages, and local news",
+  "sampling": "This edition curates 48 of the biggest stories from the observed window across 22 outlets, balanced across wire services, major newspapers, broadcast and public media, international outlets, and publications across the political spectrum."
+ },
+ "front": [
+  {
+   "kicker": "U.S. & Iran",
+   "headline": "U.S. and Israel Launch Fresh Strikes on Iran; Officials Say Supreme Leader Was Targeted",
+   "dek": "Explosions were reported across Iran, and Israel said it detected missiles launched toward its territory.",
+   "body": [
+    "The United States and Israel launched fresh joint strikes on Iran on Friday evening U.S. time, with President Donald Trump confirming a “missile, aerial, and drone attack” and saying he had an absolute duty to act, DW reported. Iranian state media reported explosions in at least 13 cities, including Tehran, Mashhad and Isfahan, according to ABC News.",
+    "The Israeli military said the operation targeted commanders, missile launch sites and air defenses in central and western Iran and was intended to degrade Iran’s nuclear program and disrupt efforts to rebuild it. A senior U.S. military official and an intelligence official told CBS News that Iranian Supreme Leader Mojtaba Khamenei was among the targets; his status was not clear.",
+    "Israel’s military later said it had identified missiles launched from Iran toward Israel and that its defenses were operating to intercept them, while Israeli authorities suspended civilian flights at all of the country’s airports. This morning, both the United States and Iran had denied military activity after unexplained explosions were reported in Iran, and on Thursday Trump had said no U.S. strike was imminent."
+   ],
+   "sources": [
+    [
+     "DW",
+     "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    ]
+   ]
+  },
+  {
+   "kicker": "Weather",
+   "headline": "New Year’s Storm Floods Southern California, Postponing Rose Parade and Rose Bowl",
+   "dek": "A tornado damaged homes in Oxnard, tens of thousands lost power, and heavy snow closed mountain highways.",
+   "body": [
+    "A powerful winter storm flooded streets and set off mudslides across Southern California on Friday, forcing organizers to postpone both the Rose Parade and the Rose Bowl until Saturday, the first weather postponement in the history of either event. The National Weather Service confirmed that a tornado touched down in Oxnard at 6:18 a.m., damaging several homes in a mobile home park with winds of 70 mph; no injuries were reported there, CBS News said.",
+    "It followed a separate tornado that struck Altadena on Thursday. Firefighters responded to more than 200 storm-related calls on Friday morning, tens of thousands of people remained without electricity, and Los Angeles Mayor Nithya Raman urged residents to stay off the roads unless they absolutely needed to travel, DW reported.",
+    "Heavy snow in the Sierra Nevada closed both directions of Interstate 80, according to DW. Areas previously burned by wildfires remained particularly vulnerable to mudslides, and a winter storm warning for the Sierra remained in effect until Saturday."
+   ],
+   "sources": [
+    [
+     "DW",
+     "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+    ]
+   ]
+  },
+  {
+   "kicker": "U.S. & Cuba",
+   "headline": "Cuba Defends Its Drones as U.S. Intelligence Tells Congress of Chinese Support",
+   "dek": "Havana says the drones at a shipyard bombed by the United States were defensive; intelligence agencies did not identify an imminent threat.",
+   "body": [
+    "Cuba’s military acknowledged Friday that it was developing scores of air and naval drones at a Havana shipyard struck by U.S. warplanes on Monday, but said the devices were strictly defensive. The head of the facility, Capt. Lazaro Hernandez Gomez, told visiting journalists that the complex held up to 30 air drones and 50 naval drones, CBS News reported.",
+    "Separately, U.S. intelligence agencies told Congress on Friday that Cuba had accelerated its drone development over the past year and relied heavily on China and other countries for advanced components. The agencies also cited possible support from Russia for Cuba and Nicaragua, Al Jazeera reported.",
+    "The intelligence letter warned that Cuba could put U.S. personnel and interests at risk if its government felt in jeopardy, but it stopped short of indicating an imminent threat to the United States, according to the Associated Press. President Trump has described Cuba’s drones as a direct threat to the United States."
+   ],
+   "sources": [
+    [
+     "AP News",
+     "https://apnews.com/article/united-states-cuba-trump-b122dbcad8d8a49c6a1238245b3a7799"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
+    ]
+   ]
+  },
+  {
+   "kicker": "Russia & Ukraine",
+   "headline": "Missile Alerts Sound Across Ukraine as New Year Ceasefire With Russia Ends",
+   "dek": "Both sides reported thousands of violations during the U.S.-brokered 48-hour truce.",
+   "body": [
+    "Missile alerts were issued across parts of Ukraine on Friday as a U.S.-brokered New Year ceasefire between Russia and Ukraine came to an end at 4 p.m. ET, NBC News reported, citing Reuters. Both countries accused the other of thousands of violations during the 48-hour truce and denied violating it themselves, with Kyiv counting 5,726 Russian violations and Moscow reporting 4,007 by Ukraine.",
+    "Ukraine’s military said six civilians were killed and 15 injured during the ceasefire, and officials in Kharkiv said a child traveling in a car was killed by a drone strike Thursday. Despite those incidents, France 24 reported that there were no reports of major airstrikes during the pause, which largely appeared to hold.",
+    "Many of Friday’s alerts were lifted within 30 minutes, while others remained in place for missiles or drones, NBC News said. A third U.S.-brokered ceasefire is scheduled for Jan. 6–8 to mark Orthodox Christmas."
+   ],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+    ]
+   ]
+  },
+  {
+   "kicker": "Kashmir",
+   "headline": "Two Kashmir Avalanches Kill 72 as Rescuers Search for 10 Missing",
+   "dek": "Authorities reported a second deadly avalanche in a nearby village in the remote Gurez Valley.",
+   "body": [
+    "Two avalanches in Indian-administered Kashmir killed 72 people this week, officials said Friday, and 10 people remained missing, Al Jazeera reported. At least 59 people were killed in Gund Gul Sheikh village in the Gurez Valley, while a second avalanche in nearby Abdulahan killed 13 people and left one person missing.",
+    "Official casualty accounts have varied since the disasters came to light; a federal minister had said Thursday that at least 65 people were feared dead. Jammu and Kashmir police said 120 civilians had been evacuated in coordinated rescue efforts, with Indian Army teams working alongside residents of neighboring villages.",
+    "Police said operations had halted for the day on Friday and that agencies were concentrating on evacuating stranded civilians and providing relief to affected families. They said the exact date of the Abdulahan avalanche had not been confirmed, but that there had been no communication with the village since Dec. 26."
+   ],
+   "sources": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
+    ]
+   ]
+  },
+  {
+   "kicker": "Trade",
+   "headline": "Trump Raises Tariff on Canadian Cars to 35%; Democrats Promise a Fight",
+   "dek": "Incoming Democratic majorities plan to challenge the president’s trade measures but have limited leverage over the auto duties.",
+   "body": [
+    "President Trump is raising tariffs on passenger cars and auto parts imported from Canada to 35% from 25%, escalating a trade dispute with one of the United States’ largest export markets. Trump had warned in August that he could raise the duty to 50% by Jan. 1 unless the two countries reached a broader trade agreement, and little progress was made in talks during December’s Group of 20 summit, PBS News reported.",
+    "Congressional Democrats, who take control of the House and Senate on Sunday, plan to introduce legislation next week to repeal duties on Canadian furniture, dairy products and other goods, CBC News reported. The administration based the auto increase on Section 232 of the Trade Expansion Act, which allows the executive branch to impose tariffs without congressional endorsement.",
+    "Canadian Prime Minister Mark Carney is weighing whether to push back, The New York Times reported. The Times said many Canadians would rather stand firm than give in to pressure."
+   ],
+   "sources": [
+    [
+     "PBS News",
+     "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+    ],
+    [
+     "CBC News",
+     "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037"
+    ],
+    [
+     "The New York Times",
+     "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+    ]
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "text": "Fort Lauderdale-Hollywood International Airport closed Friday after a JetBlue Airbus A320 from Cartagena, Colombia, landed with its nose gear up and partially slid off the runway; passengers were evacuated, and it was not immediately clear whether anyone was injured.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/ground-stop-ordered-jetblue-flight-crash-lands-florida-airport-rcna617413"
+  },
+  {
+   "text": "Eight people were injured, two of them severely, when a box truck exploded in downtown Manhattan on Friday; police said preliminary findings pointed to an accidental blast caused by a propane tank attached to a makeshift stove.",
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370"
+  },
+  {
+   "text": "Britain temporarily withdrew staff from its embassy in Iran as a precaution and said it would continue operating remotely; the Foreign Office announced the move before Friday evening’s strikes.",
+   "label": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+  },
+  {
+   "text": "Incoming House Speaker Hakeem Jeffries called for a pause in developing advanced artificial intelligence models until their safety can be assured, Reuters reported, citing the Financial Times.",
+   "label": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+  },
+  {
+   "text": "A judge allowed former Theranos CEO Elizabeth Holmes to proceed with a challenge to her fraud conviction, with the next hearing set for Feb. 9, The Washington Times reported.",
+   "label": "The Washington Times",
+   "url": "https://www.washingtontimes.com/news/2027/jan/1/judge-allows-elizabeth-holmes-move-forward-challenge-fraud-conviction/"
+  },
+  {
+   "text": "Los Lobos co-founder Louie Pérez, who died Thursday at age 73, died of a stroke, a spokesperson for New West Records said, providing a cause that had not been disclosed when the band announced his death.",
+   "label": "PBS News",
+   "url": "https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke"
+  }
+ ],
+ "more": [
+  {
+   "section": "U.S.",
+   "headline": "Trump Restores Funding for National Park and Forest Repairs",
+   "body": "The White House announced Friday that President Trump had signed the America the Beautiful Act, which provides $1.8 billion a year for repairs and maintenance on public lands. National parks alone have a $24 billion maintenance backlog, the Associated Press reported.",
+   "sources": [
+    {
+     "label": "AP News",
+     "url": "https://apnews.com/article/national-parks-repair-backlog-trump-fund-1d16b9eb2c1456307225510a0a7ea600"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Outgoing Wisconsin Governor Shortens Brendan Dassey’s Prison Sentence",
+   "body": "Wisconsin Gov. Tony Evers commuted the life sentence of Brendan Dassey, whose case was featured in the Netflix series “Making a Murderer,” setting him to leave prison for extended supervision in 2036 rather than waiting until 2048 to become eligible. Evers, who rejected Dassey’s first request in 2019, leaves office Monday; the commutation is not a pardon.",
+   "sources": [
+    {
+     "label": "AP News",
+     "url": "https://apnews.com/article/brendan-dassey-commutation-0bc86f46fe894e944fdd9cafb3e0073e"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "New Year’s Gunfire Kills and Injures People Across the U.S.",
+   "body": "Shootings during New Year’s celebrations left people dead and injured across the country, including an 8-year-old child struck in Texas and a woman struck in Nashville, the Associated Press reported. Six people, two of them critically, were injured at a Houston celebration.",
+   "sources": [
+    {
+     "label": "PBS News",
+     "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "Cyberattack Disrupts Michigan’s Largest Circuit Court",
+   "body": "A cyberattack on Michigan’s Third Judicial Circuit Court took down its website, phone system and email, and forced the Wayne County court to postpone jury trials until mid-January. Court officials have not said who was responsible or how the attack occurred.",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/michigan-circuit-court-cyber-attack-jury-trials-rcna617353"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "headline": "California Law Legalizing Human Composting Takes Effect",
+   "body": "California began allowing human remains to be turned into soil on Friday under a law signed in 2022. The state joins more than a dozen others that permit the practice as an alternative to burial or cremation.",
+   "sources": [
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/california-human-composting-law-gavin-newsom-b3111150.html"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Deb Haaland Sworn In as New Mexico’s First Native American Woman Governor",
+   "body": "Former Interior Secretary Deb Haaland took office Friday, becoming the first Native American woman to lead a U.S. state. In her inaugural address in Santa Fe, the Democrat promised to focus on affordability.",
+   "sources": [
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/deb-haaland-new-mexico-joe-biden-native-american-albuquerque-b3111194.html"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Mike Waltz Formally Begins Work as White House Press Secretary",
+   "body": "Mike Waltz, the former U.S. ambassador to the United Nations, officially became President Trump’s press secretary on Friday. Earlier in the week, he defended the administration’s strikes on Cuba at a U.N. Security Council meeting.",
+   "sources": [
+    {
+     "label": "AP News",
+     "url": "https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "New Congress and Statehouses Welcome a Wave of History-Making Officials",
+   "body": "A historic wave of women and underrepresented politicians from both parties is taking office after elections that gave Democrats control of Congress, Reuters reported. Among those being sworn into the Senate on Sunday are Abdul El-Sayed of Michigan, the first Muslim elected to the chamber, and Chris Pappas of New Hampshire, the first openly gay man elected to it.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/us/historic-election-gains-put-new-faces-power-congress-convenes-2027-01-01/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Trump Calls on Both Parties to Unify in 2027",
+   "body": "In his first Truth Social post of the year, President Trump said records would be broken if Republicans and Democrats unified, and that otherwise a lot of time would be wasted. The message comes days before Democrats assume control of Congress.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/media/donald-trump-rings-new-year-calling-democrats-republicans-unify-2027"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Texas Attorney General Challenges Republican-Backed Policies",
+   "body": "Texas Attorney General Nathan Johnson, the first Democrat to hold the office in a generation, said he will not enforce a requirement to display the Ten Commandments in classrooms and will move against restrictions on travel for abortions, The New York Times reported.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Ohio’s DeWine Urges Republicans to Stop Passing Transgender-Focused Bills",
+   "body": "Outgoing Ohio Gov. Mike DeWine, a Republican, told lawmakers they should stop passing legislation focused on transgender people, The Washington Times reported.",
+   "sources": [
+    {
+     "label": "The Washington Times",
+     "url": "https://www.washingtontimes.com/news/2027/jan/1/ohio-gov-dewine-tells-republicans-stop-passing-transgender-focused/"
+    }
+   ]
+  },
+  {
+   "section": "Politics",
+   "headline": "Washington Planning Panel Approves Trump-Backed Golf Course Project",
+   "body": "The National Capital Planning Commission voted 7–4 on Thursday to approve President Trump’s plan to convert a historic public park and golf courses in Washington into a championship-level golf course. ABC News reported that public comments overwhelmingly opposed the project.",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israeli Strikes Kill 20 in Gaza as 2027 Begins",
+   "body": "Israeli air strikes and artillery fire killed 20 Palestinians in Gaza at the start of the new year, according to medical sources cited by BBC News. The Israeli military said it had targeted members of Hamas, while The Independent reported that it was the deadliest single day in Gaza since Gadi Eisenkot became Israel’s prime minister in December.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+    },
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israeli-strikes-gaza-ceasefire-eisenkot-b3111166.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Colombia Says Airstrike Killed at Least 29 Members of Armed Group",
+   "body": "Colombia’s president said at least 29 members of the Conquistadores de la Sierra Nevada armed group were killed in a bombing, Reuters reported. The New York Times put the death toll at 31 and described the strike as the deadliest under the country’s new president.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/americas/least-29-members-colombia-armed-group-killed-bombing-president-says-2027-01-01/"
+    },
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "UN Peacekeepers Begin Withdrawal From Lebanon",
+   "body": "The United Nations Interim Force in Lebanon said Friday that it had begun a phased drawdown after its mandate ended Thursday, with the withdrawal to be completed by the end of 2027. The force has operated as a buffer between Israel and Lebanon since 1978.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Lebanese Army Says 24 Security Personnel Wounded in Protests",
+   "body": "Twenty-four Lebanese soldiers and security personnel were wounded, two of them seriously, during New Year’s Eve protests in and around Beirut, the Lebanese army said. The demonstrations came amid escalating tensions between the government and Iran-backed Hezbollah over the group’s disarmament.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests-2027-01-01/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Storm Eric Cuts Power to Hundreds of Thousands in France",
+   "body": "Storm Eric disrupted New Year’s Day travel in northern and western France, and Prime Minister Sébastien Lecornu said crews were working to restore power to about 550,000 households. French forecasters issued warnings for about two-thirds of the country.",
+   "sources": [
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Yemen’s Houthi-Run Television Reports 11 Killed in Saudi Airstrike",
+   "body": "Houthi-run Al Masirah TV said 11 people were killed and 17 wounded in a Saudi airstrike on housing at a cement factory north of Sanaa on Friday, Reuters reported. Separately, local authorities in Taiz accused the Houthis of shelling a mosque and wounding three civilians, an accusation a Houthi political bureau member denied.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Six Killed in Clashes in Bangladesh’s Gopalganj District",
+   "body": "At least six people were killed and 20 injured in clashes between security forces and activists of former Prime Minister Sheikh Hasina’s Awami League in Gopalganj, The Hindu reported, citing local media.",
+   "sources": [
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Venezuela’s Machado Calls for Protests Demanding Presidential Election",
+   "body": "Venezuelan opposition leader María Corina Machado urged supporters at home and abroad to protest on Jan. 23 and demand a date for a presidential election this year. Her call adds pressure on the country’s interim government.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "English Channel Crossings to Britain Fall to Six-Year Low",
+   "body": "About 25,600 people reached Britain by crossing the English Channel in 2026, down 38% from 41,472 in 2025 and the lowest annual total since 2020, Home Office figures showed. Prime Minister Andy Burnham credited existing policies but said officials must remain vigilant.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Ukraine Expects First Swedish Gripen Jets in February",
+   "body": "President Volodymyr Zelensky said Ukraine would receive its first Gripen fighter jets from Sweden in February and that the aircraft could shoot down Russian glide bombs. He also said Ukraine was in talks with the United States about 100 new F-16 jets.",
+   "sources": [
+    {
+     "label": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Ethiopia’s Leader Accuses Outside Parties of Exploiting Sudan War",
+   "body": "Ethiopian Prime Minister Abiy Ahmed accused Sudan of allowing unnamed external parties to exploit its civil war against Ethiopia, and he accused Egypt of undermining his country. He again denied that Ethiopia was interfering in Sudan’s conflict.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Pope Expresses Sorrow Over Attacks on Christians in Mozambique",
+   "body": "Pope Leo XIV expressed deep sorrow over attacks on Christian communities in northern Mozambique that have killed dozens and displaced many others. Church leaders had reported that at least 34 Christian men were abducted in an attack before Christmas, Fox News reported.",
+   "sources": [
+    {
+     "label": "Fox News",
+     "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Argentina’s Milei Counts on Trump Ties in Falklands Push",
+   "body": "Argentine President Javier Milei says his relationship with the White House could help his country in its long-running dispute with Britain over the Falkland Islands, The Washington Post reported. Argentina has never relinquished its claim to the British-controlled islands.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2027/01/01/argentinas-milei-leans-trump-friendship-push-win-falklands-uk/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "New U.S. Restrictions on Chips for China Set to Become Law",
+   "body": "Sweeping restrictions on China’s access to sensitive American computer chip technology are likely to become law if President Trump follows through on a pledge not to veto the bill, Reuters reported. Beijing is weighing retaliatory measures involving rare earth minerals despite a trade truce.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Saudi Arabia Approves $67 Billion Borrowing Plan",
+   "body": "Saudi Arabia’s finance minister approved the kingdom’s 2027 borrowing plan, which covers financing needs of about $67.4 billion, Reuters reported. Reuters said attacks by Yemen’s Iran-aligned Houthis were adding to the pressure.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Italian Utility Says AI-Assisted Hackers Stole Customer Data",
+   "body": "Italian utility A2A said Friday that hackers using artificial intelligence had stolen personal data belonging to some of its customers.",
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "AI Recorder Maker Plaud Discloses Data Breach",
+   "body": "Plaud, which makes AI-powered voice recorders, disclosed a data breach in which a hacker may have accessed users’ recordings, transcripts or AI summaries, The Verge reported. The company said it detected the incident on Dec. 15.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Google Raises Prices of Pixel 11 Phones",
+   "body": "Google increased prices across its Pixel 11 lineup by as much as $350, with the 1TB Pixel 11 Pro rising from $1,449 to $1,799, The Verge reported. The increases come as demand from the AI industry puts pressure on memory and storage markets.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "North American Movie Ticket Sales Reach Seven-Year High",
+   "body": "North American movie ticket sales rose 20% in 2026 to $10.6 billion, the highest level in seven years, The New York Times reported. The Times attributed the growth to superhero sequels, successful original films and demand for premium screenings.",
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "AI Work Brings a Boom to Law Firms",
+   "body": "Law firms that had feared artificial intelligence would hurt their business have instead seen increased demand, from copyright disputes to data center projects, The Wall Street Journal reported.",
+   "sources": [
+    {
+     "label": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb"
+    }
+   ]
+  },
+  {
+   "section": "Business & Tech",
+   "headline": "Classic Dracula and Frankenstein Films Enter U.S. Public Domain",
+   "body": "Films from 1931, including the versions of Dracula starring Bela Lugosi and Frankenstein starring Boris Karloff, entered the U.S. public domain on Jan. 1. Books, songs and artwork from 1931, along with sound recordings from 1926, also became free to reuse.",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "NASA’s Curiosity Sets Longevity Record on Mars as Odyssey Mission Ends",
+   "body": "NASA’s Curiosity rover set a record for the longest-operating mission on the surface of Mars on Dec. 23, reaching its 5,112th Martian day, The Washington Post reported Friday. NASA’s Mars Odyssey orbiter ended its 25-year mission in early December.",
+   "sources": [
+    {
+     "label": "The Washington Post",
+     "url": "https://www.washingtonpost.com/science/2027/01/01/nasa-ends-one-mars-mission-another-makes-history/"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Researchers Identify Brain Cell Changes Linked to Depression",
+   "body": "Scientists at McGill University and the Douglas Institute identified two types of brain cells with altered gene activity in people with depression. The study, published in Nature Genetics, found disruptions in systems that regulate mood, stress and inflammation.",
+   "sources": [
+    {
+     "label": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
+    }
+   ]
+  },
+  {
+   "section": "Science & Health",
+   "headline": "Some Adults Advised to Get Measles Vaccine as U.S. Cases Rise",
+   "body": "Public health experts are advising some adults to get vaccinated against measles amid rising cases in the United States, The Hill reported. Vaccinating younger people who lack protection remains the main focus of immunization efforts.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/"
+    }
+   ]
+  }
+ ]
+}
